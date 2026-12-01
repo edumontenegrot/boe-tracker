@@ -1,0 +1,2372 @@
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59387
+I. DISPOSICIÓNS XERAIS
+PRESIDENCIA DA XUNTA DE GALICIA
+LEI 5/2026, do 25 de novembro, de educación dixital de Galicia.
+EXPOSICIÓN DE MOTIVOS
+I
+A educación dixital intégrase hoxe no propio contido esencial do dereito á educación,
+recoñecido no artigo 27 da Constitución española, que obriga os poderes públicos a garan-
+tiren unha formación integral, adaptada ás condicións do seu tempo e orientada ao pleno
+desenvolvemento da personalidade. O Estatuto de autonomía de Galicia, no seu artigo 31,
+atribúe á Comunidade Autónoma a competencia para regular e administrar o ensino en
+toda a súa extensión, incluíndo a capacidade para establecer medidas que aseguren a
+calidade, a equidade do sistema educativo e a súa adecuación aos retos sociais e tecno-
+lóxicos. Neste marco, a educación dixital non pode ser entendida como un complemento
+instrumental, senón como unha dimensión substantiva do dereito á educación.
+A transformación dixital da sociedade constitúe un dos fenómenos estruturais máis rele-
+vantes do noso tempo e posúe un impacto directo nos procesos educativos, na adquisición
+de competencias e no exercicio dunha cidadanía democrática plena. A incorporación pro-
+gresiva das tecnoloxías dixitais en todos os ámbitos da vida exixe que o sistema educativo
+garanta unha resposta coherente, equitativa e inclusiva, capaz de preparar o alumnado
+para se desenvolver de maneira crítica, segura e responsable nos contornos dixitais.
+O ordenamento xurídico vixente xa recolle, de forma expresa, a necesidade de inte-
+grar a competencia dixital no currículo e na práctica educativa. A Lei orgánica 2/2006, do
+3 de maio, de educación, establece entre os fins do sistema educativo o desenvolvemento
+de capacidades que permitan ao alumnado utilizar de maneira responsable as tecnoloxías
+da información e da comunicación. Alén diso, os reais decretos polos cales se establecen
+as ensinanzas mínimas da educación primaria e da educación secundaria obrigatoria in-
+corporan a competencia dixital como unha das competencias chave que todo o mundo
+debe adquirir ao finalizar o ensino básico.
+Así, neste contexto de transformación dixital, os sistemas educativos están chamados a
+garantir que todo o alumnado adquira as competencias necesarias para se desenvolver de
+maneira plena, crítica e responsable nos contornos dixitais. Son diversas as orientacións
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59388
+dos organismos internacionais que subliñan este obxectivo e o enfoque adecuado para o
+conseguir. Cómpre destacar a Recomendación do Consello, do 23 de novembro de 2023,
+sobre a mellora da provisión de capacidades e de competencias dixitais na educación e
+na formación, que insta para buscar un «enfoque coherente e axeitado á idade para a
+provisión de capacidades e competencias dixitais en todos os niveis e tipos de educación
+e formación, desde unha perspectiva de aprendizaxe permanente estruturada desde a
+educación e a atención á primeira infancia, pasando pola educación e a formación primaria,
+secundaria e profesional, ata a educación superior e a aprendizaxe de adultos de maneira
+progresiva, en estreita consulta coas partes interesadas pertinentes e os interlocutores
+sociais, chegando a un entendemento conxunto sobre os aspectos chave que deben abor-
+darse no desenvolvemento de capacidades dixitais para grupos de idade específicos e
+niveis e tipos de educación e formación». Esta recomendación encádrase nas accións do
+Plan de acción de educación dixital (2021-2027), que establece unha visión común sobre a
+educación dixital de alta calidade, inclusiva e accesible en Europa.
+Do mesmo modo, a Recomendación do Consello, do 22 de maio de 2018, relativa ás
+competencias chave para a aprendizaxe permanente, establece o papel central da compe-
+tencia dixital e de todos os recursos dixitais, polo que insta os estados para «ampliaren e
+melloraren o nivel de competencias dixitais en todas as fases da educación e da formación,
+así como en todos os segmentos da poboación».
+Por tanto, dado o avance acelerado da dixitalización, unido a novas realidades sociais,
+económicas e tecnolóxicas, é necesario reforzar e sistematizar a regulación autonómica
+existente mediante un marco normativo específico que aborde de maneira integral a edu-
+cación dixital, garantindo a súa calidade, a equidade e a súa contribución para o desenvol-
+vemento integral das persoas.
+II
+Galicia acumula unha traxectoria sólida na incorporación ordenada da dixitalización ao
+sistema educativo, desde o desenvolvemento de plataformas propias ata a implantación
+progresiva de contornos dixitais de aprendizaxe, a formación docente especializada e a in-
+trodución de recursos tecnolóxicos nas aulas. Este percorrido, coherente coa normativa es-
+tatal –nomeadamente coa Lei orgánica 2/2006, do 3 de maio, de educación, que incorpora
+a competencia dixital como elemento transversal do currículo– e coa normativa europea en
+materia de protección de datos –Regulamento (UE) 2016/679 do Parlamento Europeo e do
+Consello, do 27 de abril de 2016, relativo á protección das persoas físicas no que respecta
+ao tratamento de datos persoais e á libre circulación destes datos; Directiva 2002/58/CE
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59389
+do Parlamento Europeo e do Consello, do 12 de xullo de 2002, relativa ao tratamento dos
+datos persoais e á protección da intimidade no sector das comunicacións electrónicas (Di-
+rectiva sobre a privacidade e as comunicacións electrónicas)– e de intelixencia artificial
+–Regulamento (UE) 2024/1689 do Parlamento Europeo e do Consello, do 13 de xuño de
+2024, polo que se establecen normas harmonizadas en materia de intelixencia artificial–,
+sitúa Galicia nunha posición idónea para avanzar cara a unha regulación innovadora que
+consolide os logros alcanzados e que estableza un marco xurídico estable, garantista e
+tecnicamente solvente.
+Durante os últimos anos, especialmente na última década, a Comunidade Autónoma de
+Galicia vén desenvolvendo políticas públicas sostidas e coherentes en materia de educa-
+ción dixital, artelladas a través de programas e de plans específicos cun enfoque estratéxi-
+co. Esta evolución insírese no marco máis amplo da transformación dixital, que, impulsada
+pola Xunta de Galicia, aliña as accións normativas e organizativas coas prioridades euro-
+peas en materia de desenvolvemento das competencias dixitais e dunha sociedade galega
+do coñecemento.
+Destácase a importancia do programa Abalar, iniciado no curso 2010/2011 e consolida-
+do nos últimos anos como unha infraestrutura básica da dixitalización educativa. Na súa
+evolución, cómpre salientar o proxecto E-Dixgal, unha iniciativa dirixida a implantar conti-
+dos educativos dixitais nun contorno virtual de aprendizaxe segura, desde unha perspecti-
+va híbrida e de convivencia harmónica con materiais máis tradicionais. Así, este programa
+permite o acceso a materiais dixitais, a plataformas de traballo colaborativo e a canles de
+interacción entre o profesorado, o alumnado e as familias a partir de quinto de educación
+primaria e durante toda a educación secundaria obrigatoria naqueles centros que libremen-
+te se adhiran a el. Igualmente, incorpora accións de formación docente e de participación
+integral da comunidade educativa, con vontade de configurar un ecosistema dixital inte-
+grado. A traxectoria do programa Abalar/E-Dixgal achega unha perspectiva suficiente para
+definir os retos e os desafíos dunha verdadeira educación dixital en Galicia.
+A experiencia acumulada polos programas de dixitalización educativa será obxecto dun-
+ha avaliación pública, transparente e periódica, con participación da comunidade educativa,
+co fin de analizar o seu impacto real na equidade, na calidade educativa, na competencia
+dixital do alumnado, na carga de traballo do profesorado, na accesibilidade dos recursos,
+na protección de datos, na calidade dos materiais dixitais e no funcionamento técnico das
+plataformas e dos equipamentos. Esta avaliación deberá servir de base para a toma de
+decisións, a corrección de deficiencias e a planificación futura das políticas públicas de
+educación dixital.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59390
+En paralelo, a Administración autonómica reforzou este modelo mediante a aprobación,
+en 2021, da Estratexia galega de educación dixital 2030, concibida como un instrumento
+de planificación e organización orzamentaria e encamiñada a mellorar as competencias
+dixitais ao longo de todas as etapas educativas. Esta estratexia inclúe medidas como a
+implantación de polos creativos como uns espazos de cocreación e de aprendizaxe para a
+comunidade educativa a través da integración de competencias dixitais e de STEM (cien-
+cia, tecnoloxía, enxeñaría e matemáticas), así como o desenvolvemento da creatividade,
+o pensamento de deseño e o pensamento computacional, en liña cos compromisos nacio-
+nais e internacionais na materia. A Estratexia tamén incide na introdución de tecnoloxías
+emerxentes, como a robótica ou a intelixencia artificial, ben como a acreditación da compe-
+tencia dixital do profesorado e do alumnado. Para conseguir unha verdadeira coherencia
+no contexto de centro, prevese a elaboración de plans dixitais de centro que permitan unha
+planificación e unha avaliación estruturada dos avances en ciclos de mellora continua.
+Desde unha perspectiva máis ampla, estas actuacións intégranse na Estratexia Galicia
+Dixital 2030, que actúa como cadro xeral de gobernanza dixital para a Comunidade Autó-
+noma. Esta estratexia establece un conxunto de eixes prioritarios –entre eles, a capaci-
+tación dixital, a administración electrónica ou a conectividade– e persegue consolidar un
+ecosistema dixital que abranga tanto o ámbito educativo como o conxunto da sociedade.
+Neste contexto, a educación dixital configúrase como un elemento chave para o desenvol-
+vemento de competencias e a redución de fendas dixitais.
+III
+Esta lei fundaméntase nos principios de calidade educativa, equidade, inclusión e ac-
+cesibilidade universal, consagrados tanto na normativa educativa como nos compromisos
+asumidos no ámbito europeo. O acceso aos recursos dixitais e a unha formación adecuada
+no seu uso non pode depender de factores territoriais, económicos, sociais ou persoais.
+Por isto, tórnase imprescindible articular medidas que contribúan para eliminar fendas di-
+xitais en todas as súas dimensións, asegurando que todo o alumnado, con independencia
+das súas circunstancias, se poida beneficiar das oportunidades que ofrece a educación
+dixital. Este enfoque está en conformidade co establecido pola Convención internacional
+sobre os dereitos das persoas con discapacidade, ratificada por España no ano 2008.
+Esta norma atende igualmente ao disposto na Lei orgánica 8/2021, do 4 de xuño, de
+protección integral á infancia e á adolescencia fronte á violencia, que recoñece a necesida-
+de de protexer as persoas menores de idade en contornos dixitais, e igualmente de promo-
+ver un uso seguro e responsable das tecnoloxías. Neste sentido, a educación dixital debe
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59391
+integrar, de maneira transversal, a prevención de riscos asociados ao emprego de Internet
+e dos dispositivos dixitais, incluíndo o acoso en liña, a exposición a contidos inadecuados
+ou a vulneración de dereitos fundamentais.
+A protección dos datos persoais e o respecto á privacidade constitúen piares esenciais
+no desenvolvemento da educación dixital. Esta lei alíñase co establecido na Lei orgáni-
+ca 3/2018, do 5 de decembro, de protección de datos persoais e garantía dos dereitos dixi-
+tais, e no Regulamento (UE) 2016/679 do Parlamento Europeo e do Consello, do 27 de abril
+de 2016, relativo á protección das persoas físicas no que respecta ao tratamento de datos
+persoais e á libre circulación destes datos. Ambos os instrumentos normativos establecen
+un cadro garantista que debe ser plenamente respectado no ámbito educativo, especial-
+mente cando se tratar de datos de persoas menores de idade ou cando estes tiveren un
+carácter de especial sensibilidade.
+En consecuencia, promóvese unha educación dixital igualitaria entre homes e mulleres,
+inclusiva, con independencia das condicións persoais, sociais, territoriais, de historia escolar,
+de orientación sexual, de identidade ou expresión de xénero ou de calquera outra índole,
+adoptando medidas específicas de prevención das discriminacións e das violencias no ám-
+bito dixital. Para este fin, incorporaranse o coñecemento e o respecto dos dereitos e deberes
+dixitais, o desenvolvemento de hábitos seguros no tratamento da información persoal e a
+capacitación do alumnado para exercer un control efectivo sobre a súa identidade dixital.
+IV
+A irrupción de tecnoloxías baseadas nos recursos da intelixencia artificial, tales como
+a intelixencia artificial xenerativa, a aprendizaxe automática e a aprendizaxe profunda, o
+procesamento da linguaxe natural, a minaría de datos ou os sistemas expertos, presenta
+numerosas oportunidades, mais tamén importantes riscos que é preciso analizar. Esta lei
+toma en consideración as particularizacións que, a respecto do ámbito educativo, fai o Re-
+gulamento (UE) 2024/1689 do Parlamento Europeo e do Consello, do 13 de xuño de 2024,
+nomeadamente sobre os usos prohibidos e as precaucións extremas no caso de posibles
+usos de alto risco. Ademais, adopta un enfoque garantista coa ética na utilización dos sis-
+temas de intelixencia artificial na educación que busca a máxima minimización dos nesgos
+que, inevitablemente, a acompañan, sen menoscabo do emprego das súas potencialida-
+des para mellorar os procesos de ensino e aprendizaxe e a xestión educativa.
+Particularízase tamén para o ámbito educativo a Lei 2/2025, do 2 de abril, para o desen-
+volvemento e o impulso da intelixencia artificial en Galicia, de maneira que se integren de
+modo efectivo os seus preceptos no funcionamento dos centros docentes públicos de Galicia.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59392
+A lei recoñece o valor das tecnoloxías dixitais como ferramentas para a aprendizaxe,
+mais tamén subliña a necesidade de garantir unha coexistencia equilibrada entre os mé-
+todos de ensino tradicionais e os dixitais, isto é, unha educación híbrida. A innovación pe-
+dagóxica non pode ser entendida como unha substitución indiscriminada de metodoloxías,
+senón como un proceso dirixido a enriquecer a práctica docente e a mellorar os resulta-
+dos educativos, respectando a diversidade de contextos e de necesidades. Neste senso,
+promóvese un modelo educativo que combina métodos tradicionais, a interacción social
+e manipulativa directa e a utilización xustificada pedagoxicamente dos recursos dixitais,
+garantindo que a tecnoloxía actúe como un medio e non como un fin en si mesma.
+V
+Esta lei aspira a dotar o sistema educativo galego dunha arquitectura normativa perdu-
+rable, capaz de responder a un ecosistema tecnolóxico en evolución constante sen perder
+seguranza xurídica nin coherencia institucional. Por iso incorpora principios e garantías que
+aseguran a protección dos dereitos do alumnado –especialmente en materia de privacidade,
+de tratamento de datos persoais e de uso seguro da intelixencia artificial– ao mesmo tempo
+que establece estruturas estables para a gobernanza da educación dixital en todas as etapas
+e modalidades educativas. A ambición é clara: que Galicia dispoña dunha regulación que non
+só ordene o presente, senón que tamén se integre estruturalmente no sistema educativo e
+que permita anticipar, con visión de longo prazo, os desafíos tecnolóxicos futuros, reforzando
+así a calidade, a equidade e a protección dos dereitos fundamentais no ámbito educativo.
+En definitiva, esta lei ten como obxectivo establecer un marco regulador integral para a
+educación dixital que, de acordo coa lexislación vixente e cos compromisos europeos, ga-
+ranta o desenvolvemento de competencias chave para unha cidadanía dixital activa, crítica
+e responsable; protexa os dereitos da infancia e da adolescencia; garanta a privacidade e a
+seguranza no emprego da tecnoloxía; e contribúa para reducir a fenda dixital, fomentando
+o desenvolvemento integral de todas as persoas. O obxectivo é consolidar un sistema edu-
+cativo capaz de responder aos desafíos do século XXI, reforzando o seu carácter inclusivo,
+equitativo e de ben común.
+Esta lei está estruturada nun título preliminar, sete títulos, unha disposición adicional e
+dúas disposicións derradeiras.
+O título preliminar recolle as disposicións xerais, referidas ao obxecto, ao ámbito de
+aplicación e aos fins da lei, e aos principios que orientarán a interpretación e aplicación
+de todas as súas disposicións, constituíndo a base en que se fundamentará o modelo de
+educación dixital de Galicia.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59393
+No que respecta ao ámbito de aplicación, esta lei será aplicable aos centros docentes
+sostidos con fondos públicos do sistema educativo da Comunidade Autónoma de Galicia
+que impartan as ensinanzas reguladas pola Lei orgánica 2/2006, do 3 de maio. Non se in-
+clúen os centros docentes privados, os cales, no exercicio da súa autonomía pedagóxica e
+organizativa, poderán ter en conta, no desenvolvemento dos seus proxectos educativos e
+estratexias de dixitalización, os principios xerais establecidos na presente lei, sen prexuízo
+da aplicación a estes centros do disposto na disposición adicional única. Queda excluído
+do ámbito de aplicación da presente lei o Sistema Universitario de Galicia.
+Establécense como principios a equidade e inclusión dixital, a calidade educativa e in-
+novación pedagóxica, o desenvolvemento gradual da competencia dixital, a educación hí-
+brida, a seguranza, ética e cidadanía dixital, a gobernanza colaborativa e participación co-
+munitaria, a identidade cultural e lingüística, a sustentabilidade e infraestrutura tecnolóxica,
+e a fundamentación científica.
+O título I regula os dereitos e os deberes do alumnado en materia de educación dixital.
+Como dereitos, establécense o dereito á educación dixital e á competencia dixital conson-
+te o seu grao de madureza, asegurando que, ao finalizar a escolaridade obrigatoria, o alum-
+nado atinxa os niveis e as competencias establecidos polo currículo vixente, dunha forma
+progresiva, equilibrada e supervisada polo profesorado. Así mesmo, o dereito á igualdade de
+oportunidades e á redución da fenda dixital; o dereito a recibir unha información clara, com-
+prensible e adaptada á idade; o dereito á protección de datos persoais; o dereito á dignidade
+e á protección fronte á exposición dixital indebida; e o dereito á desconexión dixital.
+Establécese, alén diso, que a Administración educativa fomentará o uso dos medios e
+recursos dixitais no sistema educativo que contribúa para a inclusión plena do alumnado
+con necesidades específicas de apoio educativo. Pola súa vez, inclúense como deberes do
+alumnado, en relación coa utilización responsable das tecnoloxías dixitais, a protección da
+convivencia e integridade dixital e o uso adecuado das identidades dixitais.
+O título II regula os dereitos e os deberes do profesorado en materia de educación dixital.
+A lei reforza o papel do profesorado como axente chave na transformación dixital da edu-
+cación, delimitando os seus dereitos e deberes no marco do ensino dixital e promovendo
+o seu desenvolvemento profesional continuo en competencias dixitais e en metodoloxías
+innovadoras, en consonancia cos marcos europeo e nacional. Do mesmo modo, fomenta
+a participación da comunidade educativa no deseño e na implementación de estratexias
+dixitais, garantindo unha abordaxe inclusiva e colaborativa.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59394
+Establécense dereitos específicos do profesorado no ámbito dixital, entre os cales se
+atopan contar con medios e recursos dixitais adecuados; recibir formación en competencia
+dixital; gozar de autonomía pedagóxica e creatividade dixital; participar na planificación di-
+xital do centro; contar con protección xurídica e apoio institucional fronte a calquera forma
+de violencia en contornos dixitais; o dereito á privacidade e identidade dixital e á desco-
+nexión dixital fóra da xornada laboral.
+Pola súa parte, refírense como deberes do profesorado no ámbito dixital o deber de
+empregar de forma eficaz as ferramentas e os recursos dixitais, co obxecto de optimizar a
+aprendizaxe do alumnado, a través da integración pedagóxica das tecnoloxías; cumprir as
+normas e os protocolos; velar pola seguranza e a integridade dos sistemas e pola protec-
+ción da convivencia dixital; asegurar a comunicación e a dilixencia na detección de riscos
+e a participación na planificación dixital do centro.
+Por outra banda, regúlanse aspectos como a condición de autoridade pública do pro-
+fesorado nos contornos dixitais, a súa formación en competencia dixital e a prohibición
+da gravación das sesións de clase, das titorías ou de calquera actividade docente, salvo
+autorización expresa previa, como garantía do dereito do profesorado a exercer a súa ac-
+tividade en condicións de respecto e de seguranza, respectando a liberdade de cátedra,
+tamén nos contornos dixitais.
+O título III, relativo aos centros docentes na educación dixital, estrutúrase en catro ca-
+pítulos, dedicados, respectivamente, á planificación e organización dixital dos centros, á
+xestión dos recursos dixitais e da seguranza da información, á inclusión e participación
+dixital e á avaliación e mellora da educación dixital no centro.
+Destaca a inclusión na lei da prohibición do uso de teléfonos móbiles, xa establecida
+no artigo 19.4 do Decreto 8/2015, do 8 de xaneiro, polo que se desenvolve a Lei 4/2011,
+do 30 de xuño, de convivencia e participación da comunidade educativa en materia de
+convivencia escolar, tras a redacción dada pola Lei 5/2024, do 27 de decembro, de me-
+didas fiscais e administrativas. Salienta, como novidade, que a excepcionalidade do seu
+uso para as actividades pedagóxicas que se establezan para o alumnado só caberá a
+partir do terceiro curso do ensino secundario obrigatorio e sempre que se especifiquen na
+programación xeral anual, sempre que se desenvolvan baixo a supervisión do profesora-
+do, empregándose en condicións controladas e con garantías de protección de datos e
+de seguranza dixital, e sempre que se establezan alternativas para o alumnado que non
+dispoña de teléfono móbil.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59395
+Establécense obrigas para as persoas responsables de promover e coordinar as inicia-
+tivas de dixitalización no centro.
+Finalmente, prevese un proceso de avaliación continua da transformación dixital dos
+centros docentes, co fin de detectar fortalezas e áreas de mellora e de garantir con isto a
+calidade do proceso.
+O título IV regula a participación e as responsabilidades das familias na educación
+dixital.
+Considérase chave o papel das familias como principais axentes educadores corres-
+ponsables no desenvolvemento de competencias dixitais, especialmente no que atinxe
+a formación de hábitos e de actitudes éticas, responsables e saudables. Establécense
+deberes e dereitos destas, entre os cales se encontran o deber de promoveren un uso
+equilibrado e responsable das tecnoloxías dixitais entre as persoas menores ao seu cargo;
+o seu dereito á desconexión dixital, de igual xeito que se recolle para o alumnado e o pro-
+fesorado; ou o establecemento do impulso de medidas de formación e de acompañamento
+ás familias para reforzar a súa implicación positiva no proceso de educación dixital e o seu
+dereito e o deber de participaren na definición, no desenvolvemento e na avaliación das
+políticas e actuacións de educación dixital, tanto no ámbito do seu centro docente como no
+do sistema educativo en xeral.
+O título V da lei recolle a educación dixital nos diferentes niveis do sistema educativo
+baixo o principio de gradualidade e equilibrio, procurando a incorporación progresiva das
+tecnoloxías dixitais de acordo co grao de madureza e de desenvolvemento do alumnado
+e, en especial, atendendo ás súas necesidades específicas, nas distintas etapas, ciclos,
+graos, cursos e niveis do sistema educativo.
+O título VI regula o emprego da intelixencia artificial no ámbito educativo galego.
+O título VII establece a gobernanza dixital do sistema educativo galego, regulando
+o expediente académico electrónico do alumnado e o historial académico electrónico,
+a xestión e a supresión de datos persoais ao finalizar a escolarización e o principio de
+orientación ao dato, ben como a creación da Comisión técnica para o asesoramento en
+educación dixital, coa natureza de grupo de traballo, e a regulación da Estratexia galega
+de educación dixital.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59396
+A lei inclúe unha disposición adicional única, na cal se establece para todos os centros
+docentes do sistema educativo da Comunidade Autónoma de Galicia, con independencia
+da súa titularidade, que impartan ensinanzas reguladas pola Lei orgánica 2/2006, do 3 de
+maio, de educación, a obriga de utilizaren as aplicacións e as ferramentas corporativas de
+xestión académica e administrativa que a consellaría con competencias en materia de edu-
+cación poña á súa disposición para a comunicación dos datos e da información necesarios
+para exerceren as funcións de planificación, de avaliación, de inspección e de elaboración
+de estatísticas educativas oficiais. A lei finaliza con dúas disposicións derradeiras.
+VI
+Esta lei axústase aos principios de boa regulación previstos no artigo 37.a) da Lei 14/2013,
+do 26 de decembro, de racionalización do sector público autonómico, no cal se exixe que
+«en todas as iniciativas normativas xustificarase a adecuación destas aos principios de
+necesidade, proporcionalidade, seguridade xurídica, transparencia, accesibilidade, simpli-
+cidade e eficacia».
+O principio de necesidade desta iniciativa lexislativa vén determinado por canto o seu
+contido unicamente pode ser regulado mediante unha norma con rango de lei, xa que non
+existe no noso ordenamento xurídico ningunha norma que regule a educación dixital. Res-
+péctase o principio de proporcionalidade, dado que para conseguir os obxectivos da lei se
+realiza un esforzo de simplificación e de integración da normativa vixente.
+Préstase unha especial atención á efectividade de tres principios: o principio de se-
+guranza xurídica, directamente conectado coa integración coherente da nova norma no
+ordenamento xurídico vixente, de maneira que o resultado sexa un marco normativo esta-
+ble, claro, integrado e de certeza; o principio de transparencia, promovendo a máis ampla
+participación da cidadanía en xeral e, en particular, dos operadores técnicos e xurídicos
+implicados na materia, tanto na elaboración da propia lei como na fase de planificación, e
+sen menoscabo dos procedementos de participación que puideren estar previstos noutras
+normas; e, igualmente, o principio de accesibilidade, garantindo o acceso a toda a informa-
+ción de que dispoña a Administración na materia obxecto de regulación.
+Finalmente, en virtude dos principios de simplicidade e de eficacia, e dentro do obxec-
+tivo de simplificación administrativa e da normativa aplicable, evítanse as cargas adminis-
+trativas innecesarias ou accesorias, o que supón a racionalización dos recursos públicos
+asociados á tramitación dos procedementos administrativos relacionados con elas.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59397
+Na tramitación do anteproxecto de lei foron observadas todas as garantías exixidas pola
+lexislación vixente en materia de participación pública, promovendo unha participación pú-
+blica real e efectiva ao longo de todo o procedemento de tramitación.
+Por todo o exposto, o Parlamento de Galicia aprobou e eu, de conformidade co arti-
+go 13.2 do Estatuto de autonomía de Galicia e co artigo 24 da Lei 1/1983, do 22 de febreiro,
+de normas reguladoras da Xunta e da súa Presidencia, promulgo en nome do rei a Lei de
+educación dixital de Galicia.
+TÍTULO PRELIMINAR
+CAPÍTULO I
+Disposicións xerais
+Artigo 1. Obxecto
+1. Esta lei ten por obxecto establecer o cadro para desenvolver e integrar a educación
+dixital no sistema educativo da Comunidade Autónoma de Galicia, promovendo o acceso
+equitativo ás tecnoloxías da información e da comunicación (en adiante, TIC) como fe-
+rramentas esenciais para a aprendizaxe, a inclusión, a innovación e o desenvolvemento
+integral do alumnado, o desenvolvemento das competencias dixitais e a transformación
+pedagóxica e organizativa dos centros docentes.
+2. Para estes efectos, a lei define un modelo de dixitalización educativa fundamentado
+na equidade no acceso, na formación continua do profesorado, no uso educativo crítico e
+seguro das tecnoloxías, na creación de contidos dixitais de calidade e no respecto á diver-
+sidade cultural e lingüística de Galicia, coa promoción activa do uso da lingua galega en
+todos os ámbitos da educación dixital.
+Artigo 2. Ámbito de aplicación
+1. Esta lei é aplicable a todos os centros docentes sostidos con fondos públicos do siste-
+ma educativo da Comunidade Autónoma de Galicia que impartan as ensinanzas reguladas
+pola Lei orgánica 2/2006, do 3 de maio, de educación.
+2. Os centros docentes privados non incluídos no punto anterior, no exercicio da súa
+autonomía pedagóxica e organizativa, poderán ter en conta os principios xerais estable-
+cidos nesta lei no desenvolvemento dos seus proxectos educativos e das estratexias de
+dixitalización.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59398
+3. Queda excluído do ámbito de aplicación desta lei o Sistema Universitario de Galicia,
+que se rexe pola súa normativa específica.
+Artigo 3. Fins
+A lei ten como fins:
+a) Garantir o acceso universal e equitativo ás tecnoloxías dixitais no sistema educativo
+galego, reducindo a fenda dixital entre centros, contornos e colectivos en situación de vul-
+nerabilidade.
+b) Impulsar a integración pedagóxica das tecnoloxías dixitais nos procesos de ensino
+e aprendizaxe, promovendo metodoloxías activas, inclusivas e centradas no desenvolve-
+mento competencial do alumnado.
+c) Fomentar o desenvolvemento da competencia dixital en todo o alumnado, desde
+unha perspectiva crítica, creativa, ética e responsable, como elemento chave para a cida-
+danía plena na sociedade do coñecemento.
+d) Asegurar a formación e o acompañamento do profesorado no uso didáctico das tec-
+noloxías dixitais, promovendo a súa actualización profesional continua e o seu liderado en
+innovación educativa.
+e) Reforzar a transformación dixital dos centros docentes, dotándoos de infraestruturas
+adecuadas, de recursos tecnolóxicos e dunha organización orientada á mellora continua e
+á sustentabilidade dixital.
+f) Protexer os dereitos dixitais do alumnado, das familias e do persoal docente, velando
+pola privacidade, pola seguranza en liña, polo benestar dixital, pola transparencia tecnoló-
+xica e pola utilización ética dos datos persoais.
+g) Promover unha gobernanza educativa participativa e inclusiva, baseada na colabo-
+ración entre as administracións, os centros docentes, as familias, as entidades sociais e o
+sector tecnolóxico.
+h) Contribuír para o desenvolvemento económico e social da Comunidade Autónoma de
+Galicia, conectando a educación dixital cos retos do emprego, da innovación, da sustenta-
+bilidade e da cohesión territorial.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59399
+i) Asegurar o respecto á diversidade lingüística e cultural de Galicia, promovendo a pre-
+senza activa e a creación de contidos dixitais en galego nas plataformas, nas ferramentas
+e nos servizos dixitais educativos, conforme o marco legal vixente, e contribuíndo para a
+súa normalización e o seu uso habitual entre o alumnado e o profesorado.
+CAPÍTULO II
+Principios xerais
+Artigo 4. Principios xerais
+1. Os principios recollidos nesta lei orientarán a interpretación e a aplicación de todas
+as súas disposicións, constituíndo a base fundamental do modelo de educación dixital de
+Galicia.
+2. A Administración educativa promoverá o desenvolvemento de estratexias de educa-
+ción dixital aliñadas cos principios citados, co obxectivo de garantir o benestar dixital, a
+plena inserción do alumnado na sociedade dixital, alén da aprendizaxe sobre un consu-
+mo responsable e sobre unha utilización crítica e segura dos medios dixitais, respectuoso
+coa dignidade humana, coa xustiza social e a sustentabilidade ambiental, coa neutralida-
+de ideolóxica, coa igualdade entre mulleres e homes, cos valores constitucionais e cos
+dereitos fundamentais.
+3. A educación dixital terá carácter estrutural e transversal no sistema educativo galego
+e será integrada, de maneira planificada e coherente, nos procesos pedagóxicos, organiza-
+tivos e de comunicación da comunidade educativa, de acordo cos principios, cos dereitos e
+coas garantías establecidos nesta lei e na normativa estatal de carácter básico.
+Artigo 5. Equidade e inclusión dixital
+1. A Administración educativa deberá garantir que todas as actuacións en materia de
+educación dixital se orienten a reducir as desigualdades de acceso, uso e aproveitamento
+das TIC no ámbito educativo, atendendo nomeadamente ao alumnado con necesidades
+específicas de apoio educativo de centros docentes dos contornos rurais e pertencentes
+aos colectivos en risco de exclusión social.
+2. A inclusión dixital constituirá un criterio transversal na planificación, execución e ava-
+liación das políticas educativas, co obxectivo de non deixar ninguén atrás e de contribuír
+para unha educación máis xusta, cohesionada e accesible para toda a cidadanía galega.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59400
+En particular, procurarase a adaptación dos contidos, plataformas e ferramentas e servizos
+dixitais aos criterios de accesibilidade universal e de deseño para todas as persoas, de
+forma que se garanta a participación plena e autónoma de todas as persoas, con indepen-
+dencia da súas capacidades, sexo, orixe, contexto socioeconómico ou de calquera outra
+condición ou circunstancia persoal ou social. Para iso tomarase en especial consideración
+o previsto na Convención internacional sobre os dereitos das persoas con discapacidade.
+En todo caso, evitarase calquera forma de discriminación ou de nesgo no ámbito dixital
+educativo, asegurando a igualdade de oportunidades para todo o alumnado.
+Artigo 6. Calidade educativa e innovación pedagóxica
+1. A Administración xeral da Comunidade Autónoma de Galicia promoverá un modelo de
+educación dixital que contribúa activamente para mellorar a calidade do sistema educativo,
+impulsando a innovación metodolóxica, a excelencia pedagóxica e a adaptación dos pro-
+cesos de ensino e aprendizaxe aos retos da sociedade dixital.
+2. Alén diso, impulsaranse actuacións que favorezan a incorporación efectiva das tec-
+noloxías dixitais como ferramentas para transformar a práctica docente, para mellorar a
+motivación e o rendemento do alumnado, para diversificar os recursos didácticos e para
+facilitar a personalización da aprendizaxe. A integración das TIC farase buscando metodo-
+loxías diversas e innovadoras, que maximicen os beneficios pedagóxicos de cada recurso
+e compensen as súas eventuais limitacións.
+Artigo 7. Desenvolvemento gradual da competencia dixital
+1. A Administración xeral da Comunidade Autónoma de Galicia fomentará a adquisición
+progresiva da competencia dixital do alumnado, procurando a incorporación progresiva das
+tecnoloxías dixitais nas distintas etapas, ciclos, graos, cursos e niveis do sistema educa-
+tivo, de acordo co grao de madureza e de desenvolvemento do alumnado e, en especial,
+atendendo ás súas necesidades evolutivas, físicas, cognitivas e sociais.
+2. As actuacións en materia de educación dixital serán axustadas á idade do alumnado,
+garantindo que a integración das ferramentas dixitais se realice de forma axeitada en cada
+nivel educativo. No ámbito das competencias autonómicas e de conformidade coa normati-
+va básica estatal, os currículos educativos incorporarán, de forma transversal e específica,
+contidos dirixidos a que o alumnado adquira as habilidades dixitais necesarias, incluíndo a
+alfabetización mediática, o uso crítico, seguro e responsable de Internet, a comunicación e
+colaboración en liña, a programación básica e a creación de contidos dixitais.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59401
+Esta adaptación dos currículos educativos será feita de acordo co grao de madureza e
+de desenvolvemento do alumnado e, en especial, atendendo ás súas necesidades evoluti-
+vas, físicas, cognitivas, emocionais e sociais.
+Artigo 8. Educación híbrida
+1. A Administración xeral da Comunidade Autónoma de Galicia promoverá unha edu-
+cación que integre, de forma planificada e complementaria, o uso de metodoloxías, de
+recursos e de ferramentas didácticas convencionais con aquelas dixitais e innovadoras,
+tanto en procesos educativos presenciais como noutras modalidades de aprendizaxe, mix-
+tas ou a distancia. Este modelo ten por finalidade ampliar as oportunidades educativas do
+alumnado, facilitar a personalización da aprendizaxe, fomentar a súa autonomía e mellorar
+a calidade e a inclusión do sistema educativo galego.
+2. A educación híbrida é concibida como un modelo flexible e centrado no desenvolve-
+mento competencial do alumnado, aliñado cos principios establecidos neste capítulo.
+Artigo 9. Seguranza, ética e cidadanía dixital
+1. A educación dixital incluirá, de forma transversal, a formación do alumnado en valores
+éticos, no uso seguro e responsable das tecnoloxías, na protección dos datos persoais e
+no fomento do seu benestar dixital. Ademais, impulsaranse a alfabetización mediática, a
+conciencia sobre os dereitos e os deberes no contorno dixital e o exercicio dunha cidadanía
+dixital activa, crítica e comprometida.
+2. A consellaría competente en materia de educación establecerá directrices e proto-
+colos para asegurar uns contornos dixitais seguros e inclusivos, con especial atención á
+prevención e resposta fronte ao ciberacoso, á protección dos datos persoais e á promoción
+dunha convivencia dixital respectuosa.
+Os centros docentes integrarán, no seu plan de convivencia, medidas específicas rela-
+cionadas coa xestión ética das interaccións dixitais que determinen as directrices e proto-
+colos referidos, de acordo coa súa autonomía pedagóxica e organizativa.
+3. Igualmente, garantirase o exercicio dos dereitos fundamentais no ámbito dixital edu-
+cativo, incluíndo a liberdade de expresión, a intimidade e a protección dos datos persoais
+do alumnado e do persoal docente. As tecnoloxías empregadas deberán cumprir cos prin-
+cipios de privacidade desde o deseño e por defecto, e fomentarase no alumnado a adqui-
+sición de habilidades para identificar riscos en liña, para recoñecer e combater a desinfor-
+mación e para actuar con responsabilidade e espírito crítico no ecosistema dixital.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59402
+Durante todo o proceso de aprendizaxe, procurarase que o alumnado desenvolva as
+capacidades propias dunha cidadanía dixital consciente e responsable. Con este fin, refor-
+zarase que o alumnado:
+a) Aprenda a utilizar correctamente as TIC, cumprindo as normas de comportamento
+respectuoso en liña (netiqueta), de maneira que contribúan para un contorno dixital escolar
+seguro e cordial.
+b) Aprenda a empregar as TIC de forma segura, para o cal se lle ensinarán estratexias
+básicas de ciberseguranza e de privacidade. Concienciarase o alumnado sobre a impor-
+tancia de protexer os seus datos persoais, de preservar a súa identidade dixital e de actuar
+con precaución ante riscos en liña.
+c) Desenvolva o espírito crítico fronte á información dispoñible en liña, adquirindo habi-
+lidades para discernir contidos veraces de noticias falsas ou de información manipulada.
+Artigo 10. Gobernanza colaborativa e participación comunitaria
+1. A transformación dixital será promovida mediante procesos participativos que involu-
+cren a Administración educativa, os centros docentes, o profesorado, as familias, o alum-
+nado e os demais axentes sociais e económicos implicados. A Administración educativa
+fornecerá, de forma proactiva, a comunidade educativa de información clara, comprensible
+e suficiente sobre as decisións e as actuacións relativas ao proceso de dixitalización edu-
+cativa.
+Alén diso, co fin de asegurar a mellora continua do sistema galego de educación dixital,
+garantirase a participación adecuada da comunidade educativa e da sociedade en xeral
+nos procesos de deseño e de avaliación da educación dixital. Deberase promover que a
+participación comunitaria sexa xestionada atendendo ao principio de representación equi-
+librada de mulleres e homes.
+2. Fomentarase a corresponsabilidade e a cooperación interinstitucional, ben como a
+transparencia e a avaliación das políticas educativas que foren implementadas.
+3. A Administración educativa promoverá accións formativas gratuítas e accesibles di-
+rixidas ás familias en materia de competencia dixital, de seguranza en liña, de benestar
+dixital, de utilización responsable das redes sociais, de prevención do ciberacoso e de
+coñecemento e uso responsable dos sistemas de intelixencia artificial.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59403
+Artigo 11. Identidade cultural e lingüística
+1. A educación dixital na Comunidade Autónoma de Galicia deberá promover e protexer
+a identidade cultural, patrimonial e lingüística galega. A incorporación das tecnoloxías será
+realizada con perspectiva de integración da lingua galega, fomentando a súa presenza
+activa en contornos e en recursos dixitais.
+2. Así mesmo, fomentarase a creación e a dispoñibilidade de recursos dixitais en galego
+que contribúan para fortalecer a súa presenza no ámbito educativo e tecnolóxico, promo-
+vendo unha cidadanía dixital plenamente competente e comprometida coa lingua e coa
+cultura galegas.
+Artigo 12. Sustentabilidade e infraestrutura tecnolóxica
+1. A planificación, a adquisición e a dotación de infraestruturas e de recursos tecnoló-
+xicos no ámbito da educación dixital serán realizadas de acordo con criterios de susten-
+tabilidade ambiental, de eficiencia, de accesibilidade universal e de uso responsable dos
+recursos públicos, atendendo ao ciclo de vida dos equipamentos e de conformidade coa
+normativa vixente.
+2. No marco das políticas de dixitalización educativa, promoverase o uso de solucións
+tecnolóxicas baseadas en software libre ou de código aberto, así como de solucións in-
+teroperables e de servizos dixitais públicos, sempre que foren adecuadas para os fins
+educativos perseguidos e que foren compatibles coa normativa aplicable en materia de
+contratación pública, de competencia e de neutralidade tecnolóxica.
+3. A Administración educativa impulsará unha infraestrutura tecnolóxica resiliente, se-
+gura e adaptable ás necesidades do sistema educativo galego, que permita a súa ac-
+tualización progresiva e favoreza a continuidade, a calidade e a inclusión dos procesos
+educativos dixitais.
+Artigo 13. Fundamentación científica
+1. As decisións e as actuacións en materia de educación dixital deberanse fundamentar
+na evidencia científica dispoñible, en estudos independentes, multidisciplinares e actua-
+lizados, e en metodoloxías validadas pola comunidade científica e educativa, garantindo
+a súa actualización continua. Para estes efectos, teranse en conta, entre outros, estudos
+relativos ao impacto pedagóxico, sanitario, psicolóxico, evolutivo, social e emocional do
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59404
+uso das tecnoloxías dixitais no alumnado, ben como os seus efectos sobre a equidade, a
+inclusión e o benestar dixital. A planificación de novas medidas ou a introdución de tecno-
+loxías emerxentes nas aulas estarán baseadas en estudos previos que avalíen o seu im-
+pacto pedagóxico, psicosocial e ético, evitando mudanzas non contrastadas coa evidencia
+científica.
+2. A Administración educativa fomentará a realización de investigacións independentes
+e de avaliacións sobre a eficacia das distintas iniciativas de educación dixital implantadas,
+en colaboración con organismos especializados, tales como universidades, institutos de
+investigación educativa ou outros de natureza análoga. Os resultados destas avaliacións
+serán utilizados para reorientar ou perfeccionar as políticas e os programas, de modo que
+se consolide un ciclo de mellora continua sustentado en datos obxectivos.
+3. Ademais, a Administración educativa manterase atenta ás recomendacións e aos
+estándares que emanen dos organismos nacionais e internacionais competentes nos ám-
+bitos da educación e da transformación dixital.
+TÍTULO I
+Dereitos e deberes do alumnado en materia de educación dixital
+CAPÍTULO I
+Dereitos do alumnado
+Artigo 14. Dereito á educación dixital e á competencia dixital
+1. O alumnado ten dereito á educación dixital e a adquirir e desenvolver a súa compe-
+tencia dixital consonte o seu grao de madureza e de desenvolvemento psicoevolutivo, ga-
+rantindo unha utilización crítica, segura, ética e responsable das tecnoloxías dixitais, tanto
+no ámbito académico como no seu desenvolvemento persoal, social e profesional.
+2. O sistema educativo garantirá ao alumnado, ao finalizar a escolaridade obrigatoria, a
+adquisición dos niveis de competencia dixital establecidos no currículo vixente e na norma-
+tiva estatal e autonómica de desenvolvemento.
+3. A adquisición desta competencia será realizada de forma progresiva, equilibrada e
+supervisada polo profesorado, asegurando que a autonomía crecente do alumnado se
+desenvolve en condicións de seguranza.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59405
+Artigo 15. Igualdade de oportunidades e redución da fenda dixital
+1. O alumnado ten dereito a acceder, en condicións de igualdade, aos medios dixitais
+precisos para as aprendizaxes establecidas no currículo.
+2. A Administración educativa, no caso dos centros docentes públicos que dependeren
+dela, promoverá a existencia de recursos dixitais abondos, variados e non limitados a unha
+única tecnoloxía.
+3. Promoveranse sistemas de préstamo e uso compartido dos medios dixitais e outras
+medidas compensatorias que eviten a fenda dixital.
+Artigo 16. Dereito á información clara, comprensible e adaptada á idade
+1. O alumnado ten dereito a recibir información suficiente, clara, accesible e apropiada
+á súa idade sobre protocolos de uso responsable e de benestar dixital dos medios dixitais,
+normas de protección de datos persoais, medidas de seguranza da información e regras
+aplicables á utilización de intelixencia artificial en contornos educativos. As familias terán
+acceso á información sobre o uso de sistemas automatizados ou de intelixencia artificial
+que puideren afectar ao proceso educativo e tamén terán o dereito á explicación das de-
+cisións ou recomendacións xeradas, á revisión humana efectiva e á existencia dunha al-
+ternativa non automatizada. Para tal efecto, a Administración educativa fará público un
+rexistro accesible e actualizado dos sistemas de intelixencia artificial autorizados ou em-
+pregados no ámbito educativo galego.
+2. Esta información será facilitada ao inicio de cada curso académico e estará dispoñible
+nun formato accesible.
+3. A consellaría competente en materia de educación facilitará modelos e materiais de
+referencia para garantir a homoxeneidade e a calidade informativa.
+Artigo 17. Dereito á protección dos datos persoais
+1. O alumnado ten dereito á protección dos seus datos persoais de conformidade co
+disposto na normativa vixente en materia de protección de datos persoais, en particular coa
+normativa europea e estatal aplicable.
+2. Os centros docentes deberán adoptar medidas técnicas e organizativas adecuadas
+para garantir a confidencialidade, a integridade e a seguranza dos datos persoais do alum-
+nado, así como para limitar a súa exposición dixital innecesaria.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59406
+3. O tratamento dos datos persoais do alumnado e, igualmente, a captación, difusión ou
+publicación da súa imaxe ou voz que foren realizados cunha finalidade distinta á función
+educativa e orientadora só poderán ser efectuados co consentimento expreso das persoas
+titoras legais ou do propio alumnado, segundo a idade legalmente establecida pola nor-
+mativa de protección de datos de carácter persoal. Para que o consentimento sexa válido
+deberase informar previamente sobre a finalidade do tratamento e o alcance da difusión e
+cumprir os requisitos establecidos pola normativa de protección de datos persoais.
+Non se poderá condicionar a participación do alumnado en actividades educativas, comple-
+mentarias ou extraescolares á autorización para captar ou difundir a súa imaxe, voz ou outros
+datos persoais fóra do ámbito educativo. Os centros deberán garantir a participación plena do
+alumnado, sen discriminación, adoptando as medidas necesarias para evitar a captación ou
+a publicación de imaxes das persoas que non outorgasen o consentimento correspondente.
+4. O profesorado non poderá utilizar, a título individual, as imaxes, a voz nin outros datos
+persoais do alumnado en redes sociais ou en medios dixitais persoais no marco de activi-
+dades escolares, complementarias ou extraescolares, agás que exista unha autorización
+expresa e que sexan respectados os principios de legalidade, de proporcionalidade e de
+minimización do tratamento.
+5. A Administración educativa e os centros docentes deberán informar, de forma clara e
+accesible, a comunidade educativa sobre os dereitos en materia de protección de datos,
+así como deberán establecer protocolos para garantir o seu exercicio efectivo.
+Artigo 18. Dereito á dignidade e á protección fronte á exposición dixital indebida
+1. O alumnado ten dereito a desenvolver o seu proceso educativo en condicións de dig-
+nidade, de privacidade e de respecto no ámbito dixital.
+2. De conformidade coa normativa vixente, queda prohibida a difusión ou a redifusión
+de contidos, tarefas, imaxes, voz ou de calquera outro material que puider menoscabar a
+dignidade, a intimidade ou os dereitos do alumnado, especialmente cando se realizar a tra-
+vés de redes sociais ou de medios dixitais alleos ao ámbito institucional do centro docente.
+Artigo 19. Alumnado con necesidades específicas de apoio educativo
+1. A Administración educativa fomentará que o uso dos medios e recursos dixitais no sis-
+tema educativo contribúa para a accesibilidade universal, a eliminación de barreiras e a plena
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59407
+inclusión do alumnado con necesidades específicas de apoio educativo, de acordo cos princi-
+pios de equidade, de igualdade de oportunidades e de deseño universal para a aprendizaxe.
+2. A Administración educativa, no caso dos centros docentes públicos que dependan
+dela, coordinarase cos servizos sanitarios e sociosanitarios competentes co fin de facilitar,
+cando for necesario, produtos de apoio dixitais, recursos tecnolóxicos adaptados e asisten-
+cia técnica especializada ao alumnado que o precisar.
+3. O uso dos medios dixitais deberá respectar, en calquera caso, a privacidade e a
+dignidade do alumnado con necesidades específicas de apoio educativo, ben como do
+conxunto da comunidade educativa, aplicando os principios de protección de datos desde
+o deseño e por defecto.
+Artigo 20. Dereito á desconexión dixital
+1. O alumnado ten dereito á desconexión dixital fóra da xornada escolar que se esta-
+bleza regulamentariamente, no marco do proceso educativo, sen prexuízo de recibir in-
+formación relevante de maneira proporcionada e razoable. Este dereito non impedirá a
+asignación de tarefas vinculadas ao traballo autónomo do alumando fóra da aula e será
+adaptado ás especificidades da oferta formativa para persoas adultas e das ensinanzas
+semipresenciais e virtuais.
+2. O uso das tecnoloxías dixitais no ámbito educativo non poderá dar lugar á imposición
+de cargas excesivas nin á xeración de expectativas de dispoñibilidade permanente por
+parte do alumnado ou das súas familias, nomeadamente fóra da xornada escolar.
+CAPÍTULO II
+Deberes do alumnado
+Artigo 21. Uso responsable das tecnoloxías dixitais
+O alumnado deberá:
+a) Empregar os medios dixitais do centro docente de maneira adecuada, segura e res-
+pectuosa, consonte a súa finalidade educativa.
+b) Cumprir as normas internas, os protocolos de uso e as directrices establecidas polo
+centro docente e polo profesorado, especialmente aquelas relativas á seguranza da infor-
+mación, á protección dos datos e á convivencia dixital.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59408
+c) Absterse de realizar calquera acción que puider comprometer a seguranza dos siste-
+mas, a integridade dos datos ou a privacidade das persoas, incluíndo o acceso non autori-
+zado, a manipulación ou a difusión indebida de contidos dixitais.
+d) Respectar a privacidade e os datos persoais dos demais membros da comunidade
+educativa e absterse do emprego, da difusión ou da redifusión non autorizada dos devan-
+ditos datos.
+Artigo 22. Protección da convivencia e da integridade dixitais
+1. O alumnado deberá contribuír para construír un contorno dixital escolar seguro, inclu-
+sivo e respectuoso e deberase abster de realizar accións de ciberacoso, de difusión ou de
+redifusión non autorizadas de contidos ou calquera outra práctica que vulnere dereitos da
+comunidade educativa.
+2. O alumnado, de acordo coa súa idade, co grao de madureza e coas circunstancias
+persoais, deberá comunicar de forma inmediata ao profesorado ou ás persoas responsables
+do centro docente calquera incidente, risco ou conduta inadecuada detectada no ámbito
+dixital que puider afectar a seguranza, a convivencia ou os dereitos de calquera membro da
+comunidade educativa, por medio das canles establecidas en materia de convivencia.
+Artigo 23. Uso adecuado das identidades dixitais
+1. O alumnado utilizará o correo electrónico e as demais credenciais ou identidades dixi-
+tais proporcionadas polo centro docente exclusivamente para fins educativos e formativos,
+de acordo coas normas establecidas polo propio centro ou, no caso dos centros públicos
+que dependeren dela, pola consellaría competente en materia de educación.
+2. A consellaría competente en materia de educación dotará todo o alumnado dos cen-
+tros docentes públicos que dela dependeren dunha conta de correo corporativo, a partir
+do terceiro ciclo de educación primaria. Así mesmo, aprobará os protocolos de uso corres-
+pondentes, as condicións de acceso e os dereitos e os deberes asociados a estas contas,
+ben como as medidas de supervisión e de control necesarias para garantir o seu emprego
+adecuado e o benestar dixital do alumnado.
+3. A utilización destas contas limitarase a fins educativos e formativos, de acordo coas
+condicións de uso aprobadas pola consellaría competente en materia de educación, que
+deberán ser comunicadas, de forma clara e accesible, ao alumnado e, cando proceder, ás
+súas familias ou persoas titoras legais.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59409
+Calquera acceso aos rexistros de uso ou, de ser o caso, aos contidos asociados a estas
+contas por parte do centro docente ou da Administración educativa deberá estar debida-
+mente xustificado por unha finalidade educativa, organizativa, de seguranza da información
+ou de protección dos dereitos das persoas integrantes da comunidade educativa; deberá
+limitarse ao estritamente necesario e realizarse con respecto á normativa de protección de
+datos persoais, aos dereitos fundamentais do alumnado e ao principio de proporcionalidade.
+4. A creación e a utilización das contas corporativas do alumnado menor de idade debe-
+rán ir acompañadas de información clara, comprensible e accesible ás familias ou ás per-
+soas titoras legais. As súas funcionalidades estarán limitadas ás estritamente necesarias
+para fins educativos e formativos e serán configuradas, por defecto, coas máximas garan-
+tías de privacidade e de seguranza compatibles coa súa finalidade e con criterios de uso e
+de supervisión proporcionados e adaptados á idade e ao grao de madureza do alumnado.
+As contas corporativas non poderán incorporar publicidade nin permitir a explotación
+comercial dos datos persoais do alumnado. A súa utilización tampouco poderá xerar expec-
+tativas de dispoñibilidade permanente fóra da xornada escolar nin impedir o acceso a vías
+alternativas de comunicación ou á realización de actividades mediante medios non dixitais
+cando proceder, de conformidade co establecido nesta lei.
+Artigo 24. Incumprimento dos deberes
+O incumprimento inxustificado dos deberes establecidos neste capítulo poderá dar lugar
+á adopción das medidas educativas, correctoras, ou ambas, previstas na lexislación edu-
+cativa vixente e nas normas de convivencia dos centros docentes, de acordo cos principios
+de proporcionalidade, de intervención educativa e de respecto aos dereitos do alumnado.
+TÍTULO II
+Dereitos e deberes do profesorado en materia de educación dixital
+Artigo 25. Dereitos do profesorado no ámbito dixital
+No exercicio da súa función docente en contornos dixitais, o profesorado gozará dos
+dereitos de carácter xeral recoñecidos na lexislación vixente e, ademais, dos seguintes
+dereitos específicos:
+a) En materia de recursos dixitais adecuados, a dispor de infraestruturas, de equipa-
+mentos e de ferramentas dixitais que lle permitan desenvolver a actividade docente con ca-
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59410
+lidade, seguranza e eficacia. No caso dos centros docentes públicos, estes medios serán
+determinados pola Administración educativa, de acordo coa dispoñibilidade orzamentaria e
+cos principios de sustentabilidade financeira, de eficiencia e de igualdade territorial.
+b) En materia de formación e desenvolvemento profesional, a recibir formación inicial e
+permanente en competencia dixital docente para adquirir, actualizar, completar e ampliar
+as súas capacidades, coñecementos, habilidades e aptitudes para desempeñar as súas
+funcións como profesionais da educación implementando as tecnoloxías dixitais, segundo
+os marcos estatais e europeos de referencia.
+A Administración educativa proporcionará ao persoal docente, por medio de plans e de
+programas específicos, unha formación permanente en tecnoloxías educativas e metodo-
+loxías didácticas dixitais, co fin de que dispoña das competencias pedagóxicas e técnicas
+necesarias para integrar eficazmente as tecnoloxías dixitais na práctica educativa. Esta
+capacitación docente en competencia dixital será realizada de conformidade co Marco de
+referencia da competencia dixital docente e será obxecto de recoñecemento e de acredita-
+ción oficial, contribuíndo para a súa profesionalización e actualización.
+c) En materia de autonomía pedagóxica e creatividade dixital, a escoller e a utilizar as
+metodoloxías, os recursos didácticos e as ferramentas dixitais que considere máis ade-
+cuados para o proceso de ensino e aprendizaxe, no marco do currículo establecido e do
+proxecto educativo de centro, fomentando a innovación educativa e o aproveitamento das
+potencialidades das tecnoloxías da información e da comunicación. As ferramentas dixitais
+deberán estar fornecidas ou previamente autorizadas pola consellaría competente en ma-
+teria de educación no caso dos centros docentes públicos que dela dependeren.
+d) En materia de participación na planificación dixital do centro, a intervir, a través dos
+órganos de coordinación docente e de goberno do centro, na elaboración, na posta en
+práctica e na avaliación da estratexia ou do plan dixital de centro, incluíndo a definición das
+normas internas de uso das tecnoloxías e de protección de datos, coa finalidade de axustar
+estas ferramentas ás necesidades pedagóxicas e de convivencia.
+e) En materia de protección xurídica e apoio institucional, a que se lle garanta unha
+protección efectiva fronte a calquera forma de violencia, de acoso, de insulto ou de me-
+noscabo da súa dignidade profesional nos contornos dixitais. Contará co apoio público das
+autoridades educativas e, de ser o caso, co asesoramento xurídico ante tales situacións,
+en liña co establecido pola normativa de convivencia escolar no caso dos centros docentes
+públicos.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59411
+f) En materia de privacidade e identidade dixital, a que se respecte a súa vida privada e
+a confidencialidade das súas comunicacións no ámbito dixital escolar, de acordo coa nor-
+mativa vixente. Isto inclúe a protección dos seus datos persoais e da súa identidade dixital
+como docente, evitando a divulgación non autorizada de información persoal, de imaxes ou
+de voz en contextos alleos á súa actividade profesional.
+g) En materia de desconexión dixital fóra da xornada laboral, a non ser requirido a través
+de medios electrónicos, fóra da súa xornada laboral ou dos períodos de dispoñibilidade
+regulamentariamente establecidos, salvo en casos de urxencia xustificados debidamente,
+conforme o previsto na normativa vixente en materia laboral.
+Artigo 26. Deberes do profesorado no ámbito dixital
+1. O profesorado exercerá a súa función docente en contornos dixitais conforme os
+principios de profesionalidade, de exemplaridade, de responsabilidade e de respecto aos
+dereitos fundamentais, contribuíndo para un uso seguro, inclusivo e educativo das tecno-
+loxías da información e da comunicación.
+En particular, son deberes do profesorado neste ámbito:
+a) En materia de integración pedagóxica das tecnoloxías, empregar de forma eficaz as
+ferramentas e os recursos dixitais no desenvolvemento do currículo e nas actividades de
+ensino, co obxecto de optimizar a aprendizaxe do alumnado. O profesorado exercerá o seu
+labor como referente para o alumnado no uso seguro, crítico, inclusivo e ético das tecno-
+loxías dixitais, fomentando actitudes de respecto e de responsabilidade no contorno dixital.
+b) En materia de cumprimento das normas e dos protocolos, respectar e facer respectar
+as normas internas do centro relativas ao uso das TIC, á protección de datos e á conviven-
+cia dixital. O profesorado deberá aplicar e observar estritamente os protocolos establecidos
+polo centro e pola consellaría competente en materia de educación, no caso dos centros
+docentes públicos, para o uso de dispositivos, de redes, de plataformas e de aplicacións
+dixitais no ámbito escolar.
+c) En materia de seguranza e integridade dos sistemas, utilizar os medios dixitais do
+centro de maneira dilixente e segura, evitando calquera conduta ou neglixencia que puider
+comprometer a seguranza da información, a continuidade dos sistemas ou a protección
+dos datos persoais da comunidade educativa.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59412
+d) En materia de protección da convivencia dixital, manter en todo momento un com-
+portamento profesional nas interaccións en liña, absténdose de realizar ou de tolerar ac-
+tuacións que puideren implicar ciberacoso, humillación, discriminación, difusión non autori-
+zada de información ou calquera outra práctica que vulnere os dereitos do alumnado, das
+familias ou do resto do profesorado.
+e) En materia de comunicación e dilixencia na detección de riscos, informar, con pron-
+titude, os órganos competentes do centro ou, se for o caso, da Administración educativa,
+acerca de incidentes de seguranza dixital, de infraccións da normativa de protección de
+datos ou de calquera conduta ilícita ou contraria á convivencia da cal tiver coñecemen-
+to nos contornos dixitais do centro. O profesorado colaborará na aplicación das medidas
+correctoras ou de protección que, de ser o caso, se activen fronte a estas situacións, de
+acordo cos protocolos establecidos.
+f) En materia de participación na planificación dixital do centro, colaborar na elaboración
+e no desenvolvemento da estratexia ou do plan dixital de centro, seguindo as directrices do
+equipo directivo e das autoridades educativas.
+2. O incumprimento inxustificado destes deberes poderá dar lugar ás responsabilidades
+disciplinarias previstas na normativa educativa e de función pública ou laboral aplicable,
+de acordo cos principios de proporcionalidade e de garantía dos dereitos do profesorado.
+Artigo 27. Autoridade pública do profesorado nos contornos dixitais
+1. A condición de autoridade pública do profesorado dos centros docentes sostidos con
+fondos públicos, recoñecida pola Lei 4/2011, do 30 de xuño, de convivencia e participación
+da comunidade educativa, esténdese ás interaccións e ás actuacións que se desenvolve-
+ren a través de medios dixitais no exercicio das súas funcións docentes. Esta condición de
+autoridade pública comporta a presunción de veracidade respecto dos feitos constatados
+polo profesorado no exercicio das súas funcións e o dereito a recibir o tratamento adecua-
+do e o respecto do alumnado, das súas familias e dos demais membros da comunidade
+educativa, tamén nos espazos virtuais.
+2. Considérase que o profesorado actúa no exercicio da súa autoridade pública nos
+contornos dixitais cando as comunicacións ou interaccións:
+a) Estiveren vinculadas ás funcións educativas ou orientadoras.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59413
+b) Derivaren da súa condición de docente ou de membro do equipo directivo.
+c) Se realizaren a través de medios ou de plataformas habilitadas ou recoñecidas polo
+centro ou pola Administración educativa, no caso dos centros docentes públicos.
+3. Os centros docentes, no marco dos seus plans de convivencia, incluirán protocolos
+específicos, elaborados pola Administración educativa, de prevención e de actuación fronte
+a condutas de acoso, de ameaza ou de menosprezo dirixido contra o profesorado a través
+de medios dixitais.
+Artigo 28. Formación en competencia dixital do profesorado
+1. A formación inicial do profesorado incluirá, de acordo coa normativa aplicable, conti-
+dos teórico-prácticos sobre o uso pedagóxico das TIC, a protección de datos persoais, a
+seguranza en liña e o uso ético das ferramentas dixitais.
+2. A consellaría competente en materia de educación, a través das súas estruturas
+de formación permanente, programará, en cada curso académico, unha oferta suficiente
+e axustada de actividades formativas para o profesorado en materia dixital. Esta oferta
+abranguerá contidos técnicos, metodolóxicos e didácticos, así como contidos sobre segu-
+ranza da información, protección da privacidade, propiedade intelectual, comportamento
+ético en liña e outros aspectos transversais indispensables para un uso responsable das
+tecnoloxías na educación. A participación nestas actividades de formación continua deberá
+ser fomentada e facilitada, recoñecendo a súa importancia para mellorar a calidade do
+sistema educativo.
+3. A consellaría poderá establecer, nos termos da normativa aplicable, accións formati-
+vas obrigatorias cando foren estratéxicas para o funcionamento do sistema educativo.
+4. A consellaría poderá establecer convenios de colaboración coas universidades para
+garantir a coherencia entre a formación inicial e a permanente do profesorado. Así, faci-
+litarase que o persoal docente universitario das facultades de Ciencias da Educación e
+equivalentes poida acceder ás actividades de formación continua en competencia dixi-
+tal organizadas pola consellaría competente en materia de educación, co obxectivo de
+harmonizar as competencias dixitais exixidas nos programas de formación inicial coas
+necesidades reais e coas actualizacións constantes do exercicio docente nas etapas non
+universitarias.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59414
+Artigo 29. Procesos selectivos e provisión de postos de traballo dos centros docen-
+tes públicos
+1. Nos procesos selectivos de ingreso na función pública docente, a Administración
+xeral da Comunidade Autónoma, no ámbito das súas competencias e de acordo coa nor-
+mativa básica, poderá incorporar procedementos de valoración da competencia dixital das
+persoas aspirantes.
+2. Nos procedementos de provisión de postos de traballo docentes que tiveren carac-
+terísticas específicas valorarase de forma concreta a competencia dixital das persoas as-
+pirantes e a súa idoneidade para desempeñaren esas funcións. A baremación de méritos
+nestes procesos deberá reflectir a formación e a experiencia en educación dixital das per-
+soas aspirantes, e, de ser o caso, poderá ser exixido un nivel mínimo acreditado de compe-
+tencia dixital para acceder a determinados postos. Os requisitos específicos de competen-
+cia dixital para cada tipo de posto ou función serán determinados na normativa reguladora
+dos procedementos de provisión correspondentes.
+Artigo 30. Función dos equipos directivos no ecosistema dixital do centro
+1. O equipo directivo de cada centro docente, e en particular a persoa que exerza a
+dirección, actuará como referente e impulsor do uso adecuado e eficaz das TIC no ámbito
+do centro. Correspóndelle promover a integración das TIC na práctica docente como fe-
+rramentas didácticas que poden mellorar os procesos de ensino e aprendizaxe, ben como
+fomentar unha cultura dixital segura, ética e inclusiva na comunidade educativa.
+2. As persoas directoras, no exercicio das súas competencias de organización e de xes-
+tión, deberán impulsar a planificación e a execución da estratexia dixital de centro dentro
+do proxecto educativo. Isto inclúe coordinar a elaboración e a actualización do plan dixital
+de centro ou do documento análogo, garantir que o profesorado e o alumnado coñezan e
+cumpran as normas sobre o uso das tecnoloxías e a protección de datos, e velar por que o
+centro dispoña dos medios dixitais necesarios e polo uso das ferramentas dixitais forneci-
+das ou autorizadas pola Administración educativa no caso dos centros docentes públicos.
+Ademais, o equipo directivo procurará facilitar ao seu profesorado a participación nas acti-
+vidades de formación e de innovación en materia dixital, sensibilizando sobre a importancia
+destas para a mellora continua da calidade educativa.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59415
+Artigo 31. Uso de recursos dixitais e protección de datos persoais nos centros do-
+centes públicos
+1. O profesorado deberá axustar o uso de plataformas, de aplicacións e de ferramentas
+dixitais ás directrices establecidas pola consellaría competente en materia de educación e
+polo centro, especialmente cando se tratar de actividades que implicaren o tratamento de
+datos persoais ou de información sensible da comunidade educativa. En particular, na xes-
+tión administrativa e académica, e en calquera outra actuación que comporte o tratamento
+de datos de carácter persoal do alumnado ou doutros membros da comunidade educativa,
+o profesorado dos centros docentes públicos empregará exclusivamente os servizos e os
+recursos dixitais que foren facilitados ou expresamente autorizados pola consellaría con
+competencias en materia de educación.
+2. Cando o profesorado tiver dúbidas sobre a idoneidade ou a conformidade legal do
+emprego dalgunha ferramenta ou dalgún recurso dixital específico no desenvolvemento da
+actividade docente, deberá consultar coa persoa designada como delegada de protección
+de datos da consellaría competente en materia de educación ou co órgano de asesora-
+mento tecnolóxico que corresponder, especialmente se o recurso en cuestión implica o
+uso de tecnoloxías emerxentes, como a intelixencia artificial. A consellaría competente en
+materia de educación fornecerá de canles e de protocolos claros para o profesorado poder
+realizar estas consultas e obter orientación en materia de seguranza da información e de
+protección de datos coa maior brevidade posible.
+3. A consellaría competente en materia de educación manterá actualizado, accesible
+e facilmente consultable un catálogo de plataformas, de aplicacións, de servizos e de fe-
+rramentas dixitais autorizados para o seu uso nos centros docentes públicos. Alén diso,
+establecerá unhas canles de consulta áxiles e uns prazos razoables de resposta, sen que
+isto signifique un aumento da carga burocrática.
+4. O profesorado absterase de instalar ou de utilizar software ou servizos non autoriza-
+dos nos equipamentos ou nas plataformas do centro, nomeadamente se iso implica o tra-
+tamento de datos persoais do alumnado ou doutro persoal do centro, e observará os prin-
+cipios de confidencialidade e de seguranza nas súas comunicacións dixitais profesionais.
+5. Para o desenvolvemento de proxectos de innovación, de programas educativos in-
+ternacionais ou doutras actividades didácticas que requiriren o uso de plataformas ou de
+servizos dixitais non provistos pola Administración educativa, o profesorado deberá contar
+coa autorización previa da dirección do centro, e, no caso de se realizar un tratamento de
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59416
+datos de carácter persoal, do órgano superior que corresponder da consellaría competente
+en materia de educación, e deberá observar, en calquera caso, os seguintes requisitos:
+a) O servizo ou plataforma empregada deberá estar xestionada por unha entidade
+pública ou un organismo oficial con sede nun estado membro da Unión Europea ou do
+Espazo Económico Europeo, ou nun país terceiro que conte cunha decisión de adecua-
+ción da Comisión Europea para os efectos do artigo 45 do Regulamento (UE) 2016/679
+do Parlamento Europeo e do Consello, do 27 de abril de 2016, relativo á protección das
+persoas físicas no que respecta ao tratamento de datos persoais e á libre circulación
+destes datos.
+b) Deberase asegurar que a ferramenta cumpre coa normativa vixente en materia de
+protección de datos persoais e cos estándares do Esquema nacional de seguridade (en
+adiante, ENS) ou con normas equivalentes que foren aplicables.
+c) Adoptaranse medidas para limitar a exposición da identidade real do alumnado, em-
+pregando, sempre que for posible, contas de usuario colectivas, alias ou mecanismos de
+pseudonimización que dificulten a identificación directa da persoa menor no contorno dixi-
+tal externo.
+6. No exercicio das súas funcións de orientación educativa, de atención á diversida-
+de ou de apoio ao alumnado con necesidades específicas, o profesorado extremará as
+precaucións no uso de aplicacións ou de recursos dixitais que garden ou analicen datos
+persoais especialmente sensibles do alumnado. Estas persoas profesionais velarán escru-
+pulosamente polo cumprimento da normativa de protección de datos e polas restricións de
+acceso a esta información, empregando unicamente as ferramentas dixitais que conten
+coas debidas garantías de confidencialidade e de seguranza, e fornecidos ou previamente
+autorizados pola consellaría competente en materia de educación.
+Artigo 32. Responsabilidade na xestión da información dixital do centro
+1. Corresponde ao equipo directivo de cada centro docente, e en particular á persoa que
+exerza a dirección, velar pola calidade, a veracidade e a protección dos datos incorporados
+aos sistemas oficiais de xestión académica e administrativa, ás plataformas educativas ins-
+titucionais e aos demais repositorios dixitais de información do centro. Así mesmo, debe-
+rase asegurar que a recolla e a remisión de datos estatísticos ou de informes a instancias
+superiores se realice de forma completa, fidedigna e nos prazos establecidos.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59417
+2. O profesorado colaborará activamente na xestión adecuada da información e dos
+datos dixitais do centro. En especial, deberá proceder á carga, á actualización, á custodia
+e ao tratamento dos datos relativos ao alumnado e ao resto da comunidade educativa co
+máximo rigor e buscando a súa calidade, corrección e actualización permanente. Igual-
+mente, atenderá ás instrucións do equipo directivo destinadas a garantir a protección desta
+información e a mellora continua dos sistemas dixitais do centro.
+Artigo 33. Gravación das sesións educativas e docencia virtual
+1. O profesorado ten dereito a exercer a súa actividade docente en condicións de res-
+pecto e de seguranza, tamén nos contornos dixitais.
+2. Queda prohibida, salvo autorización expresa previa, a gravación en audio ou en vídeo
+das sesións de clase, das titorías ou de calquera outra actividade docente, tanto se son
+presenciais como se se desenvolven por medios virtuais, cando a gravación for realizada
+polo alumnado, polas familias ou por terceiras persoas alleas ao persoal docente.
+Así mesmo, queda prohibida a reprodución, a difusión ou a redifusión destas gravacións
+a través de redes sociais, de servizos de mensaxaría instantánea ou de calquera outro
+medio dixital alleo ao ámbito educativo.
+Tales condutas, cando vulneraren o dereito á intimidade, á propia imaxe ou a outros
+dereitos dos membros da comunidade educativa, serán consideradas contrarias ás normas
+de convivencia e poderán dar lugar ás medidas educativas, correctoras ou sancionadoras
+previstas na normativa vixente, que poderán, de ser o caso, ser impostas conxunta ou
+separadamente.
+3. As sesións de clase ou doutras actividades educativas só poderán ser gravadas polo
+centro docente ou pola Administración educativa cando for estritamente necesario para fins
+didácticos, de seguimento académico ou organizativo, e sempre con pleno respecto aos
+dereitos das persoas participantes.
+A captación e o tratamento de imaxes ou de sons do profesorado e do alumnado serán
+realizados de acordo co disposto na Lei orgánica 1/1982, do 5 de maio, de protección civil
+do dereito á honra, á intimidade persoal e familiar e á propia imaxe, e coa normativa vixente
+en materia de protección de datos persoais.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59418
+4. A gravación das sesións docentes deberá ser realizada a través das plataformas e
+das ferramentas habilitadas ou autorizadas polas persoas ou as entidades titulares dos
+centros docentes ou pola consellaría competente en materia de educación, no caso dos
+centros docentes públicos dependentes desta, garantindo, en calquera caso, o cumpri-
+mento da normativa de protección de datos persoais e dos principios de necesidade, de
+proporcionalidade e de minimización do tratamento.
+5. Igualmente, poderanse gravar determinadas probas ou actividades de carácter ava-
+liativo, tales como exposicións orais, interpretacións musicais ou artísticas, actividades mo-
+trices, prácticas de laboratorio ou semellantes, cando non existir outro medio eficaz para
+rexistrar o resultado da actividade do alumnado, cos seguintes requisitos:
+a) As gravacións serán realizadas unicamente con fins de avaliación e, de ser o caso,
+de revisión das cualificacións.
+b) O acceso ao contido destas gravacións estará restrinxido ao profesorado responsa-
+ble da avaliación, ao propio alumnado interesado, se é o caso, á Inspección Educativa e
+en ningún caso serán difundidas nin empregadas fóra daqueles ámbitos académicos que
+sexan estritamente necesarios para os fins mencionados.
+c) O alumnado deberá ser informado previa e adecuadamente de que a proba ou a ac-
+tividade será gravada con fins de avaliación.
+6. A impartición de clases ou titorías mediante videoconferencia ou por outros medios
+telemáticos será realizada exclusivamente a través das plataformas ou aplicacións que
+foren proporcionadas ou autorizadas pola consellaría competente en materia de educación
+no caso dos centros docentes públicos, garantindo que as ferramentas referidas cumpran
+co ENS e coa normativa de protección de datos persoais.
+O acceso ás sesións de docencia virtual limitarase aos docentes e ás docentes e ao
+alumnado implicado nelas. As ligazóns, os códigos de acceso ou as credenciais para par-
+ticipar nestes espazos virtuais non poderán ser facilitados a persoas alleas á actividade
+educativa correspondente. En calquera caso, os medios tecnolóxicos de docencia a distan-
+cia serán empregados unicamente para fins educativos e no ámbito da propia comunidade
+escolar.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59419
+Artigo 34. Realización de probas en contornos virtuais
+1. Na realización de probas en contornos dixitais con supervisión docente presencial,
+tales como as efectuadas polo alumnado no propio centro docente en presenza do profeso-
+rado, as realizadas en aulas hospitalarias ou na casa do alumno ou alumna baixo a super-
+visión do persoal docente autorizado ou as probas de ensino a distancia ou en liña levadas
+a cabo en centros examinadores designados, coa presenza de persoal docente habilitado
+para tal fin, corresponderalle ao profesorado presencial verificar a identidade do alumnado
+participante e velar polo desenvolvemento correcto da proba, nos mesmos termos e con
+idénticas garantías que nos exames presenciais.
+2. A consellaría con competencias en materia de educación poderá habilitar centros
+examinadores ou sedes descentralizadas para realizar probas de ensino a distancia ou
+semipresenciais de nivel postobrigatorio, co obxectivo de facilitar a accesibilidade do alum-
+nado disperso xeograficamente. Nestes centros examinadores, o profesorado designado
+asumirá as funcións de supervisión presencial das probas virtuais, asegurando a identifica-
+ción do alumnado e o cumprimento das normas de realización do exame establecidas pola
+Administración educativa.
+3. Nas probas virtuais realizadas sen supervisión docente presencial, tales como as
+probas en liña realizadas polo alumnado de forma remota sen que ningún docente estea
+fisicamente presente xunto ao alumnado, deberanse adoptar medidas específicas para
+garantir a autenticidade e a fiabilidade dos resultados obtidos, preservando, ao mesmo
+tempo, os dereitos do alumnado.
+Os centros docentes, seguindo as instrucións da consellaría con competencias en ma-
+teria de educación, establecerán unhas condicións claras de realización destas probas e
+comunicaranllas previamente ao alumnado afectado.
+4. Para os efectos de identificar e de controlar o alumnado nas probas a distancia sen
+supervisión docente presencial, cando non for posible utilizar alternativas menos intrusivas,
+poderanse empregar sistemas de videogravación continua e técnicas de monitorización
+biométrica, amparándose no interese público esencial de garantir o rigor e a equidade do
+sistema educativo.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59420
+A aplicación destas técnicas será sometida ao principio de proporcionalidade e requirirá,
+como garantías adecuadas e específicas, as seguintes:
+a) A realización previa dunha avaliación de impacto relativa á protección de datos.
+b) A imposibilidade de utilizar os datos biométricos ou as gravacións para calquera fina-
+lidade distinta á vixilancia da proba.
+c) A destrución inmediata dos datos biométricos após finalizar o período de revisión ou
+de reclamación da proba.
+d) A garantía da supervisión humana nas decisións automatizadas que puideren derivar
+do emprego destas ferramentas.
+En calquera caso, garantirase a igualdade de oportunidades e a transparencia, evitan-
+do calquera práctica que puider supor discriminación, fenda dixital ou indefensión para o
+alumnado.
+TÍTULO III
+Os centros docentes na educación dixital
+CAPÍTULO I
+Planificación e organización dixital dos centros
+Artigo 35. Responsabilidade dos centros na integración da educación dixital
+1. Os centros docentes son responsables de integrar a educación dixital no seu proxec-
+to educativo e no conxunto da súa actividade docente, organizativa e administrativa, de
+conformidade co disposto nesta lei, na lexislación básica estatal e na demais normativa
+aplicable. Isto implica garantir que a incorporación das TIC se realice de forma planificada,
+equitativa e segura, co fin de mellorar a calidade da educación, de promover a igualdade
+de oportunidades e de desenvolver as competencias dixitais do alumnado nun contorno de
+confianza dixital.
+2. En todas as etapas educativas, os centros promoverán a utilización adecuada de
+Internet e dos recursos dixitais para o desenvolvemento dunha cidadanía activa e respon-
+sable competente dixitalmente.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59421
+3. No exercicio da súa autonomía pedagóxica e de xestión, cada centro docente pla-
+nificará a integración das TIC mediante a elaboración e a execución dun plan dixital e
+adoptará as medidas organizativas necesarias para o levar á práctica. A persoa directora
+do centro dirixirá e coordinará as iniciativas de dixitalización do centro, coa colaboración do
+claustro de profesorado e coa participación do consello escolar, nos termos previstos nesta
+lei e na normativa aplicable.
+Artigo 36. Uso de teléfonos móbiles e de dispositivos dixitais persoais nos centros
+docentes
+1. Co fin de protexer o benestar dixital do alumnado, de garantir a convivencia escolar
+e de favorecer un uso responsable das tecnoloxías, establécese, con carácter xeral, a pro-
+hibición de usar os teléfonos móbiles e outros dispositivos dixitais persoais semellantes ou
+análogos por parte do alumnado nos centros docentes que impartan ensino de educación
+infantil, de educación primaria e de educación secundaria obrigatoria, durante a xornada
+escolar e en calquera actividade incluída na programación xeral anual do centro.
+Para estes efectos, considéranse comprendidos na xornada escolar, ademais dos perío-
+dos lectivos, os non lectivos, como os tempos de recreo, de comedor escolar, de entradas
+e saídas do centro, ben como as actividades complementarias e extraescolares desenvol-
+vidas baixo a responsabilidade do centro.
+2. A prohibición abranguerá, en particular, o uso dos dispositivos dixitais para as comu-
+nicacións persoais, o acceso a Internet ou as aplicacións de mensaxaría, así como para
+a captación, a reprodución, a difusión ou a redifusión de imaxes, de sons ou de contidos
+dixitais.
+3. Os teléfonos móbiles e demais dispositivos dixitais deberán permanecer apagados e
+gardados durante os períodos indicados, agás nos seguintes supostos:
+a) Cando o seu uso for necesario por razóns de seguranza debidamente acreditadas.
+b) Nas actividades pedagóxicas previstas expresamente na programación xeral anual
+para o alumnado a partir do terceiro curso de educación secundaria obrigatoria desenvolvi-
+das baixo a supervisión do profesorado, en condicións controladas e con garantías de pro-
+tección de datos e de seguranza dixital, garantindo sempre alternativas para o alumnado
+que non dispoña de dispositivo.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59422
+c) Nas situacións excepcionais de emerxencia cando así o autorice a dirección do
+centro.
+4. Os centros docentes que impartiren ensinanzas de formación profesional de grao
+superior, de réxime especial ou de persoas adultas, baseándose na súa autonomía
+organizativa e nas súas características, poderán adaptar as limitacións establecidas
+para os períodos non lectivos a que se refire o punto 1 deste artigo respecto desas
+ensinanzas.
+5. A consellaría competente en materia de educación establecerá uns criterios e un-
+has directrices xerais sobre a custodia, o control e a actuación relativos á utilización de
+teléfonos móbiles e dispositivos dixitais semellantes, incluíndo, cando proceder, a retirada
+temporal dos dispositivos, de acordo cos principios de proporcionalidade, de finalidade
+educativa e de respecto aos dereitos do alumnado, sen prexuízo das medidas correctoras
+previstas na normativa de convivencia escolar.
+6. Os centros docentes incorporarán esta regulación ao seu plan de convivencia, garan-
+tindo a súa difusión e coñecemento por parte do alumnado, das familias e do persoal do
+centro.
+Artigo 37. Plan dixital de centro
+1. Consonte o artigo 121 da Lei orgánica 2/2006, do 3 de maio, de educación, o
+proxecto educativo de cada centro deberá incorporar unha estratexia dixital que integre
+o uso educativo das tecnoloxías dixitais para conseguir os obxectivos curriculares e
+formativos.
+2. Esta estratexia será concretada nun plan dixital de centro, en que serán planificadas
+as accións de incorporación das TIC nas dimensións organizativa, pedagóxica e de comu-
+nicación coas familias.
+3. O plan dixital de centro será elaborado de acordo cos marcos de referencia inter-
+nacionais e estatais vixentes, en particular co disposto no artigo 111.bis da Lei orgáni-
+ca 2/2006, do 3 de maio, e co Marco europeo para organizacións educativas dixitalmente
+competentes, garantindo unha visión integral e coherente da competencia dixital e da in-
+novación educativa.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59423
+4. O plan dixital de centro incluirá medidas específicas dirixidas a previr os riscos aso-
+ciados ao emprego inadecuado das TIC e a garantir un contorno dixital seguro e saudable
+no ámbito escolar. En particular, establecerá actuacións de prevención e resposta fronte á
+violencia dixital e ao ciberacoso; de promoción do benestar dixital do alumnado, incluíndo
+o uso equilibrado das pantallas a respecto dos tempos de descanso e desconexión dixital;
+de eliminación de estereotipos de xénero ou de calquera forma de discriminación na adqui-
+sición de competencias dixitais, fomentando a participación igualitaria de nenas e nenos
+nas actividades tecnolóxicas.
+Artigo 38. Organización interna para a transformación dixital
+1. As persoas responsables de promover e de coordinar as iniciativas de dixitalización
+no centro deberán:
+a) Asesorar o claustro na elaboración, no desenvolvemento e na avaliación do plan di-
+xital de centro.
+b) Fomentar a integración pedagóxica das tecnoloxías dixitais na práctica docente e o
+intercambio de recursos educativos dixitais.
+c) Colaborar cos servizos de orientación na utilización das tecnoloxías dixitais como
+ferramentas de atención á diversidade e á accesibilidade.
+d) Realizar o seguimento do funcionamento dos medios tecnolóxicos do centro e co-
+municar as incidencias ou as necesidades detectadas ao equipo directivo e aos servizos
+técnicos competentes.
+e) Actuar como canle de coordinación coa Administración educativa en materia de pro-
+gramas, de innovación e de formación dixital.
+2. Corresponde ao equipo directivo, e singularmente á dirección do centro, liderar a
+transformación dixital no ámbito interno. Para iso deberá:
+a) Promover, no seo do claustro e do consello escolar, unha cultura favorable á innova-
+ción e ao uso crítico e responsable das tecnoloxías, impulsando a formación do profesora-
+do e a participación das familias neste ámbito.
+b) Adoptar as medidas oportunas para protexer o profesorado e o alumnado fronte a
+condutas inadecuadas ou ilícitas que se puideren producir nos contornos dixitais do centro,
+conforme se sinala nesta lei e na normativa sobre convivencia escolar.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59424
+c) Velar pola distribución e o emprego correctos dos recursos tecnolóxicos no centro, ga-
+rantindo a súa equidade de acceso e a súa adecuación final ás necesidades pedagóxicas.
+d) Incorporar, se for o caso, obxectivos de mellora dixital no proxecto de dirección e
+avalialos periodicamente.
+CAPÍTULO II
+Xestión dos recursos dixitais e seguranza da información
+Artigo 39. Xestión dos recursos dixitais
+1. Os centros docentes xestionarán os recursos dixitais, os equipamentos tecnolóxicos
+e os servizos dixitais postos á súa disposición pola Administración educativa conforme os
+principios de eficiencia, de sustentabilidade, de utilización racional dos recursos públicos e
+de adecuación ás necesidades pedagóxicas e organizativas do centro.
+2. Os centros docentes velarán por un uso responsable e equilibrado dos recursos dixi-
+tais por parte do profesorado, do alumnado e do persoal non docente, promovendo boas
+prácticas de mantemento, de conservación dos equipamentos e de optimización do seu
+emprego, así como evitando duplicidades innecesarias ou utilizacións alleas ao ámbito
+educativo.
+Artigo 40. Contornos virtuais de aprendizaxe e de interoperabilidade
+1. Os contornos virtuais de aprendizaxe empregados polos centros docentes deberán
+cumprir os estándares de interoperabilidade e de seguranza establecidos polas autori-
+dades competentes e permitirán ao alumnado o acceso en calquera momento e desde
+calquera lugar aos recursos educativos dixitais dispoñibles vinculados ao seu proceso de
+aprendizaxe. O uso destes contornos realizarase con pleno respecto aos dereitos de pro-
+piedade intelectual dos contidos utilizados, á protección da privacidade das comunicacións
+escolares e ao dereito á desconexión dixital do alumnado.
+2. As plataformas educativas e as ferramentas dixitais de ensino a distancia ou semi-
+presencial que se empregaren nos centros garantirán a protección dos datos persoais do
+alumnado e do profesorado de acordo coa normativa vixente. En ningún caso as condi-
+cións de uso destes contornos poderán exixir a cesión dos datos persoais a empresas ou
+a servizos alleos ao ámbito educativo autorizado, nin situar os datos fóra do Espazo Eco-
+nómico Europeo, agás nos supostos legalmente previstos e coas garantías exixidas pola
+normativa vixente.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59425
+3. Os contornos virtuais de aprendizaxe e os recursos dixitais asociados deberán aten-
+der aos principios de accesibilidade universal e de deseño para todas as persoas. Isto
+comporta que as ferramentas, as interfaces e os contidos dixitais deberán estar deseñados
+de forma que resulten accesibles e comprensibles para todo o alumnado, incluíndo aquel
+con necesidades específicas de apoio educativo, consonte as normas técnicas e as pautas
+de accesibilidade vixentes.
+4. Co obxecto de garantir a calidade e a cohesión da oferta educativa dixital, a conse-
+llaría con competencias en educación poderá establecer a obrigatoriedade de empregar
+determinadas plataformas, contornos virtuais ou recursos dixitais corporativos nos centros
+sostidos con fondos públicos, cando resultar necesario para a execución de programas
+institucionais ou de plans educativos autonómicos.
+Artigo 41. Protección dos datos persoais e seguranza da información
+1. O tratamento dos datos persoais do alumnado, do persoal e das familias será axus-
+tado ao disposto no Regulamento (UE) 2016/679 do Parlamento Europeo e do Consello,
+do 27 de abril de 2016, relativo á protección das persoas físicas no que respecta ao trata-
+mento de datos persoais e á libre circulación destes datos, na Lei orgánica 3/2018, do 5 de
+decembro, de protección de datos persoais e garantía dos dereitos dixitais, e no resto da
+normativa aplicable. Terá a condición de responsable do tratamento a persoa ou a entidade
+titular do centro docente ou, no caso dos centros docentes públicos, a consellaría compe-
+tente en materia de educación.
+2. Os centros docentes disporán de políticas internas de seguranza da información,
+que, no caso dos centros docentes públicos, estarán establecidas pola consellaría com-
+petente en materia educativa e de acordo co ENS. Estas políticas terán en conta, entre
+outros aspectos:
+a) A clasificación e o control dos datos tratados no centro segundo o seu nivel de
+sensibilidade.
+b) Os protocolos de acceso ás diferentes aplicacións e bases de datos, os cales inclui-
+rán, entre outros, a asignación de permisos ao profesorado e ao persoal autorizado, o uso
+obrigatorio de credenciais personalizadas e seguras e a prohibición de compartir contas
+das persoas usuarias.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59426
+c) As medidas de seguranza informática exixidas, mediante o uso de contrasinais robus-
+tos, a cifraxe de información sensible, a realización de copias de seguranza periódicas e a
+actualización de software e de antivirus nos equipamentos do centro.
+d) As normas para a utilización de dispositivos corporativos fóra do recinto escolar e
+para a xestión de dispositivos particulares, co fin de evitar fendas de seguranza ou vías de
+filtración de datos.
+e) Os procedementos de notificación e de resposta ante os incidentes de seguranza ou
+as violacións de seguranza de datos, coordinados coa persoa delegada de protección de
+datos.
+3. Deberanse reforzar especialmente as garantías de privacidade e de seguranza nas
+comunicacións dixitais dentro da comunidade educativa. As comunicacións oficiais entre o
+centro e as familias ou o alumnado realizaranse a través dos medios autorizados, nos cales
+a identidade das persoas interlocutoras estea verificada e quede constancia fidedigna das
+mensaxes enviadas e recibidas.
+CAPÍTULO III
+Inclusión e participación dixital
+Artigo 42. Inclusión dixital e atención á diversidade
+1. Os centros docentes adoptarán medidas para garantir que a dixitalización da educa-
+ción non xere novas desigualdades e contribúa, pola contra, para compensar as fendas
+dixitais existentes entre o alumnado. Na aplicación do principio de igualdade de oportunida-
+des, os centros, coa colaboración da Administración educativa, porán especial atención a:
+a) Detectar o alumnado que careza de dispositivos electrónicos ou de conexión ade-
+cuada a Internet no seu ámbito familiar e artellar mecanismos de apoio que lle permitan
+acceder en igualdade de condicións ás actividades educativas dixitais.
+b) Adaptar os recursos e as metodoloxías dixitais ás necesidades específicas do alum-
+nado con discapacidade ou con dificultades de aprendizaxe, proporcionando os produtos
+de apoio tecnolóxico correspondentes e garantindo a accesibilidade dos contidos. Estas
+adaptacións faranse constar nas adaptacións curriculares e nos programas de intervención
+e estarán harmonizadas co disposto na Lei 10/2014, do 3 de decembro, de accesibilidade
+de Galicia, e no resto da normativa concordante.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59427
+c) Introducir metodoloxías didácticas flexibles de educación híbrida que combinen o uso
+de ferramentas dixitais e analóxicas, de maneira que ningún alumno ou alumna fique atrás
+por mor dunha falta de destreza inicial coas tecnoloxías.
+2. A consellaría competente en materia de educación apoiará os centros docentes pú-
+blicos na implementación das medidas de inclusión dixital, facilitando recursos extraordina-
+rios cando for preciso e promovendo proxectos específicos para reducir a fenda dixital de
+xénero, territorial ou socioeconómica no ámbito educativo.
+CAPÍTULO IV
+Avaliación e mellora da educación dixital no centro
+Artigo 43. Avaliación e mellora continua da dixitalización educativa
+1. Os centros docentes someterán a súa transformación dixital a un proceso de avalia-
+ción continua, co fin de detectaren fortalezas e áreas de mellora e de garantiren a calidade
+do proceso. Esta avaliación interna abarcará tanto aspectos técnicos como pedagóxicos e
+de convivencia, e integrará:
+a) A análise periódica do grao de execución e de efectividade do plan dixital de centro.
+b) A avaliación do nivel de competencias dixitais do alumnado e do profesorado, em-
+pregando para iso instrumentos de referencia, co obxectivo de comprobar a progresión ao
+longo do tempo.
+c) A análise dos datos relevantes recollidos a través das plataformas de xestión e de
+ensino, aproveitando a información dispoñible nas aplicacións corporativas.
+d) A recolla da opinión do alumnado, do profesorado e das familias sobre a súa satisfac-
+ción e percepción en relación coa educación dixital no centro.
+2. Os resultados e as conclusións derivados destas avaliacións serán reflectidos na
+memoria anual do centro e presentados ao claustro de profesorado e ao consello esco-
+lar, como parte do proceso xeral de autoavaliación do centro. Con base nesas conclu-
+sións, actualizarase o plan dixital de centro ou proporanse as modificacións oportunas no
+proxecto educativo, co fin de incorporar as melloras identificadas e de corrixir as deficien-
+cias observadas.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59428
+3. De conformidade co artigo 151 da Lei orgánica 2/2006, do 3 de maio, de educa-
+ción, a Inspección Educativa, no desenvolvemento das súas funcións, verificará o grao
+de integración das tecnoloxías dixitais nos procesos de ensino e de xestión do centro, e o
+cumprimento das disposicións desta lei. Así mesmo, asesorará os equipos directivos sobre
+boas prácticas de dixitalización e apoiará os centros no deseño das medidas de mellora
+continua.
+4. A consellaría con competencias en educación impulsará a avaliación global da im-
+plantación da educación dixital no sistema educativo galego, co fin de detectar necesi-
+dades, de reducir desigualdades entre centros e de promover programas de mellora, de
+innovación e de intercambio de experiencias.
+TÍTULO IV
+Participación e responsabilidades das familias na educación dixital
+Artigo 44. Uso dixital responsable no ámbito familiar e dereito á desconexión
+1. As nais, os pais, as persoas titoras ou representantes legais do alumnado debe-
+rán promover un uso equilibrado e responsable das tecnoloxías dixitais entre as persoas
+menores ao seu cargo, de modo que se garanta un desenvolvemento adecuado da súa
+personalidade e que se preserve a súa dignidade e os seus dereitos fundamentais. En par-
+ticular, vixiarán e orientarán o consumo de servizos dixitais e de contidos en liña por parte
+das súas fillas e fillos, limitando os tempos de conexión e evitando o acceso a materiais
+inadecuados para a súa idade.
+2. As familias son responsables da boa utilización e do coidado dos materiais, dos dis-
+positivos e dos recursos dixitais que o centro docente lles ceda para apoiar o proceso
+formativo do alumnado. O uso indebido, neglixente ou malicioso destes medios por parte
+do alumnado, cando del derive un dano aos equipamentos ou á infraestrutura tecnolóxica
+do centro, ou a vulneración grave das normas de convivencia, levará consigo a obriga de
+reparar ou de repor os danos causados e poderá dar lugar, se é o caso, ás responsabi-
+lidades administrativas, civís, ou ambas, que procederen conforme a lexislación vixente;
+todo iso sen prexuízo das medidas correctoras ou sancionadoras que corresponda impor
+ao alumnado implicado de acordo co plan de convivencia do centro e coa normativa de
+disciplina académica.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59429
+3. Co fin de facilitar un contexto educativo sustentable e saudable, as familias do alum-
+nado teñen dereito á desconexión dixital, de modo que as dinámicas de ensino en liña non
+lles xeren cargas innecesarias nin establezan unha expectativa de dispoñibilidade perma-
+nente alén do horario escolar. Os centros docentes e o profesorado, no uso das tecnoloxías
+da información e da comunicación, axustarán as actividades e as comunicacións dirixidas
+ao alumnado e ás familias a criterios de proporcionalidade e de razoabilidade, de forma
+que se respecte o tempo de descanso e de vida familiar.
+Artigo 45. Formación, apoio e acompañamento ás familias
+1. Os centros docentes, co apoio da Administración educativa, impulsarán medidas de
+formación e de acompañamento ás familias do alumnado para reforzar a súa implicación
+positiva no proceso de educación dixital e para lles axudar a exercer as súas responsabi-
+lidades parentais neste ámbito. En particular, proporcionarán orientacións e recursos que
+permitan ás nais, aos pais e ás persoas titoras legais adquiriren competencias e habilida-
+des para guiar e supervisar o emprego seguro e responsable das tecnoloxías por parte dos
+seus fillos e fillas, en cumprimento do deber de garantir un equilibrio adecuado das persoas
+menores no uso dos servizos dixitais, establecido no artigo 84.1 da Lei orgánica 3/2018, do
+5 de decembro, de protección de datos persoais e garantía dos dereitos dixitais.
+2. A consellaría competente en materia de educación ofrecerá programas de formación
+específica ás familias en materia de educación dixital. En particular, potenciarase o des-
+envolvemento das escolas de nais e pais integradas na devandita rede formativa, en cola-
+boración coas asociacións de nais e pais. Nestes espazos formativos proporcionaranse ás
+familias coñecementos e recursos para melloraren as súas propias competencias dixitais e
+para apoiaren de forma adecuada as súas fillas e fillos na utilización segura e responsable
+das tecnoloxías, facilitándolles información e formación práctica sobre:
+a) O plan dixital de centro e a súa implicación na dinámica escolar, incluíndo o coñece-
+mento das plataformas de comunicación coas familias e das normas de uso das TIC no
+centro.
+b) As estratexias para fomentar un emprego responsable de Internet no fogar, a segu-
+ranza en redes sociais e en videoxogos, e a prevención de riscos en liña, tales como o cibe-
+racoso, o contacto con persoas estrañas e o acceso a contidos inapropiados, entre outros,
+de acordo co enfoque de educación dixital segura previsto na lexislación de protección da
+infancia e desta lei.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59430
+c) As ferramentas de control parental e os métodos de mediación familiar no uso de
+dispositivos, co fin de apoiar as persoas proxenitoras no establecemento de límites sau-
+dables e na promoción de hábitos dixitais equilibrados nas persoas menores de idade.
+d) Calquera outro aspecto que se considerar relevante para axudar as familias a com-
+prenderen as mudanzas tecnolóxicas no ámbito educativo e a colaboraren de forma efi-
+caz co centro no proceso formativo do alumnado.
+3. Os centros docentes procurarán a máxima difusión destas iniciativas de formación
+para pais e nais e promoverán a participación das familias. Para iso, facilitarán adap-
+tacións horarias ou modalidades en liña que permitan conciliar a asistencia ás sesións
+formativas coas obrigas familiares e laborais. Alén diso, solicitarán periodicamente a
+opinión das familias sobre as súas necesidades de información ou de apoio neste ám-
+bito, co obxectivo de axustar os programas de acompañamento familiar e de os facer
+máis efectivos.
+4. Igualmente, no marco das medidas de colaboración entre a familia e a escola,
+os centros docentes deberán informar as familias sobre a súa estratexia de educación
+dixital. En particular, garantiranse canles para as nais, os pais ou as persoas titoras
+coñeceren o contido do plan dixital de centro, as normas de utilización das ferramentas
+dixitais e os protocolos de seguranza e de convivencia dixital vixentes no centro. Desta
+forma, facilitarase o exercicio dunha corresponsabilidade efectiva das familias no acom-
+pañamento da aprendizaxe dixital do alumnado e no control do seu uso das TIC fóra do
+ámbito escolar.
+Artigo 46. Protección dos dereitos da comunidade educativa no contorno dixital
+1. As nais, os pais, as persoas titoras ou representantes legais do alumnado non pode-
+rán difundir, redifundir ou publicar, a través das redes sociais, dos servizos de mensaxaría
+instantánea ou de calquera outro medio dixital, imaxes, gravacións, informacións ou cal-
+quera outro contido relacionado coa actividade educativa ou coa vida do centro que puider
+supor un menoscabo da dignidade dalgún membro da comunidade educativa ou a vulnera-
+ción dos seus dereitos fundamentais á intimidade, á propia imaxe, á honra ou á protección
+de datos persoais.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59431
+2. O incumprimento grave do anterior por parte das persoas proxenitoras ou titoras, en
+particular cando a difusión dixital de tales contidos se realizar con ánimo claro de inxuriar,
+de vexar ou de prexudicar algún membro da comunidade educativa, poderá dar lugar á
+exixencia de responsabilidades nos termos previstos pola lexislación aplicable. Para estes
+efectos, e sen prexuízo doutras posibles responsabilidades civís ou penais, a Administra-
+ción educativa estará habilitada para impor as sancións administrativas que corresponde-
+ren, ao abeiro da lexislación vixente, ben como para instar as accións procedentes para a
+efectividade da debida protección dos dereitos das persoas afectadas e a reparación dos
+danos e perdas causados.
+Artigo 47. Participación das familias na educación dixital
+1. As familias teñen o dereito e o deber de participaren na definición e no desenvolve-
+mento das políticas e das actuacións de educación dixital, tanto no ámbito do seu centro
+docente como do sistema educativo en xeral. Esta participación será exercida a través da
+súa representación nos órganos colexiados de goberno e de participación do ámbito edu-
+cativo, isto é, nos consellos escolares dos centros, no Consello Escolar de Galicia e nos
+demais órganos colexiados ou consultivos que corresponderen.
+2. A Administración educativa informará e consultará as familias na elaboración de dis-
+posicións normativas ou de plans estratéxicos de especial incidencia na educación dixital
+do alumnado. Para garantir esta participación, promoverase a intervención do Consello
+Escolar de Galicia e doutros órganos consultivos competentes, así como a utilización de
+calquera outro mecanismo de consulta que se considerar adecuado, sen prexuízo dos trá-
+mites legalmente previstos.
+3. Ademais, a Administración educativa poderá recoller, con carácter periódico, as opi-
+nións e as propostas das familias sobre a educación dixital mediante enquisas de conviven-
+cia e clima escolar ou outros instrumentos de participación. Coa colaboración dos centros
+docentes fomentaranse canles de comunicación que permitan ás familias trasladaren as
+súas preocupacións e suxestións en materia de emprego das TIC no ensino. Os resultados
+das consultas serán analizados pola Administración educativa e serán tidos en conta na
+revisión das políticas públicas e na actualización dos programas de educación dixital, de
+forma que se reforcen o diálogo e a cooperación efectiva entre as familias e a escola no
+proceso de transformación dixital do sistema educativo galego.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59432
+TÍTULO V
+A educación dixital nos diferentes niveis do sistema educativo
+Artigo 48. Gradualidade e equilibrio
+1. Nas distintas etapas, ciclos, graos, cursos e niveis do sistema educativo procura-
+rase a incorporación progresiva das tecnoloxías dixitais de acordo co grao de madureza
+e de desenvolvemento do alumnado e, en especial, atendendo ás súas necesidades
+específicas.
+En cada etapa e nivel asegurarase unha presenza equilibrada das tecnoloxías dixitais,
+segundo o modelo de educación híbrida, que contribúa para un desenvolvemento cognitivo
+saudable e para o fortalecemento das habilidades manipulativas e sociais do alumnado.
+Procurarase unha variedade metodolóxica e de recursos. Nese sentido, combinaranse es-
+tratexias tradicionais e dixitais de modo complementario, maximizando os beneficios edu-
+cativos de cada unha e mitigando as súas limitacións. En particular, na educación infantil e
+nos tres primeiros anos de educación primaria primará a interacción física, manual e social
+directa, introducindo as ferramentas dixitais de maneira gradual e sempre adaptadas á
+capacidade de comprensión do alumnado.
+2. Os centros docentes sostidos con fondos públicos non poderán, ata o terceiro ciclo
+de educación primaria, adoptar proxectos educativos que incorporen o uso individual de
+materiais dixitais nin a utilización dun contorno virtual de aprendizaxe que supoña, pola súa
+vez, o uso individual de dispositivos dixitais.
+3. Excepcionalmente, co fin de garantir o principio de gradualidade e de favorecer o
+desenvolvemento das competencias dixitais do alumnado nas distintas etapas educativas,
+o profesorado poderá realizar actividades de aula que supoñan a utilización supervisada e
+esporádica de materiais dixitais individuais, contando cos recursos dixitais do propio centro
+docente, incluída a posibilidade de realizar probas de avaliación ou diagnose do sistema
+educativo.
+4. O disposto neste artigo debe entenderse sen prexuízo da utilización de produtos de
+apoio, de tecnoloxías de asistencia, de sistemas aumentativos ou alternativos de comuni-
+cación e doutros recursos dixitais necesarios para garantir a accesibilidade, a inclusión e a
+participación do alumnado con necesidades específicas de apoio educativo.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59433
+Artigo 49. Educación infantil
+1. Na etapa da educación infantil favorecerase o contacto seguro coas TIC para realizar
+aquelas actividades e tarefas que obtiveren unha especial vantaxe polo seu uso.
+2. A introdución progresiva das TIC nesta etapa deberá ser compasada co desenvolve-
+mento afectivo do alumnado. Nesta etapa educativa o persoal docente velará por que as
+actividades de aprendizaxe realizadas sexan globalizadas, teñan un interese e un signifi-
+cado para os nenos e as nenas e estean baseadas en experiencias emocionalmente posi-
+tivas. Serán desenvolvidas sempre nun ambiente de afecto e de confianza, para potenciar
+a autoestima do alumnado, a integración social e os patróns de apego seguro.
+3. En ningún caso as TIC substituirán os procesos manipulativos que favorecen o des-
+envolvemento físico, afectivo, social, cognitivo e artístico do alumnado, que deberán impli-
+car a maior parte do tempo da aula. O acceso ás TIC terá en conta o mellor coñecemento
+científico dispoñible e fomentará a educación en valores cívicos para a convivencia e a
+compensación de desigualdades.
+4. Co obxecto de respectar a responsabilidade fundamental das nais e pais ou das
+persoas titoras legais nesta etapa, os centros cooperarán estreitamente con eles na intro-
+dución segura e responsable das TIC.
+Artigo 50. Educación primaria
+1. De acordo co disposto no artigo 17 da Lei orgánica 2/2006, do 3 de maio, de educa-
+ción, a educación primaria contribuirá para desenvolver nos nenos e nas nenas as capaci-
+dades que lles permitan, entre outras, desenvolver as competencias tecnolóxicas básicas
+e iniciarse na súa utilización para a aprendizaxe, desenvolvendo un espírito crítico ante o
+seu funcionamento e ante as mensaxes que reciben e elaboran.
+2. Nesta etapa fomentarase a coordinación entre o profesorado de educación infantil e
+de primaria, especialmente no que respecta ao primeiro ciclo da educación primaria, que
+garanta a continuidade do proceso de formación e unha transición e evolución positiva na
+introdución progresiva das TIC.
+3. En conformidade co previsto no artigo 19 da Lei orgánica 2/2006, do 3 de maio, sen
+prexuízo dun tratamento específico en determinadas áreas da etapa, a competencia dixital
+será traballada en todas as áreas, incluída a perspectiva do benestar dixital, a educación
+en valores, a potenciación da aprendizaxe significativa e o desenvolvemento de competen-
+cias transversais para a autonomía e a reflexión crítica.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59434
+4. En calquera caso, o uso das TIC será gradual, progresivo e proporcionado durante
+esta etapa educativa, compasado co desenvolvemento cognitivo e socioafectivo do alum-
+nado e garantindo sempre que a súa utilización non interfire na realización de actividades
+manipulativas e motrices. De igual maneira, velarase por que o uso correcto de pautas de
+relación sociais presenciais respectuosas e saudables sexa o referente nas primeiras inte-
+raccións en liña entre o alumnado.
+5. No decurso da educación primaria e de maneira progresiva, o profesorado velará
+por que a atención aos aspectos básicos de seguranza, de benestar e de bo trato dixital,
+ben como as cuestións relativas á xestión da información en liña e ao pensamento crítico,
+sexan obxecto dun tratamento explícito, dotando o alumnado de recursos e de pautas de
+actuación e interacción.
+6. O uso dos medios dixitais circunscribirase a aquelas actividades ou tarefas en que
+estes acheguen un especial beneficio pedagóxico. En ningún caso se entenderá que unha
+actividade ou unha tarefa achegan un especial beneficio unicamente polo feito de seren
+formuladas dixitalmente.
+7. A convivencia e o benestar dixital saudables serán a prioridade nesta etapa, sentando
+as bases para unha utilización segura e responsable das TIC. Para este fin, o profesorado
+velará por que o alumnado se introduza na toma de decisións ética sobre o uso de medios
+e de recursos dixitais.
+8. Os centros docentes garantirán a participación das familias na educación dixital nes-
+ta etapa, ben como a coherencia na abordaxe dos posibles conflitos que puideren xurdir
+na utilización das TIC. Sen prexuízo das medidas e das actuacións que o centro puider
+tomar no ámbito da súa autonomía, garantirase que o profesorado, a través das reunións
+individuais e grupais de titoría, traslade ás familias todas aquelas cuestións relevantes de
+uso das TIC na aula e, nomeadamente, as que tiveren que ver co benestar do alumnado.
+De igual xeito, o profesorado, a través da titoría, trasladará de modo inmediato ás familias
+calquera sinal de alarma acerca de usos indebidos das TIC, de ser o caso, co apoio e a
+coordinación do departamento de orientación.
+9. Os centros docentes e, se for o caso, os departamentos de orientación dos centros
+docentes prestarán apoio ao profesorado e ás familias nesta etapa para detectar sinais de
+alarma ante posibles usos indebidos de medios e de recursos dixitais e coordinarán a parti-
+cipación do centro nas pautas e nas actuacións establecidas, de ser o caso, polos servizos
+de saúde competentes.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59435
+10. A Administración educativa convocará unha formación específica para os diversos
+perfís profesionais que exercen funcións de asesoramento e de apoio á comunidade edu-
+cativa, nomeadamente para as persoas que exercen a xefatura do departamento de orien-
+tación e a persoa coordinadora de benestar e de protección.
+Artigo 51. Educación secundaria obrigatoria
+1. A educación secundaria obrigatoria estará centrada, entre outros obxectivos, no des-
+envolvemento das competencias tecnolóxicas básicas e no avance cara a unha reflexión
+ética sobre o seu funcionamento e a súa utilización. De igual modo, desenvolverá as des-
+trezas básicas na utilización de fontes de información para, con sentido crítico, adquirir
+novos coñecementos.
+2. Nesta etapa educativa procurarase acadar a autonomía do alumnado na utilización
+responsable, ética e crítica das TIC.
+3. Ao finalizar a etapa obrigatoria, o alumnado estará capacitado para a súa inserción
+plena na sociedade dixital e para o uso seguro de medios dixitais e respectuosos coa dig-
+nidade humana, cos valores constitucionais, cos dereitos fundamentais e co respecto e coa
+garantía da intimidade individual e colectiva, particularmente en contornos dixitais.
+Para este fin, o profesorado procurará que, a través do proceso de ensino e aprendi-
+zaxe, o alumnado desta etapa desenvolva un grao crecente de autonomía e de responsabi-
+lidade no emprego das TIC, por medio de accións colaborativas e individuais adecuadas e
+abondas para abordar este obxectivo de forma supervisada. Así mesmo, os centros docen-
+tes promoverán un clima de desenvolvemento de hábitos saudables e de benestar dixital.
+4. Ademais de afondar nos diferentes aspectos introducidos ao longo da etapa de edu-
+cación primaria, nesta etapa promoveranse os aspectos vinculados coa seguranza, coa
+privacidade e coa propiedade intelectual, a través de contidos apropiados á súa idade e ao
+nivel de desenvolvemento.
+5. Os centros docentes manterán a participación das familias na educación dixital nesta
+etapa para facilitar a coherencia na abordaxe dos posibles conflitos que puideren xurdir por
+un uso cada vez máis autónomo das TIC. Sen prexuízo das medidas e actuacións que o
+centro puider adoptar no ámbito da súa autonomía, garantirase que as familias reciben in-
+formación sobre todas aquelas cuestións relevantes de uso das TIC na aula e, en especial,
+as que tiveren que ver co benestar do alumnado. O profesorado informará de modo inme-
+diato as familias sobre calquera indicio de uso indebido das TIC, de ser o caso, co apoio e
+a coordinación do departamento de orientación.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59436
+6. Os departamentos de orientación dos centros docentes prestarán apoio ao profesora-
+do e ás familias durante esta etapa para detectar sinais de alarma ante posibles usos inde-
+bidos de medios e de recursos dixitais e coordinarán a participación do centro nas pautas e
+nas actuacións establecidas, de ser o caso, polos servizos de saúde competentes.
+7. A Administración educativa convocará unha formación específica para os diversos
+perfís profesionais que exercen funcións de asesoramento e de apoio á comunidade edu-
+cativa, nomeadamente para as persoas que exercen a xefatura do departamento de orien-
+tación e a persoa coordinadora de benestar e de protección.
+Artigo 52. Bacharelato
+1. De acordo co previsto na alínea g) do artigo 33 da Lei orgánica 2/2006, do 3 de maio, de
+educación, o bacharelato contribuirá para desenvolver as capacidades do alumnado con sol-
+vencia e responsabilidade na utilización das tecnoloxías da información e da comunicación.
+2. Para este fin, todos os centros que impartan bacharelato considerarán a competencia
+dixital de forma transversal e deberán incluír, dentro do seu proxecto educativo, a súa es-
+tratexia dixital a través dun plan dixital de centro, que se concibe como un instrumento para
+mellorar o desenvolvemento da competencia dixital da comunidade educativa, o uso das
+tecnoloxías dixitais no proceso de ensino e aprendizaxe, e a transformación dos centros en
+organizacións educativas dixitalmente competentes. Este plan será concretado anualmen-
+te na programación xeral anual a través das actuacións correspondentes.
+3. A consellaría con competencias en materia de educación e os equipos directivos dos
+centros docentes promoverán o uso das TIC na aula como medio didáctico apropiado e va-
+lioso para desenvolver as tarefas de ensino e aprendizaxe, sen prexuízo das competencias
+que, no ámbito das TIC, puideren corresponder a outras entidades integrantes do sector
+público autonómico.
+4. A consellaría con competencias en materia de educación ofrecerá plataformas dixi-
+tais e tecnolóxicas de acceso para toda a comunidade educativa, que poderán incorporar
+recursos didácticos achegados polas administracións educativas e outros axentes para o
+seu uso compartido.
+5. Os contornos virtuais de aprendizaxe que se empreguen nos centros docentes sos-
+tidos con fondos públicos facilitarán a aplicación de plans educativos específicos, deseña-
+dos polos centros docentes para a consecución de obxectivos concretos do currículo, e
+deberán contribuír para a extensión do concepto de aula no tempo e no espazo.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59437
+Artigo 53. Formación profesional
+1. A formación profesional orientará a súa acción educativa a desenvolver as compe-
+tencias dixitais do alumnado, coa finalidade de garantir a súa empregabilidade, de facilitar
+a súa inserción e mobilidade laboral e de contribuír para a dixitalización dos sectores
+produtivos.
+2. A competencia dixital será integrada de forma transversal no conxunto da oferta for-
+mativa. Alén diso, promoverase o uso das tecnoloxías dixitais nos procesos de ensino e
+aprendizaxe e de xestión académica. Para este efecto, integraranse as actuacións nece-
+sarias para as mulleres adultas ou maiores poderen superar as súas fendas dixitais de
+xénero.
+3. Na formación profesional básica será garantida a adquisición das competencias di-
+xitais fundamentais, necesarias para o exercicio de actividades profesionais elementais e
+para o desenvolvemento da autonomía persoal do alumnado no uso de ferramentas dixitais
+básicas, en condicións de seguranza e de accesibilidade.
+4. Nos ciclos formativos de grao medio, o alumnado adquirirá competencias dixitais apli-
+cadas ao sector profesional correspondente, co obxectivo de mellorar a eficacia, a segu-
+ranza e a calidade nos procesos produtivos, ben como de favorecer o acceso a contornos
+dixitais de traballo colaborativo e de aprendizaxe ao longo da vida.
+5. Nos ciclos formativos de grao superior, o alumnado desenvolverá competencias avan-
+zadas no uso de tecnoloxías dixitais para a xestión e mellora dos procesos empresariais, a
+análise de datos, a innovación e o emprendemento dixital, co fin de liderar a transformación
+tecnolóxica nos contextos profesionais.
+6. Nos cursos de especialización, a formación incorporará o dominio de tecnoloxías dixi-
+tais emerxentes, específicas do ámbito produtivo correspondente, co obxectivo de actuali-
+zar e de perfeccionar as competencias profesionais do alumnado, en resposta á evolución
+dos sectores económicos e ás demandas do tecido empresarial.
+7. A Administración educativa poderá promover a oferta de módulos profesionais espe-
+cíficos relacionados coa competencia dixital, así como proxectos de innovación, prácticas
+profesionais en contornos dixitais e actuacións de colaboración con empresas e entidades
+tecnolóxicas, en consonancia cos principios de calidade, de inclusión, de sustentabilidade
+e de formación ao longo da vida que rexen o sistema de formación profesional de Galicia.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59438
+Artigo 54. Ensinanzas de réxime especial
+1. Con carácter xeral, nas ensinanzas de réxime especial a competencia dixital do alum-
+nado será abordada de modo transversal desde os distintos ámbitos que abranguen, con-
+tribuíndo así para a mellora dos procesos de aprendizaxe, a plena integración do alumnado
+na sociedade actual e, no caso das ensinanzas profesionais e superiores, a integración
+deste alumnado no mercado laboral.
+2. No caso das ensinanzas de grao elemental e profesional de música e danza, ao
+seren cursadas de modo simultáneo coas etapas de educación primaria, secundaria e
+bacharelato, respectivamente, deberase ter en conta o establecido para estas etapas, in-
+corporando as TIC dunha forma progresiva, gradual e transversal, para contribuír así, de
+maneira complementaria, para o desenvolvemento da competencia dixital desde o ámbito
+artístico.
+3. As TIC serán incorporadas nos distintos ámbitos das ensinanzas profesionais de-
+portivas e de artes plásticas e deseño de réxime especial, de xeito que se garanta a
+adquisición da competencia dixital do alumnado e se posibilite o seu acceso ao mercado
+laboral.
+4. O desenvolvemento das ensinanzas artísticas superiores garantirá a actualización
+permanente do alumnado no ámbito da competencia dixital, adaptándose así á evolución
+e ás novas exixencias do mercado laboral.
+5. A incorporación das TIC nas ensinanzas de idiomas contribuirá para mellorar os pro-
+cesos de aprendizaxe e permitirá unha interacción maior do alumnado coas linguas me-
+diante ferramentas dixitais.
+Artigo 55. Educación de persoas adultas
+1. De acordo co establecido no artigo 70.bis da Lei orgánica 2/2006, do 3 de maio, de
+educación, co fin de lograr, no ensino de adultos, unha mellor adaptación ás necesidades
+persoais de formación e aos ritmos individuais de aprendizaxe con garantías de calidade, a
+consellaría competente en materia de educación impulsará o desenvolvemento de formas
+de ensino que resulten da aplicación preferente das tecnoloxías dixitais á educación e que
+integren as actuacións necesarias para as mulleres adultas ou maiores poderen superar as
+súas fendas dixitais de xénero.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59439
+2. En concordancia co anterior, potenciarase o desenvolvemento de iniciativas formati-
+vas e a elaboración de materiais didácticos en soporte electrónico. Facilitaranse a exten-
+sión do ensino a distancia e o seu acceso a través das tecnoloxías dixitais.
+TÍTULO VI
+O uso da intelixencia artificial no ámbito educativo galego
+Artigo 56. Obxecto
+Este título ten por obxecto regular a integración e o uso responsable dos sistemas de
+intelixencia artificial no ámbito educativo, co fin de aproveitar as potencialidades destas
+tecnoloxías para mellorar o proceso de ensino e aprendizaxe e a xestión educativa, pro-
+movendo simultaneamente o pensamento creativo e unha perspectiva crítica cara á propia
+intelixencia artificial e garantindo a calidade do ensino, a equidade, a tutela efectiva do
+alumnado e o respecto dos seus dereitos.
+Artigo 57. Principios reitores do uso da intelixencia artificial no ámbito educativo
+1. O uso de sistemas de intelixencia artificial no ámbito educativo por parte dos cen-
+tros docentes sostidos con fondos públicos rexerase polos principios xerais recollidos na
+Lei 2/2025, do 2 de abril, que lles sexan aplicables, ben como polos demais principios e
+obrigas exixidos na normativa europea e estatal correspondente.
+2. En particular, os centros docentes e o seu persoal, no exercicio da actividade docen-
+te, deberanse axustar aos seguintes principios:
+a) Reserva de humanidade e supervisión humana efectiva: a toma de decisións educa-
+tivas que afecten o alumnado non se poderá basear exclusivamente en resultados auto-
+matizados. Toda decisión relevante deberá ser validada por unha persoa docente ou unha
+autoridade educativa competente, garantindo a intervención humana en todo o ciclo de
+vida do sistema de intelixencia artificial.
+b) Adecuación pedagóxica e centralidade do alumnado: os sistemas de intelixencia arti-
+ficial deberán estar deseñados e empregados para reforzar os procesos de ensino e apren-
+dizaxe, respectando os principios pedagóxicos do sistema educativo galego e os obxec-
+tivos curriculares establecidos. A intelixencia artificial será unha ferramenta ao servizo do
+profesorado e do alumnado e non un substituto da interacción educativa humana.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59440
+c) Responsabilidade e autonomía do profesorado: o emprego de sistemas de intelixen-
+cia artificial non exime nin diminúe a responsabilidade do profesorado e dos centros nas
+decisións pedagóxicas ou avaliadoras. O persoal docente manterá a súa autonomía peda-
+góxica e a súa liberdade de cátedra.
+d) Equidade e non-discriminación: o emprego de sistemas de intelixencia artificial nos
+procesos educativos farase garantindo a igualdade de oportunidades de todo o alumnado
+e a non-discriminación por razón de xénero, de orixe, de discapacidade, de diversidade
+funcional ou de calquera outra circunstancia persoal ou social. Os sistemas de intelixencia
+artificial deberán dispor de mecanismos para previr e corrixir posibles nesgos algorítmicos
+que puideren xerar resultados ou recomendacións inxustamente desfavorables para deter-
+minados grupos de persoas estudantes.
+e) Transparencia e explicabilidade: o deseño e a utilización de sistemas de intelixencia
+artificial no ensino deberán ser transparentes. Os membros da comunidade educativa terán
+coñecemento das aplicacións que empreguen sistemas de intelixencia artificial, das súas
+funcións principais e dos seus propósitos. Ademais, os criterios de funcionamento dos sis-
+temas deberán ser, na medida do posible, explicables ás persoas usuarias, de forma que
+estas poidan comprender os factores xerais que influencian as decisións ou as recomen-
+dacións automatizadas.
+f) Seguranza e confidencialidade: os sistemas de intelixencia artificial utilizados no ám-
+bito educativo deben ser tecnicamente fiables e seguros. Aplicaranse medidas de seguran-
+za da información e de ciberseguranza adecuadas para previr accesos non autorizados ou
+usos indebidos. Igualmente, calquera tratamento de datos persoais do alumnado mediante
+intelixencia artificial deberá asegurar a confidencialidade, a integridade e a protección de-
+ses datos, cumprindo estritamente o disposto no Regulamento (UE) 2016/679 do Parla-
+mento Europeo e do Consello, do 27 de abril de 2016, relativo á protección das persoas
+físicas no que respecta ao tratamento de datos persoais e á libre circulación destes datos,
+e na Lei orgánica 3/2018, do 5 de decembro, de protección de datos persoais e garantía
+dos dereitos dixitais.
+g) Proporcionalidade e finalidade pedagóxica: a incorporación de tecnoloxías de inteli-
+xencia artificial será feita con carácter proporcional e orientado a fins lexítimos no contexto
+educativo. Empregarase un sistema de intelixencia artificial unicamente cando a súa utili-
+zación achegue un valor engadido claro na mellora das prácticas docentes, dos resultados
+da aprendizaxe ou da xestión do centro, evitando un uso excesivo, innecesario ou que pui-
+der alterar negativamente o desenvolvemento normal da interacción educativa presencial.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59441
+h) Fomento do espírito crítico e da creatividade: a integración de sistemas de intelixen-
+cia artificial orientarase a potenciar o pensamento autónomo, a imaxinación e a resolución
+de problemas por parte do alumnado, evitando, en calquera caso, a substitución do seu
+esforzo intelectual. O persoal docente promoverá unha análise e unha avaliación crítica
+dos contidos xerados de forma automatizada, capacitando o alumnado para cuestionar a
+súa exactitude, detectar posibles nesgos e comprender as limitacións destas tecnoloxías.
+A intelixencia artificial será empregada como un instrumento de apoio á ideación, garan-
+tindo que a autoría intelectual e o protagonismo do proceso creativo recaian sempre no
+alumnado.
+i) Formación e competencia dixital: a Administración educativa asegurará a formación
+continua do profesorado no uso ético e pedagóxico da intelixencia artificial, ben como a
+alfabetización dixital do alumnado, promovendo o desenvolvemento de competencias para
+vivir, aprender e traballar nunha sociedade dixital baseada na intelixencia artificial.
+3. A consellaría con competencias en educación, en colaboración coa entidade ins-
+trumental do sector público competente en materia de tecnoloxías da información e da
+comunicación e de innovación e desenvolvemento tecnolóxico, elaborará unha guía de
+directrices para aplicar os principios indicados no número anterior nos centros sostidos con
+fondos públicos da Comunidade Autónoma. Estas directrices poderán servir de referencia
+para orientar un uso ético e seguro da intelixencia artificial nos centros privados non sosti-
+dos con fondos públicos, con pleno respecto á súa autonomía e normativa.
+Artigo 58. Condicións para a utilización dos sistemas de intelixencia artificial nos
+centros docentes públicos
+1. Os centros docentes públicos e o seu persoal só poderán empregar, única e exclu-
+sivamente, aqueles sistemas de intelixencia artificial autorizados pola consellaría com-
+petente en materia de educación, de acordo cos procedementos recollidos no título III
+da Lei 2/2025, do 2 de abril, para o desenvolvemento e o impulso da intelixencia artificial
+en Galicia.
+2. A consellaría con competencias en materia de educación establecerá un catálogo de
+sistemas de intelixencia artificial autorizados ou validados para o seu uso pedagóxico e
+administrativo, ben como unhas directrices de bo emprego destas tecnoloxías nos centros.
+Este catálogo fará parte do Inventario de sistemas de intelixencia artificial a que se refire o
+artigo 35 da Lei 2/2025, do 2 de abril.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59442
+3. O tratamento dos datos persoais do alumnado a través de sistemas de intelixencia
+artificial deberá contar cunha base de licitude das previstas na normativa de protección
+de datos.
+4. Os centros docentes garantirán a transparencia fronte á comunidade educativa verbo
+da introdución de sistemas de intelixencia artificial. En particular, comunicarán ao alum-
+nado e ás súas familias, dun modo accesible e claro, a implantación de sistemas de in-
+telixencia artificial que se utilicen no proceso de ensino ou de avaliación, indicando a súa
+finalidade pedagóxica, o tipo de datos que empregan e as medidas de control previstas.
+Esta comunicación será realizada con carácter previo á súa posta en marcha ou, de non
+ser posible, coa maior brevidade.
+Artigo 59. Usos permitidos dos sistemas de intelixencia artificial nos centros docentes
+1. Os sistemas de intelixencia artificial terán un carácter meramente auxiliar ou de apoio
+na toma de decisións educativas. Os sistemas de intelixencia artificial só se poderán em-
+pregar como ferramentas de apoio á actividade docente e á avaliación do alumnado, sen
+que en ningún caso poidan substituír a intervención directa do profesorado nin a súa capa-
+cidade de decisión.
+2. En particular, o persoal docente poderá empregar sistemas de intelixencia artificial
+para as seguintes finalidades:
+a) Personalización da aprendizaxe e atención á diversidade: para iso farase utilización
+de sistemas de intelixencia artificial para axudar a adecuar os contidos, as actividades ou
+os ritmos de estudo ás necesidades individuais de cada alumna ou alumno, facilitando a
+detección temperá de dificultades de aprendizaxe e proporcionando recursos educativos
+adaptados ao nivel e ás necesidades educativas do e da estudante.
+b) Avaliación e titorización asistida: permitirase a corrección automatizada de probas
+de tipo test ou de semellante natureza obxectiva, a retroalimentación inmediata sobre as
+tarefas en liña ou a identificación de destrezas ou de competencias que requiren mellora,
+coa condición indispensable de o persoal docente revisar e validar os resultados achega-
+dos pola intelixencia artificial antes de estes teren consecuencias académicas. Tamén se
+consideran permitidos os asistentes virtuais ou chatbots educativos que resolvan dúbidas
+frecuentes do alumnado fóra do horario lectivo, sempre baixo o control do centro e con
+contidos supervisados.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59443
+c) Elaboración de materiais didácticos e de recursos de aprendizaxe: os sistemas de in-
+telixencia artificial poderán ser empregados para xeraren ou adaptaren materiais de apoio
+educativo, tales como contidos multimedia, exercicios personalizados, traducións ou resu-
+mos de textos, propostas de proxectos, entre outros. Estes materiais creados ou suxeri-
+dos por sistemas de intelixencia artificial deberán ser revisados polo profesorado antes de
+seren distribuídos entre o alumnado, co fin de verificar a súa exactitude, a adecuación ao
+currículo e a ausencia de nesgos ou de contidos inapropiados. Os sistemas de intelixencia
+artificial tamén poderán ser utilizados para facilitar a creación de recursos accesibles.
+d) Apoio á xestión administrativa e á organización académica: implementaranse siste-
+mas que utilicen a intelixencia artificial para optimizar tarefas administrativas ou de organi-
+zación dos centros docentes.
+Artigo 60. Usos non permitidos dos sistemas de intelixencia artificial nos centros
+docentes
+1. Non se permitirá a adopción de decisións académicas, organizativas ou adminis-
+trativas que afectaren directamente o alumnado baseadas exclusivamente en resultados
+xerados por sistemas de intelixencia artificial sen a correspondente supervisión, validación
+e responsabilidade dunha persoa docente ou dunha autoridade educativa competente.
+2. Prohíbese o uso de sistemas de intelixencia artificial que pretendan substituír a ac-
+tividade docente, avaliadora ou titorial do profesorado, nomeadamente cando impliquen
+xuízos de valor, apreciacións pedagóxicas ou interaccións educativas que requiran discer-
+nimento humano.
+3. Non se autoriza o uso de sistemas de intelixencia artificial que impliquen o recoñe-
+cemento facial, a análise emocional, o seguimento biométrico ou calquera outra forma de
+control automatizado do comportamento, da atención ou do rendemento do alumnado que
+puider vulnerar a súa intimidade, a súa dignidade ou os seus dereitos fundamentais. Alén
+diso, tampouco está autorizado o emprego de sistemas de intelixencia artificial orientados
+a prediciren, a clasificaren ou a identificaren neurotipos ou condicións cognitivas do alum-
+nado dentro do ámbito educativo.
+4. Prohíbese a creación de perfís académicos, sociais ou persoais do alumnado me-
+diante sistemas de intelixencia artificial cando estes puideren derivar en prácticas discri-
+minatorias, en estigmatización ou en limitacións indebidas das oportunidades educativas.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59444
+5. Está prohibido o uso de ferramentas de intelixencia artificial non homologadas e non
+validadas pola Administración educativa no caso dos centros docentes públicos ou que non
+conten coas garantías técnicas, éticas e xurídicas exixidas pola normativa vixente.
+6. A utilización de sistemas de intelixencia artificial, en calquera das modalidades descri-
+tas neste artigo, poderá dar lugar á exixencia de responsabilidades conforme o previsto no
+ordenamento xurídico aplicable.
+Artigo 61. Integración e control dos sistemas de intelixencia artificial nos centros
+docentes
+1. Os centros docentes sostidos con fondos públicos deberán integrar o uso educativo
+da intelixencia artificial no seu plan dixital de centro, definindo as aplicacións que empre-
+guen sistemas de intelixencia artificial que se utilizarán no proceso de ensino e as condi-
+cións específicas do seu uso. Nos centros públicos, os sistemas de intelixencia artificial
+clasificados como de alto risco ou que puideren incidir de forma significativa nos dereitos
+do alumnado requirirán a autorización expresa da consellaría competente en materia de
+educación antes de seren implantados.
+2. Os centros docentes revisarán anualmente o uso dos sistemas de intelixencia artificial
+incorporados ás súas actividades, avaliando a súa eficacia pedagóxica e o cumprimento
+das garantías previstas neste título. As conclusións da revisión serán reflectidas na me-
+moria anual e serán tidas en conta para, de ser preciso, modificar o plan dixital de centro.
+3. A Inspección Educativa supervisará a aplicación destas garantías nos centros. Co-
+rrespóndelle comprobar que o uso da intelixencia artificial se axusta ás condicións autoriza-
+das, que se respectan os dereitos do alumnado e do profesorado, especialmente en mate-
+ria de transparencia e non-discriminación, e que existe un control humano efectivo sobre as
+actuacións automatizadas. De constatar incumprimentos, a Inspección Educativa proporá
+as medidas correctoras necesarias e poderá instar, de ser o caso, con carácter preventivo,
+á suspensión do uso do sistema de intelixencia artificial ata asegurar a súa conformidade
+coa normativa aplicable.
+Artigo 62. Alfabetización en intelixencia artificial e formación da comunidade educativa
+1. A Administración educativa impulsará a alfabetización en intelixencia artificial do
+alumnado, incorporando gradualmente nos currículos de primaria e de secundaria contidos
+adecuados verbo dos fundamentos e os usos da intelixencia artificial, ben como sobre as
+súas implicacións éticas e sociais.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59445
+2. A consellaría competente en materia de educación asegurará a formación perma-
+nente do profesorado no uso didáctico e seguro da intelixencia artificial. O persoal docen-
+te e orientador terá acceso a programas específicos de capacitación sobre ferramentas
+dixitais intelixentes, de maneira que poida empregar a intelixencia artificial como recurso
+pedagóxico con eficiencia e supervisar o seu funcionamento de acordo coas garantías
+legais e éticas.
+3. Igualmente, fomentaranse medidas de acompañamento ás familias no contexto da
+educación dixital. A Administración educativa, a través das escolas de nais e pais ou dou-
+tros medios, ofrecerá información e orientación ás persoas proxenitoras sobre a utilización
+apropiada da intelixencia artificial e dos medios dixitais na educación, reforzando a súa
+participación na supervisión e no apoio do alumnado no ámbito dixital.
+TÍTULO VII
+A gobernanza dixital do sistema educativo galego
+CAPÍTULO I
+A integración da administración dixital no ámbito educativo
+Artigo 63. Expediente académico electrónico do alumnado
+1. O expediente académico electrónico do alumnado presentará, de forma unificada no
+sistema educativo galego, toda a información académica e administrativa de cada alumna
+e alumno.
+2. O expediente académico electrónico deberá ser plenamente interoperable coas pla-
+taformas e cos sistemas de xestión educativa empregados polos centros e pola Adminis-
+tración educativa, consonte o establecido na Lei 4/2019, do 17 de xullo, de administración
+dixital de Galicia, e nas normas técnicas de interoperabilidade do Esquema Nacional de
+Interoperabilidade.
+3. No caso de traslado dunha alumna ou dun alumno para outro centro, ou de paso
+para outra etapa educativa, o seu expediente académico electrónico será accesible polo
+novo centro de destino a través dos sistemas corporativos, sen necesidade de o remitir en
+formato papel. Ademais, facilitarase a interconexión do expediente electrónico coas bases
+de datos doutras administracións educativas para asegurar a continuidade da traxectoria
+educativa do alumnado nos casos de mobilidade, garantindo, en calquera caso, a seguran-
+za e a confidencialidade na transmisión dos datos.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59446
+Artigo 64. Historial académico electrónico do alumnado
+1. O historial académico electrónico constitúe o rexistro oficial e único da traxectoria
+académica de cada alumna e alumno no sistema educativo galego.
+2. O historial académico electrónico ten carácter administrativo e valor acreditativo, in-
+corporando, de forma acumulativa e actualizada, o contido establecido pola normativa bá-
+sica estatal aplicable. A xestión do historial académico electrónico rexerase polos principios
+de autenticidade, integridade, dispoñibilidade, confidencialidade e rastrexabilidade da in-
+formación, garantindo a conservación segura dos datos e o respecto absoluto á lexislación
+de protección de datos persoais.
+Artigo 65. Rexistro de datos e responsabilidade
+1. Os centros docentes e o seu persoal están obrigados a incorporar puntualmente ao
+historial académico electrónico os datos académicos e de orientación do alumnado baixo
+a súa responsabilidade.
+2. Cada avaliación, informe ou decisión relevante deberán ser rexistrados sen demora
+e con veracidade polo profesorado ou polos servizos de orientación correspondentes, se-
+guindo os procedementos dixitais establecidos.
+3. O sistema de historial académico electrónico asegurará a rastrexabilidade de cada
+anotación, rexistrando a identidade da persoa usuaria que realiza a inscrición ou a modi-
+ficación de datos e a data e a hora desta. As persoas directoras dos centros velarán pola
+calidade e a exactitude dos datos inscritos e realizarán comprobacións internas periódicas.
+4. O acceso ao expediente académico electrónico do alumnado estará restrinxido ao
+persoal debidamente autorizado e relacionado co proceso educativo, aplicando o principio
+de mínima necesidade de coñecemento. O incumprimento das obrigas de actualización,
+de veracidade ou de custodia dos datos poderá dar lugar á exixencia de responsabilidade
+disciplinaria ou administrativa, nos termos previstos na lexislación aplicable.
+Artigo 66. Simplificación e automatización da xestión documental
+A consellaría competente en materia de educación definirá medidas que simplifiquen os
+procesos de xestión documental e que sistematicen o tratamento dos datos nos centros
+docentes, co obxecto de optimizar e de garantir unha xestión e un acceso máis áxil e se-
+guro da información.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59447
+Artigo 67. Xestión e supresión de datos persoais ao remate da escolarización
+1. Ao finalizar a escolarización do alumnado, os centros docentes deberán proceder á
+supresión de todos aqueles datos persoais que non foren precisos para a conservación do
+expediente académico electrónico do alumnado. A eliminación abranguerá, entre outros:
+a) Os rexistros de comportamento ou de actividade en plataformas dixitais educativas.
+b) Os metadatos de uso asociados á interacción coas ferramentas tecnolóxicas do centro.
+c) As mensaxes, os chats, os comentarios ou outras comunicacións emitidas a través dos
+espazos virtuais institucionais que non fixeren parte do expediente académico electrónico.
+d) Calquera outro dato xerado pola utilización das tecnoloxías educativas que non poida
+facer parte do expediente académico electrónico.
+2. Os centros deberán emitir, cando así se solicite, unha certificación que acredite a eli-
+minación correcta dos datos non esenciais, garantindo a rastrexabilidade e o cumprimento
+dos protocolos establecidos pola Administración educativa.
+3. A consellaría competente en materia de educación porá á disposición das familias
+e do alumnado ferramentas dixitais oficiais que permitan solicitar e xestionar de maneira
+sinxela o acceso, a actualización e a supresión de datos persoais, asegurando un procede-
+mento claro, accesible e integramente telemático.
+4. Os centros deberán aplicar o principio de minimización na recolla e no tratamento de
+datos, limitándoos aos estritamente necesarios e adoptando medidas técnicas e organi-
+zativas que garantan a súa protección, a conservación adecuada e a eliminación efectiva.
+5. A consellaría competente en materia de educación establecerá mecanismos de su-
+pervisión periódica destinados a verificar a aplicación destes procedementos, ben como
+a actualización e o cumprimento dos protocolos de xestión e de supresión de datos nos
+centros docentes.
+Artigo 68. Principio de orientación ao dato
+1. O sistema educativo galego aplicará un enfoque orientado ao dato na planificación e
+na avaliación das políticas educativas.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59448
+2. A información recompilada no expediente académico electrónico poderá ser tratada
+pola Administración educativa, preferentemente de forma anonimizada e, cando isto non
+for posible, de forma pseudonimizada e coas garantías previstas na normativa de protec-
+ción de datos persoais, para fins estatísticos, de investigación educativa e de mellora do
+servizo público de educación, ofrecendo servizos proactivos á comunidade educativa, no
+exercicio das competencias que lle atribúe a lexislación vixente.
+3. En particular, permitirase a análise destes datos para deseñar medidas de prevención
+do abandono escolar temperán, para avaliar a eficacia de programas educativos e innova-
+cións pedagóxicas, para axustar a planificación de recursos e para informar a toma de deci-
+sións con evidencia obxectiva. Estes tratamentos realizaranse con suxeición aos principios
+de minimización e de proporcionalidade, e nunca se adoptarán decisións que afecten indi-
+vidualmente o alumnado baseadas unicamente en resultados automatizados sen interven-
+ción humana, de conformidade co artigo 22 do Regulamento (UE) 2016/679 do Parlamento
+Europeo e do Consello, do 27 de abril de 2016, relativo á protección das persoas físicas
+no que respecta ao tratamento de datos persoais e á libre circulación destes datos. Cando
+proceda, levaranse a cabo avaliacións de impacto sobre a protección de datos antes de
+emprender tratamentos masivos ou automatizados de datos educativos.
+Artigo 69. Indicadores e avaliación do sistema educativo
+1. A consellaría competente en materia de educación establecerá un sistema de indica-
+dores fundamentado nos datos agregados no expediente académico electrónico e noutras
+fontes de información institucional, co propósito de medir o rendemento e a equidade do
+sistema educativo e impulsar a súa mellora continua.
+2. Os indicadores referidos abranguerán, entre outros, as taxas de promoción e de titula-
+ción, os niveis de competencia alcanzados polo alumnado nas avaliacións de diagnóstico,
+as porcentaxes de idoneidade e de abandono escolar temperán, así como outros indicado-
+res de calidade e de inclusión. Cos resultados destes indicadores serán elaborados infor-
+mes periódicos de avaliación do sistema educativo galego, que permitirán ás autoridades
+educativas e á sociedade en xeral coñecer a evolución do sistema e a eficacia das políticas
+aplicadas. A consellaría utilizará esta evidencia para deseñar e axustar as súas actuacións,
+fomentando así unhas políticas educativas baseadas en datos e en evidencias. Os datos
+difundidos con fins estatísticos ou de rendición de contas serán presentados de forma
+agregada ou anonimizada, protexendo a privacidade do alumnado e do persoal.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59449
+3. A medición dos resultados servirá de base para a planificación estratéxica, a mellora
+continua do sistema educativo e a toma de decisións fundamentadas na evidencia, sen
+prexuízo das competencias de avaliación que corresponderen á Inspección Educativa e a
+outros órganos especializados.
+4. A elaboración de estudos e de estatísticas garantirá a información de indicadores
+desagregados por sexo respecto do alumnado, do profesorado e da actuación das familias
+neste ámbito educativo dixital.
+Artigo 70. Soberanía do dato educativo
+A información persoal do alumnado, en particular a relativa a persoas menores de idade,
+deberá ser almacenada e tratada preferentemente en infraestruturas situadas no territorio
+da Unión Europea ou do Espazo Económico Europeo. Calquera tratamento ou transferen-
+cia internacional de datos persoais fóra deste ámbito só poderán ser realizados nos supos-
+tos e coas garantías previstas no Regulamento (UE) 2016/679 do Parlamento Europeo e
+do Consello, do 27 de abril de 2016, na Lei orgánica 3/2018, do 5 de decembro, de protec-
+ción de datos persoais e garantía dos dereitos dixitais, e na demais normativa aplicable,
+asegurando en calquera caso un nivel de protección adecuado, a minimización dos datos
+e a protección reforzada dos dereitos do alumnado.
+Artigo 71. Coordinación e interoperabilidade
+1. A consellaría competente en materia de educación poderá establecer convenios ou
+protocolos de colaboración con outras administracións públicas, universidades, centros de
+investigación ou entidades sen ánimo de lucro para desenvolver proxectos baseados en
+datos educativos, sempre que se garantan as condicións de legalidade, de proporcionali-
+dade e de seguranza no tratamento.
+2. A Administración educativa promoverá a interoperabilidade dos sistemas de infor-
+mación educativa, co fin de facilitar a integración, a análise e a reutilización dos datos, así
+como a súa conexión con outras fontes estatísticas ou administrativas, en beneficio da
+mellora do sistema educativo galego.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59450
+CAPÍTULO II
+A gobernanza
+Artigo 72. Gobernanza e supervisión dos sistemas dixitais educativos
+Corresponde á consellaría competente en materia de educación, en coordinación coa
+entidade instrumental do sector público competente en materia de tecnoloxías da infor-
+mación e da comunicación e de innovación e desenvolvemento tecnolóxico, planificar e
+supervisar a implantación da administración dixital educativa en Galicia. O departamento
+competente en materia de educación, en coordinación coa entidade instrumental do sector
+público competente en materia de tecnoloxías da información e da comunicación e de inno-
+vación e desenvolvemento tecnolóxico, establecerá as directrices técnicas e organizativas
+para o seu desenvolvemento e actualización.
+Artigo 73. Comisión técnica para o asesoramento en educación dixital
+1. A persoa titular da consellaría con competencias en materia de educación poderá
+constituír unha comisión para analizar e valorar os recursos, as metodoloxías, os enfoques
+e as ferramentas que puideren ser de utilidade e de transcendencia para atinxir unha edu-
+cación dixital acorde cos principios e cos preceptos da lei.
+A comisión poderá estar formada por autoridades e por persoal ao servizo da Admi-
+nistración xeral da Comunidade Autónoma e do seu sector público con competencias re-
+lacionadas coa educación dixital, ben como por persoas expertas do ámbito científico ou
+académico para un asesoramento especializado. En particular, canto ás autoridades que
+poderán facer parte, serán as relacionadas con competencias en materia de educación
+en todos os seus niveis e réximes, en tecnoloxías da información e da comunicación e de
+innovación e desenvolvemento tecnolóxico, en asesoramento pedagóxico e científico, en
+dereito, en inclusión social, en sustentabilidade e en innovación.
+2. A comisión terá a natureza de grupo de traballo e deberá promover o principio de
+representación equilibrada de mulleres e homes. A consellaría competente en materia de
+educación terá en conta o resultado dos estudos ou das valoracións efectuados polo grupo
+de traballo para adoptar decisións en materia de educación dixital.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59451
+Artigo 74. Estratexia galega de educación dixital
+1. A Estratexia galega de educación dixital terá por obxecto establecer os obxectivos
+xerais e particulares que se pretendan conseguir co seu desenvolvemento no ámbito
+da educación dixital en Galicia nun período temporal definido. Así mesmo, procurará a
+coordinación da participación da Comunidade Autónoma de Galicia nos programas e nas
+estratexias nacionais e internacionais, asegurando, ademais, o aliñamento desta estra-
+texia coas demais estratexias vixentes en materia de innovación educativa, e promoverá
+a xestión, a medición e a avaliación dos resultados obtidos en relación cos obxectivos
+propostos.
+2. A elaboración da Estratexia galega de educación dixital corresponderá á consellaría
+competente en materia de educación. A súa aprobación corresponde ao Consello da Xunta
+de Galicia.
+3. A información básica que, de forma xeral, incluirá a Estratexia galega de educación
+dixital, ben como a estruturación das súas bases e do seu desenvolvemento, será, como
+mínimo, a seguinte:
+a) Unha análise da situación de partida dos principais aspectos e indicadores relaciona-
+dos coa educación dixital no contexto galego e da súa relación con estes no ámbito estatal
+e internacional.
+b) Unha análise dos recursos necesarios, tanto humanos, nomeadamente en materia de
+formación e de acreditación da competencia dixital, como materiais, técnicos e tecnolóxi-
+cos dispoñibles nos centros, así como as súas necesidades de evolución e de implantación
+progresiva no período previsto de duración da Estratexia, ou ata onde o horizonte temporal
+da prospección tecnolóxica poida permitir considerar con fiabilidade.
+c) O financiamento previsto con cargo aos orzamentos da Comunidade Autónoma, as
+demais achegas estatais ou comunitarias e as de entidades de carácter público ou privado.
+d) As posibilidades de concertación con outras estratexias e plans relativos de ámbito
+estatal ou internacional que, polos seus contidos ou polo seu contexto de desenvolvemen-
+to, foren de interese para Galicia.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59452
+e) As bases en que se sustenta a Estratexia, incluíndo aqueles documentos de consen-
+so, as recomendacións ou as estratexias marco que puideren ser aplicables, ben como
+o aliñamento coas demais estratexias vixentes na Comunidade Autónoma en materia de
+innovación e de desenvolvemento tecnolóxico.
+f) As prioridades estratéxicas para o seu período de duración.
+g) Os indicadores ou os métodos para realizar o seguimento da execución e da eficacia
+dos programas previstos.
+h) Os resultados obtidos da execución de estratexias previas, en relación co nivel de
+cumprimento dos obxectivos previstos.
+4. O período de vixencia da Estratexia será de cinco anos con carácter xeral. No entan-
+to, poderanse establecer uns períodos de vixencia diferentes, coa debida motivación das
+razóns que o xustifiquen, que, en ningún caso, será superior aos dez anos.
+5. A consellaría con competencias en materia de educación promoverá a participación
+na recolla de información e na redacción da Estratexia. Neste senso, estableceranse os
+mecanismos necesarios para achegar propostas e suxestións e para obter consensos nas
+grandes liñas de actuación.
+Disposición adicional única. Utilización das ferramentas corporativas de xestión e da-
+tos educativos
+1. Os centros docentes do sistema educativo da Comunidade Autónoma de Galicia,
+con independencia da súa titularidade, que impartan ensinanzas reguladas pola Lei orgá-
+nica 2/2006, do 3 de maio, de educación, deberán utilizar as aplicacións e as ferramentas
+corporativas de xestión académica e administrativa que a consellaría competente en mate-
+ria de educación poña á súa disposición, para a comunicación dos datos e da información
+necesarios para exerceren as funcións de planificación, de avaliación, de inspección e de
+elaboración de estatísticas educativas oficiais. Os centros deberán manexar estas ferra-
+mentas con dilixencia, asegurando a actualización permanente e a exactitude dos datos
+introducidos nelas.
+2. A utilización destas ferramentas estará limitada á remisión da información estritamen-
+te precisa para os fins indicados, de acordo coa normativa vixente en materia de protección
+de datos persoais, de seguranza da información e de interoperabilidade dos sistemas.
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
+
+DOG Núm. 230 Martes, 1 de decembro de 2026 Páx. 59453
+3. A consellaría competente en materia de educación establecerá as condicións técnicas
+de acceso, de uso e de actualización das aplicacións corporativas, ben como os prazos e
+os procedementos de remisión da información, garantindo criterios de simplificación admi-
+nistrativa, de proporcionalidade e de redución de cargas burocráticas para os centros.
+Disposición derradeira primeira. Desenvolvemento regulamentario
+Autorízase o Consello da Xunta de Galicia para ditar todas as disposicións que foren
+precisas para o desenvolvemento desta lei.
+Disposición derradeira segunda. Entrada en vigor
+Esta lei entrará en vigor aos vinte días naturais da súa publicación no Diario Oficial de
+Galicia.
+Santiago de Compostela, vinte e cinco de novembro de dous mil vinte e seis
+Alfonso Rueda Valenzuela
+Presidente
+ISSN1130-9229 Depósito legal C.494-1998 https://www.xunta.gal/diario-oficial-galicia
+1l17ymxqeehb-21jw-1lkm-4h5c-3esv7mdl
+:GOD-EVC
