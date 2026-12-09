@@ -1,0 +1,1001 @@
+AÑO XLV Núm. 235 9 de diciembre de 2026 42069
+III.- OTRAS DISPOSICIONES Y ACTOS
+Consejería de Desarrollo Sostenible
+Resolución de 25/11/2026, de la Delegación Provincial de Desarrollo Sostenible de Cuenca, por la que se
+formula el informe de impacto ambiental del proyecto: Planta solar fotovoltaica híbrida HFV Villanueva de la
+Jara 2 (expediente PRO-CU-24-1389), situado en el término municipal de Villanueva de la Jara (Cuenca), cuya
+promotora es Energía Eólica Noto, SL. [2026/8674]
+La Ley 2/2020, de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha, concreta en su artículo 6.2 los
+proyectos que deben ser sometidos a Evaluación de Impacto Ambiental Simplificada por el órgano ambiental para
+determinar si tienen o no efectos significativos sobre el medio ambiente. En el caso de que no los tengan, no
+será necesario someterlos al procedimiento de Evaluación de Impacto Ambiental Ordinaria. Esta decisión debe ser
+motivada y pública, y se tiene que ajustar a los criterios establecidos en el anexo III de dicha Ley.
+El proyecto “162702-00898 Planta solar fotovoltaica híbrida HFV Villanueva de la Jara 2”, que contemplaría la
+ocupación de unas 4,017 hectáreas (superficie vallada) no se encuadraría, a priori, en los supuestos sometidos
+a procedimiento de evaluación ambiental, de acuerdo con la Ley 2/2020, que indica que se incluyen en el Anexo
+2 (evaluación ambiental simplificada), dentro del grupo 4 “Industria energética”, apartado h “Instalaciones para la
+producción de energía eléctrica a partir de la energía solar no incluidas en el Anexo 1 ni instaladas sobre cubiertas
+o tejados de edificios, y que ocupen una superficie mayor de 10 hectáreas”. No obstante, se tramita esta planta de
+modo paralelo a otras dos plantas de hibridación con otros parques eólicos (HFV Villanueva de la Jara 1 y HFV
+Villanueva de la Jara 3, proyectado también posteriormente el HFV Villanueva de la Jara 4), que totalizarían 23,3
+hectáreas de superficie. La citada Ley indica que se someterán a procedimiento simplificado “los proyectos que,
+presentándose fraccionados, alcancen los umbrales del anexo II mediante la acumulación de las magnitudes o
+dimensiones de cada uno de los proyectos considerados”. Por tanto, el proyecto se debe someter a un procedimiento
+de evaluación de impacto ambiental simplificado. Por las mismas razones, le aplican los umbrales de la Ley 21/2013,
+de 9 de diciembre, de evaluación ambiental.
+En resumen, el proyecto se debe someter a un procedimiento de evaluación de impacto ambiental simplificado con
+respecto a la Ley 2/2020 y a la Ley 21/2013.
+Primero. Promotor, órgano sustantivo y descripción del proyecto realizada por el promotor.
+El promotor del proyecto “162702-00898 Planta solar fotovoltaica híbrida HFV Villanueva de la Jara 2” es Energía
+Eólica Noto, S.L. Actúa como órgano sustantivo el Servicio de Industria y Energía de la Delegación Provincial de la
+Consejería de Desarrollo Sostenible en Cuenca.
+El objeto del proyecto sería la instalación de la HFV Villanueva de la Jara 2, de 3 MW, así como todas las infraestructuras
+necesarias para conducir la energía generada hasta el punto de evacuación existente que es utilizada por el Parque
+Eólico Villanueva de la Jara 2 con el que se hibridará (SET Villanueva de la Jara). El parque eólico existente se
+compone de dos aerogeneradores de 1,5 MW y se encuentra en explotación, contando con resolución de Informe
+de Impacto Ambiental de 12/06/2015, de la Dirección General de Calidad e Impacto Ambiental (expediente PRO-
+CU-15-0469). La parcela afectada por la PSF (área comprendida dentro del vallado) es la 181 del polígono 17 del
+término municipal de Villanueva de la Jara (Cuenca). En el anexo 1 se muestra un croquis aproximado de la HFV
+Villanueva de la Jara 2 junto con el parque eólico con el que se hibrida y la línea de evacuación proyectada.
+1.1. Contexto energético del proyecto.
+Actualmente, los proyectos de energías renovables adquieren unas dimensiones considerables y, además, suelen
+concentrarse en determinadas zonas del territorio que resultan propicias por, fundamentalmente, contar con una ST
+de evacuación cercana. Es primordial, por tanto, que la administración valore este tipo de instalaciones de manera
+conjunta de forma preventiva -independientemente de que se tramiten en proyectos separados y a pesar de que el
+planteamiento de ciertas infraestructuras pueda ser provisional- con objeto de garantizar así una evaluación objetiva
+de la capacidad de acogida del territorio (poniendo énfasis, principalmente, en las sinergias que pudieran derivarse
+de las diferentes actuaciones).
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42070
+En el caso que nos ocupa, la evacuación no se produce a una subestación, sino que, dada la reducida potencia
+de las instalaciones eólicas y fotovoltaicas que se hibridarán, se produce desde un Centro de Protección, Control y
+Medida (CPCM) hasta la SET Villanueva de la Jara, de REE.
+1.2. Descripción de las principales instalaciones propuestas y de su evacuación.
+La PSF propuesta convertiría la energía de la radiación solar en energía eléctrica a través de una serie de módulos
+solares fotovoltaicos instalados en el sistema de estructura fotovoltaica. Esta energía eléctrica, producida en
+corriente continua, se transformaría en corriente alterna con unas características determinadas que harían posible
+su inyección a la red de transporte y la distribución pública por medio de inversores de conexión a red. Para el
+acondicionamiento de la tensión se utilizarían transformadores encargados de elevar la tensión de la corriente
+producida desde baja tensión a media tensión para su distribución a la red eléctrica.
+El campo generador estará constituido por 5.292 módulos del modelo HIKu7 Mono PERC CS7N-660MS de silicio
+monocristalino, de 660 Wp, agrupados en distintas unidades en serie montadas sobre estructuras metálicas con
+seguimiento en un eje horizontal hincados sobre el terreno. En cualquier caso, esta configuración podrá variar en
+función de la oferta tecnológica de paneles disponible en el mercado, siendo siempre de características similares.
+Se instalará un nuevo centro de protección control y medida (CPCM) de donde saldrá una línea soterrada de media
+tensión (según proyecto, será de 532 metros de longitud) que conectará con la celda 5 de otro CPCM existente.
+Desde aquí la infraestructura de evacuación será compartida y existente con el parque eólico de hibridación hasta
+la SET Villanueva de la Jara. La instalación híbrida dispone de un sistema de control coordinado que impide que la
+potencia activa que ésta pueda inyectar a la red supere la capacidad de acceso concedida.
+1.3. Obra civil asociada al proyecto.
+En cuanto a la obra civil necesaria, ésta comprendería los siguientes trabajos:
+- Movimiento de tierras: se estima que serán mínimos, ya que las estructuras se hincarán directamente al suelo y
+la mayor parte de la superficie no se han encontrado pendientes superiores al 5% que precisen de nivelaciones de
+terreno.
+- Sistemas de drenaje para la evacuación de aguas de lluvia.
+- Zanjas para instalación de cableado.
+- Plataformas y cimentaciones para los centros de transformación y CPCM.
+- Vallado y pantalla vegetal: el vallado perimetral tendrá una longitud total de 921 metros lineales en un único
+cerramiento. En el documento ambiental se indica que el vallado será de tipo cinegético, si bien se indica que serán
+permeables para la fauna de menor tamaño y que se dispondrá una pantalla vegetal con 5 metros de anchura en
+parte del perímetro (al colindar con otras dos PSF), con una longitud de 300 metros lineales.
+Por último, habría que contemplar también las instalaciones de tipo provisional, necesarias para poder llevar a cabo
+-en las debidas condiciones de seguridad y salud-, los trabajos para la construcción de la PSF y que, una vez que
+hayan sido realizados, serán retiradas en un período de tiempo generalmente corto.
+1.4. Estudio de sinergias.
+Dado el contexto energético expuesto en el punto 1.1, así como la concurrencia de la PSF con otras plantas de
+energía renovable en funcionamiento, así como líneas eléctricas cercanas, el promotor incluyó en el documento
+ambiental un análisis de los efectos sinérgicos del proyecto que no se considera significativa sobre el entorno y se
+minimizaría por la compactación del proyecto y su evacuación con el parque eólico existente.
+Dentro de los principales factores ambientales que requieren un análisis pormenorizado debido a la afección
+negativa que pueden sufrir por las sinergias, se encuentran la flora y la fauna (por la ocupación de terreno) y el
+paisaje (debido a la concentración de proyectos en una misma localización). Los impactos positivos se traducirían
+en un mayor desarrollo económico -tanto durante la fase de construcción como de funcionamiento- y, sobre todo,
+a nivel medioambiental al fomentar una transición energética que fomenta el ahorro de CO2 y la lucha contra el
+cambio climático.
+1.5. Estudio de alternativas.
+Tal y como se describe en el artículo 52 de la Ley 2/2020, el promotor debe elaborar un documento ambiental
+que ha de contener entre sus contenidos, “una exposición de las principales alternativas estudiadas, incluida la
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42071
+alternativa cero, y una justificación de las principales razones de solución adoptada, teniendo en cuenta los efectos
+ambientales”.
+1.5.1. Alternativas propuestas por el promotor.
+- Alternativa cero: supondría la no realización del proyecto y conllevaría, según el promotor, una incidencia ambiental
+negativa al proliferar nuevas instalaciones basadas en los combustibles fósiles, lo que significaría un retroceso en
+la lucha contra el cambio climático. Se descarta, por tanto, porque supondría impactos negativos mucho mayores
+frente a la alternativa de ejecución del proyecto.
+- Alternativas de emplazamiento: se procedió a seleccionar un emplazamiento en base a una evaluación multicriterio,
+incluyendo también los movimientos de tierra previstos y la minimización de los procesos erosivos.
+Alternativa 1: la PSF se implantaría en el término de Villanueva de la Jara (Cuenca) dentro de la parcela 181 del
+polígono catastral 17 de dicho municipio. La zona se proyecta en terreno de labor de secano, sin afección directa a
+recursos protegidos y muy cercano al punto de evacuación.
+Alternativa 2: la PSF se implantaría en el término de Villanueva de la Jara (Cuenca) dentro de la parcela 212 del
+polígono 17 de dicho municipio. La zona se proyecta en terreno de labor de secano, sin afección directa a recursos
+protegidos y con una orografía más abrupta. Se incrementaría también la longitud de la línea de evacuación.
+Alternativa 3: la PSF se implantaría en el término de Villanueva de la Jara (Cuenca) dentro de la parcela 188 del
+polígono 17 de dicho municipio. La zona se proyecta en terreno de labor de secano, sin afección directa a recursos
+protegidos y orografía más abrupta que en la alternativa 1. La línea de evacuación también tendría mayor longitud.
+1.5.2. Alternativas seleccionadas por el promotor.
+De entre las alternativas de ubicación estudiadas, el promotor escoge la alternativa 1 como opción más viable al
+ser la que menor impactos negativos genera según los criterios analizados, ya que su ubicación cercana al parque
+eólico existente minimiza la afección de la línea de evacuación y compacta el proyecto, minimizándose también el
+resto de afecciones a valores naturales del entorno (en especial impactos por modificación de orografía).
+1.6. Evaluación de las repercusiones en Red Natura 2000.
+La Ley 2/2020 cita que se deberá incluir un apartado específico para la evaluación de las repercusiones del proyecto
+sobre espacios Red Natura 2000 cuando el proyecto pueda afectar directa o indirectamente a alguno de los espacios
+declarados.
+El promotor considera que el proyecto no afectará de modo directo a ningún espacio declarado, situándose el
+más cercano a 35 kilómetros de distancia. Dada la ubicación y magnitud del proyecto, no se considera afecciones
+negativas al citado espacio ni la necesidad de realizar un estudio específico para ello. El Servicio de Medio Natural
+y Biodiversidad tampoco observa afecciones negativas al espacio en su informe.
+1.7. Análisis de Riesgos.
+Según la Ley 2/2020, con objeto de garantizar un alto nivel de protección al medio ambiente, se deben tomar las
+medidas preventivas convenientes, respecto a determinados proyectos, que por su vulnerabilidad ante accidentes
+graves o catástrofes naturales (inundaciones, terremotos, subidas del nivel del mar etc.), puedan tener efectos
+adversos significativos para el medio ambiente.
+Se ha incluido un apartado específico (Apartado 9 del documento ambiental) que incluye la identificación, descripción,
+análisis y si procede, cuantificación, de los efectos esperados sobre los factores que determina la Ley derivados
+de la vulnerabilidad del proyecto ante riesgos de accidentes graves o de catástrofes, sobre el riesgo de que se
+produzcan dichos accidentes o catástrofes, y sobre los probables efectos adversos significativos sobre el medio
+ambiente, en caso de ocurrencia de los mismos. Según el análisis realizado por el promotor, se puede concluir
+que los terrenos destinados a la implantación de las PSF presentan un índice de riesgo mínimo con respecto a
+los factores de riesgo analizados en este documento, incluyéndose en el apartado algunas medidas de protección
+sencillas para su prevención.
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42072
+Segundo. Procedimiento realizado.
+2.1. Información pública y consultas.
+El 18 de noviembre de 2024, se presenta ante el órgano ambiental, por parte del órgano sustantivo, la solicitud de
+inicio del procedimiento de Evaluación de Impacto Ambiental simplificado del proyecto “162702-00898 Planta solar
+fotovoltaica híbrida HFV Villanueva de la Jara 2”, junto con el resguardo de la tasa requerida por la Ley 9/2012, de 29
+de noviembre, de tasas y precios públicos de Castilla-la Mancha y otras medidas tributarias, así como el documento
+ambiental correspondiente.
+Analizada la documentación por parte del órgano ambiental, se requirió la aportación de información complementaria
+para completar el documento ambiental presentado, relacionada con un análisis más completo de las alternativas
+planteadas, la afección a la hidrología superficial de los cambios efectuados, el presupuesto de las medidas
+compensatorias y de la vigilancia ambiental, el establecimiento de pautas para el plan de restauración e integración
+paisajística y aportación de cartografía de detalle. El promotor incorporó una adenda al documento ambiental a
+fecha 26 de diciembre de 2024, considerando el órgano ambiental que la documentación estaba completa.
+Sobre la base de dicha documentación, y de acuerdo con el artículo 53 de la citada Ley 2/2020, el día 24 de enero de
+2025 se formularon consultas previas a las Administraciones públicas afectadas y a las personas interesadas, con
+el objeto de que informaran en el ámbito de sus competencias. Estos organismos e instituciones consultadas han
+sido los siguientes (se señalan con un asterisco aquellos que han emitido contestación a las consultas formuladas):
+- Delegación Provincial de Desarrollo Sostenible de Cuenca - Servicio de Medio Natural y Biodiversidad (*)
+- Confederación Hidrográfica del Júcar (*)
+- Delegación Provincial de Educación, Cultura y Deportes de Cuenca - Sección de Arqueología (*)
+- Ayuntamiento de Villanueva de la Jara (*)
+- Delegación provincial de Desarrollo Sostenible de Cuenca – Unidad de Coordinación Provincial de Agentes
+Medioambientales
+- Consejería de Desarrollo Sostenible – Servicio de Prevención e Impacto Ambiental
+- Consejería de Desarrollo Sostenible – Dirección General de Transición Energética
+- Delegación Provincial de Fomento de Cuenca - Servicio de Carreteras (*)
+- Diputación Provincial de Cuenca (*)
+- Delegación Provincial de Hacienda y Administraciones Publicas en Cuenca - Servicio de Protección Ciudadana (*)
+- Delegación Provincia de Fomento de Cuenca – Servicio de Urbanismo (*)
+- Delegación Provincial de Desarrollo Sostenible de Cuenca - Servicio de Minas (*)
+- WWF/Adena - España (Madrid)
+- Ecologistas en Acción de la Manchuela Cuenca y Albacete
+- Sociedad Española de Ornitología (SEO Birdlife)
+- Agrupación naturalista Esparvel de Cuenca
+- Secemu
+- Fundación 2001 – Global Nature
+- Asociación Nacional Micorriza
+2.2.- Valoración de los informes recibidos y las respuestas del promotor.
+Los aspectos más significativos de los informes recibidos (tanto durante la información pública como en trámites
+posteriores) así como las consideraciones remitidas por el promotor a lo largo de la tramitación, se exponen acto
+seguido.
+- Afección a carreteras: el Servicio de Carreteras de la Delegación de Fomento en Cuenca indicó inicialmente
+que debía incluirse un estudio de afección hidrológica a la carretera CM-220, aportar cartografía de detalle de los
+elementos de la implantación junto a las zonas de afección de dicha carretera (incluyendo la evacuación soterrada
+proyectada) y detallar el acceso desde la carretera a establecer (compartido con las hibridaciones de Villanueva de
+la Jara 1 y 3). El promotor realizó los estudios requeridos, informando favorablemente este Servicio, con condiciones
+concretas, a fecha 19/11/2026.
+- Afección a Dominio Público Hidráulico (DPH): la Confederación Hidrográfica del Júcar solicitó en primera instancia
+documentación para acreditar que no se afecta al DPH a través de un estudio de incidencia el régimen de corrientes
+de los cauces afectados (arroyo tributario del río Valdemembra) y planos de detalle y de inundabilidad, entre otros.
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42073
+El promotor aportó la documentación requerida a 12/06/2026, que implicó una modificación de la delimitación del
+vallado y la disposición de los módulos fotovoltaicos, emitiendo informe favorable este organismo a 21/07/2026.
+- Protección de la avifauna: el Servicio de Medio Natural y Biodiversidad insta a adoptar medidas para evitar episodios
+de mortalidad de avifauna con las implantaciones hibridadas, de modo que se controle la vegetación dentro del
+vallado en época de presencia del cernícalo primilla, control de población de conejos y que se instale un dispositivo
+de detección, aviso y parada en un aerogenerador del Parque Eólico Villanueva de la Jara 1. Se establecen también
+medidas compensatorias por detracción de hábitat, relacionadas con la implantación de medidas agroambientales
+por cada hectárea ocupada por vallado y marcaje y radio-seguimiento de dos ejemplares adultos de cernícalo
+primilla.
+- Plan de seguimiento específico de fauna (PSEF): el Servicio de Medio Natural y Biodiversidad indica también
+la necesidad de implementar dentro del PVSA el citado PSEF para acometer desde la fase de construcción y a
+acometer durante la vida útil del proyecto, cuyas características se detallan en el apartado 5.2. de la presente
+Resolución.
+Tercero. Análisis según los criterios del anexo III de la Ley 2/2020.
+Una vez analizada la documentación que obra en el expediente, y considerando las respuestas recibidas a las
+consultas practicadas, se realiza el siguiente análisis, según los criterios recogidos en el anexo III de la Ley 2/2020,
+de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha, para determinar si el proyecto tiene efectos
+significativos sobre el medio ambiente y, por tanto, si debe someterse a una Evaluación de Impacto Ambiental
+Ordinaria, según lo previsto en la Sección 2ª del Capítulo II del Título II de dicha Ley.
+3.1. Características del proyecto.
+El promotor promueve la construcción de un PSF en hibridación con un parque eólico existente que ocuparía 4,017
+hectáreas y evacuaría la energía generada a la SET Villanueva de la Jara, utilizando para ello un nuevo CPCM y un
+tramo de línea soterrada de nueva construcción para conexión con CPCM existente.
+3.2. Ubicación del proyecto.
+La superficie vallada final de la PSF sería de 4,017 hectáreas, localizándose dicha instalación en la parcela catastral
+181 del polígono 17 del término municipal de Villanueva de la Jara.
+El acceso general a la planta solar fotovoltaica se realizaría a partir de la carretera CM-220, desde el cual se tomaría
+un camino público existente que da acceso a la entrada a la planta. Se proyecta un vial interno de aproximadamente
+335 metros de longitud y 3,5 metros de ancho.
+Se trata de una zona que se corresponde a una tierra de labor de secano, cultivada habitualmente con cereal
+y alguna rotación de leguminosa, existiendo en el entorno, mosaico de teselas de vegetación arbolada de pino
+piñonero, setos arbolados de encina, y cultivos de herbáceos de secano y de leñosos (principalmente viña), en el
+paraje denominado El Carrascal. Se sitúa a aproximadamente un kilómetro al sur del núcleo de Villanueva de la
+Jara.
+3.3. Características del potencial impacto.
+Fundamentalmente, los impactos negativos de este tipo de proyectos inciden mayoritariamente sobre la fauna, la
+vegetación y el paisaje. Con respecto a la fauna, porque provocan la reducción del hábitat para rapaces y aves
+esteparias. Otras posibles afecciones serían las molestias a la fauna en fase de construcción y el riesgo de colisión
+de la avifauna con el vallado perimetral. Las afecciones a la vegetación se minimizan por la ubicación en zonas de
+labor y respetando los pies de arbolado disperso. El paisaje, inevitablemente, resulta sustancialmente alterado, si
+bien la cuenca visual es reducida en este caso por la orografía del terreno.
+A nivel medioambiental, el incremento del uso de las energías renovables supone un pilar fundamental en la
+estrategia de lucha contra la contaminación y el cambio climático. Entre éstas, la solar fotovoltaica se ha perfilado
+como una energía capaz de proporcionar una alta eficiencia si los recursos ambientales son favorables. Dilucidar
+si la capacidad de acogida de la zona elegida para una instalación de este tipo es adecuada o no, será el aspecto
+clave que determine la viabilidad o no del presente proyecto.
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42074
+Dado que las ventajas ambientales que ofrecen las energías renovables constituyen una respuesta eficaz para
+atajar la crisis climática y ambiental actual, que la alternativa elegida ocupa relativamente poca superficie para
+un proyecto de este tipo, que se localiza cerca del punto de evacuación y utiliza infraestructuras de evacuación
+existentes, que resulta factible a tenor de los informes recibidos atenuar los impactos sobre la fauna, la vegetación
+y el paisaje con el desarrollo de medidas preventivas y correctoras (vallado permeable, el respeto de los pies
+arbolados...), que se incluyen medidas compensatorias que contrarrestarían los impactos residuales, así como el
+hecho de que no existen alegaciones que pudieran condicionar la viabilidad del proyecto, se estima que la capacidad
+de acogida del territorio resulta apta para la actividad propuesta siempre que el promotor adopte las medidas fijadas
+en el documento ambiental y en el presente Informe, así como aquellas recogidas en posteriores documentos que
+se realicen durante la vida útil de la PSF y su desmantelamiento.
+Cuarto. Condiciones y medidas para prevenir, corregir y compensar los efectos adversos sobre el medio ambiente.
+Además de las medidas que con carácter general se señalan en el Documento Ambiental, se cumplirán las
+condiciones que se expresan a continuación, significando que en los casos en que pudieran existir discrepancias
+entre unas y otras, prevalecerán las contenidas en la presente Resolución.
+4.1. Protección de áreas y recursos naturales.
+4.1.1. Análisis de ubicación.
+A tenor del informe del Servicio de Medio Natural y Biodiversidad, no existe afección directa a ningún espacio natural
+protegido, ni a Red Natura 2000, ni a zonas sensibles, elementos geomorfológicos de protección especial, hábitats
+de protección especial o hábitats de interés comunitario. En el entorno del proyecto aparecen como hábitats de
+interés comunitario, los pinares mediterráneos de pinos mesogeanos endémicos de Pinus pinea (9540). Por otro
+lado, toda la implantación se ubica dentro del Área Importante para las Aves (IBA) 460 “Manchuela Conquense”,
+del inventario elaborado por la Sociedad Española de Ornitología (SEO), siendo zona prioritaria de conservación de
+aves esteparias como la avutarda y el sisón.
+El emplazamiento y su entorno constituye zona de campeo y alimentación de poblaciones de avifauna esteparia
+amenazada del entorno, destacando el cernícalo primilla (Falco naumanni) y el cernícalo vulgar (Falco tinnunculus),
+la primera catalogada como vulnerable y la segunda de interés especial en el Catálogo Regional de Especies
+Amenazadas de Castilla-La Mancha (CREA-CLM). Destaca la colonia de cernícalo primilla de la iglesia de Villanueva
+de la Jara, con nidificación habitual de entre 14-17 parejas, situada a menos de 1.200 metros de distancia, y otras
+más alejadas (casa de labranza como Casa Navalona, Casa Don Jorge, Casa Romano o Casa de la Bezona).
+También existirían cerca otras zonas de importancia y nidificación de otras especies esteparias, como el aguilucho
+cenizo (Circus pygargus) o la avutarda (Otis tarda), ambas catalogadas como vulnerable en el CREA-CLM.
+En cuanto a especies rapaces forestales que utilizan la zona para su alimentación, realizan uso frecuente el busardo
+ratonero (Buteo buteo) y el águila calzada (Hieraaetus pennatus), ambas incluidas como de interés especial en el
+CREA-CLM. Puede haber presencia como área de campeo y alimentación de otras especies de avifauna amenazada
+como el aguilucho lagunero occidental (Circus aeruginosus), no descartándose su posible reproducción asociada
+a vegetación palustre de hidrografía superficial del entorno de lavajos. De forma más esporádica, habría presencia
+de halcón peregrino (Falco peregrinus), gavilán (Accipiter nisus), azor (Accipiter gentilis) o milano negro (Milvus
+migrans), estando en la categoría de vulnerable en los cuatro primeros casos y de interés especial en la última,
+dentro del CREA-CLM. Está también representado el milano real (Milvus milvus), especialmente en invernada y
+también en periodo estival, que está incluida en la categoría de en peligro de extinción en el Catálogo Español de
+Especies Amenazadas (CEEA).
+El biotopo eminentemente agrícola de la zona y los setos arbolados propician la presencia de paseriformes de
+pequeño y mediano tamaño, y en las tierras de labor diferentes especies de aláudidos.
+Dada la importancia de la avifauna que posee, dicha área fue incluida en su día en la Resolución 28/08/2009 del
+Organismo Autónomo Espacios Naturales de Castilla-La Mancha por la que se delimitan las áreas prioritarias de
+reproducción, alimentación, dispersión y concentración local de aves incluidas en el Catálogo Regional de Especies
+Amenazadas de Castilla-La Mancha y, por lo tanto, le serán de aplicación las medidas para la protección de la
+avifauna contra la colisión y la electrocución en las líneas eléctricas aéreas de alta tensión (Real Decreto 1432/2008,
+de 29 de agosto, por el que se establecen medidas para la protección de la avifauna contra la colisión y electrocución
+en líneas eléctricas de alta tensión).
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42075
+Del estudio de quirópteros asociado a la tramitación de los parques eólicos de Villanueva de la Jara, se identificaron
+7 taxones a nivel de especie y 3 a nivel de género, siendo murciélago de borde claro (Pipistrellus kuhlii), el que ha
+mostrado una mayor actividad, llegando a alcanzar el 79% de la actividad total grabada, seguida ya de lejos por
+el murciélago enano (P. pipistrellus), con un 7,9% de los registros, Pipistrellus pygmaeus / Miniopterus schreibersii
+(3,8%), Hypsugo savii (3,5%) y Tadarida teniotis (1,9 %) y del resto de especies por debajo del 1%.
+4.1.2. Afecciones a la fauna y medidas correctoras.
+Las alternativas planteadas se ubican próximas a las alineaciones de aerogeneradores (alineación PE Villanueva 1,
+2 y 3 y alineación PE Villanueva 4), implicando las instalaciones solares una modificación de los usos de territorio
+y posiblemente de la realidad biológica del entorno, pudiendo adquirir especial relevancia un posible aumento de
+la población de conejo de monte, otros micromamíferos o entomofauna (ortópteros), al suponer la instalación solar
+un área de refugio y alimentación para éstos, por el crecimiento de vegetación natural bajo placas, ausencia de
+aplicación de herbicidas y fitosanitarios y una menor frecuentación humana de la zona. Estas especies constituyen
+alimento para gran de las rapaces presentes y quirópteros, pudiendo suponer una mayor frecuentación y uso del
+territorio de las mismas, con el consiguiente riesgo de colisión en los aerogeneradores próximos. Por otra parte, se
+tramitan paralelamente otros proyectos de hibridación fotovoltaica de los Villanueva de la Jara 1 y 3 (y en el futuro,
+del 4), cuya suma total de superficies de los proyectos ascendería a aproximadamente 23,3 hectáreas de ocupación.
+El Servicio de Medio Natural y Biodiversidad establece una serie de medidas a cumplir y adoptar en lo referente a
+la protección de la fauna:
+- En la configuración final del conjunto de proyectos solares de hibridación deberá respetarse una superficie de al
+menos 250 metros libre de instalación solar desde las posiciones de los aerogeneradores.
+- Se realizará un manejo de la vegetación entre seguidores y bajo placas de forma que no supere los 10 cm de
+altura en el periodo con presencia de cernícalo primilla, entre los meses de marzo a septiembre, ambos incluidos.
+Esta condición podrá prorrogarse en caso de aumentar riesgo de colisión de otras especies de avifauna, como por
+ejemplo las de presencia también invernal o residentes. Para el manejo de vegetación se restringe la utilización de
+herbicidas, plaguicidas, insecticidas, rodenticidas y otros productos químicos que por sus características provoquen
+perturbaciones en los sistemas vitales de la fauna silvestre que potencialmente utilice este entorno como zona de
+alimentación, en particular la avifauna insectívora y granívora, los pequeños roedores o las especies que precisen
+el consumo de insectos en determinadas etapas de su vida (periodo de cría de pollo en las aves, etapas iniciales
+del crecimiento, etc.…). El control de vegetación entre seguidores y bajo placas, se realizará, por tanto, con medios
+mecánicos, pudiéndose permitir el empleo de ganado ovino extensivo local (ver detalle en siguiente apartado).
+- Por la afección conjunta de las PSF en tramitación paralela, se instalará un dispositivo de detección, aviso y parada en el
+aerogenerador AEG01 del Parque Eólico Villanueva de la Jara, sin perjuicio de que puedan establecerse otras medidas
+adicionales para este u otros aerogeneradores en caso de aumento del riego de colisión de especie amenazadas. Este
+sistema se irá adaptando a las nuevas y mejoras tecnológicas disponibles, de forma que se mejore la efectividad para
+prevenir impactos por colisión, como puede ser dispositivos de visión artificial estereoscópica capaces de detectar y
+posicionar tridimensionalmente y en tiempo real a los ejemplares que se aproximan al parque eólico, registrando o
+previendo su trayectoria, y en caso de riesgo desencadenando acciones de disuasión y paradas efectivas.
+- Se llevará a cabo la limpieza de vegetación natural y cultivos en un buffer de 70 metros de radio desde la torre del
+aerogenerador AEG01 mediante labrado para reducir la cantidad de vegetación y posibles presas para el cernícalo
+primilla, sobre todo ortópteros, durante el periodo comprendido entre marzo y septiembre (ambos incluidos) y durante
+la vida útil de las instalaciones. Esta medida será revisable en base a resultados de seguimiento y riesgo de colisión.
+- Se adoptarán medidas de control de conejos dentro de la poligonal de la planta solar, priorizando su captura para
+repoblar áreas de campeo de rapaces, alejadas de infraestructuras con riesgo de colisión, y bajo las autorizaciones
+pertinentes.
+Según el artículo 34 del Decreto 242/2004, de 27 de febrero de 2004, por el que se aprueba el Reglamento de
+Suelo Rústico, los vallados y cerramientos de fincas y parcelas se deberán realizar de manera que no supongan un
+riesgo para la conservación y circulación de la fauna silvestre de la zona ni degraden el paisaje. Por ello, el vallado
+perimetral de las instalaciones, excepto los centros de transformación, deberán ser permeables para la fauna. El
+vallado tendrá las siguientes características:
+- La malla a colocar será de tipo ganadera, debiendo presentar las siguientes medidas: 180/20/30 centímetros
+(alturas / separación entre hilos horizontales / separación entre hilos verticales). La altura máxima será de 2 metros
+contando con los 20 centímetros de hueco inferior.
+- No tendrá ni anclaje al suelo ni cable tensor inferior. Se colocará elevada, dejando los 20 cm inferiores libres con
+el fin de garantizar la permeabilidad a la fauna de pequeño y mediano tamaño.
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42076
+- De forma alternativa se podrá utilizar otro diseño de malla ganadera similar, siempre y cuando se respete la altura
+del hueco inferior de colocación.
+- No podrá contar con voladizos o con visera superior, y carecerá de elementos cortantes o punzantes, dispositivos
+o trampas que permitan la entrada de fauna silvestre e impidan o dificulten su salida. No se permite en ningún caso
+tener incorporados dispositivos para conectar corriente eléctrica.
+- Se tendrá en cuenta el diseño de ocupación del parque solar para reducir la longitud del perímetro para la superficie
+necesaria a ocupar.
+- Se señalizará el vallado con elementos de alta visibilidad para evitar la colisión de las aves.
+- Deberá desmantelarse una malla ganadera existente en el límite norte y este de las implantaciones para que no
+exista doble vallado perimetral. Debería igualmente evitarse el doble vallado entre las instalaciones solares limítrofes
+o, en su defecto, utilizar una valla de mayor permeabilidad (al menos 30 cm por encima del suelo).
+Además, previo a las obras y en época fenológica adecuada, se realizará un muestreo de campo exhaustivo en la
+zona de actuación y su área de influencia (1 kilómetro), así como en las masas forestales circundantes o de ribera,
+por técnico especialista, con el fin de descartar la posible presencia de nidos, lugares de cría y otros elementos del
+medio que puedan servir de refugio a la fauna. Los resultados se presentarán ante el órgano ambiental, para su
+revisión y establecer las medidas preventivas necesarias adicionales en caso de presencia de nidos o ejemplares
+de especies protegidas.
+En cuanto a la iluminación, se contemplará la reducción del número de luminarias al mínimo imprescindible, el uso
+de sistemas de iluminación de más alta eficiencia, la regulación del encendido y la intensidad a la demanda real,
+evitando la proyección de la luz directa hacia el cielo, o proyecciones que supongan reflejos, así como empleando
+lámparas que minimicen la atracción de lepidópteros.
+4.1.3. Afecciones a la vegetación natural y medidas correctoras.
+Se ha de evitar y respetar en la configuración del proyecto, todos los pies y setos arbolados, retranqueando aquellas
+acciones que puedan afectar a su sistema radical, a una distancia suficiente para no ser alterados, por las obras de
+hincado o zanjas.
+Como se ha indicado anteriormente, se permitirá el empleo de ganado ovino extensivo local, con posibilidad de
+pastoreo rotacional, debiendo presentarse plan de pastoreo, ante el órgano sustantivo y/o ambiental, con indicación
+de carga ganadera correctamente calculada y justificada, calendario y cartografía, para su aprobación del Servicio
+Provincial de Medio Natural y Biodiversidad.
+Se deberá atender a las medidas de prevención de incendios a las masas forestales circundantes que se establecen
+en el punto 4.7. de la presente Resolución.
+4.1.4. Medidas compensatorias.
+El promotor del proyecto incluye en el documento ambiental unas medidas compensatorias para mitigar el impacto
+sobre la fauna consistentes en el establecimiento de un hotel de insectos y de un refugio de reptiles. En la adenda
+al documento ambiental se establece una partida presupuestaria para la ejecución de ambas medidas.
+Por otro lado, por la mencionada detracción del hábitat favorable a especies esteparias protegidas, se han de
+adoptar medidas de compensación para reducción del impacto residual. Se ejecutarán las siguientes medidas:
+1) Desarrollo de un plan de diversificación y mejora del paisaje agrario tradicional y fomento de las aves esteparias.
+Se concreta en una relación 1:1 (1 hectárea de intervención por cada hectárea de superficie vallada) de aplicación del
+plan, en consonancia con las medidas agroambientales que se establezcan para las Zonas de Especial Protección
+para las Aves (ZEPA) en su plan de gestión de Red Natura 2000 y en el Plan de Desarrollo Rural de Castilla-La
+Mancha. Esta medida puede abordarse mediante arrendamiento, acuerdos con propietarios o un contrato de custodia
+del territorio, a mantener durante la vida útil del proyecto. La localización se realizará en hábitats favorables para aves
+esteparias y con distribución poblacional de la mismas, preferentemente en el ámbito estepario cercano al proyecto,
+pero a distancia suficiente para evitar riesgo de colisión. Implicará también un estudio de fauna inicial con trabajo
+de campo sobre el estado de conservación de aves esteparias y se mantendrá mediante censos de seguimiento de
+las poblaciones para evaluar la eficacia de la medida. Puesto que la detracción de hábitats esteparios y molestias
+a la fauna se producen ya en la fase de construcción, antes de la autorización de construcción deberá presentarse
+una memoria del plan, que incluya una copia de los acuerdos o contratos obtenidos, el alcance de las medidas a
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42077
+establecer, la temporalización y cartografía de detalle, para aprobación por el Servicio Provincial de Medio Natural
+y Biodiversidad, Se iniciará la implantación preferiblemente en la campaña agrícola antes del inicio de las obras,
+debiendo estar implantada en su totalidad antes de la fecha de autorización de puesta en funcionamiento.
+2) Marcaje y radio-seguimiento de dos ejemplares adultos de cernícalo primilla pertenecientes a las colonias más
+próximas (prioritariamente será la emplazada en iglesia de Villanueva de la Jara), durante tres campañas anuales,
+prorrogable en base a resultados, con el fin de evaluar el uso del territorio del cernícalo primilla y/o la necesidad de
+adoptar medidas adicionales de prevención y/o corrección. El trabajo de marcaje y radio-seguimiento deberá realizarse
+por personal especializado y con experiencia demostrada y en coordinación con la Sección de Vida Silvestre del
+Servicio Provincial de Medio Natural y Biodiversidad, previa aprobación del plan que detalle los trabajos a desarrollar
+y autorizaciones correspondientes (calendario, personal de captura y marcaje, currículo, identificación plataforma de
+descarga y emisores con acceso por la Sección de Vida Silvestre, etc.…). Se aportará informe científico anual con
+análisis pormenorizado de la biología, requerimientos ambientales, uso del espacio de la especie en base al radio-
+seguimiento. Antes de la autorización de construcción deberá presentarse el plan de marcaje y radioseguimiento
+y comenzar su ejecución en la campaña estival correspondiente al año de inicio de obras de construcción. Esta
+medida se establece de forma conjunta a las cuatro instalaciones solares planteadas (hibridaciones de Villanueva
+de la Jara 1, 2, 3 y 4), computando la fecha de la primera planta con autorización construcción.
+Corresponde al promotor la ejecución de una de estas medidas, junto a las ya propuestas en el documento ambiental.
+Previo a la ejecución de las medidas compensatorias, se deberá disponer de los permisos y autorizaciones
+administrativas que apliquen conforme a legislación sectorial.
+Si la ejecución de alguna de las medidas resultara inviable por motivos sobrevenidos de índole legal o técnica, podrá
+derivarse parte o alguna de las partidas previstas a otras que redunden en actuaciones de restauración o mejora de
+hábitats faunísticos del entorno para compensar o restaurar, íntimamente ligadas con los impactos residuales y sin
+perjuicio de otras adicionales que se puedan requerir en el seguimiento de impactos en biodiversidad del proyecto
+durante su vida útil, previa aprobación del Servicio Provincial de Medio Natural y Biodiversidad.
+Sólo se admitirá prórroga por causas justificadas no imputables al promotor y por un plazo que no desvirtúe la
+finalidad y efecto pretendido, debiendo adoptarse todas las disposiciones técnicas, jurídicas o financieras necesarias
+para ser aplicadas con objeto de prevenir cualquier retraso imprevisto que pueda reducir la eficacia de las medidas,
+no admitiéndose demoras por promotor en la presentación de solicitudes y/o permisos que correspondan y previo
+visto bueno del Servicio Provincial de Medio Natural y Biodiversidad.
+4.2. Protección del suelo y la geomorfología.
+El documento ambiental y su adenda posterior indican que no se prevén movimientos significativos de tierras
+que modifiquen la configuración del terreno en la alternativa seleccionada, ni tampoco una afección hidráulica del
+proyecto debido a su localización. No existen muchas zonas con pendientes superiores al 5% en la zona vallada, de
+modo que los efectos erosivos serán reducidos.
+Para prevenir la erosión, se adoptarán medidas relacionadas con el diseño de una adecuada red de drenaje y
+la descompactación de áreas de actuación, que contribuirán a prevenir el riesgo de erosión por escorrentía. En
+cualquier caso, no se realizarán movimientos de tierra que produzcan alteraciones topográficas significativas y se
+favorecerá la colonización de la vegetación herbácea bajo la superficie de los módulos, la cual deberá ser sometida
+a un control de altura para compatibilizar su presencia con el funcionamiento correcto y seguro de la instalación, así
+como las prescripciones de control periódico establecidas en el apartado 4.1.
+En caso de detectarse zonas con problemas de erosión o de drenaje, deberán adoptarse las medidas adecuadas
+para su corrección, evitando en todo momento afecciones en parcelas colindantes por el cambio en la red de drenaje
+actual o en la intensidad de las escorrentías.
+Se hará uso de los caminos existentes, evitándose abrir nuevos en la medida de los posible, procediéndose a su
+mejora y mantenimiento. En cualquier caso, se garantizará la libre circulación por los mismos.
+En la fase de construcción, se cumplirá con el siguiente condicionado:
+- Durante el replanteo de las diferentes instalaciones, así como para la localización de depósitos para las tierras y
+lugares de acopio, deberá jalonarse el ámbito mínimo imprescindible para la circulación de la maquinaria pesada,
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42078
+evitando de esta forma ocupar más terreno del necesario (a tal efecto será necesaria la presencia de los Agentes
+Medioambientales).
+- Se minimizarán los cambios en la topografía de los terrenos, los movimientos de tierras, la compactación y la
+erosión del suelo.
+- Se evitará que las zanjas alcancen el nivel freático.
+- Se realizarán labores para la adecuada retirada, acopio, mantenimiento y reposición de la tierra vegetal. El
+almacenaje de las capas fértiles se realizará en cordones con una altura inferior a 1,5 metros situándose en zonas
+donde no exista compactación por el paso de maquinaria y evitando así la pérdida de suelo por falta de oxígeno en
+el mismo.
+- Se recuerda al promotor que dentro de la propia obra de construcción el relleno de zonas o huecos con el fin de
+compensar volúmenes, no requiere autorización. No obstante, será necesario realizar una comunicación ante el
+Servicio provincial de Economía Circular y Agenda 2030 cuando en la construcción del proyecto sea necesario
+realizar operaciones de relleno de tierra o depósito de tierras sobrantes en parcelas distintas a las del proyecto,
+de acuerdo a la Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una economía circular y con lo
+establecido en la Orden APM/1007/2017, de 10 de octubre, sobre normas generales de valorización de materiales
+naturales excavados para su utilización en operaciones de relleno y obras distintas a aquellas en las que se
+generaron, siempre que sustituyan otros materiales que no sean residuos para obras de construcción y operaciones
+de relleno, según el artículo 2.4. de dicha Orden.
+- En el caso de que se produzcan escapes o fugas accidentales de hidrocarburos y aceites de la maquinaria
+sobre el terreno, se actuará de inmediato para evitar su infiltración en el suelo, retirando estos residuos junto a las
+tierras afectadas hasta una profundidad y extensión que asegure la ausencia de estos compuestos. Estas tierras
+contaminadas deberán depositarse en contenedores habilitados en el tajo al efecto, y entregarlos a un gestor
+autorizado de residuos peligrosos. Para prevenir la generación de fugas fortuitas en cantidades elevadas, deberá
+revisarse toda la maquinaria que intervenga en las obras de construcción del proyecto, con especial atención a
+perforadoras hidráulicas encargadas de practicar el hincado de los soportes de los seguidores fotovoltaicos. Esta
+forma de actuar se tendrá en cuenta en el caso de derrames accidentales durante la fase de explotación.
+- Las zonas auxiliares usadas durante las obras se recuperarán lo antes posible, mediante la adecuada
+descompactación del terreno y la correspondiente revegetación del mismo. La plantación y protección de los taludes
+de desmontes y terraplenes, generados por la apertura de viales o por acondicionamiento de tramos, se realizará lo
+más rápidamente posible. En este sentido, se realizará la comprobación de dichas actuaciones mediante el primer
+informe del PVSA en donde se recogerá la evaluación de las Medidas de Restauración previstas.
+- El abastecimiento de materiales, en caso de ser necesario, se realizará a partir de canteras y zonas de préstamo
+provistas de la correspondiente autorización administrativa.
+- Quedará prohibida la deposición en el terreno de restos del lavado de hormigón, mediante la apertura de hoyos de
+sobrantes de cementos. Se deberán utilizar, por tanto, cubetas para su posterior traslado a plantas de tratamiento.
+4.3. Protección de los sistemas hidrológico e hidrogeológico.
+De acuerdo al requerimiento inicial de la Confederación Hidrográfica del Júcar con respecto a la implantación
+presentada, el promotor realizó una modificación de la superficie vallada y la disposición de los módulos que es
+la que en esta Resolución se ha evaluado, que evita la afección a la zona de servidumbre y el cauce de un arroyo
+tributario del río Valdemembra. En el informe favorable a esta implantación, el organismo de cuenca establece las
+siguientes consideraciones:
+- Previamente al inicio de las obras, se deberá contar con autorización del organismo de cuenca conforme a la
+legislación vigente de aguas, teniendo en cuenta que no se podrán ocupar los cauces ni su zona de servidumbre y
+de flujo preferente.
+- El cruce de las líneas subterráneas con los cauces presentes en la zona, en su caso, requerirá que la profundidad
+de enterramiento de la conducción eléctrica respecto del lecho del cauce sea como mínimo de 1 metro (siendo
+recomendable 1,5 metros), contado a partir de la generatriz superior del tubo de protección, debiendo quedar el
+cruce de la línea con el cauce convenientemente señalizado mediante la disposición fuera del cauce de las marcas
+adecuadas que muestren inequívocamente el paso de la línea. Asimismo, se recuerda que las líneas subterráneas
+no podrán ocupar longitudinalmente los cauces afectados.
+- Los vallados deberán ser completamente permeables al paso del agua en su totalidad, por lo que no estará
+permitida la disposición de cimentaciones de obra de fábrica que se eleven por encima de la cota natural del
+terreno.
+- En relación a las aguas residuales que se pudieran generar se recuerda que queda prohibido, con carácter general,
+el vertido directo o indirecto de aguas y de productos residuales susceptibles de contaminar las aguas continentales
+o cualquier otro elemento del dominio público hidráulico (DPH), salvo que se cuente con la previa autorización
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42079
+administrativa (artículo 100 del Texto Refundido de la Ley de Aguas, TRLA). Dichas autorizaciones de vertido
+corresponderán a la Administración hidráulica competente, salvo en los casos de vertidos efectuados en cualquier
+punto de la red de alcantarillado o de colectores gestionados por las Administraciones autonómicas o locales o
+por entidades dependientes de las mismas, en los que la autorización corresponderá al órgano autonómico o local
+competente (Real Decreto Ley 4/2007 por el que se modifica el TRLA).
+- En caso de pretender realizar vertido de aguas pluviales al DPH, previamente se deberá contar con la autorización
+del organismo de cuenca.
+- Dado que se ocupará la zona de policía de cauces públicos y las obras podrán conllevar cruzamientos con cauces
+públicos, para obtener la autorización del organismo de cuenca se deberá justificar que las mismas no suponen
+incidencia en el régimen de corrientes a efectos de lo dispuesto en el artículo 9 del Reglamento del DPH, en el que
+se establece que en la zona de flujo preferente de los cauces no pueden autorizarse actividades vulnerables frente a
+las avenidas ni actividades que supongan una reducción significativa de la capacidad de desagüe de la citada zona
+de flujo preferente.
+- Las obras que se realicen en la zona de la actuación no podrán alterar el curso natural de las aguas en perjuicio del
+interés público ni de terceros, además, deberá tenerse en cuenta lo dispuesto en el artículo 47 del TRLA, según el
+cual los predios inferiores están sujetos a recibir las aguas que naturalmente y sin obra del hombre desciendan de los
+predios superiores, así como la tierra o piedra que arrastren en su curso; ni el dueño del predio inferior puede hacer
+obras que impidan esta servidumbre ni el del superior obras que la agraven, no pudiéndose, entre otros, modificar
+el drenaje natural ni la escorrentía de los terrenos. Igualmente, se deberán minimizar los riesgos de erosión y evitar
+cualquier variación en el régimen de corrientes aguas arriba y aguas abajo de la actuación.
+- En caso de ser necesario el empleo de agua, su origen deberá estar amparado por un derecho al uso del mismo.
+4.4. Afección al paisaje y medidas correctoras.
+El promotor realiza un análisis de cuencas visuales y fragilidad visual del paisaje en el documento ambiental y lo
+extiende también a todas las alternativas evaluadas. El valor de fragilidad visual se considera bajo, mientras que la
+calidad del paisaje teniendo en cuenta los atributos físicos y estéticos del entorno se obtiene un valor denominado
+degradado.
+Para atenuar el impacto paisajístico y evitar la colisión de aves con el vallado perimetral, el promotor propuso
+el establecimiento de una pantalla vegetal perimetral. No obstante, el Servicio de Medio Natural y Biodiversidad
+establece en su informe que, visto el emplazamiento del proyecto, próximo a aerogeneradores y con el fin de reducir
+el riesgo de colisión, deberá prescindirse de la ejecución de la misma. Por tanto, sólo se determina establecer
+elementos de alta visibilidad en el vallado para evitar la colisión de la avifauna.
+Se ha de evitar y respetar en la configuración del proyecto los elementos del paisaje como enclaves de roca, terrazas
+de retención, pequeñas construcciones tales como muretes de piedra seca, u otros elementos de arquitectura
+tradicional que puedan servir de cobijo para la flora y la fauna silvestre.
+Se recomienda que las construcciones asociadas, se proyecten de manera armonizada en el entorno inmediato,
+utilizando las características propias de la arquitectura y los acabados tradicionales de la zona. Asimismo, la zahorra
+utilizada en la construcción de viales y plataformas no presentará diferencias apreciables de cromatismo con los
+caminos existentes.
+4.5. Prevención de la contaminación atmosférica, ruidos, emisiones y vibraciones.
+En cuanto al riesgo de contaminación, a priori no es significativo puesto que el proyecto no está incluido en el
+Anejo 1 del Real Decreto Legislativo 1/2016, de 16 de diciembre, por el que se aprueba el Texto Refundido de la
+Ley de Prevención y Control Integrados de la Contaminación, de modo que no se requiere autorización ambiental
+integrada.
+El proyecto no está incluido en el Catálogo de Actividades potencialmente contaminadoras de la Atmósfera del Real
+Decreto 100/2011, de 28 de enero, por el que se actualiza el Catálogo de Actividades potencialmente contaminadoras
+de la Atmósfera y se establecen las disposiciones básicas para su aplicación.
+No obstante, durante la fase de construcción se tomarán medidas para evitar la contaminación difusa, sobre todo
+por la producción de polvo. Para ello, se prohibirá circular a más de 20 km/h, los camiones cargados con material
+pulverulento se cubrirán y se realizarán riegos de caminos con camiones cisterna.
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42080
+La maquinaria y los vehículos deberán haber pasado las correspondientes inspecciones técnicas, en especial las
+revisiones referentes a las emisiones de gases.
+Con respecto al ruido, se tendrá en cuenta lo establecido en la Ley 37/2003, de 17 de noviembre, del Ruido, sus
+Reglamentos de desarrollo (Real Decreto 1367/2007, de 19 de octubre y el Real Decreto 212/2002, de 22 de
+febrero) y lo que establezcan al respecto las correspondientes ordenanzas municipales. En general, se procederá a
+la revisión y control periódico de los silenciosos de los escapes, rodamientos, engranajes y mecanismos en general
+de la maquinaria; todas las revisiones de ruido de la maquinaria se recogerán en fichas de mantenimiento y se
+aplicarán las medidas preventivas oportunas para minimizar el efecto de las proyecciones y de la onda aérea.
+Para evitar la contaminación lumínica, deberá cumplirse lo establecido en el Real Decreto 1890/2008, de 14 de
+noviembre, por el que se aprueba el Reglamento de Eficiencia Energética en instalaciones de alumbrado exterior
+y sus instrucciones técnicas complementarias. Se adoptarán las medidas apropiadas para evitar la contaminación
+luminosa (ajustarse al nivel de iluminación requerido, limitar la superficie iluminada a la necesaria, descartar
+alumbrados indirectos, emplear fuentes eficientes energéticamente, emplear luminarias con reducido flujo emitido al
+hemisferio superior y elevado rendimiento, empleo de proyectores asimétricos, etc.). La actividad deberá ajustarse
+a la regulación que a tal efecto establezca la normativa municipal en sus ordenanzas.
+4.6. Gestión de residuos.
+Todos los residuos generados durante la fase de ejecución, funcionamiento y desmantelamiento del proyecto, estarán
+sujetos a lo dispuesto en la Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una economía circular,
+en el Real Decreto 105/2008, de 1 de febrero, por el que se regula la Producción y Gestión de los Residuos de
+Construcción y Demolición y en el Real Decreto 110/2015, de 20 de febrero, sobre Residuos de Aparatos Eléctricos
+y Electrónicos.
+La entrega de cualquiera de las categorías de residuos especificadas se hará a gestor autorizado. Para ello se
+deberá disponer de un contrato de tratamiento antes de su retirada, y deberá cumplirse con lo establecido en el Real
+Decreto 553/2020, de 2 de junio, por el que se regula el traslado de residuos en el interior del Estado.
+Tal y como cita el Real Decreto 9/2005, de 14 de enero, por el que se establece la relación de actividades
+potencialmente contaminantes del suelo y los criterios y estándares para la declaración de suelos contaminados, el
+transporte y la distribución de energía eléctrica -concretamente las subestaciones eléctricas y los transformadores
+de potencia o reactancias-, están incluidas en el Anexo 1 “Actividades potencialmente contaminantes del suelo”,
+por lo que el promotor estará obligado a remitir al órgano competente de la comunidad autónoma correspondiente
+(Dirección General de Economía Circular de la Consejería de Desarrollo Sostenible), en un plazo no superior a
+dos años, un informe preliminar de situación para cada uno de los suelos en los que se desarrolla dicha actividad,
+con el alcance y contenido mínimo que se recoge en el anexo II del citado Real Decreto. El seguimiento de dicha
+tramitación se incluirá dentro del PVSA.
+En relación a la gestión, reparación, mantenimiento y en su caso la retirada por sustitución o desmantelamiento
+definitivo de las placas solares fotovoltaicas, deberá cumplirse lo establecido en el Real Decreto 110/2015, de 20 de
+febrero, sobre Residuos de Aparatos Eléctricos y Electrónicos, así como la posible catalogación de estos residuos
+como peligrosos, ateniéndose en este caso a lo dispuesto en la legislación vigente.
+En cuanto a las aguas residuales provenientes de la instalación de cocinas o comedores eventuales, así como de
+los aseos para el personal de obra durante la fase de construcción, deberán recogerse en depósitos estancos y ser
+recogidas por gestor autorizado en este tipo de residuo, estableciéndose los correspondientes contratos.
+Tras las obras, la zona debe quedar libre de residuos. En general, los residuos serán caracterizados y separados
+con objeto de determinar su naturaleza y destino, almacenados sin originar un riesgo para la salud humana y el
+medio ambiente, y cumpliendo los tiempos máximos de almacenamiento establecidos en la Ley 7/2022, de 8 de
+abril, de residuos y suelos contaminados para una economía circular.
+Por su complejo tratamiento, especialmente se incidirá en la gestión de residuos peligrosos, debiendo el promotor
+inscribirse en el registro de productor y tener contratos con gestores externos autorizados. Los trámites relacionados
+con la inscripción en el registro de producción y gestión de residuos de Castilla-La Mancha (altas, bajas o modificación),
+deberán realizarse a través de la sede electrónica de la página web del Gobierno Regional de Castilla-La Mancha:
+https://www.jccm.es/sede/tramite/E66
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42081
+Para el almacenamiento de los residuos peligrosos producidos, éstos deberán depositarse en un punto habilitado
+al efecto, cumpliendo los condicionantes de la Orden de 21-01-2003, de la Consejería de Agricultura y Medio
+Ambiente, por la que se regulan las normas técnicas específicas que deben cumplir los almacenes e instalaciones
+de transferencia de residuos peligrosos.
+Cualquier incidencia que se produzca durante la generación, almacenamiento o gestión de residuos peligrosos
+(desaparición, pérdida o escape), deberá ponerse en conocimiento del órgano ambiental.
+4.7. Riesgo de accidentes.
+Según el análisis realizado por el promotor, se concluía que los terrenos destinados a la implantación de las PSF
+presentaban una vulnerabilidad baja con respecto a conjunto de factores de riesgo analizados, estimándose
+improbable que se pudieran producir accidentes o catástrofes graves que puedan generar daños a las personas o
+al medio ambiente.
+En la ejecución de las obras, se tendrá en cuenta las medidas encaminadas a la prevención de incendios forestales
+durante la época de peligro alto definida en la Orden de la Consejería de Medio Ambiente y Desarrollo Rural de 16
+de mayo de 2006 por las que se regulan las campañas para prevención de incendios forestales y modificaciones
+posteriores, entre otras, la Orden 198/2022, de 14 de octubre, de la Consejería de Desarrollo Sostenible y la
+Resolución de 3 de Junio de 2024, de la Viceconsejería de Medio Ambiente, por la que se establecen limitaciones
+temporales para disminuir el riesgo de incendios en el medio natural y la Ley 3/2008 de Montes y Gestión Forestal
+Sostenible de Castilla-La Mancha.
+Las instalaciones solares limitan parcialmente con monte. En atención a lo dispuesto en el artículo 58 de la Ley
+3/2008, las urbanizaciones, instalaciones de naturaleza industrial, turística, recreativa o deportiva, ubicadas dentro
+de los montes o en su colindancia, deberán contar con un plan de autoprotección. Este plan deberá ser inscrito en
+el Registro de Planes de Autoprotección de Castilla-La Mancha https://www.jccm.es/tramites/1003328.
+Las especificaciones relativas a los planes de autoprotección por riesgo de incendio forestal de las nuevas
+edificaciones o instalaciones ubicadas en áreas de interfaz urbano-forestal se encuentran reguladas en el Real
+Decreto 893/2013, de 15 de noviembre, por el que se aprueba la Directriz básica de planificación de protección
+civil de emergencia por incendios forestales, Orden 187/2017, de 20 de octubre, de la Consejería de Hacienda y
+Administraciones Públicas, por la que se aprueba el Plan de Emergencias de Incendios Forestales de CLM, Decreto
+1/2018, por el que se regula el Registro de Planes de Autoprotección de CLM, estableciéndose directrices de diseño
+de áreas de protección de infraestructuras en el Plan Director de Defensa contra Incendios Forestales de CLM.
+La elaboración de los planes de autoprotección por riesgo de incendio forestal será responsabilidad de la persona,
+física o jurídica, titular de las instalaciones o edificaciones a las que el plan se refiera, de conformidad con lo
+establecido por la presente norma y la legislación vigente en el ámbito estatal o autonómico. El plan deberá ser
+elaborado por un técnico competente capacitado para dictaminar sobre aquellos aspectos relacionados con la
+autoprotección frente a los riesgos a los que esté sujeta la actividad.
+El plan de autoprotección requerirá informe favorable de la unidad de servicios centrales con competencias en el
+Servicio Operativo de Extinción de Incendios Forestales y en la prevención de incendios forestales, y su remisión
+deberá realizarse por el Órgano Sustantivo y deberá acompañar a los restantes documentos necesarios para el
+otorgamiento de la autorización necesaria para el comienzo de la actividad (art. 4.2 del RD 393/2007, de 23 de
+marzo). Los planes de autoprotección por riesgo de incendio forestal tendrán el contenido recogido en el anexo II
+“Contenido mínimo del plan de autoprotección” del RD 393/2007, de 23 de marzo.
+De acuerdo a directrices del Servicio Provincial de Incendios, establecen las siguientes medidas de prevención y
+lucha contra incendios, en el diseño de plantas solares:
+- En colindancia a monte (también se considera, dentro de la franja de 400 m del borde de monte), proyectar un vial
+perimetral interior de anchura 4 m + 2 m de cuneta (1 m a cada lado) y una franja de gradeo de 5-10 m como mínimo,
+dentro de la zona vallada. En caso de cumplirse esta condición, a priori, podría prescindirse contemplar tratamientos
+selvícolas de prevención en monte limítrofe externo al vallado, salvo que se considere necesario, en función de
+modelo de combustible, orografía, accesibilidad, etc.…
+- Sin colindancia a monte, proyectar un vial perimetral de anchura 4 metros + 2 m de cunetas (1 m a cada lado).
+- Diseñar una red de viales que permita suficiente acceso a la superficie ocupada por módulos solares.
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42082
+4.8. Innovación tecnológica y cambio climático.
+Se utilizarán las mejores técnicas disponibles, conforme a la Directiva 2010/75/UE y su transposición mediante
+el Real Decreto Legislativo 1/2016, de 16 de diciembre, por el que se aprueba el texto refundido de la Ley de
+prevención y control integrados de la contaminación, y su desarrollo por el Real Decreto 815/2013, de 18 de octubre,
+y el Real Decreto 773/2017, de 28 de julio.
+Asimismo, se propone la aplicación de Sistemas de Gestión y Auditoría Medioambiental (EMAS) conforme al
+Reglamento (CE) nº 1221/2009 del Parlamento Europeo y del Consejo, relativo a la participación voluntaria de
+organizaciones en un sistema comunitario de gestión y auditorías medioambientales.
+Existirá el compromiso de permitir el uso compartido de infraestructuras de evacuación por parques de tecnología
+similar, cuando la cercanía y tecnología así lo aconsejen.
+Resultaría interesante, en aras de minimizar el impacto local y favorecer de desarrollo socioeconómico de las zonas
+rurales donde se asientan estas instalaciones, mantener las recomendaciones establecidas por la Unión Española
+Fotovoltaica en el del fomento de una I+D con impacto ambiental positivo.
+Se fomentará la eficiencia energética de las edificaciones, ya que así se reducen las emisiones de CO2 a la atmósfera
+y por tanto los efectos adversos del cambio climático. A nivel regional la Ley 1/2007, de 15 de febrero, de Fomento
+de las Energías Renovables e Incentivación del Ahorro y Eficiencia Energética en Castilla-La Mancha, establece
+como objetivo el potenciar el uso racional de los recursos energéticos de carácter renovable en Castilla-La Mancha,
+fomentar la utilización racional de la energía en cualquiera de sus formas y promover el ahorro y la eficiencia
+energética.
+Se informa de la existencia del Real Decreto 214/2025, de 18 de marzo, por el que se crea el registro de huella de
+carbono, compensación y proyectos de absorción de dióxido de carbono y por el que se establece la obligación
+del cálculo de la huella de carbono y de la elaboración y publicación de planes de reducción de emisiones de
+gases de efecto invernadero, de la Ley 7/2021, de 20 de mayo, de cambio climático y transición energética y del
+Plan Nacional de Adaptación al Cambio Climático 2021-2030, instrumento de planificación básico para promover la
+acción coordinada y coherente frente a los efectos del cambio climático en España.
+4.9. Protección del patrimonio y el dominio público.
+La Delegación Provincial de Educación, Cultura y Deportes de Cuenca informa favorablemente a la actuación
+indicando que, no obstante, en el caso de que aparecieran restos arqueológicos/paleontológicos durante la
+ejecución del proyecto, se deberá actuar conforme a lo previsto en el artículo 44.1 de la Ley 16/1985 de Patrimonio
+Histórico Español y 52.4 de la Ley 4/2013, de 16 de mayo, de Patrimonio Cultural de Castilla-La Mancha (deber
+de comunicación a la Administración competente en materia de Patrimonio Cultural) para antes de continuar con
+la ejecución de dicho proyecto, garantizar su control arqueológico. Cualquier modificación y/o ampliación del
+emplazamiento de las diversas infraestructuras del proyecto de obra civil informado en este momento deberá contar
+con el visado y la autorización de la citada Delegación Provincial.
+No se prevé afección directa a montes de utilidad pública ni a vías pecuarias.
+De acuerdo a la Ley 3/2015, de 5 de marzo, de Caza de Castilla-La Mancha modificada por la Ley 2/2018, los
+huertos y parques solares y eólicos se considerarán Zonas de Seguridad, en la que el ejercicio de la caza se
+encuentra prohibido y, por tanto, el uso de cualquier medio para practicarlo. Por tanto, si la superficie vallada se
+encuentra dentro de un coto de caza, este deberá ser modificado para excluir la superficie del coto o para declarar
+como zona de seguridad la citada superficie.
+Se debe incluir un análisis del aprovechamiento cinegético de la zona (régimen cinegético, superficies, especies
+de caza, etc.…) y una valoración de la incidencia del proyecto en el movimiento de las piezas de caza y un posible
+aumento de presión en zonas de cultivo que pudieran quedar aisladas, debiendo identificar medidas de prevención
+y control que se adoptarán durante la vida útil, por el promotor o titular de la instalación solar.
+El Servicio de Carreteras de la Consejería de Fomento informa de la afección de la carretera CM-2020, por el
+acceso al proyecto, el incremento en el tránsito de vehículos, los posibles deslumbramientos ocasionados por los
+paneles solares a los conductores o la afección hidrológica por alteraciones en el régimen de corrientes. Para evitar
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42083
+la afección por deslumbramiento, este Servicio propone la implantación de barreras artificiales (tipo malla de brezo,
+cañizo o similares) en la zona de afección de la carretera o bien la presentación de un estudio de deslumbramiento
+que acredite que no se producen impactos de este tipo. Sobre este extremo, se indica por parte del órgano ambiental
+que resulta preferible la segunda opción (presentación del estudio de deslumbramiento), debiéndose aportar la
+solución definitiva contando con el informe favorable del Servicio de Carreteras antes del inicio de las obras. En
+cualquier caso, se hace constar de forma expresa que, si a pesar de llevar a cabo las medidas preventivas y
+correctoras propuestas, en el futuro se detectan molestias o deslumbramientos que afecten a los usuarios de la
+carretera CM-220, el promotor o entidad que ostente la gestión de cada una de las plantas solares HFV Villanueva
+de la Jara 1, HFV Villanueva de la Jara 2 y HFV Villanueva de la Jara 3 quedan obligados a adoptar las medidas
+correctoras oportunas a su costa.
+Este Servicio considera también acreditado que no se prevén afecciones hidrológicas a la carretera CM-220, si
+bien indica que, si en el futuro se producen episodios de inundaciones dicha carretera por la implantación de las
+plantas solares, el promotor o la entidad que ostente la gestión de cada una de las instalaciones fotovoltaicas queda
+obligado a la implementación de medidas adicionales a su cargo, como por ejemplo la colocación de obras de
+drenaje de mayores dimensiones o complementarias a las existente que garantice la evacuación de los caudales de
+avenida producidos.
+Por otro lado, antes del inicio de las obras, el promotor debe elaborar y presentar un plano de planta completo
+en el que aparezcan todos los elementos que componen las futuras instalaciones (cerramientos, viales, puertas
+de acceso, líneas de energía, módulos fotovoltaicos, subestaciones, centros de transformación, edificios, etc.),
+junto con el grafiado de las líneas que definen las zonas de afección de la carretera CM-220, trazadas y acotadas
+conforme las distancias que figuran en el informe aportado por el Servicio de Carreteras, desde la arista exterior de
+la explanación (zonas de dominio público, servidumbre y protección) y la arista exterior de la calzada (línea límite
+de edificación).
+El cerramiento y la puerta de entrada a la PSF deberá respetar también lo indicado en el informe del Servicio de
+Carreteras. En lo relacionado con el acceso a las instalaciones, debe especificarse el acceso a utilizar y coordinarse
+para que sea el mismo para las tres PSF tramitadas paralelamente (hibridaciones Villanueva de la Jara 1, 2 y 3),
+teniendo en cuenta las consideraciones establecidas por el Servicio de Carreteras y solicitando autorización a este
+organismo antes del inicio de las obras.
+La Diputación de Cuenca informe de la posible afección a la carretera CUV-8211, debiéndose obtener autorización
+de este organismo en caso de afección a sus terrenos, circulación con vehículos de más de 20 toneladas de peso,
+conducciones o cruces de líneas eléctricas u otras posibles afecciones a la carretera.
+En cuanto a los caminos, zonas de policía, cauces, vías férreas, o cualquier otro bien de dominio público que pudiera
+verse afectado, se deberá solicitar y obtener el correspondiente permiso emitido por el órgano competente. Una
+vez finalizada la actividad deberán quedar aquellos bienes afectados (fundamentalmente caminos) al menos en el
+mismo estado de conservación que presentaban con anterioridad.
+4.10. Adecuación urbanística.
+El Servicio de Urbanismo de la Consejería de Fomento informa que al municipio de Villanueva de la Jara le es de
+aplicación un Plan de Ordenación Municipal, aprobado por la Comisión Provincial de Ordenación del Territorio y
+Urbanismo a 18 de febrero de 2014.
+Todas las obras, construcciones e instalaciones que se realicen y todos los usos que se desarrollen en suelo
+clasificado como rústico deberán serlo con estricta sujeción a la legislación sectorial que en cada caso los regule y al
+cumplimiento de las condiciones, requisitos y limitaciones establecidas por el Decreto Legislativo 1/2023, de 28 de
+febrero, por el que se aprueba el texto refundido de la Ley de Ordenación del Territorio y de la Actividad Urbanística
+y por el Decreto 242/2004, de 27 de julio, por el que se aprueba el Reglamento del Suelo Rústico. Deberán tenerse
+en cuenta los requisitos exigidos por la Orden 4/2020, de 8 de enero, de la Consejería de Fomento, por la que se
+aprueba la Instrucción Técnica de Planeamiento sobre determinados requisitos sustantivos que deberán cumplir las
+obras, construcciones e instalaciones en suelo rústico.
+El Ayuntamiento, por su parte, indica que la actuación es compatible con los estipulado en el Plan General de
+Ordenación de Villlanueva de la Jara, instando también a un despliegue de las renovables equilibrado y socialmente
+justo en el territorio.
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42084
+4.11. Medidas de restauración.
+La adenda al documento ambiental contiene, en su apartado 5, los criterios de elaboración del plan de restauración
+en las que, básicamente, se fijan directrices para la restauración de los terrenos afectados tras las obras y en fase
+de desmantelamiento, así como un plan de integración y naturalización ambiental de las instalaciones. Como se
+ha comentado anteriormente, no es preciso la ejecución de la pantalla vegetal prevista en el plan, por lo que se
+prescindirá de la misma.
+Las medidas generales deberán concretarse en un plan de restauración e integración paisajística que deberá
+presentarse antes del inicio de las obras, incluyendo al menos los siguientes aspectos: caracterización y cuantificación
+de las superficies a restaurar y descripción de las acciones a realizar para la protección del suelo y la hidrología.
+Una vez finalizadas las obras, antes del inicio de la actividad y dentro del primer informe del PVSA, el promotor deberá
+elaborar un informe acerca del grado de cumplimiento de las medidas de restauración propuestas, en aspectos tales
+como la gestión de las tierras (desbroces, acopios y almacenamiento de la tierra vegetal, preparación de suelo), la
+prevención de efectos erosivos y la regeneración de la vegetación en la planta fotovoltaica.
+4.12. Plan de desmantelamiento y cese de la actividad.
+Una vez finalizada la actividad de forma permanente, la totalidad de las instalaciones y elementos asociados al proyecto
+deberán desmantelarse y retirarse de la zona por gestores autorizados en función de la naturaleza de los residuos
+generados, procurando en la medida de lo posible la reutilización de dichos elementos. El desmantelamiento incluirá
+la retirada de todos los restos de material, residuos o tierras sobrantes, incluidos los cerramientos perimetrales, el
+cableado subterráneo y la cimentación de los centros de transformación de los campos solares.
+Se extremarán las precauciones en el caso de los residuos peligrosos (aceites, placas fotovoltaicas si no se pueden
+reutilizar en otras ubicaciones, etc.).
+Los terrenos afectados por el proyecto se restaurarán y restituirán a su estado genuino (el que presentaba antes de
+la construcción del proyecto), procurando mantener la topografía original del terreno y dejando el área de actuación
+en perfecto estado de limpieza, con el restablecimiento de la escorrentía original. A tal efecto, el promotor del
+proyecto presentará un Plan de Restauración con una antelación mínima de tres meses al cese de la actividad. Este
+Plan deberá contar con el visto bueno de la Delegación Provincial de Desarrollo Sostenible de Cuenca.
+La finalización de las tareas de desmantelamiento y restauración deberá ponerse en conocimiento de la Delegación
+Provincial de Desarrollo Sostenible o del órgano administrativo que en su momento ostente estas competencias,
+para dar por finalizado el expediente.
+Quinto. Programa de Vigilancia y Seguimiento Ambiental (PVSA).
+5.1. Especificaciones generales.
+De acuerdo con el artículo 64 de la Ley 2/2020, el seguimiento y vigilancia del cumplimiento de las prescripciones
+contenidas en la presente resolución corresponden al órgano sustantivo, sin perjuicio de las informaciones que
+pueda recabar el órgano ambiental al respecto, así como efectuar las comprobaciones necesarias para verificar el
+cumplimiento del condicionado.
+Tal como se indica en la modificación de la Ley 2/2020 por la Ley 4/2025, de 11 de julio, de simplificación, agilización
+y digitalización administrativa, así como por la Ley 5/2026, de 16 de julio, de modificación de la Ley 2/2020, las
+Entidades colaboradoras con la Administración en materia de evaluación ambiental (Ecaea) debidamente autorizadas
+podrán realizar y presentar, en nombre del promotor y ante el órgano sustantivo, el informe de seguimiento del
+cumplimiento de las condiciones impuestas en las declaraciones de impacto ambiental e informes de impacto
+ambiental establecido en el artículo 64.2 de la Ley 2/2020. Este informe incluirá un listado de comprobación de las
+medidas previstas en el programa de vigilancia. Cada informe deberá estar suscritos conjuntamente por el promotor
+y el responsable del seguimiento y vigilancia ambiental del proyecto, y se presentarán ante el órgano ambiental entre
+el 1 de enero y el 31 de marzo del año siguiente al de la campaña de seguimiento efectuada.
+El PVSA, será el documento rector que englobe todas aquellas actuaciones encaminadas a evaluar el cumplimiento
+de las prescripciones contenidas en la presente Resolución, así como en el Documento Ambiental, y en el que se
+englobarán tanto el Plan de Seguimiento Específico de Fauna (en adelante, PSEF) como la evaluación de las medidas
+compensatorias y las medidas de restauración, además de los informes de situación en virtud del Real Decreto 9/2005.
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42085
+Debido a la situación y tramitación paralela de las hibridaciones con los PE Villanueva de la Jara 1, 2 y 3, el
+seguimiento ambiental podrá efectuarse de modo coordinado en las tres plantas solares a establecer si las fases de
+construcción y explotación coinciden en el tiempo.
+Todo el personal implicado en el proyecto debe tener conocimiento de las medidas medioambientales que se
+deben adoptar en la realización de los trabajos y en la explotación de la actividad, debiendo nombrar el promotor
+a una persona encargada del PVSA (responsable medioambiental) para todas aquellas cuestiones relativas a la
+implementación de lo descrito tanto en el documento ambiental como en la presente Resolución, así como en la
+documentación posterior que pudiera derivarse de las diferentes actuaciones.
+De las inspecciones llevadas a cabo por el órgano sustantivo o por el órgano ambiental, podrán derivarse modificaciones
+de las actuaciones previstas, en función de una mejor consecución de los objetivos de esta Resolución. Estas
+modificaciones tendrán que ser autorizadas conjuntamente por ambos órganos.
+El seguimiento y la vigilancia incidirán especialmente en los siguientes aspectos (se enumeran aquellos puntos que
+requieren atención especial o han de ser añadidos al seguimiento y vigilancia propuestos en el documento ambiental):
+a) Durante la fase de ejecución de las obras de construcción del proyecto:
+- Realización del replanteo de las obras y los corredores con los Agentes Medioambientales, así como el jalonamiento
+del ámbito mínimo imprescindible para la circulación de la maquinaria pesada, evitando de esta forma ocupar más
+terreno del necesario. Se incluirá también un balizamiento para señalar y evitar la afección a los pies arbolados
+presentes y a zonas con vegetación natural localizadas en el ámbito de actuación o su entorno cercano.
+- Control de que se adoptan medidas preventivas y correctoras para mantener los caminos en buen estado.
+- Comprobación de que se han adoptado medidas para garantizar un tráfico ordenado para garantizar la seguridad
+de los vecinos de la zona.
+- Control de que el vallado se ha ejecutado según lo propuesto en la presente Resolución.
+- Control de la implantación de las medidas preventivas, de protección y correctoras previstas para garantizar la
+menor afección a la fauna.
+- Control de la correcta ejecución de las medidas compensatorias.
+- Control sobre los movimientos de tierras realizados, posibles aportes o vertidos. Medidas para evitar fenómenos
+erosivos y de pérdida de suelo, así como de adecuada canalización de las escorrentías.
+- Control de las medidas preventivas encaminadas a la minimización de polvo y otros contaminantes a la atmósfera.
+- Control de la correcta gestión de todos los residuos generados durante la construcción del proyecto, con especial
+atención a los residuos peligrosos y a los contratos suscritos con los gestores de residuos.
+- Control del desempeño correcto de la intervención arqueológica.
+b) Durante la fase de funcionamiento del proyecto:
+- Control de la eficacia de las medidas preventivas, de protección y correctoras propuestas por el promotor en el
+Documento Ambiental.
+- En caso de control vegetación con uso de ganado ovino, descripción carga ganadera, fechas y localización.
+- Control de la correcta ejecución de las medidas compensatorias y de la presentación de la documentación justificativa.
+- Comprobación de que la aplicación del PVSA y el PSEF es correcta.
+- La no utilización de herbicidas, plaguicidas, insecticidas, rodenticidas y otros productos químicos.
+- Control de la correcta gestión de los residuos generados durante la fase de explotación del proyecto, con especial
+atención a los residuos peligrosos, y a la validez de los contratos suscritos con los diferentes gestores de residuos.
+c) Durante el desmantelamiento del proyecto, tras la finalización de su vida útil o cese de la actividad: control de los
+extremos previstos en el apartado 4.12 de la presente resolución.
+5.2. Plan de Seguimiento Específico de Fauna (PSEF).
+Se considera necesaria la implantación de un PSEF desde la fase de construcción y que se extenderá durante la
+vida útil de la explotación. El desarrollo del mismo debe estar en manos de una empresa totalmente independiente
+de la responsable del proyecto. En el PSEF deberán constar, al menos, los siguientes puntos:
+- Previo a las obras y en época fenológica adecuada, se realizará un muestreo de campo exhaustivo en la zona
+de actuación y su área de influencia (1 kilómetro), así como en las masas forestales circundantes o de ribera, por
+técnico especialista, con el fin de descartar la posible presencia de nidos, lugares de cría y otros elementos del
+medio que puedan servir de refugio a la fauna.
+- Censo y seguimiento de avifauna (buffer de 3 kilómetros desde el emplazamiento) durante la fase de construcción
+y durante los cinco primeros años de explotación, pudiendo prorrogarse el mismo en base a resultados.
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42086
+- Estudio de la actividad de quirópteros integrado en el plan de vigilancia de los parques eólicos (en consonancia con
+lo establecido en la DIA del Parque Eólico Villanueva de la Jara 4).
+- Seguimiento en el área de implantación del plan de diversificación y mejora del paisaje agrario tradicional y fomento
+de aves esteparias, para evaluar los indicadores de eficacia (se incluirá censo en parcelas testigo).
+- Seguimiento de mortalidad de fauna a lo largo de los vallados perimetrales y en el interior del recinto de la planta
+solar, mediante transectos para la búsqueda de cadáveres en interior, que pueden venir apoyados por el empleo de
+otros métodos específicos (como perros entrenados para su detección) comprobando si hay presencia de individuos
+muertos o atrapados, que deberá ser subsanado de forma inmediata. Los accesos, arquetas o carreteras se revisarán
+para detectar puntos negros por atropello y caída y la estación de media tensión por posibles electrocuciones. La
+periodicidad del seguimiento será al menos quincenal, cubriendo la longitud de los vallados e interior de instalaciones
+solares, durante los tres primeros años y en base a resultados, se revisará frecuencia.
+- Seguimiento de la utilización de la superficie de las instalaciones solares por parte de la fauna, aprovechando la
+búsqueda de cadáveres, realizando también una búsqueda de rastros de fauna y avistamientos. Debe recogerse en
+un apartado específico en el plan de vigilancia.
+- Caracterización faunística mediante censos de la misma naturaleza con periodicidad bianual en los cinco primeros
+años de explotación, en la zona próxima a la de actuación (parcelas testigo) y de las mismas características con
+respecto al uso del suelo actual a ocupar por el complejo solar que permita el estudio comparativo del uso que la
+fauna silvestre hace del hábitat modificado y de su respuesta a la nueva situación.
+Antes de la autorización sustantiva de construcción, se presentará al órgano sustantivo con copia al órgano ambiental
+el PVSA y el PSEF detallado con estas indicaciones, con información digital de transectos, puntos de observación,
+etc. Se incluirá el seguimiento durante la fase de obras y durante la fase de explotación, así como los resultados de
+la prospección de fauna previa a las obras en formato digital.
+Durante la fase de explotación, se presentarán informes anuales del PVSA y del PSEF que incluyan los resultados
+de seguimiento de la fauna y la mortalidad, así como del mantenimiento y eficacia de medidas compensatorias,
+también en soporte digital.
+La cartografía de metodologías y resultados de censos se presentarán en formato digital (tabla Excel, archivo
+shapefile o similar).
+Se recuerda que, en base a este seguimiento, podrán aplicarse medidas adicionales y/o complementarias de
+protección de la fauna de acuerdo con el artículo 69 de la Ley 9/1999 de Conservación de la Naturaleza, entre las
+que podrán incluirse: estudios más exhaustivos, limitaciones temporales en fase de construcción de la instalación,
+etc.
+Sexto. Documentación adicional.
+El promotor de este proyecto deberá presentar ante el órgano sustantivo y ambiental, en formato digital, la siguiente
+documentación:
+a) Antes de la autorización sustantiva:
+- Documento descriptivo de la metodología de aplicación del PVSA y del PSEF, que deberá contar con visto bueno
+del órgano ambiental.
+- Memoria de definición y concreción de las medidas compensatorias establecidas junto a presupuesto detallado,
+así como aquellos acuerdos y trámites necesarios para su puesta en funcionamiento en caso necesario, que deberá
+contar con visto bueno del órgano ambiental.
+- Plan de autoprotección de incendios, con justificante de presentación ante los órganos competentes de acuerdo a
+lo indicado en el apartado 4.7.
+b) Antes del inicio de las obras (una vez autorizado el proyecto):
+- Designación por parte del promotor del responsable medioambiental para el cumplimiento del PVSA, el cual deberá
+avisar al órgano ambiental y sustantivo de la fecha de inicio de las obras con una antelación mínima de 10 días.
+- Dado que en ocasiones la tecnología planteada durante el documento ambiental evoluciona hasta el momento
+definitivo de la construcción de las instalaciones (cambio del modelo de placas solares, reajuste de la disposición de
+los módulos dentro de las mismas parcelas...), el promotor deberá hacer partícipe tanto al órgano sustantivo como
+ambiental de cualquier modificación de lo previsto en el EsIA -previamente a su materialización- para que se evalúe
+si se trata de una modificación sustancial o no, así como proporcionar (en su caso) la cartografía de detalle definitiva.
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42087
+- Resolución favorable del Delegación Provincial de Educación, Cultura y Deportes conforme a lo indicado en el
+apartado 4.9. de la presente Resolución.
+- Autorización de la Delegación Provincial de Fomento en relación al acceso al proyecto desde la carretera CM-220.
+- Acta o informe de replanteo de las obras y los corredores con los Agentes Medioambientales de la zona, así como
+del jalonamiento del ámbito mínimo imprescindible para la circulación de la maquinaria pesada, evitando de esta
+forma ocupar más terreno del necesario. El replanteo de las obras incluirá en campo también la superficie ocupada
+por el vallado y la traza de la zanja subterránea de evacuación.
+- Documento de ejecución del muestreo de campo exhaustivo previo en la zona de actuación y su área de influencia,
+así como en las masas forestales circundantes o de ribera, con el fin de detectar posible presencia de aves nidificando
+en la zona y en sus inmediaciones y establecer las medidas preventivas necesarias.
+- Documento de detalle de ejecución del Plan de Restauración e integración paisajística.
+- Autorizaciones pertinentes de la Confederación Hidrográfica del Júcar, de acuerdo con lo indicado en el apartado
+4.3.
+- Licencias municipales que procedan (llevan implícita la calificación urbanística).
+- Copia de la comunicación de inicio de actividades que conllevan producción de residuos, según la Ley 7/2022, de
+8 de abril, de residuos y suelos contaminados para una economía circular, así como de los contratos establecidos
+con los diferentes gestores autorizados para la retirada de los residuos generados y almacenados en la explotación,
+con especial atención a los diferentes tipos de residuos peligrosos.
+c) Antes de la obtención de la autorización sustantiva de explotación (una vez finalizadas las obras):
+- La fecha de inicio de la puesta en marcha de la actividad se comunicará por parte del responsable del PVSA con
+una antelación mínima de 10 días.
+- Informe de vigilancia y seguimiento ambiental a la finalización de las obras, que describa las actuaciones realizadas
+y el estado de la zona tras las obras, en el que se deberá incluir, el detalle del estado de implantación de las medidas
+compensatorias (mediante memoria descriptiva y anejo fotográfico), un informe acerca del estado de los caminos y/o
+carreteras afectadas durante las obras, una evaluación de las Medidas de Restauración acometidas y los informes
+de situación en virtud del Real Decreto 9/2005.
+d) Anualmente, desde el inicio de la actividad y durante toda la vida útil de la instalación:
+- Informes del PVSA y del PSEF, en el primer trimestre del año siguiente.
+e) Trascurridos tres meses tras la finalización de la vida útil del proyecto o del cese de la actividad: plan de restauración
+integral de los terrenos afectados.
+Séptimo. Conclusión.
+Como consecuencia del análisis realizado, esta Delegación Provincial de la Consejería de Desarrollo Sostenible
+de Cuenca, en virtud del Decreto 112/2023, de 25 de julio, por el que se establece la estructura orgánica y las
+competencias de la Consejería de Desarrollo Sostenible (modificado por el Decreto 6/2024, de 20 de febrero), y
+en el ejercicio de las atribuciones conferidas por la Resolución de 24 de mayo de 2024, de la Dirección General
+de Calidad Ambiental, por la que se delegan competencias en las delegaciones provinciales de la Consejería
+de Desarrollo Sostenible, conforme a la Ley 21/2013, de 9 de diciembre, de Evaluación Ambiental, resuelve que
+el proyecto “planta solar fotovoltaica híbrida HFV Villanueva de la Jara 2” (Exp. PRO-CU-24-1389) no necesita
+someterse a una Evaluación de Impacto Ambiental Ordinaria por estimarse que no tiene efectos significativos en el
+medio ambiente, siempre que se cumplan las medidas ambientales y de seguimiento que propone el promotor y los
+requisitos ambientales que se desprenden del presente informe de impacto ambiental.
+La Ley 2/2020, dispone en el artículo 4.3.e) que el informe de impacto ambiental tiene carácter preceptivo y determinante.
+Esta Resolución se hará pública a través del Diario Oficial de Castilla-La Mancha y de la sede electrónica de la
+Consejería de Desarrollo Sostenible (https://neva.jccm.es/nevia), tal y como se contempla en el artículo 54.3 de la
+Ley 2/2020.
+El presente Informe de Impacto Ambiental perderá su vigencia y cesará en la producción de los efectos que le son
+propios en el plazo máximo de cuatro años desde su publicación en el Diario Oficial de Castilla-La Mancha, salvo
+que se hubiera autorizado el proyecto y comenzado su ejecución, de acuerdo con el artículo 54.4 de la Ley 2/2020.
+El promotor podrá solicitar prorroga de vigencia antes de que transcurra el plazo de la misma, la cual se podrá
+conceder, en su caso, por dos años adicionales, contados a partir de la finalización del plazo inicial de vigencia, para
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42088
+lo cual se estará a lo marcado en el artículo 55 de la Ley 2/2020. En el caso de producirse la caducidad, el promotor
+deberá iniciar nuevamente el procedimiento de evaluación de impacto ambiental simplificada del proyecto.
+De conformidad con el artículo 54.5 de la Ley 2/2020, el presente informe de impacto ambiental no será objeto de
+recurso alguno sin perjuicio de los que pudieran proceder en vía administrativa o judicial frente al acto futuro de
+autorización del proyecto, en su caso.
+Por último, y de conformidad con el artículo 56 de la Ley 2/2020, el órgano sustantivo, en el plazo de quince días
+hábiles desde que adopte la decisión de autorizar o denegar el proyecto, remitirá al Diario Oficial de Castilla-La
+Mancha, un extracto del contenido de dicha decisión para su publicación. Asimismo, publicará en su sede electrónica
+la decisión sobre la autorización o denegación del proyecto y una referencia al Diario Oficial de Castilla-La Mancha
+en el que se ha publicado este Informe de Impacto Ambiental.
+Octavo. Otras consideraciones.
+- El promotor deberá comunicar al órgano ambiental la fecha de comienzo de la ejecución del proyecto o actividad,
+así como su cese parcial o total y el traspaso de su titularidad, en su caso.
+- Cualquier modificación que afecte a las características del proyecto será consultada previamente al órgano
+ambiental, de forma que se valore la necesidad de someterla a evaluación de impacto ambiental porque así lo
+establezca la legislación.
+- La presente declaración de impacto ambiental no exime de obtener los informes y autorizaciones pertinentes de
+otras Administraciones, especialmente las relativas a la normativa urbanística y licencias municipales.
+- Durante el desarrollo de la actividad deberán observarse las disposiciones de la Ley 31/1995, de Prevención de
+Riesgos Laborales.
+Cuenca, 25 de noviembre de 2026
+El Delegado Provincial
+JOSÉ IGNACIO BENITO CULEBRAS
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42089
+Anexo I: Croquis de la “PSF HFV Villanueva de la Jara 2” y los aerogeneradores hibridados con
+la planta en el término municipal de Villanueva de la Jara (Cuenca)

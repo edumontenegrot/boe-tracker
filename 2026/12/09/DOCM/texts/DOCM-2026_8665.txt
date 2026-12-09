@@ -1,0 +1,138 @@
+AÑO XLV Núm. 235 9 de diciembre de 2026 42066
+III.- OTRAS DISPOSICIONES Y ACTOS
+Consejería de Desarrollo Sostenible
+Resolución de 01/12/2026, de la Dirección General de Transición Energética, sobre modificación de la
+instalación solar termoeléctrica denominada Helios II infraestructuras auxiliares y de evacuación. (Referencia:
+2702-1/00019). [2026/8665]
+Visto el expediente incoado en la Delegación Provincial de Desarrollo Sostenible en Ciudad Real y su informe,
+y el informe del Servicio de Instalaciones y Tecnologías Energéticas para la modificación de la instalación solar
+termoeléctrica denominada “Helios II”, con las siguientes características:
+- Referencia: 2702-1/00019-M1 (DP: Referencia: 13270300007).
+- Peticionario: Helios II Hyperion Energy Investments, S.A. – NIF: A85588523
+- Documentación Técnica: Adenda al proyecto constructivo de la planta solar térmica de 50 MW con tecnología de
+colectores cilíndros-parabólicos para la producción de energía eléctrica en el t.m. de Puerto Lápice y otros (Ciudad
+Real). Helios 2 TES, firmado por Sergio Luengo Ponce.
+- Características tras la modificación: Con esta adenda se pretende la integración en la planta de un sistema sales de
+almacenamiento térmico (TES, Thermal Energy Storage), diseñado para extender la operación de la planta durante
+las noches o cuando no se dispone de radiación solar suficiente en la instalación existente Helios 1. El sistema
+de almacenamiento térmico en sales fundidas está proyectado con una capacidad de almacenamiento de 285
+MWht durante dos horas, equivalente a 100 MWhe, y una autonomía máxima de almacenamiento de dos horas. Su
+funcionamiento abarca potencias de intercambio del orden de 130 MW, operando a temperaturas características de
+290 ºC en el tanque frío y 380 ºC en el caliente. No hay cambios en el bloque de potencia de la central termosolar.
+Además de una serie de instalaciones auxiliares, se pretende instalar dos tanques de sales fundidas: un tanque de
+almacenamiento de sales fundidas “frías” y otro “calientes”. Este almacenamiento permite acumular el calor captado
+en el campo termosolar, transfiriéndolo del aceite térmico a unas sales fundidas mediante un intercambiador de calor
+en el que el calor sensible del aceite se transfiere aumentando el calor sensible de las sales fundidas. No hay cambio
+de fase en el aceite ni en las sales. El sistema de almacenamiento térmico ocupará una superficie de 2.080 m²
+Nota: La anterior descripción tiene carácter meramente indicativo. Para una descripción detallada de la misma se
+deberá acudir a la documentación técnica que se encuentra en el expediente.
+- Ubicación: Parcela 62 del polígono 20 en el término municipal de Puerto Lápice (Ciudad Real).
+- Finalidad: Incorporación del almacenamiento térmico a la planta solar termoeléctrica denominada “Helios II”.
+Antecedentes de hecho.
+Primero: Con fecha 14/11/2008 se dicta Resolución de la Dirección General de Industria, Energía y Minas de
+autorización administrativa y aprobación de proyecto de construcción de instalaciones de conexión de la central
+solar termoeléctrica Helios II.
+Segundo: Con fecha 08/03/2010 se dicta Resolución de la Dirección General de Industria, Energía y Minas de
+Modificación de la Resolución de 14/11/2008 de autorización administrativa y aprobación de proyecto de construcción
+de instalaciones de conexión de la central solar termoeléctrica Helios II.
+Tercero: Helios II Hyperion Energy Investments, S.A., solicitó con fecha 09/07/2026, modificación de autorización
+administrativa previa y autorización administrativa de construcción de las instalaciones de referencia. Helios II
+Hyperion Energy Investments, S.A., es titular de la Central Solar Termoeléctrica “Helios II”, de 50 MW de potencia
+instalada, y cuenta con autorización de explotación otorgada por Resolución de 4 de junio de 2012. Referencia:
+2702-1/00019.
+Cuarto: Respecto al cumplimiento de la normativa de evaluación de impacto ambiental, se realizó al Servicio de
+Calidad Ambiental consulta sobre la modificación, el cual, en su informe de 7/10/2026 (ref.: CR-5343/07), concluyó
+que:
+“la DIA original (Resolución de 03/04/2008), así como su modificación (Resolución de 09/11/2017), ya contemplaba
+expresamente la implantación de un sistema de almacenamiento de energía calorífica mediante tanques de sales
+fundidas. Si bien dicho sistema no llegó a ejecutarse en la fase inicial de construcción, sus potenciales impactos
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42067
+ambientales fueron debidamente evaluados y quedan integrados en el alcance de la DIA en vigor. Por tanto, la
+ejecución actual del sistema TES no constituye una modificación sustancial y cuenta con plena cobertura en la
+evaluación ambiental aprobada.”
+Quinto: En cumplimiento de lo establecido en el Decreto 80/2007, de 19 de junio, por el que se regulan los
+procedimientos de autorización de instalaciones de energía eléctrica a tramitar por la Junta de Comunidades de
+Castilla-La Mancha y su régimen de revisión e inspección, se remitieron las correspondientes separatas a las
+siguientes Administraciones públicas, organismos y, en su caso, empresas de servicio público o de servicios de
+interés general que fueron identificadas por el peticionario como bienes o servicios a su cargo afectadas por la
+instalación:
+- Envío de separata de afección al Ayuntamiento de Arenas de San Juan el 22/09/2026. No se recibe respuesta en
+el plazo establecido.
+- Envío de separata de afección al Ayuntamiento de Villarta de San Juan el 22/09/2026. No se recibe respuesta en
+el plazo establecido.
+- Envío de separata de afección al Ayuntamiento de Puerto Lápice el 22/09/2026. No se recibe respuesta en el plazo
+establecido.
+Sexto: La Delegación Provincial de Desarrollo Sostenible en Ciudad Real cumplió con lo establecido en la resolución
+de 3/9/2019, de la Dirección General de Transición Energética, sobre delegación de competencias en los/as
+delegados/as provinciales de la Consejería de Desarrollo Sostenible y ha elaborado con fecha 21/10/2026 informe
+favorable a la solicitud realizada.
+Séptimo: El Servicio de Instalaciones y Tecnologías Energéticas ha emitido informe favorable a las solicitudes
+realizadas.
+A estos antecedentes de hecho son aplicables los siguientes:
+Fundamentos de derecho.
+Primero: Esta Dirección General de Transición Energética es el órgano competente para la autorización administrativa
+previa y autorización administrativa de construcción de este tipo de instalaciones según lo establecido en el Decreto
+112/2023, de 25 de julio, por el que se establece la estructura orgánica y las competencias de la Consejería de
+Desarrollo Sostenible.
+Segundo: Justificación de la resolución.
+El expediente contiene la documentación necesaria para la autorización administrativa previa y autorización
+administrativa de construcción de la instalación y su tramitación se ha realizado según lo establecido en el Decreto
+80/2007, de 19/6/2007, por el que se regulan los procedimientos de autorización de instalaciones de energía eléctrica
+a tramitar por la Junta de Comunidades de Castilla-La Mancha y su régimen de revisión e inspección y demás
+normativa de aplicación.
+Conforme al procedimiento establecido en el Decreto 80/2007, de 19-06-2007, por el que se regulan los procedimientos
+de autorización de instalaciones de energía eléctrica a tramitar por la Junta de Comunidades de Castilla-La Mancha
+y su régimen de revisión e inspección, no se precisa la realización del trámite de información pública.
+Respecto del conjunto de alegaciones, informes y condicionados presentados, a la vista de la documentación
+aportada, se entiende que no existe alguna que impida otorgar la autorización administrativa previa y autorización
+administrativa de construcción solicitadas.
+Cumplidos los trámites reglamentarios y analizada la documentación presentada.
+Vistos el Decreto 112/2023; la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico; la Ley 2/2020, de 7 de febrero, de
+Evaluación Ambiental de Castilla-La Mancha; el Decreto 80/2007; la ley 39/2015, de 1 de octubre, del Procedimiento
+Administrativo Común de las Administraciones Públicas y demás legislación concordante de aplicación.
+
+AÑO XLV Núm. 235 9 de diciembre de 2026 42068
+En su virtud Resuelve: Otorgar a Helios II Hyperion Energy Investments, S.A., la autorización administrativa previa y
+de construcción de la modificación de las instalaciones eléctricas de referencia, con las características anteriormente
+indicadas, sujeta a las siguientes condiciones:
+Primera: Las autorizaciones otorgadas se entienden sin perjuicio de otras concesiones y autorizaciones que sean
+necesarias en aplicación de la legislación que le afecte y, en especial, aquéllas relativas a la ordenación del territorio
+y al medio ambiente, no eximiendo del cumplimiento del resto de requisitos y obligaciones previstas en la legislación
+vigente.
+Segunda: El titular de la instalación tendrá en cuenta para su ejecución las condiciones impuestas por los Organismos
+que las han establecido, las cuales han sido puestas en su conocimiento y aceptadas expresamente por él.
+Tercera: Cualquier modificación que afecte a las características técnicas básicas de la instalación proyectada o
+modifique la afección a terceros requerirá la valoración por parte de la Delegación Provincial, sobre la necesidad de
+obtener o no una nueva Autorización Administrativa Previa y/o Autorización Administrativa de Construcción.
+Cuarta: Estas autorizaciones producirán los efectos previstos en la normativa procedimental de aplicación a este tipo
+de instalaciones, y su vigencia se encuentra supeditada a la cumplimentación y obtención, por parte del solicitante,
+del resto de trámites y requisitos necesarios para la efectiva conexión de la instalación objeto de la misma.
+Quinta: Se cumplirá lo establecido en la Resolución de 03/04/2008, así como su modificación (Resolución de
+09/11/2017), por la que se formula declaración de impacto ambiental del proyecto, así como el resto de informes
+emitidos por el órgano ambiental, en el marco de lo dispuesto en la normativa básica aplicable y en la Ley 2/2020,
+de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha y demás normativa autonómica de aplicación.
+Sexta: Se concede un plazo de dos años, para la ejecución del proyecto a partir de la fecha de la presente resolución.
+Dicho plazo podrá ser ampliado previa solicitud motivada del titular.
+Séptima: El incumplimiento de las condiciones y requisitos establecidos en las autorizaciones o la variación sustancial
+de los presupuestos que determinaron su otorgamiento podrán dar lugar a su revocación, previa audiencia del
+interesado o interesada.
+A efectos de lo establecido en el artículo 21.4 de la Ley 24/2013 en cuanto a la variación sustancial de los
+presupuestos determinantes del otorgamiento de la presente autorización, habrá de tenerse en cuenta, en particular,
+el mantenimiento de las condiciones que han permitido considerar acreditados los requisitos de capacidad legal,
+técnica y económico-financiera.
+Esta resolución no agota la vía administrativa y contra la misma cabe recurso de alzada ante la persona titular
+de la Consejería de Desarrollo Sostenible en el plazo máximo de un mes contado a partir del día siguiente al de
+su notificación, de conformidad con los artículos 121 y 122 de la Ley 39/2015, de 1 de octubre, de Procedimiento
+Administrativo Común de las Administraciones Públicas.
+De conformidad con lo establecido en el artículo 14 de la Ley 39/2015, de 1 de octubre, la interposición de cualquier
+recurso deberá realizarse a través de medios electrónicos cuando los sujetos (o sus representantes) tengan
+obligación de relacionarse con las Administraciones Públicas por medios electrónicos, a través del correspondiente
+trámite electrónico disponible en la sede electrónica de la Junta de Comunidades de Castilla-La Mancha:
+https://www.jccm.es, código RKGU (apartado “Tramitación Online”).
+Aquellas personas interesadas no obligadas a relacionarse por medios electrónicos con la Administración podrán
+utilizar esa misma vía, sin perjuicio de que pueda utilizar cualquier otra de las recogidas en el artículo 16.4 de la Ley
+39/2015, de 1 de octubre.
+Toledo, 1 de diciembre de 2026
+El Director General de Transición Energética
+ALIPIO GARCÍA RODRÍGUEZ
