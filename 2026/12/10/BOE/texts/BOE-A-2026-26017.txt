@@ -1,0 +1,143 @@
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 306 Jueves 10 de diciembre de 2026 Sec. III. Pág. 168716
+III. OTRAS DISPOSICIONES
+UNIVERSIDADES
+26017 Resolución de 30 de noviembre de 2026, de la Universidad de Castilla-La
+Mancha, por la que se publica la modificación del plan de estudios de
+Graduado o Graduada en Ingeniería de Tecnologías de Telecomunicación.
+Habiéndose emitido, con fecha 15 de septiembre de 2026, resolución favorable del
+Consejo de Universidades referente a la solicitud de modificación del plan de estudios
+del Grado en Ingeniería de Tecnologías de Telecomunicación por la Universidad de
+Castilla-La Mancha, y acordado el carácter oficial del título por el Consejo de Ministros
+en su reunión de 29 de enero de 2016 (publicado en el BOE de 19 de febrero de 2016,
+por Resolución de la Secretaría General de Universidades, de 3 de febrero de 2016).
+Este Rectorado, de acuerdo con lo previsto en el artículo 8.3 de la Ley
+Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, y en el artículo 27.4 del
+Real Decreto 822/2021, de 28 de septiembre, por el que se establece la organización de
+las enseñanzas universitarias y del procedimiento de aseguramiento de su calidad, ha
+resuelto publicar la modificación del plan de estudios conducente a la obtención del título
+de Grado en Ingeniería de Tecnologías de Telecomunicación por la Universidad de
+Castilla-La Mancha.
+El plan de estudios quedará estructurado según consta en el anexo de esta
+resolución.
+Ciudad Real, 30 de noviembre de 2026.–El Rector, José Julián Garde López-Brea.
+ANEXO
+PLAN DE ESTUDIOS DE GRADO EN INGENIERÍA DE TECNOLOGÍAS
+DE TELECOMUNICACIÓN
+RAMA DE CONOCIMIENTO: INGENIERÍA Y ARQUITECTURA
+Campo de estudio: Ingeniería eléctrica, ingeniería electrónica e ingeniería
+de la telecomunicación
+Centros de impartición: Escuela Politécnica de Cuenca
+Distribución general del plan de estudios
+Tipo de materia ECTS
+Formación Básica (FB). 60
+Obligatorias (OB). 132
+Optativas (OP). 30
+Trabajo Fin de Grado (TFG). 18
+Créditos Totales. 240
+71062-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 306 Jueves 10 de diciembre de 2026 Sec. III. Pág. 168717
+Correspondencia entre asignaturas básicas del plan con materias básicas de la Rama de Conocimiento a la que
+se adscribe el título
+Asignaturas Carácter ECTS Campo de estudio
+Fundamentos de Matemática I. FB 6 Ingeniería eléctrica, ingeniería electrónica e ingeniería de la telecomunicación.
+Fundamentos de Matemática II. FB 6 Ingeniería eléctrica, ingeniería electrónica e ingeniería de la telecomunicación.
+Fundamentos de Física I. FB 6 Ingeniería eléctrica, ingeniería electrónica e ingeniería de la telecomunicación.
+Ciencias económicas, administración y dirección de empresas, márquetin, comercio,
+Gestión Empresarial. FB 6
+contabilidad y turismo.
+Componentes y Circuitos. FB 6 Ingeniería eléctrica, ingeniería electrónica e ingeniería de la telecomunicación.
+Fundamentos de Matemática III. FB 6 Ingeniería eléctrica, ingeniería electrónica e ingeniería de la telecomunicación.
+Análisis de Sistemas. FB 6 Ingeniería eléctrica, ingeniería electrónica e ingeniería de la telecomunicación.
+Fundamentos de Física II. FB 6 Ingeniería eléctrica, ingeniería electrónica e ingeniería de la telecomunicación.
+Informática. FB 6 Ingeniería Informática y de Sistemas.
+Dispositivos Electrónicos. FB 6 Ingeniería eléctrica, ingeniería electrónica e ingeniería de la telecomunicación.
+Estructura del plan de estudios por materias y asignaturas
+Módulo Materia Asignatura ECTS Carácter
+Fundamentos de Matemáticas I. 6 FB
+Fundamentos Matemáticos. Fundamentos de Matemáticas II. 6 FB
+Fundamentos de Matemáticas III. 6 FB
+Fundamentos de Física I. 6 FB
+Fundamentos Físicos.
+Fundamentos de Física II. 6 FB
+Formación Básica.
+Componentes y Circuitos. 6 FB
+Fundamentos de Electrónica.
+Dispositivos Electrónicos. 6 FB
+Empresa. Gestión Empresarial. 6 FB
+Fundamentos de Informática. Informática. 6 FB
+Fundamentos de Comunicaciones. Análisis de Sistemas. 6 FB
+Fundamentos de Informática. Programación. 6 OB
+Teoría de la Comunicación. 6 OB
+Medios de Transmisión. 6 OB
+Fundamentos de Comunicaciones.
+Comunicaciones. 6 OB
+Infraestructuras de Telecomunicación. 6 OB
+Común de Telecomunicaciones.
+Electrónica I. 6 OB
+Electrónica. Electrónica II. 6 OB
+Sistemas Electrónicos Digitales. 6 OB
+Redes de Comunicaciones I. 6 OB
+Telemática.
+Redes de Comunicaciones II. 6 OB
+71062-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 306 Jueves 10 de diciembre de 2026 Sec. III. Pág. 168718
+Módulo Materia Asignatura ECTS Carácter
+Ingeniería Acústica. 6 OB
+Acústica. Ruido y Vibraciones. 6 OB
+Acústica Arquitectónica. 6 OB
+Procesado de la Señal Audiovisual. 6 OB
+Audiovisual. Equipos y Estudios de Audio y Vídeo. 6 OB
+Tecnología específica en Sonido e
+Imagen.
+Sistemas Audiovisuales. 6 OB
+Grabación y Edición de Eventos Audiovisuales. 6 OP
+Acústica Aplicada. 6 OP
+Ampliación de Sonido e Imagen.
+Equipos Audiovisuales en Electromedicina. 6 OP
+Animación Digital. 6 OP
+Procesado y Transmisión. 6 OB
+Sistemas.
+Sistemas de Telecomunicación. 6 OB
+Comunicaciones Ópticas. 6 OB
+Antenas y Radiocomunicaciones. 6 OB
+Comunicaciones.
+Microondas. 6 OB
+Tecnología específica en Sistemas
+de Telecomunicación.
+Comunicaciones Móviles. 6 OB
+Seguridad en las Comunicaciones. 6 OP
+Sensores y Redes Inalámbricas de Sensores. 6 OP
+Ampliación de Sistemas de
+Comunicación.
+Software de Comunicaciones. 6 OP
+Sistemas de Posicionamiento y Radiolocalización. 6 OP
+Tecnología Electrónica. 6 OP
+Producción y Comunicación Audiovisual. 6 OP
+Complementos. Complementos de Ingeniería. Biometría. 6 OP
+Aplicaciones Interdisciplinares en Telecomunicación. 6 OP
+Prácticas Académicas Externas. 6 OP
+Trabajo Fin de Grado. Trabajo Fin de Grado. Trabajo Fin de Grado. 18 TFG
+FB = Formación Básica; OB = Obligatorio; OP = Optativo; TFG = Trabajo Fin de Grado.
+Se deberá realizar obligatoriamente una de las dos menciones propuestas en el plan
+de estudios:
+Mención en Sonido e Imagen.
+Mención en Sistemas de Telecomunicación.
+71062-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+https://www.boe.es BOLETÍN OFICIAL DEL ESTADO D. L.: M-1/1958 - ISSN: 0212-033X
