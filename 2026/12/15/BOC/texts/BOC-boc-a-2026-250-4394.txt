@@ -1,0 +1,1707 @@
+Boletín Oficial de Canarias núm. 250 46051 Martes 15 de diciembre de 2026
+III. Otras Resoluciones
+Consejería de Transición Ecológica y Energía
+4394 Dirección General de Calidad Ambiental.- Resolución de 18 de agosto de 2026,
+por la que se formula el Informe de Impacto Ambiental del proyecto denominado
+“Instalación de Almacenamiento de Electricidad Baterías (BESS) Villa BESS y
+Villa BESS 2”, promovido por Merak Storage 4, S.L., en el término municipal de
+Santa Úrsula, Tenerife.- Expte. 33/2025-0630123518.
+ANTECEDENTES
+1.º) Con fecha 26 de julio de 2024 (CTEE/71906), la entidad Medano Ingenieros, S.L.,
+en representación de Merak Storage 4, S.L., presentó ante la Dirección General de Energía
+(en adelante, DGE) la solicitud de autorización administrativa del proyecto denominado
+“Instalación de almacenamiento de electricidad mediante baterías (BESS) Villa BESS”, de
+15 MW de potencia y cuatro horas de duración, en el término municipal de Santa Úrsula,
+isla de Tenerife. La solicitud se acompañó de la documentación correspondiente, entre la
+que figuraba el documento ambiental del proyecto (en adelante, DA).
+La documentación inicialmente presentada contemplaba una reserva de capacidad de
+evacuación para una posible ampliación adicional de 15 MW. Con fecha 30 de julio de
+2024, la DGE comunicó la admisión a trámite de la solicitud.
+Posteriormente, tras obtener la entidad promotora un segundo punto de acceso y
+conexión de 15 MW en la subestación Cuesta la Villa, se acordó tramitar conjuntamente
+ambas instalaciones mediante un único proyecto, denominado “Villa BESS y Villa BESS 2”,
+con una potencia total de 30 MW.
+2.º) Con fecha 12 de junio de 2025 (CTEE/6405), la DGE, en calidad de órgano
+sustantivo, remitió a la entonces Dirección General de Transición Ecológica y Lucha contra
+el Cambio Climático, actual Dirección General de Calidad Ambiental (en adelante, DGCA),
+la solicitud de inicio del procedimiento de evaluación de impacto ambiental simplificado
+del proyecto, de conformidad con el artículo 45 de la Ley 21/2013, de 9 de diciembre, de
+evaluación ambiental, acompañada de la siguiente documentación:
+- Proyecto de almacenamiento de electricidad mediante baterías (BESS) de 15 MW (4
+horas) “Villa BESS” y de 15 MW (4 horas) “Villa BESS 2”, de diciembre de 2024, redactado
+y firmado electrónicamente el 13 de enero de 2025 por D. Sergio Albarrán Castro, Ingeniero
+Técnico Industrial Eléctrico, colegiado n.º 385.
+- DA del proyecto conjunto “Villa BESS y Villa BESS 2”, fechado en enero de 2025,
+redactado por DC Servicios Ambientales, y firmado electrónicamente el 15 de enero
+de 2025 por D. José Francisco Domínguez Yanes, Director Técnico de la empresa DC
+Servicios Ambientales.
+3.º) Con fecha 4 de julio de 2025 (CTEE/7474), la DGCA requirió a la DGE la subsanación
+de la documentación remitida, al no quedar acreditada adecuadamente la representación de
+la entidad promotora a efectos de notificaciones administrativas.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46052 Martes 15 de diciembre de 2026
+4.º) Con fecha 14 de julio de 2025 (CTEE/74657), Merak Storage 4, S.L. presentó ante la
+DGE una declaración responsable relativa al sometimiento del proyecto al procedimiento
+de evaluación de impacto ambiental simplificado.
+5.º) Con fecha 14 de mayo de 2026, Merak Storage 4, S.L. solicitó ante la DGCA
+el acceso y la obtención de copia de los informes sectoriales obrantes en el expediente,
+al amparo de lo previsto en el artículo 53.1.a) de la Ley 39/2015, de 1 de octubre, del
+Procedimiento Administrativo Común de las Administraciones Públicas.
+6.º) Con fecha 12 de junio de 2026, durante el análisis técnico del expediente, la DGCA
+solicitó informe al Ayuntamiento de Santa Úrsula acerca de la viabilidad ambiental y
+territorial de la implantación del proyecto en los distintos emplazamientos correspondientes
+a las alternativas descritas en el DA.
+7.º) Con fecha 2 de julio de 2026, Merak Storage 4, S.L. presentó ante la DGE y la
+DGCA un nuevo estudio de patrimonio cultural, en el que se analizan distintas parcelas
+y emplazamientos vinculados a las alternativas contempladas para la implantación
+del proyecto, a efectos de su incorporación al procedimiento de evaluación de impacto
+ambiental simplificado.
+8.º) Con fecha 10 de julio de 2026, durante el análisis técnico del expediente, la DGCA
+remitió el nuevo estudio de patrimonio cultural a la Dirección Insular de Planificación
+Territorial, Paisaje y Patrimonio Histórico del Cabildo Insular de Tenerife, solicitando
+pronunciamiento sobre su contenido y sobre las posibles afecciones de las alternativas
+analizadas al patrimonio cultural.
+9.º) Con fecha 7 de agosto de 2026 (n.º General: 1684492), la Dirección Insular de
+Planificación Territorial, Paisaje y Patrimonio Histórico del Cabildo Insular de Tenerife
+emitió informe sobre el nuevo estudio de patrimonio cultural, en el que expone que
+no existen afecciones del proyecto sobre el patrimonio cultural en los emplazamientos
+analizados, por lo que las conclusiones alcanzadas resultan compatibles con las distintas
+alternativas consideradas.
+CONSIDERACIONES TÉCNICAS
+Primera.- Objeto y descripción del proyecto.
+El proyecto conjunto “Villa BESS” y “Villa BESS 2” tiene por objeto la implantación
+de dos sistemas de almacenamiento de energía mediante baterías (Battery Energy Storage
+System, BESS), destinados a mejorar la flexibilidad y estabilidad de la red eléctrica,
+permitiendo almacenar energía en periodos de elevada producción y liberarla en momentos
+de mayor demanda, favoreciendo la integración de fuentes renovables en el sistema
+eléctrico.
+La actuación se localiza en el término municipal de Santa Úrsula, isla de Tenerife, sobre
+una parcela con una superficie total de 3.806,70 m². La superficie directamente ocupada por
+las instalaciones de almacenamiento asciende a 1.662,19 m², a la que se añade un viario de
+acceso de 1.255,85 m². La parcela dispone actualmente de cerramiento perimetral mediante
+muro y vallado.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46053 Martes 15 de diciembre de 2026
+El punto central de las instalaciones “Villa BESS” se sitúa en las coordenadas
+UTM ETRS89, huso 28N (EPSG:32628) X: 353.251,17; Y: 3.144.578,15, a una altitud
+aproximada de 342 m sobre el nivel del mar. Las instalaciones se ubican en una parcela con
+referencia catastral 3348211CS5434N0001MT, disponiendo de acceso rodado desde la vía
+pública calle Hermano Pedro.
+La parcela se encuentra integrada en un entorno periurbano caracterizado por la
+coexistencia de usos residenciales, infraestructuras y terrenos sin edificar, circunstancia que
+deberá ser considerada en la valoración de los potenciales efectos ambientales asociados
+al proyecto.
+Cada uno de los sistemas de almacenamiento proyectados, “Villa BESS” y “Villa BESS
+2”, contará con una potencia instalada de 15 MW y una capacidad de almacenamiento
+de 60,191 MWh. Para ello, cada instalación estará integrada por dos (2) transformadores
+BT/MT, cuatro (4) sistemas de conversión de potencia (PCS) y doce (12) contenedores de
+baterías con una capacidad individual de 5.015,96 kWh.
+En conjunto, el proyecto dispondrá de una potencia total instalada de 30 MW y
+una capacidad de almacenamiento de 120,382 MWh, distribuidas en ocho islas de
+almacenamiento. Cada isla estará compuesta por los correspondientes contenedores
+de baterías, sistemas de conversión de potencia e infraestructuras eléctricas auxiliares,
+incluyendo celdas de media tensión, transformadores e inversores.
+La evacuación de la energía almacenada se realizará mediante una línea subterránea de
+media tensión (LSMT) de 20 kV y aproximadamente 219 metros de longitud, que conectará
+las instalaciones con un centro de seccionamiento. Desde este punto, la energía será
+evacuada hasta la subestación eléctrica “Cuesta de la Villa”, titularidad de E-Distribución
+Redes Digitales, S.L.U., actualmente existente y en funcionamiento.
+Segunda.- Modalidad de Evaluación de Impacto Ambiental aplicable al proyecto.
+El proyecto denominado “Instalación de almacenamiento de electricidad mediante
+baterías (BESS) Villa BESS y Villa BESS 2” se encuentra incluido en el grupo 4, “Industria
+energética”, epígrafe n), del Anexo II de la Ley 21/2013, relativo al:
+“Almacenamiento energético stand-alone a través de baterías electroquímicas o con
+cualquier tecnología de carácter hibridado con instalaciones de energía eléctrica”.
+En consecuencia, de conformidad con el artículo 7.2.a) de la Ley 21/2013, el proyecto
+debe someterse al procedimiento de evaluación de impacto ambiental simplificado, que se
+tramita conforme a lo dispuesto en los artículos 45 y siguientes de dicha ley.
+Tercera.- Resultado del trámite de consultas a las Administraciones Públicas
+afectadas y a las personas interesadas.
+A los efectos de lo previsto en el artículo 46 de la Ley 21/2013, con fecha 4 de julio de
+2025 se efectuó el trámite de consultas a las Administraciones públicas afectadas y a las
+personas interesadas, concediéndoles un plazo de veinte (20) días hábiles para formular
+las consideraciones que estimasen oportunas, de conformidad con el apartado 2 del citado
+artículo.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+«Almacenamiento energético stand-alone a través de baterías electroquímicas o con cualquier
+tecnología de carácter hibridado con instalaciones de energía eléctrica».
+En consecuencia, de conformidad con el artículo 7.2.a) de la Ley 21/2013, el proyecto debe
+someterse al procedimiento de evaluación de impacto ambiental simplificado, que se tramita
+conforme a lo dispuesto en los artículos 45 y siguientes de dicha ley.
+TERCERA. Resultado del trámite de consultas a las Administraciones Públicas afectadas y
+a las personas interesadas.
+BoletínA O lfiocsi aelf dece tCosa ndaer ilaos pnúremv.i s2t5o0 en el artículo 46 4d6e0 l5a4 Ley 21/2013, con fecha 4 de juMliaor tdese 1250 d2e5 dsiec iembre de 2026
+efectuó el trámite de consultas a las Administraciones públicas afectadas y a las personas
+interesadas, concediéndoles un plazo de veinte (20) días hábiles para formular las
+consideraciones que estimasen oportunas, de conformidad con el apartado 2 del citado artículo.
+A continuación, se relacionan las Administraciones públicas afectadas y las personas
+A continuación, se relacionan las Administraciones públicas afectadas y las personas interesadas
+interesadas consultadas:
+consultadas:
+Órganos y entidades consultadas. Respuestas recibidas.
+Gobierno de Canarias.
+Consejería de Agricultura, Ganadería, Pesca y Soberanía
+Alimentaria.
+Viceconsejería de Sector Primario.
+Dirección General de Agricultura. 22/09/2025
+Dirección General de Ganadería.
+Consejería de Economía, Industria, Comercio y Autónomos.
+Viceconsejería de Industria, Comercio y Consumo.
+Dirección General de Industria.
+Servicio de Minas.
+Consejería de Obras Públicas, Vivienda y Movilidad.
+Viceconsejería de Infraestructuras.
+Dirección General de Infraestructura Viaria.
+Consejería de Política Territorial, Cohesión Territorial y Aguas.
+Viceconsejería de Emergencias y Aguas.
+Dirección General de Aguas. 13/08/2025
+Dirección General de Emergencias. 23/01/2026
+Viceconsejería de Planificación Territorial y Reto Demográfico.
+Dirección General de Ordenación del Territorio y Cohesión
+Territorial.
+Servicio de Estrategia e Información Territorial 01/09/2025
+Servicio Técnico de Ordenación de Suelo Rústico y Espacios
+Naturales Protegidos.
+Servicio se Planeamiento Territorial Occidental.
+Servicio de Planeamiento Urbanístico Occidental.
+Consejería de Sanidad.
+Dirección General de Salud Pública. 26/07/2025 4
+Consejería de Transición Ecológica y Energía.
+Dirección General de Energía.
+Viceconsejería de Transición Ecológica, Lucha contra el Cambio
+En la dirección https://sede.goCbielrinmodeáctaincaroia sy.o rEg/snedeer/vgeíriafic.a_doc?codigo_nde=
+puede ser comprobada la autenticidad de esta copia, mediante el número de
+documento electrónico siguiente:Servicio de Cambio Climático e Información Ambiental. 05/08/2025
+RP001-000Weg9fck/ZEd9JuI9sdnJGQ==
+Dirección General de Medio Natural.
+Servicio de Biodiversidad.
+Servicio de Planificación del Medio Natural.
+Dirección General de Calidad Ambiental.
+Servicio de Prevención y Control de la Contaminación.
+Servicio de Contaminación de Aguas y Suelos.
+Consejería de Universidades, Ciencia e Innovación y Cultura.
+Viceconsejería de Cultura y Patrimonio Cultural.
+Dirección General de Cultura y Patrimonio Cultural.
+Cabildo Insular de Tenerife.
+Servicio Técnico de Desarrollo Sostenible.
+Servicio Técnico de Seguridad y Protección Civil.
+Servicio Técnico de Gestión Ambiental.
+Servicio Administrativo de Planificación Territorial. 30/09/2025
+Servicio Técnico de Planificación Territorial. 10/09/2025
+01/09/2025
+Servicio Administrativo de Patrimonio Histórico.
+07/08/2026
+Servicio Administrativo de Gestión del Medio Natural y
+31/07/2025
+Seguridad.
+Servicio Administrativo de Proyectos Estratégicos. 29/07/2025
+Servicio Administrativo de Agricultura, Ganadería y Pesca. 28/07/2025
+Servicio Técnico de Estructuras Agrarias. 28/07/2025
+Servicio Técnico de Ganadería y Pesca. 28/07/2025
+Metropolitano de Tenerife. 28/07/2025
+Servicio Técnico de Sostenibilidad, Cambio Climático y
+Educación Ambiental.
+Servicio Técnico de Planificación y Proyectos Forestales.
+Servicio Técnico de Agricultura y Desarrollo Rural.
+Consejo Insular de Aguas de Tenerife.
+Municipal.
+22/07/2025
+Ayuntamiento de Santa Úrsula y AAVV colindantes.
+12/07/2026
+Ayuntamiento de La Victoria.
+https://sede.gobiernodecAanyaurinasta.omrgi/eboncto de La Orotava. boc-a-2026-250-4394
+Organizaciones no gubernamentales.
+Ben Magec Ecologistas en Acción.
+E-distribución Redes Digitales. 23/07/2025
+Seo Birdlife.
+ATAN.
+Grupo de Ornitología e Historia Natural de las Islas Canarias
+(GOHNIC).
+5
+En la dirección https://sede.gobiernodecanarias.org/sede/verifica_doc?codigo_nde=
+puede ser comprobada la autenticidad de esta copia, mediante el número de
+documento electrónico siguiente:
+RP001-000Weg9fck/ZEd9JuI9sdnJGQ==
+
+Dirección General de Salud Pública. 26/07/2025
+Consejería de Transición Ecológica y Energía.
+Dirección General de Energía.
+Viceconsejería de Transición Ecológica, Lucha contra el Cambio
+Climático y Energía.
+Servicio de Cambio Climático e Información Ambiental. 05/08/2025
+Dirección General de Medio Natural.
+Servicio de Biodiversidad.
+Servicio de Planificación del Medio Natural.
+Dirección General de Calidad Ambiental.
+Servicio de Prevención y Control de la Contaminación.
+Servicio de Contaminación de Aguas y Suelos.
+Consejería de Universidades, Ciencia e Innovación y Cultura.
+Viceconsejería de Cultura y Patrimonio Cultural.
+«Almacenamiento energético stand-alone a través de baterías electroquímicas o con cualquier
+Dirección General de Cultura y Patrimonio Cultural.
+tecnología de carácter hibridado con instalaciones de energía eléctrica».
+Cabildo Insular de Tenerife.
+Servicio Técnico de Desarrollo Sostenible.
+En coSnesrevciucieon Tciéac,n idceo dceo nSfeogrumriiddaadd y cPornot eeclc iaórntí Ccuivloil .7.2.a) de la Ley 21/2013, el proyecto debe
+sometSeresrevi cailo pTréoccneicdoim deie Gnteost idóen Aevmabluieanctiaól.n de impacto ambiental simplificado, que se tramita
+conforSmerev iac iloo Adidsmpuineissttroa teinvo l odse aPrltaínciufilcoasc 4ió5n yT seirgriutoierinatle.s de dicha ley. 30/09/2025
+Servicio Técnico de Planificación Territorial. 10/09/2025
+01/09/2025
+TERCSEerRviAci.o R Aedsmuilntaisdtroa tdiveol dtreá Pmatirtiem donei oc oHnissutólrtiacso .a las Administraciones Públicas afectadas y
+07/08/2026
+a las personas interesadas.
+Servicio Administrativo de Gestión del Medio Natural y
+31/07/2025
+Seguridad.
+A los Sefeervcitcoiso dAed mloi npirsetrvaitsivtoo edne Perlo ayretcíctousl oE s4t6ra tdéeg ilcao sL.ey 21/2013, con fecha 42 9d/e0 7j/u2l0io25 de 2025 se
+efectuSóe revli ctiroá Amdimtei ndisetr actoivnos udlet aAsg raic ulaltsu rAa,d Gmainnaidsetrraíac iyo Pneessc ap.úblicas afectada2s8/ 0y7 /a20 2la5s personas
+interesSaedrvaisc,io cToénccneicdoi édned Eosltersuc tuurnas Aplgarzaoria sd.e veinte (20) días hábiles 2p8/a0r7a/2 0f2o5rmular las
+Servicio Técnico de Ganadería y Pesca. 28/07/2025
+consideraciones que estimasen oportunas, de conformidad con el apartado 2 del citado artículo.
+Boletín O fi c i aMl edter oCpaonliatarinaos dneú mTe. n2e5r0ife. 46055 28/07/M20a2r5tes 15 de diciembre de 2026
+Servicio Técnico de Sostenibilidad, Cambio Climático y
+A continuación, se relacionan las Administraciones públicas afectadas y las personas interesadas
+Educación Ambiental.
+consulSteardvaisc:io Técnico de Planificación y Proyectos Forestales.
+Servicio Técnico de Agricultura y Desarrollo Rural.
+Consejo InsulaÓr dreg aAngousa ys deen tTideandereisf ec.onsultadas. Respuestas recibidas.
+GMoubniiecrinpoa ld.e Canarias.
+Consejería de Agricultura, Ganadería, Pesca y Soberanía 22/07/2025
+Ayuntamiento de Santa Úrsula y AAVV colindantes.
+Alimentaria. 12/07/2026
+AVyiucnetcaomniseenjteor ídae dLea S Veiccttoorr iPa.rimario.
+AyDunirteacmciióennt Go ednee Lraal Odero Atagvraic.ultura. 22/09/2025
+OrDgairneiczcaiócino Gneesn neroa lg dueb eGrannaamdeerníata.les.
+CBeonn sMejaegreíac Edec oElocgoinsotams íean, IAncdcuiósntr.ia, Comercio y Autónomos.
+EV-diicsetcriobnusceijóenr íRae ddee sI nDdiguisttarlieas,. Comercio y Consumo. 23/07/2025
+SeoD iBreircdcliiófen. General de Industria.
+ATASNer.vicio de Minas.
+CGorunpsoe jdeer íOa rdneit Oolbograías eP Húbisltiocraisa, NVaivtuieranld dae y l aMs Iosvlailsi dCaadn.arias
+(GVOicHecNoInCs)e.jería de Infraestructuras.
+AsDocirieacccióiónn p Garean lear aCl odnes eInrvfraaceisótnru dcetu lraa B Vioiadriivae.rsidad Canaria.
+Consejería de Política Territorial, Cohesión Territorial y Aguas. 5
+a) SVeicrevciocniose djeeríaP dlaen Eifmicearcgieónnc iadse y OAbgruaass. y Ordenación Rural de la Dirección General de
+a) SDeirrevciccióion Gdeen ePralal ndeifi Acgaucaisó.n de Obras y Ordenación Rural de la D13i/r0e8c/2c0i2ó5n General de
+Agricultura (22 de septiembre de 2025, CTEE / 101755).
+Dirección General de Emergencias. 23/01/2026
+En la dirección httpAs://gserdie.cgoubiletrnuodreaca n(a2ria2s.o rdg/ese dse/eveprifitciae_dmoc?bcordiego _dndee= 2025, CTEE/101755).
+puede ser comprobada la auteVntiiccideacd oden essetaj ceorpiíaa, m deedi aPntela enl niúfmicerao cdeión Territorial y Reto Demográfico.
+d o R c P um 0 e 0 n 1 to - e 0 le 0 ct 0 ró W ni e co g s 9Tig f urc iae k nst / e D : ZlEairde9rceJcvuióIisn9is óGdnne JndGeeQrla=l= pdreo Oyerdcetona yci óenl dDelA Tedreri t«oVrioil lya C BohEeSsSió»n y «Villa BESS 2», este Servicio no
+a T pr r e a cTs ie a lr arai ftroe erciv caili o.s n ió es n e d n e c l u p a r n o to y e a c l t o o s y su e el l o D sa A g r d íc e o l “ a V s i y l l a a lBasE eSxSp ” lo y ta c “ i V on i e ll s a g BanEaSdSer a 2 s ” i , d e e s n t t e if i S ca e d r o v s icio
+no paoprr ee S lce ir Mavi c aai p ofa ed ce dc e Ei soC tnr u aet l e tsi g v ieo a ns e I dcn euf oaT rnm etn aoe c r ió iaf n e lT oy es rr e i lst ouR rei e all goiss traog rdíec oElxapsl oyta cai olnaess eGxapn 0la 1od /t0 ea9 rca /2iso02nd 5 ee sC ganaanraiadse, ras
+Servicio Técnico de Ordenación de Suelo Rústico y Espacios
+idernetsipfieccatidvoams penotre .e l Mapa de Cultivos de Tenerife y el Registro de Explotaciones Ganaderas
+Naturales Protegidos.
+de Canarias, respectivamente.
+Servicio se Planeamiento Territorial Occidental.
+b) DSireercvciciióon d Ge Penlaenreaaml dieen Atog Uurabsa n(1ís3ti cdoe Oacgcoisdteon tdale. 2025, CTEE / 87610).
+bC) oDnisreejecrcíaió dne SGaennidearda.l de Aguas (13 de agosto de 2025, CTEE/87610).
+Este organismo de la Administración pública recoge en su informe que en relación con la4
+sEolsicteit uodr dgea ncoisnmsuolt ad ree felari dAademn ienliassturanctoi,ó vni sptoúebll tiécram rineoc omguen iecinp aslud eiln pfororymecet oq duee r eefner erneclaiac,i ón
+cony lean s roelliacciitóund cdoen clao nisnucildtaen rceiafedried ala eanc teula caisóunn qtou,e vsies tpor eetle ntdéerm soinbore mlousn pircoipyeaclt odsely porboryaesc to
+En la dirección httpds:e//s eadreec.gtfouebaierrlenmondeeccnaintaaer,i a esy.nor gde/seendse a/vrreerrifloicaal_cldoio óce?ncnod migcooa_ntndee r=liaa dine caigdueansc pioar dpea rltae daec etustaacDióinre cqcuióen sGee nperreatle,nsde ec osnocbluryee los
+puede ser comprobada la autenticidad de esta copia, mediante el número de
+documento electrónico siguiente:
+RP001-000Wpergo9qyfuceekc /ntZooEs dc 9yoJn uosIbt9ars,a dasn JdaGícQat= ud=ae llma feencthea ,e anf edcetsaaciróron lalolg uenna m. ateria de aguas por parte de esta Dirección
+General, se concluye que no consta, a día de la fecha, afectación alguna.
+c) Dirección General de Emergencias (23 de enero de 2025).
+c) Dirección General de Emergencias (23 de enero de 2025).
+LaDirección General de Emergenciasinforma que el DA analiza la vulnerabilidad delproyecto
+frLean teD air reicescgioósn nGateunraelreas,l cdoen sEidmerearngdeonqcuiaes l ainsfcoornmclau sqiounee se la lDcaAnz aandaasl irzeas ullata vnuclonheerraebnitelisd caodn del
+prolyae icnftoor mfraecnitóen ap rroiceesdgeonst en daet ularsa lfeuse,n tceos nosfiicdiearleasn cdoon squultea dlaass. conclusiones alcanzadas resultan
+coherentes con la información procedente de las fuentes oficiales consultadas.
+No obstante, señala que la documentación aportada no incorpora un análisis específico de los
+riNesog oosbstteacnnoteló, gsiecñoaslaa sqouceia dlao sdoaculam einnsttaalcaicóinón a pnoirtdaed alo nso piontceoncrpiaolersa uenfe catnoásl iasmisb eiesnptealceísfico
+de dleorsiv ardioess gdoe sa ctceidcennotelós ggircavoess oa scoactáisatdroofse s aq uela p uidnisetraanla pcrioódnu cniris e ddeu ralnotse spuo ftuennccioianlaemsi eenftoe.ctos
+ambientales derivados de accidentes graves o catástrofes que pudieran producirse durante
+su fAusnimciiosmnaom, rieecnuteor.da que la valoración de dichos efectos ambientales y de la vulnerabilidad del
+proyecto frente a accidentes o catástrofes corresponde al órgano ambiental competente en el
+mAasrcimo diseml por,o rceecduimeridean toq udee leav avlaulaocriaócni óamn bdiee ndtaicl.hos efectos ambientales y de la vulnerabilidad
+del proyecto frente a accidentes o catástrofes corresponde al órgano ambiental competente
+d)Serviciode Estrategiae InformaciónTerritorial delaDirección General deOrdenación
+en el marco del procedimiento de evaluación ambiental.
+del Territorio y Cohesión Territorial (1 de septiembre de 2025, CTEE / 93823).
+d) Servicio de Estrategia e Información Territorial de la Dirección General de
+Este Servicio indica las siguientes consideraciones a tener en cuenta por el promotor:
+Ordenación del Territorio y Cohesión Territorial (1 de septiembre de 2025, CTEE/93823).
+E-ste N S o er s v e ic in io c lu in y d en ica co l o a r s d e s n ig ad u a ie s n U te T s M co p n o s r i d d e o r n a d c e i o s n e e p s r e a t e te nd n e e r e e je n c u c t u ar e n la ta l í p n o e r a e s l u p bt r e o r m rán o e t a o r:
+prevista, no se justifica correctamente el cumplimiento de la normativa urbanística y
+territorialque le es de aplicación al proyecto previsto, y no seaporta justificaciónrespecto
+- No se incluyen coordenadas UTM por donde se pretende ejecutar la línea subterránea
+a la ejecución de la vía prevista en planeamiento necesaria para que laparcela adquierala
+prevista, no se justifica correctamente el cumplimiento de la normativa urbanística y
+territorial que le es de aplicación al proyecto previsto, y no se aporta justificación respe6cto
+a la ejecución de la vía prevista en planeamiento necesaria para que la parcela adquiera la
+condición de solar.
+En la dirección https://sede.gobiernodecanarias.org/sede/verifica_doc?codigo_nde=
+puede ser comprobada la autenticidad de esta copia, mediante el número de
+documento electrónico siguiente:
+RP001-000Weg9fck/ZEd9JuI9sdnJGQ==
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46056 Martes 15 de diciembre de 2026
+- La actuación supera en superficie a la parcela catastral y no se aportan autorizaciones de
+titulares (de las vías y parcela).
+- Dada las características del Sistema de Almacenamiento de Electricidad por Baterías,
+donde se incluye no solo baterías, sino inversores, centros de transformación, canalizaciones
+eléctricas de media tensión… parece necesario que desde una administración u órgano
+competente se especifique dentro de qué tipología o categoría industrial se encontraría este
+tipo de industria.
+- Dado que pudieran existir otros instrumentos territoriales y/o urbanísticos, aprobados
+definitivamente que pueden afectar al ámbito de actuación objeto de este informe técnico,
+así como sentencias, resoluciones, suspensiones de planeamiento y otros de los cuales
+no se tiene documentación o constancia en este Servicio al no haber sido trasladadas o
+comunicadas al mismo por la administración competente; se entiende necesario, que en
+su caso, el proyecto incluyese aquellas autorizaciones y concesiones necesarias para la
+ejecución del proyecto por la autoridad competente, como por ejemplo la cédula urbanística
+o viabilidad urbanística emitida por el Ayuntamiento de Santa Úrsula.
+- Será necesario que en el Proyecto Técnico aclare que actuaciones se van a realizar
+con la nave industrial actual, así como con otras pequeñas edificaciones existentes en la
+parcela, incluyéndolo tanto en la memoria, presupuesto como en planos del proyecto,
+teniendo en cuenta esta circunstancia también en el Documento Ambiental. El Proyecto
+Técnico tampoco incluye planos del estado actual, demoliciones, topografía, movimiento
+de tierras y de cimentación, estructura, distribución acotados, secciones, carpintería,
+cubierta, instalaciones de fontanería y desagües… de la nueva nave prevista.
+- Hay incoherencias en el presupuesto del Proyecto Técnico (incluye partidas
+no desarrolladas en la documentación aportada como Medidas Compensatorias
+Medioambientales, y omite otras, como el número de extintores definidos contra incendios,
+la demolición de la nueva nave industrial prevista, depósitos de retención en los centros de
+transformación o el Programa de Vigilancia Ambiental).
+- Falta en la documentación presentada el Estudio de Gestión de Residuos, donde se
+incluyan los pertinentes códigos LER.
+- No se aportan estudios detallados de campos electromagnéticos y de ruido generados
+durante la fase de funcionamiento, incluso discriminado por horas, que contemple
+todos los mecanismos de la actuación prevista, como puede ser los distintos centros de
+transformación, inversores, baterías, líneas eléctricas internas y línea de evacuación de
+media tensión..., trabajando simultáneamente. Tampoco consta estudio específico de la
+posible afección de la instalación prevista al Centro de Educación Infantil y Primaria
+Mencey Bencomo ni a las viviendas ubicadas en las parcelas colindantes.
+- No constan datos técnicos sobre baterías, transformadores e inversores previstos
+respecto a emisiones acústicas, emisiones de contaminantes generados o emisiones
+electromagnéticas.
+- El Proyecto Técnico no incluye un estudio en conjunto del sistema de ventilación y
+extracción de las distintas zonas de la nave que se pretende ejecutar como son el edificio
+de control, donde se ubica la zona de control y mando, baño, oficie..., edificio de baterías
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46057 Martes 15 de diciembre de 2026
+y edificio de PCS (estación de conversión de potencia), donde se sitúan los centros de
+protección y medida, los inversores y los trafos. Dicho estudio tendría que tener en cuenta
+las características de la nave a ejecutar así como de la instalación en funcionamiento.
+- En el Documento Ambiental no se ha facilitado la estimación de uso diaria de la
+instalación, tanto recarga como evacuación, teniendo en cuenta que cada fase de la misma,
+Villa BESS y Villa BESS 2, permite suministrar durante 4 horas cada una.
+- No se analiza el riesgo en caso de incendio fortuito ni se detallan sistemas como
+protección contra rayos o armónicos y compatibilidad electromagnética ni en el Proyecto
+Técnico ni en el DA.
+- No se contempla adecuadamente, ni en el Proyecto Técnico ni en el DA, la demolición
+final ni la gestión completa del ciclo de vida de la nueva nave industrial.
+- Existen carencias en cuanto a la evaluación de afecciones a especies protegidas, tanto
+de vegetación como de fauna, ni sobre poblaciones y espacios naturales protegidos que
+pudieran ser afectados.
+- En cuanto a la avifauna, no se recoge la posible afección del proyecto al Área
+22-Montes y Cumbres de Tenerife perteneciente a las áreas prioritarias de reproducción,
+alimentación, dispersión y concentración de las especies amenazadas de la avifauna, ni a
+las Áreas Importantes para las Aves (IBAs) más cercanas, de Monteverde de Santa Úrsula
+y La Victoria (IBA 362) y la de Roque de la Playa (IBA 361). Tampoco se evalúa la posible
+afección a los espacios naturales existentes en las proximidades.
+- El DA señala la presencia de una palmera canaria (Phoenix canariensis) dentro de la
+parcela y contempla la posibilidad de su trasplante, si bien esta actuación no está incluida
+en el presupuesto del Proyecto Técnico. Asimismo, la documentación no evalúa la posible
+afección a las palmeras canarias situadas en la vía pública por la que se prevé el trazado de
+la línea de media tensión.
+e) Dirección General de Salud Pública (26 de julio de 2025, CTEE/79966).
+Tras la revisión de la documentación, este organismo evalúa los posibles impactos del
+proyecto en la salud y bienestar de la población, destacando los siguientes puntos:
+- Durante la fase de construcción se prevé un aumento temporal de emisiones de material
+particulado, por lo que el promotor deberá garantizar el cumplimiento de la normativa de
+calidad del aire, especialmente por la proximidad a zonas residenciales.
+- Durante la fase operativa, el promotor estima que la emisión de ruido por parte de
+la maquinaria, principalmente inversores de corriente y transformador será de 45dB (se
+desconoce si hace referencia a nivel de presión sonora del conjunto o de cada maquinaria,
+en cuyo caso, el valor total sería superior). Ya que se trata de una estimación y no se aportan
+datos técnicos sobre la emisión de ruidos de los citados, el promotor deberá verificar,
+si finalmente el proyecto se lleva a cabo, que no se superan los niveles normativos en
+relación con la emisión de ruidos, considerando la cercanía de viviendas a la planta de
+almacenamiento de energía.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46058 Martes 15 de diciembre de 2026
+- En relación con la contaminación del suelo y del agua, se establecen medidas
+preventivas para la gestión de residuos que son de obligado cumplimiento, incluidos
+residuos peligrosos como las baterías, que deberán ser tratadas por gestores autorizados al
+final de su vida útil.
+- El proyecto también presenta riesgos potenciales de incendio o explosión, por lo que
+se exige al promotor realizar un análisis de riesgo sobre los distintos tipos de escenarios
+de accidentes graves (incendio y explosión) en la fase operativa, y definir medidas de
+prevención adecuadas, teniendo en cuenta la cercanía de la población.
+- Asimismo, se deberá realizar una campaña indicativa de mediciones reales de
+niveles de exposición a los campos eléctrico y magnéticos si las instalaciones proyectadas
+finalmente se llevan a efecto, a fin de confirmar que no se superan los valores límites
+establecidos.
+- Finalmente, se señala la importancia de considerar la percepción del riesgo por parte
+de la población local.
+En conjunto, se recomienda que el promotor incorpore las observaciones indicadas y
+adopte medidas adicionales para garantizar la protección de la salud pública, el bienestar
+de las personas y el medio ambiente.
+f) Servicio de Cambio Climático e Información Ambiental de la Viceconsejería de
+Transición Ecológica, Lucha contra el Cambio Climático y Energía (5 de agosto de 2025,
+CTEE/8991).
+Este servicio concluye que el análisis climático del proyecto cumple con el artículo 55 de
+la Ley 6/2022, de cambio climático y transición energética de Canarias. No obstante, insta
+al promotor a considerar las siguientes recomendaciones:
+- Utilizar datos climáticos precisos, actualizados y específicos del emplazamiento,
+evitando referencias generales; se recomienda el uso del Atlas Climático de Canarias.
+- Priorizar un diseño sostenible, utilizando baterías con materiales reciclados y
+desmontables. Optimización de ciclos de carga para alargar su vida útil.
+- Prever la gestión y reciclaje de los sistemas mediante gestores autorizados dentro de
+un plan de desmantelamiento responsable.
+g) Servicio Administrativo de Planificación Territorial de la Dirección Insular de
+Planificación Territorial, Paisaje y Patrimonio Histórico del Cabildo de Tenerife (30 de
+septiembre de 2025, CTEE/11220).
+Este Servicio emite un informe que tiene por objeto recoger el pronunciamiento de
+todos los Órganos, Servicios Técnicos y Administrativos de las distintas Consejerías del
+Cabildo Insular de Tenerife que pudieran verse afectadas en materia de su competencia. En
+este sentido, se incluyen las respuestas de los siguientes Servicios:
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46059 Martes 15 de diciembre de 2026
+Servicio Técnico de Planificación Territorial (10 de septiembre de 2025).
+Una vez revisada la documentación aportada del proyecto “Almacenamiento de
+electricidad mediante baterías (BESS) de 15 MW (4 horas) Villa BESS y de 15 MW (4
+horas) Villa BESS 2”, este Servicio expone las siguientes consideraciones:
+1. Consideraciones de carácter ambiental derivadas de las determinaciones del PIOT.
+- La alternativa 1 es la más coherente con el PIOT desde el punto de vista ambiental, en
+la medida en que, aunque las infraestructuras energéticas de este informe no cuentan con
+una ordenación específica, están localizadas en terrenos transformados por la urbanización,
+en una zona ambiental C/D y en un ARH Urbana de acuerdo a la zonificación ambiental y
+la distribución básica de los usos del Plan Insular, no existiendo determinaciones aplicables
+que limiten su ejecución.
+- La línea de evacuación soterrada sigue viarios existentes, favoreciendo la integración
+territorial y ambiental.
+- El DA evalúa impactos (construcción, funcionamiento y desmantelamiento) e incluye
+medidas correctoras, no realizándose este análisis con las alternativas 2 y 3.
+- Se recomienda reforzar la integración paisajística: uso de vegetación y mejor definición
+del diseño de las edificaciones. En el proyecto no se han considerado con la suficiente
+definición las características volumétricas y constructivas de las edificaciones a ejecutar,
+teniendo en cuenta la adopción de las medidas de integración paisajística establecidas
+debido a las singularidades del lugar donde se ubican, hecho que debe subsanarse.
+2. Respecto a la adecuación al PIOT.
+- El proyecto se sitúa en una zona ambiental C/D cuyas determinaciones se han
+considerado derogadas, no existiendo disposiciones aplicables respecto a la admisibilidad
+de las mismas.
+- No existe aún planificación específica (PTEO) para infraestructuras energéticas.
+- Debe mejorarse la integración paisajística y el diseño constructivo, adaptándolo al
+entorno.
+Servicio Administrativo de Patrimonio Histórico (1 de septiembre de 2025).
+Este Servicio concluye que el estudio patrimonial acredita que se trata de un espacio
+muy degradado en el que no existen elementos con valor patrimonial dado el alto grado de
+antropización que presenta. Además, las afecciones al patrimonio histórico originadas por
+el proyecto son nulas, debiendo señalarse que cualquier hallazgo arqueológico de carácter
+casual que se produzca durante la ejecución del mismo supondrá la paralización inmediata
+de los trabajos y su comunicación a este Servicio de Patrimonio Histórico del Cabildo, en
+virtud de lo dispuesto en el artículo 94 de la Ley 11/2019, de 25 de abril, de Patrimonio
+Cultural de Canarias.
+Con fecha 7 de agosto de 2026, este Servicio da respuesta al nuevo Estudio de
+Patrimonio Cultural aportado por el promotor con fecha 2 de julio de 2026, en el que se
+analizan distintas parcelas y emplazamientos vinculados a las alternativas contempladas
+para la implantación del proyecto.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46060 Martes 15 de diciembre de 2026
+Así, informa que el nuevo estudio patrimonial analiza las distintas alternativas de
+emplazamiento del proyecto, y que ha sido elaborado por un arqueólogo cualificado y
+debidamente autorizado. De acuerdo con dicho estudio, ninguna de las alternativas afecta
+a Bienes de Interés Cultural ni a sus entornos de protección, ni a bienes incluidos en los
+catálogos insular o municipal de patrimonio cultural, y tampoco se han identificado bienes
+de naturaleza arqueológica o etnográfica.
+En consecuencia, el Servicio considera que no existen afecciones del proyecto sobre el
+patrimonio cultural en los emplazamientos analizados, por lo que las conclusiones alcanzadas
+resultan compatibles con las distintas alternativas consideradas. No obstante, establece como
+condiciones la conservación de la serventía de paso identificada, la realización de seguimiento
+arqueológico de las obras por un arqueólogo debidamente autorizado y, en caso de producirse
+algún hallazgo patrimonial no detectado previamente, la paralización de los trabajos y su
+comunicación al Servicio Administrativo de Patrimonio Histórico.
+Servicio Administrativo de Gestión del Medio Natural y Seguridad (31 de julio de 2025).
+Tras la revisión del estado actual de la parcela de intervención, este Servicio concluye
+que no son esperables afecciones negativas significativas sobre los recursos naturales
+competencia de esta Consejería Insular, entendiéndose adecuadas la relación de medidas
+ambientales recogidas en el Documento Ambiental y referidas a las tres fases del proyecto
+y el Programa de Vigilancia Ambiental.
+Sin embargo, en relación con el coste de las medidas ambientales, se detecta una
+discrepancia entre el presupuesto estimado para el Programa de Vigilancia Ambiental y
+la partida correspondiente a Medidas Compensatorias Medioambientales incluida en el
+Presupuesto del proyecto. Por ello, este deberá revisarse con el fin de asegurar la correcta
+ejecución de las medidas previstas en el DA.
+Servicio Administrativo de Proyectos Estratégicos (29 de julio de 2025).
+El informe de este Servicio indica que no se tiene nada que informar en el actual
+momento procedimental.
+Servicio Administrativo de Agricultura, Ganadería y Pesca (28 de julio de 2025).
+Este Servicio Administrativo, a su vez, engloba las respuestas de los dos Servicios
+Técnicos siguientes:
+- Servicio Técnico de Estructuras Agrarias del Cabildo de Tenerife:
+Analizada la información se observa que, por su localización en un entorno urbano,
+la actuación no produce efectos directos significativos sobre el uso agrario, por lo que no
+caben apreciaciones de interés desde el punto de vista sectorial agrario.
+- Servicio Técnico de Ganadería y Pesca del Cabildo de Tenerife:
+Este Servicio Técnico no observa ningún inconveniente respecto al proyecto,
+entendiendo que dicha actuación no afecta ni compromete ninguna zona con potencial
+ganadero actual o futuro, habida cuenta que se trata de un enclave en una zona urbana del
+municipio.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46061 Martes 15 de diciembre de 2026
+Metropolitano de Tenerife (28 de julio de 2025).
+Esta entidad concluye como favorable el proyecto.
+h) Ayuntamiento de Santa Úrsula (22 de julio de 2025; CTEE/77638, y 14 de julio de
+2026).
+En respuesta al trámite de consultas, el Ayuntamiento señala que no dispone de personal
+técnico cualificado para evaluar los impactos ambientales del proyecto. No obstante,
+manifiesta su preocupación por las posibles afecciones acústicas, electromagnéticas y de
+otra naturaleza sobre la salud de la población, debido a la proximidad del emplazamiento
+propuesto a un entorno residencial con una elevada presencia de viviendas.
+Asimismo, advierte de la conflictividad social registrada anteriormente en la zona
+en relación con las posibles afecciones sobre la salud derivadas de la central eléctrica
+existente, y considera que la implantación del proyecto en el emplazamiento inicialmente
+seleccionado podría generar una nueva contestación social. Por ello, solicita que se aseguren
+todas las exigencias en materia ambiental y de seguridad en la salud de las personas, y que,
+ante cualquier duda o incumplimiento de estas, no se permita esta instalación.
+Posteriormente, en respuesta a la solicitud efectuada por la DGCA el 12 de junio de
+2026 sobre la viabilidad de los distintos emplazamientos analizados, el Ayuntamiento
+remitió el informe de la Oficina Técnica municipal relativo a la situación urbanística de las
+tres alternativas.
+El informe señala que las alternativas 2 y 3 carecen de cobertura expresa en el
+planeamiento vigente, por lo que su ejecución requiere la previa Declaración de Interés
+General conforme a lo dispuesto en el artículo 6 bis de la Ley 11/1997, de 2 de diciembre,
+de regulación del Sector Eléctrico Canario.
+No obstante, desde una perspectiva territorial y ambiental, considera que la alternativa
+3 se perfila como la opción más favorable, al emplazarse a mayor distancia de los núcleos
+residenciales y minimizar potenciales afecciones sobre la población, sin perjuicio de la
+necesidad de obtener la preceptiva Declaración de Interés General para su implantación.
+i) E-distribución Redes Digitales (23 de julio de 2025, CTEE/78219).
+Como respuesta a la consulta sobre el proyecto, la entidad expone que una vez analizado
+el contenido del documento ambiental, no tiene consideraciones ni observaciones que
+formular al respecto.
+Cuarta.- Análisis de alternativas.
+El DA analiza cuatro alternativas, incluida la alternativa 0 o de no ejecución. Las
+alternativas planteadas para el conjunto “Villa BESS y Villa BESS 2” se diferencian
+principalmente por la ubicación de las instalaciones y por el trazado de la línea subterránea
+de media tensión hasta la subestación “Cuesta de la Villa”.
+- Alternativa 0, de no ejecución. Supone mantener la situación actual, sin implantar el
+sistema de almacenamiento energético proyectado. Según el DA, esta opción impediría la
+contribución del proyecto a la integración de las energías renovables y a la mejora de la
+flexibilidad del sistema eléctrico.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46062 Martes 15 de diciembre de 2026
+- Alternativa 1, seleccionada por el promotor. Contempla la implantación de las
+instalaciones en una parcela con escasa cobertura vegetal y reducidas necesidades de
+movimiento de tierras, asociada a una línea de evacuación de aproximadamente 219 m de
+longitud. El DA señala que la vegetación corresponde principalmente a formaciones de
+sustitución, con presencia de especies exóticas invasoras, y que la línea discurriría por un
+solar urbano degradado y por viales existentes.
+- Alternativa 2. Plantea una línea de evacuación de aproximadamente 418 m de longitud
+y requiere movimientos de tierra de mayor entidad. Según el DA, el ámbito presenta una
+cobertura vegetal densa, con presencia de taxones protegidos y comunidades asimilables
+al bosque termoesclerófilo, así como posibles afecciones sobre elementos del patrimonio
+cultural de carácter etnográfico.
+- Alternativa 3. Prevé una línea de evacuación de aproximadamente 360,65 m de
+longitud y movimientos de tierra de intensidad moderada. El DA identifica en este
+emplazamiento terrenos tradicionalmente destinados al cultivo, suelos bien desarrollados
+de interés agronómico y ejemplares arbóreos de cierto porte.
+El DA descarta la alternativa 0 por no permitir la ejecución del proyecto y selecciona
+la alternativa 1 al considerar que requiere menores movimientos de tierra, presenta la línea
+de evacuación de menor longitud y permite aprovechar infraestructuras y cerramientos
+existentes. Asimismo, señala que no afectaría a hábitats de interés comunitario ni a elementos
+conocidos del patrimonio cultural y que la afección sobre la flora protegida se limitaría a un
+ejemplar joven de palmera canaria (Phoenix canariensis), susceptible de trasplante.
+No obstante, el análisis comparativo se ha centrado fundamentalmente en la longitud
+de la línea de evacuación, los movimientos de tierra, la vegetación y el patrimonio cultural,
+sin valorar con suficiente profundidad la distinta exposición de la población y de los usos
+sensibles en cada emplazamiento. Esta insuficiencia resulta especialmente relevante en las
+alternativas 1 y 2, debido a su proximidad a edificaciones residenciales y a otros receptores
+sensibles, y también se pone de manifiesto en el informe emitido por el Servicio Técnico
+de Planificación Territorial.
+En ambos emplazamientos, la población podría quedar expuesta, durante la construcción
+y el funcionamiento de las instalaciones, a molestias acústicas, campos electromagnéticos
+y a las consecuencias de eventuales incidentes tecnológicos asociados al almacenamiento
+electroquímico, entre ellos incendios, explosiones y emisiones de gases o humos. La
+proximidad a las viviendas incrementa, además, la vulnerabilidad social y la percepción
+del riesgo vinculada a la actividad proyectada.
+El Ayuntamiento de Santa Úrsula manifestó su preocupación por las posibles afecciones
+sobre la salud y la seguridad de la población derivadas de la ubicación inicialmente
+seleccionada. Posteriormente, tras analizar los distintos emplazamientos, consideró que
+la alternativa 3 constituye la opción más favorable desde una perspectiva territorial y
+ambiental, al situarse a mayor distancia de los núcleos residenciales y reducir las potenciales
+afecciones sobre la población.
+La alternativa 3 permitiría, por tanto, reducir desde el origen la exposición de la
+población y de los usos sensibles a las perturbaciones y riesgos asociados al proyecto.
+Esta circunstancia resulta especialmente relevante atendiendo a los criterios del Anexo III
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46063 Martes 15 de diciembre de 2026
+de la Ley 21/2013, relativos a la contaminación y otras perturbaciones, los riesgos de
+accidentes graves, los riesgos para la salud humana y la posibilidad de reducir eficazmente
+los impactos.
+Por otra parte, las comprobaciones realizadas durante la inspección de campo no
+pusieron de manifiesto la presencia, en el emplazamiento de la alternativa 3, de valores
+relevantes o especialmente sensibles asociados al medio físico, biótico o socioeconómico.
+Las parcelas se encuentran en situación de abandono prolongado y presentan una cobertura
+vegetal constituida principalmente por comunidades ruderales y nitrófilas de sustitución,
+sin explotaciones agrarias activas ni ejemplares arbóreos singulares o pertenecientes a
+especies protegidas.
+El estudio específico de patrimonio cultural aportado por el promotor tampoco identifica
+elementos patrimoniales susceptibles de verse afectados por la implantación prevista. Esta
+conclusión ha sido confirmada por el órgano competente en materia de patrimonio cultural
+del Cabildo Insular de Tenerife, que, tras examinar dicho estudio, informó favorablemente
+sobre la implantación del proyecto en el emplazamiento correspondiente a la alternativa 3.
+Conforme al principio de prevención, la selección del emplazamiento debe priorizar la
+solución que reduzca los efectos ambientales desde su origen frente a aquella que dependa
+principalmente de la aplicación posterior de medidas correctoras en una localización
+próxima a zonas habitadas.
+En consecuencia, la alternativa 3 se identifica como la opción ambientalmente más
+favorable, al reducir significativamente la exposición de la población y de los usos sensibles,
+sin que las comprobaciones efectuadas hayan puesto de manifiesto valores ambientales,
+agrarios o patrimoniales que impidan su implantación. Por tanto, la viabilidad ambiental
+del proyecto queda condicionada a su localización en el emplazamiento correspondiente
+a dicha alternativa y al cumplimiento de las medidas ambientales que resulten aplicables.
+Quinta.- Criterios mencionados en el artículo 47.2 de la Ley 21/2013, de 9 de
+diciembre, de evaluación ambiental, para determinar si un proyecto del Anexo II debe
+someterse a evaluación de impacto ambiental ordinaria.
+1. Características del proyecto.
+a) Las dimensiones y el diseño del conjunto del proyecto.
+El proyecto consiste en la implantación de dos sistemas de almacenamiento de energía
+mediante baterías electroquímicas de tecnología ion-litio LFP, denominados “Villa BESS” y
+“Villa BESS 2”, con una potencia instalada de 15 MW y una capacidad de almacenamiento
+de 60,191 MWh cada uno. En conjunto, el sistema alcanza una potencia total de 30 MW y
+una capacidad de almacenamiento de 120,382 Mwh.
+La configuración desarrollada en la documentación técnica se localiza en una parcela de
+3.806,70 m² situada en el término municipal de Santa Úrsula. Las instalaciones ocupan una
+superficie aproximada de 1.662,19 m², a la que se añade un viario de acceso de 1.255,85 m².
+La parcela dispone actualmente de cerramiento perimetral y alberga diversas
+edificaciones preexistentes, entre ellas una nave industrial vinculada históricamente a
+actividades de fabricación y embotellado de licor. No obstante, la documentación aportada
+no concreta suficientemente el destino final de dichas edificaciones ni el alcance de las
+actuaciones previstas sobre ellas.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46064 Martes 15 de diciembre de 2026
+En este sentido, el Servicio de Estrategia e Información Territorial señala la necesidad
+de definir expresamente las intervenciones previstas sobre la nave existente y el resto de las
+construcciones presentes en la parcela, incorporando esta información a la documentación
+técnica, gráfica y presupuestaria del proyecto.
+Desde el punto de vista funcional, el sistema está integrado por veinticuatro (24)
+contenedores de baterías, ocho (8) sistemas de conversión de potencia (PCS), cuatro (4)
+transformadores BT/MT, un centro de seccionamiento de 20 kV y las infraestructuras
+eléctricas auxiliares necesarias para su funcionamiento. La evacuación de la energía se
+realiza mediante una línea subterránea de media tensión de 20 kV y aproximadamente 219
+m de longitud, hasta la subestación “Cuesta de la Villa”, actualmente en funcionamiento.
+La documentación técnica prevé la incorporación de diversos sistemas de seguridad y
+control, entre ellos sistemas de gestión de baterías (BMS), ventilación forzada, detección y
+aspiración de gases, paneles de alivio de presión, sistemas de extinción mediante gas inerte,
+protección frente a descargas atmosféricas y dispositivos de monitorización y control en
+tiempo real.
+b) La acumulación con otros proyectos, existentes y/o aprobados.
+El emplazamiento correspondiente a la alternativa 1 se localiza en un entorno
+urbano consolidado caracterizado por la presencia de viviendas, urbanizaciones y viarios
+asfaltados. Existen edificaciones residenciales aproximadamente a 9 m de la parcela y en
+terrenos colindantes situados a una cota inferior, mientras que el CEIP Mencey Bencomo
+se encuentra a unos 40 m.
+En el entorno inmediato se sitúa también la subestación “Cuesta La Villa”, propiedad
+de E-Distribución Redes Digitales, S.L.U., aproximadamente a 60 m al suroeste del
+emplazamiento. A unos 240 m al norte se encuentran los terrenos correspondientes al
+polígono industrial El Calvario.
+El DA descarta la existencia de efectos sinérgicos negativos relevantes con otras
+infraestructuras o proyectos del entorno. Únicamente contempla la posible acumulación
+temporal de emisiones de polvo y ruido durante la fase de construcción, en caso de coincidir
+con otras actuaciones, y atribuye efectos positivos a la concentración de infraestructuras
+vinculadas al sistema eléctrico.
+No obstante, este análisis no examina de forma integrada la interacción entre el
+sistema de almacenamiento proyectado, la subestación existente y los usos residenciales y
+dotacionales próximos. En particular, no valora suficientemente la exposición conjunta de
+la población a las emisiones acústicas, los campos electromagnéticos y las consecuencias
+de eventuales situaciones de funcionamiento anómalo, emergencia o accidente, derivadas
+de la concentración de infraestructuras energéticas en un entorno habitado.
+Esta cuestión resulta especialmente relevante por la escasa distancia existente entre el
+emplazamiento de la alternativa 1, las viviendas y el centro educativo. El Ayuntamiento de
+Santa Úrsula también ha manifestado su preocupación por las posibles afecciones sobre la
+salud y la seguridad de la población, así como por la especial sensibilidad social del entorno
+ante la implantación de nuevas infraestructuras energéticas.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46065 Martes 15 de diciembre de 2026
+La implantación del proyecto en el emplazamiento correspondiente a la alternativa 3
+permitiría aumentar la distancia respecto de la subestación, las zonas residenciales y los
+equipamientos sensibles, reduciendo la concentración espacial de este tipo de instalaciones
+en el núcleo de La Corujera. Esta mayor separación disminuiría la potencial acumulación
+de molestias y riesgos sobre la población, particularmente en relación con el ruido, los
+campos electromagnéticos y las consecuencias de eventuales incidentes tecnológicos. Esta
+valoración coincide con el pronunciamiento municipal, que identifica dicha alternativa
+como la más favorable por su mayor alejamiento de las áreas residenciales.
+En consecuencia, la implantación del proyecto en la alternativa 1 podría incrementar la
+exposición de la población y de los usos sensibles a los efectos acumulativos derivados de
+la proximidad entre la nueva instalación, la subestación existente y el entorno residencial.
+Estos efectos podrían reducirse eficazmente mediante la localización del proyecto en el
+emplazamiento correspondiente a la alternativa 3, al presentar una menor interacción
+potencial con las infraestructuras energéticas y los receptores sensibles existentes.
+c) La utilización de recursos naturales, en particular la tierra, el suelo, el agua y la
+biodiversidad.
+La configuración desarrollada para la alternativa 1 requiere la adecuación topográfica
+de la parcela mediante movimientos de tierra destinados a conformar una plataforma con
+una pendiente aproximada del 2%, favoreciendo el drenaje superficial de las instalaciones.
+Según el DA, se prevé un volumen aproximado de 45.000 m³ de relleno, para el que se
+emplearían preferentemente los materiales obtenidos en la propia actuación que resulten
+aptos conforme a los correspondientes estudios geotécnicos. La tierra vegetal retirada se
+acopiaría temporalmente para su posterior reutilización en las labores de restauración e
+integración ambiental, mientras que los materiales excedentarios se gestionarían conforme
+a su naturaleza y a la normativa aplicable.
+Durante la fase de construcción se prevé el consumo de agua para las operaciones de
+obra, limpieza y control de las emisiones difusas de polvo, incluyendo el riego de superficies
+y viales mediante cuba cuando resulte necesario. En relación con los recursos hídricos, el
+DA señala que las actuaciones proyectadas no alterarían las condiciones de drenaje ni la
+funcionalidad hidráulica del barranquillo de El Calvario, que discurre canalizado bajo el
+viario urbano próximo al ámbito de actuación.
+Respecto a la biodiversidad, la documentación ambiental indica que la parcela
+correspondiente a la alternativa 1 se encuentra ocupada principalmente por comunidades
+vegetales de sustitución, con presencia de especies exóticas invasoras y una escasa
+representación de vegetación natural. Asimismo, la línea subterránea de evacuación
+discurre mayoritariamente por viales urbanizados, lo que reduciría la afección directa sobre
+la vegetación y los hábitats del entorno.
+No obstante, el volumen de relleno previsto evidencia una transformación relevante del
+terreno y una necesidad considerable de materiales, por lo que la utilización de los recursos
+edáficos no puede calificarse como limitada. Además, la información aportada corresponde
+exclusivamente a la configuración desarrollada para la alternativa 1 y no permite determinar
+las necesidades concretas de suelo, agua y materiales que implicaría la implantación del
+proyecto en la alternativa 3.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46066 Martes 15 de diciembre de 2026
+En consecuencia, el proyecto deberá reformularse para su implantación en el
+emplazamiento correspondiente a la alternativa 3, concretando las superficies de ocupación,
+los movimientos de tierra, el balance y la procedencia de los materiales, las necesidades
+de agua y las afecciones sobre el suelo y la vegetación. La nueva configuración deberá
+adaptarse a la topografía del terreno y minimizar los desmontes, rellenos, aportes externos
+y consumos de recursos, priorizando la reutilización de los materiales aptos generados en
+la propia obra y la conservación de la capa superficial del suelo.
+d) La generación de residuos.
+Durante la fase de construcción se prevé la generación de residuos peligrosos y no
+peligrosos derivados de los movimientos de tierra, la ejecución de la obra civil, el montaje
+electromecánico y el mantenimiento de la maquinaria. Entre los residuos peligrosos se
+incluyen aceites usados, absorbentes y materiales contaminados, envases que hayan
+contenido sustancias peligrosas y, en caso de vertido accidental, tierras contaminadas.
+Los residuos no peligrosos estarían constituidos principalmente por restos de hormigón,
+metales, madera, plásticos, cables, tierras excedentarias, restos vegetales procedentes del
+desbroce y residuos asimilables a domésticos generados por el personal de obra.
+Durante la fase de funcionamiento, la generación de residuos estaría vinculada
+principalmente al mantenimiento de las instalaciones y a la sustitución de equipos o
+consumibles, incluyendo, en su caso, aceites minerales procedentes de los transformadores.
+La documentación técnica prevé sistemas de retención y recogida de aceites y dispositivos
+de separación de agua y sustancias oleosas, destinados a reducir el riesgo de contaminación
+del suelo y de las aguas.
+En la fase de desmantelamiento se generarían residuos asociados a la retirada de los
+equipos eléctricos, los contenedores y los sistemas de baterías, así como a la demolición de
+cimentaciones y demás elementos de obra civil. La gestión de las baterías al final de su vida
+útil requeriría un tratamiento específico conforme a su naturaleza, composición y régimen
+jurídico aplicable.
+La documentación presentada señala que los residuos se almacenarían temporalmente
+en condiciones adecuadas de seguridad y se entregarían a gestores autorizados, de acuerdo
+con la normativa vigente.
+No obstante, el Servicio de Estrategia e Información Territorial advierte que el expediente
+no incorpora el Estudio de Gestión de Residuos al que hacen referencia el proyecto
+técnico y el DA. En consecuencia, no se dispone de una identificación y cuantificación
+suficientemente detallada de los residuos previstos ni de sus correspondientes códigos de la
+Lista Europea de Residuos, lo que dificulta valorar de forma completa su gestión.
+Tampoco se concretan las actuaciones previstas sobre la nave industrial y las restantes
+edificaciones existentes en la parcela correspondiente a la alternativa 1, ni los residuos que
+podrían derivarse de su reforma, retirada o demolición. Del mismo modo, la documentación
+no desarrolla suficientemente la gestión de las baterías y de los demás componentes de la
+instalación al final de su vida útil.
+La implantación en la alternativa 3 podría evitar los residuos específicamente asociados
+a la intervención sobre las edificaciones preexistentes de la alternativa 1. Sin embargo, al
+no haberse desarrollado técnicamente el proyecto para dicho emplazamiento, no es posible
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46067 Martes 15 de diciembre de 2026
+determinar ni comparar la cantidad total de residuos que generaría su construcción. Durante el
+funcionamiento, la tipología y magnitud de los residuos serían previsiblemente similares,
+al mantenerse las características esenciales del sistema de almacenamiento.
+Por tanto, aunque la generación de residuos no constituye por sí misma un factor
+determinante de efectos ambientales significativos, la reformulación del proyecto para
+la alternativa 3 deberá incorporar el correspondiente Estudio de Gestión de Residuos,
+incluyendo su identificación, codificación, cuantificación, almacenamiento temporal y
+destino previsto durante las fases de construcción, funcionamiento y desmantelamiento.
+e) La contaminación y otras perturbaciones. Los riesgos para la salud humana (por
+ejemplo, debido a la contaminación del agua, del aire, o la contaminación electromagnética).
+La implantación y el funcionamiento del proyecto pueden generar diversas fuentes de
+contaminación y perturbación ambiental durante las fases de construcción y explotación.
+Esta cuestión resulta especialmente relevante en el emplazamiento correspondiente a
+la alternativa 1, debido a su proximidad a viviendas y equipamientos sensibles. Existen
+edificaciones residenciales a escasa distancia de la parcela y el CEIP Mencey Bencomo se
+sitúa aproximadamente a 40 m.
+En relación con el suelo y las aguas, el DA identifica como principales riesgos los
+posibles vertidos accidentales de aceites, combustibles y otras sustancias utilizadas durante
+la construcción y el mantenimiento, así como la generación y almacenamiento temporal de
+residuos. La documentación señala que las características hidrogeológicas del ámbito y la
+ausencia de cauces superficiales activos en el entorno inmediato reducirían la probabilidad
+de afección a las aguas, y contempla medidas destinadas a prevenir derrames y garantizar
+la adecuada gestión de residuos y sustancias peligrosas. Por tanto, estos efectos podrían
+mantenerse dentro de niveles compatibles mediante la aplicación de las medidas previstas.
+Durante la fase de construcción, el funcionamiento de la maquinaria, los movimientos
+de tierra y el tránsito de vehículos generarían emisiones difusas de polvo y gases de
+combustión. Aunque estos efectos tendrían carácter temporal y reversible, el propio DA
+reconoce que las partículas en suspensión podrían afectar a las viviendas, la vegetación y
+otros receptores próximos, y califica este impacto como significativo debido a la proximidad
+de los usos sensibles.
+De forma análoga, los movimientos de tierra, el empleo de maquinaria pesada y el
+transporte de materiales producirían ruido y vibraciones susceptibles de ocasionar molestias
+a la población residente y a las personas usuarias de los equipamientos próximos. Pese a la
+presión acústica preexistente asociada al tráfico de la TF-5, el DA considera significativo
+este impacto durante las obras por la escasa distancia respecto de las viviendas y del CEIP
+Mencey Bencomo.
+La implantación del proyecto en la alternativa 3 permitiría aumentar la distancia respecto
+de dichos receptores y reduciría su exposición potencial al polvo, el ruido y las vibraciones.
+Además, evitaría las perturbaciones específicamente asociadas a las intervenciones que
+pudieran resultar necesarias sobre la nave y las restantes edificaciones existentes en la
+parcela de la alternativa 1.
+Durante la fase de funcionamiento, los principales focos de ruido estarían constituidos
+por los transformadores, los sistemas de conversión de potencia, los equipos de refrigeración
+y los contenedores de baterías. El DA estima niveles inferiores a 45 dB y califica la afección
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46068 Martes 15 de diciembre de 2026
+como no significativa. Sin embargo, esta conclusión no se apoya en un estudio acústico
+específico que permita determinar los niveles previsibles en las viviendas y equipamientos
+más próximos, ni valorar el funcionamiento conjunto de todos los equipos.
+La necesidad de completar este análisis ha sido puesta de manifiesto por la Dirección
+General de Salud Pública, el Servicio de Estrategia e Información Territorial, el
+Ayuntamiento de Santa Úrsula y otros órganos informantes, que solicitan un estudio de
+ruido y vibraciones adaptado a las condiciones concretas de implantación.
+Respecto a los campos electromagnéticos, el DA señala que las instalaciones cumplirían
+los valores de referencia aplicables, basándose en ensayos tipo de los equipos previstos.
+No obstante, no incorpora una modelización específica que permita caracterizar los niveles
+de exposición en los receptores próximos, teniendo en cuenta la configuración completa de
+la instalación, la línea subterránea y la subestación existente. Los órganos citados también
+consideran necesario disponer de un estudio específico de campos electromagnéticos
+ajustado a las condiciones reales del proyecto.
+El Ayuntamiento de Santa Úrsula manifiesta, además, su preocupación por las
+posibles afecciones acústicas, electromagnéticas y de otra naturaleza sobre la salud de la
+población, dada la elevada presencia de viviendas en las inmediaciones de la alternativa 1.
+Asimismo, señala la especial sensibilidad social del entorno ante la implantación de nuevas
+infraestructuras energéticas.
+A la vista de lo anterior, los efectos sobre el suelo y las aguas podrían prevenirse
+mediante las medidas previstas. Sin embargo, la documentación no caracteriza con
+suficiente precisión la exposición acústica y electromagnética de la población asociada al
+emplazamiento de la alternativa 1, cuya proximidad a viviendas y equipamientos sensibles
+incrementaría la magnitud potencial de estas afecciones.
+La implantación en la alternativa 3 permitiría reducir desde el origen la interacción
+de las emisiones y perturbaciones del proyecto con los usos residenciales y dotacionales.
+Por tanto, esta alternativa presenta una menor vulnerabilidad del entorno receptor y una
+menor exposición potencial de la población, sin perjuicio de que el proyecto reformulado
+deba incorporar los correspondientes estudios acústicos y de campos electromagnéticos, así
+como las medidas preventivas y correctoras que se deriven de sus resultados.
+f) Los riesgos de accidentes graves y/o catástrofes.
+El DA incorpora un análisis de la vulnerabilidad del proyecto frente a riesgos naturales
+y determinados efectos asociados al cambio climático, apoyándose, entre otras fuentes, en la
+información disponible en RIESGOMAP. De acuerdo con dicho análisis, los riesgos naturales
+del ámbito presentan, con carácter general, niveles bajos o muy bajos, aunque se identifican
+valores medios en relación con la peligrosidad sísmica y la vulnerabilidad social del entorno.
+Respecto al cambio climático, el DA señala que los escenarios futuros podrían afectar
+al rendimiento del sistema de almacenamiento y a la eficiencia de la línea de evacuación.
+No obstante, considera que estos efectos no resultarían determinantes, atendiendo a la vida
+útil prevista de los equipos, a su posible renovación tecnológica y al carácter soterrado de
+la línea.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46069 Martes 15 de diciembre de 2026
+La principal cuestión ambiental se relaciona, sin embargo, con los riesgos tecnológicos
+inherentes a una instalación de almacenamiento electroquímico de esta capacidad. La
+Dirección General de Emergencias advierte que el DA no incorpora un análisis específico
+de la vulnerabilidad frente a dichos riesgos ni valora suficientemente las consecuencias
+ambientales de posibles accidentes graves asociados a la instalación.
+Esta carencia resulta especialmente relevante en el emplazamiento correspondiente
+a la alternativa 1, dada su proximidad a viviendas, al CEIP Mencey Bencomo y a otros
+usos sensibles. La documentación no desarrolla con suficiente detalle escenarios como
+incendios, explosiones, fuga o propagación térmica, emisión de gases, fallos de los sistemas
+de refrigeración o las actuaciones necesarias tras una emergencia.
+En el mismo sentido, la Dirección General de Salud Pública solicita un análisis
+específico del riesgo de incendio y explosión durante la fase de funcionamiento. Por
+su parte, el Servicio de Estrategia e Información Territorial señala que no se evalúan
+adecuadamente las posibles consecuencias sobre el medio ambiente, el centro educativo
+y las viviendas próximas, ni la gestión posterior de un eventual incidente que afecte a las
+baterías, inversores o transformadores.
+El Servicio de Cambio Climático e Información Ambiental del Cabildo Insular de
+Tenerife recomienda, además, priorizar un diseño sostenible de las baterías, favorecer
+el empleo de materiales reciclados y desmontables, optimizar los ciclos de carga para
+prolongar su vida útil y prever una gestión responsable al final de su funcionamiento.
+A la vista de las características y la capacidad de almacenamiento del proyecto, los
+riesgos tecnológicos adquieren una especial relevancia ambiental por la proximidad de
+receptores sensibles en la alternativa 1. Los escenarios de incendio, explosión, fuga térmica
+o emisión de gases podrían ocasionar efectos sobre la población, la salud humana y el
+medio ambiente, por lo que requieren una caracterización específica y la definición de las
+correspondientes medidas de prevención, autoprotección y respuesta ante emergencias.
+La implantación en el emplazamiento correspondiente a la alternativa 3 permitiría
+aumentar la distancia respecto de las zonas residenciales y los equipamientos sensibles,
+reduciendo la exposición potencial de la población y la magnitud de las consecuencias
+asociadas a un eventual incidente tecnológico.
+En consecuencia, la alternativa 3 presenta una mayor aptitud ambiental desde la
+perspectiva de los riesgos de accidentes graves, al permitir reducir desde el origen la
+vulnerabilidad del entorno receptor. Esta ventaja no exime de que el proyecto reformulado
+incorpore un análisis específico de los escenarios accidentales, sus posibles consecuencias
+sobre la población y el medio ambiente y las medidas necesarias para prevenirlos y gestionar
+adecuadamente las situaciones de emergencia.
+2. Ubicación del proyecto.
+a) Respecto al uso presente y aprobado suelo.
+De acuerdo con la Revisión Parcial de Adaptación a las Directrices de Ordenación
+del Plan Insular de Ordenación de Tenerife (en adelante, PIOT), aprobada definitivamente
+mediante acuerdo publicado en el Boletín Oficial de Canarias n.º 58, de 21 de marzo de 2011,
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46070 Martes 15 de diciembre de 2026
+el emplazamiento correspondiente a la alternativa 1 se incluía en un Área de Regulación
+Homogénea urbana, zona C-D, en la que el uso residencial tenía carácter principal y los
+usos industriales y de almacenamiento figuraban como compatibles.
+No obstante, el Servicio Técnico de Planificación Territorial señala que la entrada en
+vigor de la Ley 4/2017, de 13 de julio, del Suelo y de los Espacios Naturales Protegidos
+de Canarias, junto con los posteriores acuerdos interpretativos adoptados por el Cabildo
+Insular de Tenerife y su modificación mediante Acuerdo Plenario de 31 de julio de 2025,
+ha determinado la derogación de las Áreas de Regulación Homogénea urbanas y de las
+determinaciones de la matriz de usos correspondientes a las zonas C-D. En consecuencia,
+el PIOT no contiene actualmente determinaciones específicas que permitan valorar la
+admisibilidad territorial de una instalación de estas características en dicho ámbito.
+Asimismo, el Plan Territorial Especial de Ordenación de Infraestructuras Energéticas
+previsto por el PIOT no ha sido desarrollado, por lo que no existe un marco insular específico
+que ordene la implantación de este tipo de instalaciones.
+Desde la perspectiva de la ordenación territorial, el Servicio Técnico de Planificación
+Territorial considera que la alternativa 1 presenta una mayor adecuación a las determinaciones
+del PIOT respecto de las restantes opciones analizadas. No obstante, esta circunstancia
+no determina por sí sola su mayor idoneidad ambiental, que debe valorarse atendiendo
+también a las características y sensibilidad del entorno receptor.
+El emplazamiento correspondiente a la alternativa 1 se sitúa en suelo urbano
+consolidado, en un entorno con predominio de usos residenciales y con viviendas y
+equipamientos sensibles a escasa distancia. Esta localización incrementaría la exposición
+potencial de la población a las emisiones, perturbaciones y riesgos tecnológicos asociados
+al funcionamiento del sistema de almacenamiento energético, por lo que constituye un
+factor especialmente relevante en la valoración ambiental del proyecto.
+Por su parte, la alternativa 3 se emplaza, de acuerdo con el planeamiento municipal,
+en suelo rústico productivo. Aunque los terrenos han estado tradicionalmente vinculados
+al uso agrícola, el Mapa de Cultivos de Canarias los identifica como superficie agrícola no
+utilizada y las comprobaciones efectuadas ponen de manifiesto una situación de abandono
+prolongado, sin explotaciones agrarias activas.
+La implantación del proyecto en este emplazamiento supondría la ocupación de
+suelo rústico productivo. No obstante, la afección recaería sobre terrenos que presentan
+actualmente una funcionalidad agraria limitada, mientras que su mayor alejamiento
+respecto de las zonas residenciales y los equipamientos sensibles permitiría reducir de
+forma significativa la exposición de la población a los potenciales efectos del proyecto.
+En consecuencia, aunque la alternativa 1 presenta una mayor adecuación desde
+la perspectiva estrictamente territorial, la alternativa 3 se identifica como la opción
+ambientalmente más favorable al ponderar conjuntamente el uso actual del suelo, su
+funcionalidad efectiva y la protección de la población y la salud humana. La ocupación
+de terrenos agrícolas en abandono prolongado no supondría, en este caso, una afección
+de mayor entidad que la derivada de implantar la instalación en un entorno urbano consolidado
+con presencia inmediata de usos residenciales y dotacionales.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46071 Martes 15 de diciembre de 2026
+b) Respecto a la abundancia relativa, disponibilidad, capacidad regenerativa de los
+recursos naturales.
+Los emplazamientos analizados presentan características diferentes en relación con la
+disponibilidad, calidad y funcionalidad de los recursos naturales, especialmente respecto
+del suelo y la vegetación.
+El emplazamiento correspondiente a la alternativa 1 se sitúa sobre terrenos alterados por
+usos urbanos previos, con una funcionalidad edáfica y productiva reducida. La ejecución
+del proyecto requeriría movimientos de tierra para la adecuación de la parcela, sin que se
+hayan identificado recursos geológicos o edafológicos de especial relevancia susceptibles
+de resultar afectados.
+Por su parte, la alternativa 3 se localiza sobre antiguos terrenos agrícolas en situación
+de abandono prolongado, en los que no se desarrolla actualmente una explotación agraria
+activa ni se han identificado infraestructuras agrícolas en funcionamiento. Aunque su
+implantación supondría la ocupación de suelo rústico productivo, la afección recaería
+sobre terrenos cuya funcionalidad agraria actual es limitada, sin perjuicio de que conserven
+capacidad potencial para su aprovechamiento agrícola.
+Respecto a los recursos hídricos, el cauce más próximo al emplazamiento de la
+alternativa 1 es el barranquillo de El Calvario, situado aproximadamente a 100 m al oeste
+de la parcela. Parte de la línea de evacuación proyectada discurre por la carretera Nueva
+Corujera (TF-3314), donde el cauce se encuentra canalizado e integrado en la trama
+urbana. Según la documentación aportada, las actuaciones no alterarían significativamente
+su capacidad hidráulica ni las condiciones de drenaje existentes.
+En relación con la biodiversidad, el DA señala que en el ámbito de ocupación de la
+alternativa 1 no existen hábitats de interés comunitario ni formaciones de vegetación
+climácica. No obstante, durante la visita técnica realizada el 9 de abril de 2026 se observó
+una cobertura vegetal relativamente densa, integrada por matorral ruderal, especies nativas
+dispersas, especies exóticas invasoras y herbáceas anuales, cuyo desarrollo se habría visto
+favorecido por las condiciones pluviométricas del invierno precedente.
+En la inspección efectuada el 25 de junio de 2026, en el emplazamiento de la alternativa
+3 se constató la presencia de una comunidad de matorral de sustitución sobre antiguos
+terrenos agrícolas abandonados. Pese a su elevada cobertura, no se identificaron especies
+protegidas, ejemplares singulares ni valores florísticos de especial relevancia, observándose
+además la presencia puntual de especies exóticas invasoras.
+Respecto a la fauna, el DA identifica la presencia potencial de diversas especies de
+vertebrados terrestres vinculadas al entorno. Sin embargo, la documentación no identifica
+áreas de reproducción, refugio o nidificación de especial relevancia en la parcela
+correspondiente a la alternativa 1 ni en el trazado de su línea de evacuación. Asimismo,
+durante la inspección de la alternativa 3 no se observaron elementos que evidenciaran una
+especial sensibilidad faunística del emplazamiento, sin perjuicio de las comprobaciones
+previas que deban realizarse antes del inicio de las obras.
+En conjunto, las comprobaciones efectuadas no han puesto de manifiesto valores
+naturales especialmente sensibles que impidan la implantación del proyecto en la alternativa
+3. Sus posibles afecciones sobre el suelo, la vegetación y la fauna podrían prevenirse
+o reducirse mediante la adaptación de la instalación a las condiciones del terreno y la
+aplicación de las correspondientes medidas ambientales.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46072 Martes 15 de diciembre de 2026
+c) Respecto a la capacidad de absorción del medio natural.
+• Cambio climático.
+En el emplazamiento correspondiente a la alternativa 1, la capacidad de absorción
+del medio se encuentra condicionada por la proximidad de viviendas y del CEIP Mencey
+Bencomo.
+El DA identifica como significativo el impacto temporal sobre la calidad del aire durante
+la fase de construcción, asociado a la generación de polvo y partículas en suspensión por
+los movimientos de tierra y el tránsito de maquinaria. No obstante, este efecto tendría
+carácter localizado, reversible y limitado a la duración de las obras.
+Durante el funcionamiento ordinario de la instalación no se prevén emisiones
+atmosféricas significativas. En cualquier caso, la implantación del proyecto en la alternativa
+3 permitiría aumentar la distancia respecto de las zonas residenciales y dotacionales,
+reduciendo la exposición potencial de la población a las emisiones difusas generadas
+durante las actuaciones temporales.
+• Geología, geomorfología y suelos.
+Los emplazamientos analizados se asientan sobre materiales volcánicos basálticos, sin
+que se hayan identificado elementos geológicos o geomorfológicos de especial interés o
+singularidad susceptibles de resultar afectados.
+La configuración desarrollada para la alternativa 1 se localiza sobre una parcela
+urbana previamente transformada y sobre viales y espacios alterados por usos antrópicos.
+No obstante, su ejecución requiere movimientos de tierra de entidad relevante para la
+adecuación topográfica de la parcela.
+Por su parte, la alternativa 3 se sitúa sobre antiguos terrenos agrícolas en situación
+de abandono prolongado. Aunque estos suelos conservan una capacidad potencial para el
+aprovechamiento agrario, las comprobaciones efectuadas no han puesto de manifiesto usos
+productivos activos ni valores edáficos singulares que impidan inicialmente la implantación
+del proyecto.
+En consecuencia, la geología y la geomorfología no constituyen factores limitantes
+para la implantación en la alternativa 3. Las posibles afecciones sobre el suelo podrían
+prevenirse o reducirse mediante la adaptación del proyecto a la topografía existente, la
+minimización de los movimientos de tierra y la conservación y reutilización de la capa
+superficial del suelo.
+• Masas de agua superficiales y subterráneas contempladas en la planificación
+hidrológica y sus respectivos objetivos ambientales.
+En relación con la configuración desarrollada para la alternativa 1, el cauce más próximo
+es el barranquillo de El Calvario, situado aproximadamente a 100 m al oeste de la parcela.
+Según el DA, las actuaciones previstas no alterarían las condiciones de drenaje
+existentes ni comprometerían la funcionalidad hidráulica del cauce. Asimismo, la Dirección
+General de Aguas informa de que no consta afección en materia de aguas derivada de dicha
+configuración.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46073 Martes 15 de diciembre de 2026
+Por tanto, no se identifican efectos significativos sobre las masas de agua superficiales
+o subterráneas asociados a la alternativa 1. No obstante, la reformulación del proyecto para
+su implantación en la alternativa 3 deberá comprobar su relación con los cauces, las redes
+de drenaje y las masas de agua existentes, así como incorporar las medidas necesarias
+para evitar la alteración de las escorrentías o la contaminación del suelo y de las aguas, sin
+perjuicio de las autorizaciones o títulos habilitantes que resulten exigibles.
+• Áreas clasificadas o protegidas por la legislación del Estado o de las Comunidades
+Autónomas, lugares Red Natura 2000.
+Los emplazamientos correspondientes a las alternativas 1 y 3 se sitúan fuera de espacios
+naturales protegidos, de lugares integrantes de la Red Natura 2000 y de superficies ocupadas
+por hábitats de interés comunitario.
+Los espacios protegidos más próximos son el Paisaje Protegido de la Costa de Acentejo,
+el Paisaje Protegido de La Resbala, la Zona Especial de Conservación La Resbala, la Zona
+de Especial Protección para las Aves Montes y Cumbres de Tenerife y la Zona Especial de
+Conservación Las Lagunetas, localizados a distancias superiores a 400 m de los ámbitos
+analizados.
+Aunque el Servicio de Estrategia e Información Territorial señala que el DA no examina
+expresamente determinadas áreas de interés para la avifauna presentes en el entorno,
+atendiendo a la distancia respecto de los espacios protegidos y a la ausencia de ocupación
+directa de hábitats de interés comunitario, no se prevén efectos significativos sobre este
+criterio.
+• Flora, vegetación y Hábitats de Interés Comunitario.
+En el emplazamiento correspondiente a la alternativa 1, la vegetación es propia de
+espacios alterados y está dominada por comunidades de sustitución de carácter nitrófilo.
+El DA identifica un matorral subnitrófilo atribuible a la comunidad Piptathero miliacei-
+Foeniculetum vulgaris (Piptathero miliacei-Anethum foeniculi), caracterizada por
+la presencia de especies como Foeniculum vulgare, Piptatherum miliaceum, Rubus
+ulmifolius y Rumex lunaria, junto con diversos taxones ruderales y especies exóticas
+invasoras. También señala la presencia puntual de taxones propios de formaciones de
+bosque termoesclerófilo, tales como Hypericum canariense, Rubia fruticosa y Rhamnus
+crenulata, sin que ello suponga la existencia de formaciones vegetales bien estructuradas o
+de Hábitats de Interés Comunitario en el ámbito de ocupación del proyecto. Por su parte,
+el Mapa de Vegetación de Canarias clasifica el ámbito como área urbana, rural o industrial
+con escasa vegetación vascular.
+La documentación ambiental identifica la presencia de diversas especies de flora
+protegida incluidas en el Anexo II de la Orden de 20 de febrero de 1991, entre ellas palmera
+canaria (Phoenix canariensis) y píjara (Struthiopteris spicant). Durante la visita técnica
+realizada por este Centro Directivo el 9 de abril de 2026 se constató la presencia de un
+segundo ejemplar de Phoenix canariensis no reflejado expresamente en el DA, así como de
+varios ejemplares de bejeque arbóreo (Aeonium arboreum), igualmente incluido en dicho
+anexo. El Servicio de Estrategia e Información Territorial advierte de la ausencia de un
+análisis específico sobre la posible afección a los ejemplares de palmera canaria localizados
+en el entorno del trazado de la línea de evacuación.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46074 Martes 15 de diciembre de 2026
+El DA también constata la presencia de diversas especies exóticas invasoras, entre
+ellas Ageratina adenophora, Austrocylindropuntia subulata, Cenchrus setaceus, Kalanchoe
+daigremontiana, Nicotiana glauca, Opuntia maxima, Oxalis pes-caprae y Ricinus communis,
+si bien no incorpora medidas específicas dirigidas a su control o erradicación.
+En el emplazamiento correspondiente a la alternativa 3, la inspección realizada el 25
+de junio de 2026 puso de manifiesto una comunidad vegetal de alta cobertura desarrollada
+sobre antiguos terrenos agrícolas en abandono prolongado. La vegetación está constituida
+principalmente por un matorral de sustitución con especies ruderales, nitrófilas y algunos
+elementos propios de la vegetación potencial del entorno, junto con ejemplares puntuales
+de flora exótica invasora. Se registró la presencia de especies dominantes como Hypericum
+canariense, Withania aristata, Periploca laevigata, Bituminaria bituminosa, Anethum
+foeniculum, Achyranthes aspera o Rubus sp., así como Opuntia tuna, de carácter introducido
+invasor.
+Durante dicha inspección no se identificaron especies protegidas ni valores florísticos
+de especial relevancia. Esta apreciación resulta coherente con la información disponible
+en el Mapa de Especies Protegidas de IDECanarias, que no recoge registros de taxones
+protegidos en la parcela, sin perjuicio de que, con carácter previo al inicio de las obras, deba
+realizarse una prospección específica para confirmar la posible presencia de flora protegida
+y de especies exóticas invasoras. Los ejemplares de especies invasoras que pudieran
+localizarse deberán ser objeto de actuaciones de control o eliminación, preferentemente
+mediante medios manuales y adoptando las medidas necesarias para evitar su dispersión
+durante los desbroces, movimientos de tierra y transporte de materiales.
+No obstante, en la esquina noreste de la parcela se identificó un afloramiento rocoso de
+naturaleza volcánica que constituye un hábitat potencialmente favorable para el desarrollo
+de comunidades rupícolas. Este tipo de ambientes puede albergar especies endémicas
+características de géneros como Aeonium (bejeques), Aichryson (orejas de ratón) o
+Monanthes (pelotillas), así como helechos rupícolas como Davallia canariensis (batatilla).
+En consecuencia, este enclave en caso de no ser necesaria su ocupación directa para el
+desarrollo del proyecto, podría preservarse íntegramente frente a cualquier ocupación,
+desbroce, movimiento de tierras, acopio o tránsito de maquinaria, procurando quedar
+integrado dentro del sistema de almacenamiento.
+• Fauna.
+La documentación incorpora una relación extensa de invertebrados basada
+principalmente en fuentes bibliográficas. Aunque el DA indica que las especies citadas
+u observadas directamente serían diferenciadas mediante un código de color, dicha
+identificación no aparece reflejada en el documento aportado.
+En cuanto a la herpetofauna, durante las prospecciones se observaron el lagarto tizón
+(Gallotia galloti) y el perenquén común (Tarentola delalandii), reptiles endémicos incluidos
+en el Anexo IV de la Directiva Hábitats. El perenquén se encuentra, además, incluido en
+régimen de protección especial en los catálogos estatal y canario.
+Respecto a la avifauna, según el DA, en julio de 2024 se realizaron prospecciones de
+campo dirigidas a identificar las especies presentes en el ámbito de actuación y su entorno
+inmediato, prestando especial atención a la posible existencia de áreas de nidificación.
+Durante estos trabajos se detectaron ocho especies, principalmente asociadas a entornos
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46075 Martes 15 de diciembre de 2026
+urbanos y periurbanos. Entre ellas se encuentran el vencejo unicolor (Apus unicolor), el
+herrerillo canario (Cyanistes teneriffae teneriffae) y el mosquitero canario (Phylloscopus
+canariensis canariensis), incluidos en el Listado de Especies Silvestres en Régimen de
+Protección Especial. El DA relaciona también la presencia de algunos taxones propios de
+ambientes más naturales con la proximidad de la ZEPA Montes y Cumbres de Tenerife,
+situada aproximadamente a 1,4 km.
+En relación con los mamíferos, el DA señala, a partir de referencias bibliográficas, la
+posible presencia de seis especies introducidas invasoras y cinco especies de quirópteros
+nativos, sin que conste su detección efectiva durante los trabajos de campo.
+Por otra parte, durante la inspección realizada en el emplazamiento correspondiente
+a la alternativa 3, no se observaron especies de fauna especialmente sensibles, áreas de
+nidificación ni refugios de especial relevancia. Se constató la presencia de algunas especies
+de avifauna como el cernícalo (Falco tinnunculus), el canario (Serinus canaria), de
+herpetofauna similar a la identificada en la alternativa 1 y de diversos invertebrados propios
+de antiguos terrenos agrícolas en abandono, entre ellos escarabajos, arañas, gusanos, abejas
+y mariposas, sin que se procediera a su identificación taxonómica a nivel de especie.
+Las observaciones efectuadas no pusieron de manifiesto valores faunísticos que impidan
+la implantación del proyecto en dicho emplazamiento. No obstante, antes del inicio de los
+desbroces y movimientos de tierra deberá realizarse una prospección de las superficies
+afectadas y de sus márgenes inmediatos, con especial atención a la presencia de especies
+protegidas, nidos, refugios y ejemplares de herpetofauna.
+• Áreas de gran densidad demográfica.
+El emplazamiento correspondiente a la alternativa 1 se localiza en el núcleo de
+La Corujera, en contacto inmediato con un tejido urbano consolidado y de carácter
+predominantemente residencial. Existen viviendas a escasa distancia de la parcela, tanto en
+cotas superiores como inferiores, y el CEIP Mencey Bencomo se sitúa aproximadamente a
+40 m.
+En un radio inferior a 250 m se localizan, además, otros equipamientos y espacios
+frecuentados por la población, entre ellos el Aula de Idiomas de Santa Úrsula, el IES Santa
+Úrsula e instalaciones deportivas. La proximidad y concentración de población residente
+y usuaria de estos equipamientos incrementan la sensibilidad del entorno frente a las
+molestias y riesgos potenciales asociados a la instalación.
+Esta circunstancia resulta relevante en relación con las emisiones acústicas, los campos
+electromagnéticos y las consecuencias de eventuales situaciones de funcionamiento
+anómalo, emergencia o accidente. La Dirección General de Salud Pública, la Dirección
+General de Emergencias, el Servicio de Estrategia e Información Territorial y el
+Ayuntamiento de Santa Úrsula han señalado la necesidad de valorar adecuadamente estos
+efectos sobre las viviendas y los usos sensibles próximos.
+También debe considerarse la presencia de la subestación “Cuesta La Villa” y de otras
+infraestructuras energéticas en el entorno, que aumenta la concentración de este tipo de
+instalaciones dentro de un ámbito habitado y refuerza la necesidad de reducir la exposición
+conjunta de la población.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46076 Martes 15 de diciembre de 2026
+La distribución espacial de las alternativas pone de manifiesto que la alternativa 1 se
+sitúa en contacto directo con el tejido edificado, mientras que la alternativa 3 ocuparía una
+posición más exterior, sobre antiguas parcelas agrícolas en situación de abandono y con
+una menor interacción con las áreas residenciales. Su implantación permitiría aumentar la
+distancia respecto de las viviendas y de los principales equipamientos sensibles, reduciendo
+el número de receptores potencialmente expuestos y la vulnerabilidad del entorno.
+En consecuencia, la elevada presencia de población y de usos sensibles constituye uno
+de los principales condicionantes ambientales de la alternativa 1. Desde la perspectiva de
+la protección de la población y la salud humana, la alternativa 3 presenta una mayor aptitud
+ambiental, al reducir de forma significativa la exposición a las perturbaciones y riesgos
+potenciales asociados al proyecto.
+• Paisajes y lugares con significación histórica, cultural y/o arqueológica.
+El emplazamiento correspondiente a la alternativa 1 se integra en un entorno urbano
+residencial intensamente transformado, con presencia de edificaciones, cerramientos, viarios
+y urbanizaciones próximas. La parcela presenta una edificación existente, cerramiento
+perimetral mediante muro y vallado, ligera pendiente y cobertura vegetal dominada por
+matorral de sustitución y especies ruderales.
+El DA incluye el ámbito en la unidad paisajística “Rampas y Valles de Tegueste,
+Tacoronte y Acentejo”, perteneciente al tipo “Rampas, escarpes, barrancos y valles canarios”
+del Atlas de los Paisajes de España. No obstante, la escena local se encuentra condicionada
+por su inserción en una trama urbana consolidada, por lo que la calidad paisajística del
+ámbito concreto puede considerarse limitada.
+La alternativa 3 se situaría en una posición más exterior respecto del tejido edificado,
+sobre antiguas parcelas agrícolas en situación de abandono. Si bien la naturaleza y
+dimensiones de la instalación serían equivalentes a las de la alternativa seleccionada por
+el promotor, su emplazamiento se localiza en un sector con menor presencia de receptores
+residenciales próximos, reduciendo la exposición visual de la población a la instalación
+tanto durante la fase de obras como durante la fase de funcionamiento.
+Asimismo, la configuración topográfica del ámbito, caracterizada por la presencia
+de pendientes, taludes y diferencias de cota entre la zona de implantación y parte de los
+potenciales observadores, contribuye a limitar la percepción visual directa de la instalación.
+En consecuencia, desde el punto de vista paisajístico, la alternativa 3 permite una mejor
+adaptación al medio receptor y una menor incidencia visual sobre la población del entorno.
+• Áreas con potencial afección al patrimonio cultural.
+El DA incorpora un informe de impacto arqueológico referido al emplazamiento
+desarrollado para el proyecto “Villa BESS y Villa BESS 2” y al trazado de su línea de
+evacuación. Dicho informe concluye que las actuaciones no afectarían a elementos de
+interés arqueológico, etnográfico o patrimonial y califica el impacto sobre el patrimonio
+cultural como no significativo.
+Esta conclusión fue corroborada por el Servicio Administrativo de Patrimonio
+Histórico, que no identificó elementos patrimoniales susceptibles de resultar afectados por
+la configuración analizada.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46077 Martes 15 de diciembre de 2026
+Posteriormente, el promotor aportó el “Estudio Patrimonio Cultural Proyecto conjunto
+Villa BESS 15 MW + 15 MW, en el término municipal de Santa Úrsula, Tenerife”, de julio
+de 2026, en el que se analizan tanto la alternativa seleccionada por el promotor como
+la alternativa 3. El estudio concluye que los ámbitos prospectados carecen de registros
+arqueológicos o etnográficos y que no se prevén afecciones sobre el patrimonio cultural en
+ninguno de los emplazamientos.
+Como medida preventiva, el estudio señala la necesidad de conservar y restituir el
+camino de serventía que conecta la calle Hermano Pedro con la calle Marrero en caso de
+resultar afectado por la ejecución de la línea de evacuación, así como realizar un seguimiento
+patrimonial por técnico cualificado durante las remociones de tierra.
+En la configuración considerada para la alternativa 3, la línea de evacuación únicamente
+afectaría al citado camino de serventía en su tramo inicial, continuando posteriormente por
+la calle Hermano Pedro hasta su conexión con la subestación eléctrica “Cuesta de la Villa”.
+En consecuencia, la posible afección al camino tendría un carácter puntual y limitado.
+Por tanto, no se identifican afecciones directas sobre elementos del patrimonio cultural
+que condicionen la implantación del proyecto en la alternativa 3, sin perjuicio de las
+medidas preventivas que se establezcan para la fase de obras.
+3. Características del potencial impacto.
+El DA incorpora un análisis de alternativas que concluye con la selección de una
+ubicación en suelo urbano consolidado dentro del núcleo de La Corujera. No obstante,
+la comparación efectuada se fundamenta principalmente en criterios de ocupación del
+suelo, longitud de la línea de evacuación, movimientos de tierra y afección a determinados
+elementos ambientales, sin otorgar el mismo nivel de consideración a la proximidad a
+edificaciones residenciales, centros educativos y otros usos sensibles ni a la exposición de
+la población a los potenciales efectos asociados al funcionamiento de una instalación de
+almacenamiento electroquímico de estas características.
+La alternativa 1 se ubica en una parcela clasificada como Suelo Urbano Consolidado
+(SUCU), rodeada por edificaciones residenciales y próxima a diversos equipamientos públicos
+y educativos. Entre ellos destaca el CEIP Mencey Bencomo, situado aproximadamente a
+40 m, así como el Aula de Idiomas de Santa Úrsula, el IES Santa Úrsula, instalaciones
+deportivas y otros espacios frecuentados por la población. Esta proximidad determina una
+elevada sensibilidad del entorno receptor frente a los potenciales efectos derivados de la
+implantación y funcionamiento del sistema de almacenamiento energético.
+A ello se añade la presencia de la subestación eléctrica “Cuesta La Villa”, situada
+aproximadamente a 60 m de la parcela. La coexistencia de ambas infraestructuras
+energéticas en un ámbito habitado podría incrementar la relevancia de los potenciales
+efectos acumulativos o sinérgicos, particularmente en relación con las emisiones acústicas,
+los campos electromagnéticos y los riesgos tecnológicos.
+Durante las fases de construcción y desmantelamiento, los principales efectos previsibles
+estarían asociados a la generación de ruido, vibraciones, partículas en suspensión, residuos
+y al incremento temporal del tráfico. Se trataría, con carácter general, de efectos temporales y
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46078 Martes 15 de diciembre de 2026
+reversibles, susceptibles de reducción mediante la aplicación de medidas preventivas y
+correctoras, si bien su incidencia podría verse incrementada por la proximidad de viviendas
+y equipamientos sensibles.
+Durante la fase de funcionamiento adquieren mayor relevancia las emisiones acústicas,
+los campos electromagnéticos y, especialmente, los riesgos tecnológicos asociados al
+almacenamiento mediante baterías de gran capacidad. Aunque la documentación aportada
+prevé medidas de seguridad y señala el cumplimiento de los valores de referencia
+considerados para determinados factores, la proximidad de población y usos sensibles
+hace necesario valorar estos efectos atendiendo específicamente a las características del
+emplazamiento.
+En este sentido, la Dirección General de Salud Pública, la Dirección General de
+Emergencias, el Servicio de Estrategia e Información Territorial y el Ayuntamiento de
+Santa Úrsula han formulado observaciones relacionadas con la protección de la población,
+señalando la necesidad de profundizar, según sus respectivas competencias, en aspectos
+como las emisiones acústicas, los campos electromagnéticos y los riesgos de incendio,
+explosión u otros escenarios accidentales. La concurrencia de estas observaciones pone
+de manifiesto la especial sensibilidad de la alternativa 1 desde la perspectiva de la salud
+humana y la seguridad de las personas.
+Por el contrario, las afecciones identificadas sobre otros factores ambientales, como la
+biodiversidad, el suelo, los recursos hídricos, el paisaje o el patrimonio cultural, presentan
+una entidad más limitada y, en términos generales, resultan susceptibles de prevención o
+corrección mediante la aplicación de medidas específicas. Las comprobaciones realizadas
+en el emplazamiento correspondiente a la alternativa 3 tampoco han puesto de manifiesto
+valores ecológicos singulares que determinen una afección significativa sobre hábitats o
+especies protegidas.
+Desde la perspectiva de los criterios establecidos en el Anexo III de la Ley 21/2013,
+la principal diferencia ambiental entre las alternativas deriva, por tanto, de su relación
+espacial con la población y los usos sensibles. Mientras que la alternativa 1 mantiene una
+elevada proximidad a estos receptores, la alternativa 3 permitiría aumentar dicha distancia
+y reducir de forma significativa su exposición potencial a las perturbaciones y riesgos
+asociados al proyecto.
+En consecuencia, la principal limitación ambiental de la alternativa 1 deriva de su
+localización en un entorno con elevada presencia de población y usos sensibles. Por ello, la
+viabilidad ambiental del proyecto queda condicionada a su implantación en la alternativa
+3, que se identifica, entre las opciones evaluadas, como la ambientalmente más favorable,
+sin perjuicio de la necesaria reformulación técnica del proyecto y del cumplimiento de las
+medidas establecidas en el presente informe de impacto ambiental.
+Sexta.- Conclusión.
+Del análisis efectuado, teniendo en cuenta la documentación aportada por el promotor,
+el resultado de las consultas practicadas y los criterios establecidos en el artículo 47.2 y
+en el Anexo III de la Ley 21/2013, se concluye que la principal limitación ambiental de
+la alternativa 1 deriva de su localización en un entorno urbano consolidado, con elevada
+presencia de población y proximidad a viviendas, centros educativos y otros usos sensibles.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46079 Martes 15 de diciembre de 2026
+Las observaciones formuladas durante la tramitación ambiental ponen de manifiesto
+la especial relevancia que, en dicho emplazamiento, adquieren los potenciales efectos sobre la
+población y la salud humana, particularmente los relacionados con las emisiones acústicas,
+los campos electromagnéticos y los riesgos tecnológicos asociados al funcionamiento de
+la instalación.
+Por el contrario, la alternativa 3 permitiría aumentar la distancia respecto de los
+principales receptores sensibles y reducir su exposición potencial, sin que el análisis
+efectuado haya puesto de manifiesto afecciones sobre el resto de factores ambientales que
+impidan la implantación del proyecto en dicho emplazamiento.
+En consecuencia, se concluye que la viabilidad ambiental del proyecto queda condicionada
+a su implantación en la alternativa 3, identificada como la opción ambientalmente más
+favorable entre las evaluadas, sin perjuicio de la necesaria reformulación técnica del proyecto
+y del cumplimiento de las medidas establecidas en el presente informe de impacto ambiental.
+FUNDAMENTOS JURÍDICOS
+Primero.- El artículo 9.1 de la Ley 21/2013, establece que “[...] los proyectos incluidos
+en el ámbito de aplicación de esta ley que puedan tener efectos significativos en el medio
+ambiente, en virtud, entre otras cosas, de su naturaleza, dimensiones o localización,
+deberán someterse a una evaluación ambiental antes de su autorización, o bien, si procede,
+en el caso de proyectos, antes de la presentación de una declaración responsable o de una
+comunicación previa a las que se refiere artículo 69 de la Ley 39/2015, de 1 de octubre, del
+Procedimiento Administrativo Común de las Administraciones Públicas”.
+En este sentido, señala el mismo precepto que “carecerán de validez los actos de
+adopción, aprobación o autorización de los planes, programas y proyectos que, estando
+incluidos en el ámbito de aplicación de esta ley no se hayan sometido a evaluación
+ambiental, sin perjuicio de las sanciones que, en su caso, puedan corresponder”.
+El proyecto denominado “Instalación de almacenamiento de electricidad baterías
+(BESS) Villa BESS y Villa BESS 2” debe someterse al procedimiento de evaluación de
+impacto ambiental simplificada, regulado en la Sección 2.ª del Capítulo II de su Título II,
+conforme a lo previsto en el artículo 7.2.a) de la Ley 21/2013, por estar incluido en su Anexo
+II, en concreto en el Grupo 4. Industria energética, letra n), que se refiere expresamente
+a la “Almacenamiento energético stand-alone a través de baterías electroquímicas o con
+cualquier tecnología de carácter hibridado con instalaciones de energía eléctrica”.
+El apartado 2 del artículo 47 de la Ley 21/2013 establece lo siguiente:
+“2. El órgano ambiental, teniendo en cuenta la información facilitada por el promotor,
+el resultado de las consultas realizadas y, en su caso, los resultados de verificaciones
+preliminares o evaluaciones de los efectos medioambientales realizadas de acuerdo con
+otra legislación, resolverá mediante la emisión del informe de impacto ambiental, que
+podrá determinar de forma motivada de acuerdo con los criterios del Anexo III que:
+a) El proyecto debe someterse a una evaluación de impacto ambiental ordinaria porque
+podría tener efectos significativos sobre el medio ambiente. En este caso, el promotor
+elaborará el estudio de impacto ambiental conforme al artículo 35.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46080 Martes 15 de diciembre de 2026
+Para ello, el promotor podrá solicitar al órgano ambiental el documento de alcance del
+estudio de impacto ambiental en los términos del artículo 34.
+b) El proyecto no tiene efectos adversos significativos sobre el medio ambiente, en
+los términos establecidos en el informe de impacto ambiental, que indicará al menos, las
+características del proyecto y las medidas previstas para prevenir lo que, de otro modo,
+podrían haber sido efectos adversos significativos para el medio ambiente.
+c) No es posible dictar una resolución fundada sobre los posibles efectos adversos
+del proyecto sobre el medio ambiente, al no disponer el órgano ambiental de elementos
+de juicio suficientes, procediéndose a la terminación del procedimiento con archivo de
+actuaciones”.
+En el presente supuesto y de acuerdo a las conclusiones del apartado de consideraciones
+técnicas, procede resolver que el proyecto no tiene efectos adversos significativos sobre el
+medio ambiente.
+Por su parte, en el apartado 3 de este mismo artículo se recoge la obligación de
+publicación del informe de impacto ambiental en el diario oficial que corresponda, sin
+perjuicio de su publicación en la sede electrónica del órgano ambiental. Por tanto, procederá
+la publicación del informe de impacto ambiental en el Boletín Oficial de Canarias.
+En cuanto a su vigencia, el apartado 4 señala que “en el supuesto previsto en el apartado
+2.b), el informe de impacto ambiental perderá su vigencia y cesará en la producción de los
+efectos que le son propios si, una vez publicado en el … diario oficial correspondiente, no
+se hubiera procedido a la autorización del proyecto en el plazo máximo de cuatro años desde su
+publicación, salvo que se acuerde la prórroga de la vigencia ... en los términos previstos en
+los siguientes apartados”. Por ello procede establecer para el presente informe de impacto
+ambiental una vigencia de cuatro años desde la fecha de su publicación. Transcurrido dicho
+plazo sin que el proyecto sea autorizado, el IIA cesará en sus efectos salvo que se acuerde
+la prórroga de su vigencia, conforme a las determinaciones de la Ley 21/2013.
+Y sobre su naturaleza jurídica, según el artículo 5.3.e) de la Ley 21/2013, el Informe de
+Impacto Ambiental es un informe preceptivo y determinante del órgano ambiental con el
+que finaliza la evaluación de impacto ambiental simplificada.
+Finalmente y en relación a las funciones de seguimiento del cumplimiento de lo
+dispuesto en el informe de impacto ambiental, estipulan los epígrafes 1 y 2 del artículo 52
+de la Ley 21/2013 lo siguiente:
+“1. Corresponde al órgano sustantivo o a los órganos que, en su caso, designen las
+comunidades autónomas respecto de los proyectos que no sean de competencia estatal, el
+seguimiento del cumplimiento de la declaración de impacto ambiental o del informe de
+impacto ambiental.
+2. La declaración de impacto ambiental o el informe de impacto ambiental podrá
+definir, en caso necesario, los requisitos de seguimiento para el cumplimiento de las
+condiciones establecidas en los mismos, así como el tipo de parámetros que deben ser
+objeto de seguimiento y la duración del seguimiento, que serán proporcionados en relación
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46081 Martes 15 de diciembre de 2026
+con la naturaleza, ubicación y dimensiones del proyecto y con la importancia de su impacto
+en el medio ambiente. A estos efectos, el promotor remitirá al órgano sustantivo, en caso
+de que así se haya determinado en la declaración de impacto ambiental o el informe de
+impacto ambiental y en los términos establecidos en las citadas resoluciones, un informe
+de seguimiento sobre el cumplimiento de las condiciones, o de las medidas preventivas,
+correctoras y compensatorias establecidas en la declaración de impacto ambiental. El
+informe de seguimiento incluirá un listado de comprobación de las medidas previstas en
+el programa de vigilancia ambiental. El programa de vigilancia ambiental y el listado de
+comprobación se harán públicos en la sede electrónica del órgano sustantivo y, previamente,
+se comunicará al órgano ambiental su publicación en la sede electrónica”.
+Segundo.- En cuanto a la competencia, el apartado 4 de la disposición adicional primera
+de la Ley 4/2017, de 13 de julio, del Suelo y de los Espacios Naturales Protegidos de
+Canarias, en la redacción dada por el Decreto ley 3/2025, de 21 de abril, para la agilización
+de la tramitación de licencias urbanísticas y el impulso de la construcción de viviendas,
+establece lo siguiente:
+“A los efectos de la presente ley, el órgano ambiental será el que designe la Administración
+competente para autorizar o aprobar el proyecto, o en su caso para controlar la actividad
+de los proyectos sujetos a declaración responsable o comunicación previa, debiendo
+garantizarse la debida separación funcional y orgánica respecto del órgano sustantivo en
+los términos previstos en la legislación estatal básica.
+En el ámbito de la Administración autonómica, el órgano ambiental residirá en
+el Departamento con competencia en materia de medio ambiente y será la Dirección
+General de Transición Ecológica y Lucha contra el Cambio Climático. No obstante, esta
+designación específica podrá ser objeto de modificación en el Reglamento Orgánico de
+dicho Departamento [...]”.
+Por tanto, al tratarse de un proyecto cuya autorización compete a un órgano de la
+Administración Autonómica, como es la Dirección General de Energía, el órgano ambiental
+resulta ser la Dirección General de Calidad Ambiental en base al artículo 15.f) del Decreto
+1/2026, de 26 de marzo, por el que se aprueba el Reglamento Orgánico de la Consejería de
+Transición Ecológica y Energía.
+En cuanto a la propuesta, el artículo 27 del Decreto 212/1991, de 11 de septiembre,
+de organización de los Departamentos de la Administración Autonómica de Canarias, se
+refiere en su apartado 1.a) a la función de los jefes de servicio de instruir y formular la
+propuesta de resolución en aquellos procedimientos en que deban resolver los órganos
+departamentales a que estén adscritos, estimándose que en el presente supuesto dicha
+actuación recae en el Jefe del Servicio de Impacto Ambiental, adscrito a la Dirección
+General de Calidad Ambiental.
+En virtud de los antecedentes, consideraciones técnicas y fundamentos jurídicos
+precedentes, y teniendo en cuenta la propuesta del Jefe de Servicio de Impacto Ambiental,
+RESUELVO:
+Primero.- Formular, a los efectos ambientales, el informe de impacto ambiental del
+proyecto denominado “Instalación de almacenamiento de electricidad baterías (BESS) Villa
+BESS y Villa BESS 2”, promovido por Merak Storage 4, S.L., en el término municipal de
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46082 Martes 15 de diciembre de 2026
+Santa Úrsula, isla de Tenerife, considerando que el proyecto no tendrá efectos significativos
+sobre el medio ambiente, por lo que no es necesario someterlo a evaluación de impacto
+ambiental ordinaria, siempre que se cumplan íntegramente las medidas previstas en el DA,
+en los informes sectoriales y en el Anexo I de la presente Resolución.
+Segundo.- El informe de impacto ambiental perderá su vigencia y cesará en la
+producción de los efectos que le son propios si, una vez publicado en el diario oficial
+correspondiente, no se hubiera procedido a la autorización del proyecto en el plazo máximo
+de 4 años desde su publicación, salvo que se acuerde la prórroga de la vigencia del citado
+informe en los términos previstos en la legislación vigente.
+Tercero.- El órgano sustantivo deberá valorar adecuadamente si cualquier modificación de
+las características del proyecto pudiera quedar afectada por lo previsto en el artículo 7.1.c)
+y 7.2.c) de la Ley de evaluación ambiental, con los efectos que de ello se deriven y en
+particular su eventual sometimiento a un nuevo procedimiento de evaluación de impacto
+ambiental.
+Cuarto.- Notificar la presente Resolución a la Dirección General de Energía del
+Gobierno de Canarias, a Merak Storage 4, S.L., al Ayuntamiento de Santa Úrsula y al
+Cabildo de Tenerife.
+Quinto.- Dar publicidad a la presente Resolución mediante anuncio en el Boletín Oficial
+de Canarias y en la sede electrónica de la Consejería de Transición Ecológica y Energía.
+Esta Resolución no será objeto de recurso administrativo alguno, sin perjuicio de los
+que, en su caso, procedan en vía administrativa o judicial frente al acto de autorización del
+proyecto.
+Canarias, a 18 de agosto de 2026.- El Director General de Calidad Ambiental, Ángel
+Pablo Montañés Ríos.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46083 Martes 15 de diciembre de 2026
+ANEXO I
+MEDIDAS AMBIENTALES ADICIONALES
+1. Cumplimiento de la normativa, de la documentación técnica y de la alternativa
+ambientalmente viable.
+La viabilidad ambiental del proyecto queda condicionada a la implantación de las
+instalaciones de almacenamiento en el emplazamiento correspondiente a la alternativa
+3, al constituir la opción ambientalmente más favorable entre las evaluadas. El acceso a
+dicho emplazamiento se realizará desde la carretera existente mediante una pista de nueva
+ejecución. Para la evacuación de la energía se mantendrá como trazado de referencia el
+previsto inicialmente para la alternativa 1 en su recorrido por la calle Hermano Pedro y,
+en el tramo necesario para alcanzar la alternativa 3, la línea deberá discurrir por la pista de
+acceso proyectada, aprovechando una superficie ya destinada a ser intervenida y evitando,
+en la medida de lo posible, nuevas ocupaciones del terreno. Las adaptaciones necesarias no
+podrán generar nuevas afecciones ambientales significativas respecto de las evaluadas en
+el presente procedimiento.
+El proyecto deberá reformularse técnicamente para adaptarse a la implantación en la
+alternativa 3 y ajustarse a las determinaciones contenidas en el DA y en la documentación
+complementaria incorporada al expediente durante la tramitación ambiental, así como a
+las medidas preventivas, correctoras y de seguimiento previstas en dichos documentos, en
+cuanto resulten compatibles con la nueva configuración y no contradigan las condiciones
+establecidas en el presente Informe de Impacto Ambiental.
+Las consideraciones y medidas propuestas por las Administraciones públicas, unidades
+administrativas y entidades consultadas durante la tramitación ambiental deberán ser
+tenidas en cuenta en aquellas materias que resulten de aplicación a las distintas fases del
+proyecto.
+En caso de producirse incidencias ambientales no previstas durante la construcción,
+funcionamiento o desmantelamiento de la instalación, se adoptarán las medidas oportunas
+para prevenir, corregir o restaurar las afecciones que pudieran generarse sobre el medio
+ambiente.
+2. Ordenación interior de la instalación.
+La ordenación interior de la instalación en la alternativa 3 deberá favorecer la mayor
+separación posible respecto de las edificaciones residenciales y demás receptores sensibles,
+siempre que resulte compatible con los restantes condicionantes ambientales y técnicos del
+emplazamiento. La disposición adoptada deberá justificarse en el Proyecto de Ejecución.
+3. Prevención de la contaminación asociada a incidentes accidentales.
+Las superficies destinadas a la implantación de los contenedores de baterías,
+transformadores y demás equipos susceptibles de generar vertidos deberán disponer de
+condiciones de impermeabilización y de sistemas adecuados de recogida y contención,
+evitando la infiltración de sustancias contaminantes al suelo o a las aguas.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46084 Martes 15 de diciembre de 2026
+Asimismo, deberán disponerse cubetos, depósitos de retención o sistemas equivalentes
+con capacidad suficiente para recoger los posibles derrames y, en su caso, las aguas
+contaminadas generadas durante las labores de extinción de un incendio, evitando su
+infiltración al terreno o su vertido incontrolado al medio receptor. Los residuos y aguas
+contaminadas resultantes deberán gestionarse conforme a la normativa aplicable.
+La instalación dispondrá de un cerramiento perimetral adecuado que limite el acceso no
+autorizado y contribuya a delimitar y controlar los posibles efectos derivados de situaciones
+accidentales dentro del ámbito de la instalación.
+El resto de las condiciones relativas a prevención y protección contra incendios,
+seguridad de las instalaciones y actuación ante emergencias se ajustarán a la normativa
+sectorial aplicable y a las determinaciones de los órganos competentes en dichas materias.
+4. Control de emisiones de partículas en suspensión, acústicas y electromagnéticas.
+4.1. Emisiones de partículas en suspensión.
+Durante la fase de construcción se aplicarán las medidas previstas en el DA y las
+determinaciones formuladas por la Dirección General de Salud Pública para minimizar la
+generación y dispersión de polvo y partículas en suspensión.
+En particular, se limitarán las actividades generadoras de polvo en condiciones
+meteorológicas desfavorables, especialmente en situaciones de intrusión de polvo
+sahariano; se controlarán adecuadamente los acopios de tierras y materiales pulverulentos
+y se realizarán riegos en las zonas de obra, accesos y superficies susceptibles de generar
+polvo cuando las condiciones ambientales lo requieran.
+En caso de detectarse afecciones sobre las edificaciones próximas o recibirse quejas
+relacionadas con la generación de polvo, se reforzarán las medidas preventivas y correctoras
+aplicadas.
+4.2. Emisiones acústicas.
+Durante la ejecución de las obras se adoptarán las medidas necesarias para minimizar las
+emisiones acústicas y garantizar el cumplimiento de la normativa aplicable, prestando especial
+atención a las viviendas y demás receptores sensibles próximos a las zonas de actuación.
+Una vez puesta en funcionamiento la instalación, se realizará una campaña de
+medición acústica en condiciones representativas de funcionamiento, dirigida a comprobar
+el cumplimiento de los objetivos de calidad acústica y valores límite aplicables en los
+receptores potencialmente más expuestos.
+En caso de detectarse superaciones, incidencias relevantes o quejas justificadas, se
+adoptarán las medidas correctoras necesarias y se realizarán nuevas comprobaciones para
+verificar su eficacia.
+4.3. Emisiones de campos electromagnéticos.
+La instalación deberá cumplir las condiciones y valores de referencia aplicables
+en materia de exposición de la población a campos electromagnéticos, teniendo en
+consideración las recomendaciones formuladas por la Dirección General de Salud Pública
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46085 Martes 15 de diciembre de 2026
+y la Recomendación 1999/519/CE del Consejo, relativa a la exposición del público en
+general a campos electromagnéticos.
+Durante la fase inicial de funcionamiento se realizará una campaña de medición de
+campos eléctricos y magnéticos de baja frecuencia, mediante equipos adecuados, en los
+límites de la instalación y en aquellos puntos del trazado de la línea de evacuación donde
+puedan existir receptores sensibles próximos.
+Si las mediciones pusieran de manifiesto valores incompatibles con los criterios de
+protección aplicables, deberán analizarse y adoptarse las medidas correctoras necesarias
+para reducir la exposición.
+5. Gestión de residuos y protección del suelo.
+Los residuos generados durante las fases de construcción, funcionamiento y
+desmantelamiento deberán gestionarse conforme a la normativa vigente, garantizando su
+correcta separación, almacenamiento y entrega a gestor autorizado y priorizando, cuando
+resulte viable, su reutilización o valorización frente a la eliminación.
+Cuando la actividad se encuentre incluida entre las actividades potencialmente
+contaminantes del suelo previstas en el Anexo I del Real Decreto 9/2005, de 14 de enero,
+deberán cumplirse las obligaciones establecidas en dicha norma, incluida, cuando proceda,
+la presentación del correspondiente informe de situación del suelo.
+Al finalizar la vida útil de la instalación, las baterías y demás equipos y residuos
+resultantes del desmantelamiento deberán retirarse y gestionarse conforme a la normativa
+vigente en materia de residuos, garantizando la protección del suelo y evitando el abandono
+o depósito incontrolado de materiales.
+6. Identificación y protección de flora catalogada.
+Con carácter previo al inicio de las obras, se realizará una prospección botánica por
+técnico cualificado en el ámbito de implantación correspondiente a la alternativa 3 y su
+entorno inmediato, con objeto de detectar la posible presencia de ejemplares de flora
+protegida.
+Cualquier actuación que pudiera afectar a ejemplares de especies protegidas deberá
+contar previamente con la autorización del órgano competente y aplicar las medidas de
+conservación, trasplante o manejo que resulten procedentes.
+La superficie rocosa identificada en el ámbito de la alternativa 3 se conservará siempre
+que su afección no resulte necesaria para la ejecución del proyecto, atendiendo a su interés
+como sustrato para el desarrollo de vegetación asociada a ambientes rupícolas.
+7. Inventario faunístico previo a la ejecución de obras.
+Con carácter previo al inicio de las obras, se realizará una prospección faunística por
+técnico competente en el ámbito de implantación de la alternativa 3 y su entorno inmediato,
+con objeto de detectar la posible presencia de especies de fauna silvestre susceptibles de
+resultar afectadas, prestando especial atención a la avifauna nidificante y a las especies
+incluidas en los regímenes de protección vigentes.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46086 Martes 15 de diciembre de 2026
+En caso de detectarse ejemplares, nidos activos o indicios de reproducción de especies
+protegidas cuya conservación pudiera verse comprometida por las obras, se adoptarán las
+medidas necesarias para evitar su afección y se comunicará dicha circunstancia al Servicio
+competente en materia de biodiversidad del Gobierno de Canarias y al órgano competente
+del Cabildo Insular de Tenerife, a fin de que se establezcan, en su caso, las medidas de
+protección que resulten oportunas.
+8. Control arqueológico durante los movimientos de tierra y gestión de hallazgos
+casuales.
+Durante la fase de obras se realizará un seguimiento arqueológico por personal técnico
+cualificado de las actuaciones que impliquen remoción o movimiento de tierras.
+En caso de producirse un hallazgo casual de restos o elementos de posible interés
+arqueológico, se suspenderán inmediatamente los trabajos en la zona afectada y se comunicará
+el hallazgo, en un plazo máximo de 24 horas, a cualquiera de las Administraciones públicas
+competentes en materia de patrimonio cultural, conforme a lo dispuesto en el artículo 94 de
+la Ley 11/2019, de 25 de abril, de Patrimonio Cultural de Canarias.
+9. Integración paisajística.
+Las edificaciones, cerramientos y demás elementos visibles asociados al sistema de
+almacenamiento energético deberán emplear acabados y tonalidades compatibles con las
+características cromáticas y paisajísticas del entorno, favoreciendo su integración visual y
+evitando contrastes innecesarios.
+En caso de resultar afectados los muretes de los antiguos bancales o la superficie rocosa
+existente en el ámbito de la alternativa 3, la roca basáltica procedente de estas actuaciones
+se recuperará, en la medida de lo posible, para su reutilización en las labores de restauración
+e integración paisajística del proyecto.
+Durante la vida útil de la instalación se mantendrán en adecuado estado de conservación
+los elementos visibles del proyecto, evitando situaciones de deterioro que puedan
+incrementar su incidencia paisajística.
+10. Programa de Vigilancia Ambiental.
+Antes del inicio de las obras, el promotor deberá disponer de un Programa de Vigilancia
+Ambiental definitivo que integre las medidas previstas en el DA, las establecidas en el
+presente Informe de Impacto Ambiental y aquellas derivadas de los informes sectoriales
+que resulten de aplicación.
+El PVA deberá definir, de forma clara y operativa, los controles necesarios para verificar
+el cumplimiento y la eficacia de las medidas ambientales durante las fases de construcción
+y funcionamiento, incluyendo los indicadores de seguimiento, su periodicidad, los
+responsables de su ejecución y los criterios de evaluación y registro de los resultados.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46087 Martes 15 de diciembre de 2026
+ANEXO II
+ANEXO II. DOCUMENTACIÓN GRÁFICA.
+DOCUMENTACIÓN GRÁFICA
+Planta de Villa BESS con accesos y LMTS. Fuente: DA.
+Localización de las diferentes alternativas valoradas en el DA. Fuente: DA.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394
+
+Boletín Oficial de Canarias núm. 250 46088 Martes 15 de diciembre de 2026
+Localización del afloramiento rocoso en la esquina noreste de la parcela de la alternativa 3
+(polígono bordeado en azul). Fuente: Elaboración propia.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-250-4394

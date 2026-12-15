@@ -1,0 +1,55 @@
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 310 Martes 15 de diciembre de 2026 Sec. III. Pág. 171006
+III. OTRAS DISPOSICIONES
+UNIVERSIDADES
+26365 Resolución de 30 de octubre de 2026, de la Universidad Europea de
+Valencia, por la que se publica el plan de estudios de Máster Universitario en
+Seguridad de las Tecnologías de la Información y de las Comunicaciones.
+Obtenida la verificación del plan de estudios por el Consejo de Universidades, previo
+informe positivo de la Agència Valenciana d’Avaluació i Prospectiva (AVAP), y acordado
+el carácter oficial del título por Acuerdo de Consejo de Ministros de 15 de septiembre
+de 2026, por el que se establece el carácter oficial de determinados títulos de Máster y
+su inscripción en el Registro de Universidades, Centros y Títulos publicado por
+Resolución de la Secretaría General de Universidades de 16 de septiembre de 2026
+(«Boletín Oficial del Estado» de 22 de septiembre de 2026),
+Este Rectorado ha resuelto publicar el plan de estudios conducente a la obtención
+del título de Máster Universitario Seguridad de las Tecnologías de la Información y de las
+Comunicaciones por la Universidad Europea de Valencia, quedando el plan de estudios
+estructurado según consta en esta resolución.
+Valencia, 30 de octubre de 2026.–La Rectora, María Rosa Sanchidrián Pardo.
+PLAN DE ESTUDIOS DEL TÍTULO DE MÁSTER UNIVERSITARIO EN SEGURIDAD
+DE LAS TECNOLOGÍAS DE LA INFORMACIÓN Y DE LAS COMUNICACIONES
+POR LA UNIVERSIDAD EUROPEA DE VALENCIA
+Campo de estudio: Ingeniería informática y de sistemas
+Estructura de créditos del plan de estudios
+ECTS
+Materias obligatorias. 48
+Prácticas académicas externas. 6
+Trabajo Fin de Máster. 6
+Créditos totales. 60
+Materia Carácter Créditos ECTS Org_temporal
+Fundamentos de Seguridad y Gestión de Riesgos. Obligatoria. 6 Semestral.
+Arquitecturas de Seguridad. Obligatoria. 6 Semestral.
+Seguridad en el S. O. y Comunicaciones. Obligatoria. 6 Semestral.
+Seguridad en las Aplicaciones. Obligatoria. 6 Semestral.
+Seguridad en las Operaciones. Obligatoria. 6 Semestral.
+Inteligencia de Amenazas. Obligatoria. 6 Semestral.
+Evaluación de la Seguridad. Obligatoria. 6 Semestral.
+56362-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 310 Martes 15 de diciembre de 2026 Sec. III. Pág. 171007
+Materia Carácter Créditos ECTS Org_temporal
+Análisis de Malware y Análisis Forense. Obligatoria. 6 Semestral.
+Prácticas académicas externas. Prácticas académicas externas. 6 Semestral.
+Trabajo Fin de Máster. Trabajo Fin de Máster. 6 Semestral.
+56362-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+https://www.boe.es BOLETÍN OFICIAL DEL ESTADO D. L.: M-1/1958 - ISSN: 0212-033X

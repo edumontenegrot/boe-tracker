@@ -1,0 +1,507 @@
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 310 Martes 15 de diciembre de 2026 Sec. III. Pág. 171047
+III. OTRAS DISPOSICIONES
+UNIVERSIDADES
+26372 Resolución de 3 de diciembre de 2026, de la Universitat Politècnica de
+València, por la que se publican planes de estudios de Graduado o Graduada
+y de Máster Universitario.
+Este Rectorado ha resuelto lo siguiente:
+Obtenida la verificación de los planes de estudios por el Consejo de Universidades,
+previo informe favorable de la Agencia Nacional de Evaluación de la Calidad y
+Acreditación, así como la autorización de la Comunidad Valenciana, y establecido el
+carácter oficial de los títulos por el Acuerdo del Consejo de Ministros de 23 de
+septiembre de 2025 (publicado en el BOE núm. 236, de 1 de octubre de 2025),
+Este Rectorado, de conformidad con lo dispuesto por el artículo 8.3 de la Ley
+Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, así como por el
+artículo 27.4 del Real Decreto 822/2021, de 28 de septiembre, ha resuelto publicar los
+planes de estudios conducentes a la obtención de los títulos oficiales relacionados a
+continuación:
+– Graduado o Graduada en Ingeniería Ambiental.
+– Graduado o Graduada en Inteligencia Artificial.
+– Graduado o Graduada en Ingeniería de Tecnología y Diseño Textil.
+– Graduado o Graduada en Ciencias y Tecnologías del Mar.
+– Graduado o Graduada en Química.
+– Máster Universitario en Ciencia de los Animales de Laboratorio.
+– Máster Universitario en Computational Engineering & Industrial Mathematics.
+– Máster Universitario en Diseño Arquitectónico de Interiores.
+– Máster Universitario en Paisaje y Urbanismo.
+– Máster Universitario en Quantum Information and Photonics.
+– Máster Universitario en Responsabilidad y Sostenibilidad Corporativa.
+– Máster Universitario en Sistemas de Aeronaves no Tripuladas y Tecnologías
+Asociadas.
+Estos planes quedan estructurados según consta en los anexos de esta resolución.
+Los planes de estudio completos y actualizados se podrán consultar en las memorias
+publicadas en la web de la Universitat Politècnica de València (https://www.upv.es/index-
+es.html).
+Valencia, 3 de diciembre de 2026.–El Rector, José Esteban Capilla Romá.
+27362-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 310 Martes 15 de diciembre de 2026 Sec. III. Pág. 171048
+ANEXO
+Plan de Estudios del Título de Graduado o Graduada en Ingeniería Ambiental
+por la Universitat Politècnica de València
+Código RUCT: 1500325
+Resumen de las materias y distribución en créditos ECTS
+Tipo de materia Créditos
+Formación Básica. 66
+Obligatorias. 144
+Optativas. 18
+Prácticas Externas. 0
+Trabajo de Fin de Grado. 12
+Créditos Totales. 240
+Estructura de las enseñanzas
+ECTS módulo Módulo Materia ECTS materia Carácter
+Materia Matemáticas y Técnicas de Análisis. 30 Básico.
+66 Módulo de Formación Básica.
+Materia Ciencias Básicas. 36 Básico.
+Materia Bases Tecnológicas de la Ingeniería
+36 Obligatorio.
+Ambiental.
+Materia Bases de la Gestión Ambiental. 28,5 Obligatorio.
+Módulo de Tecnologías de la Ingeniería
+144
+Ambiental. Materia Procesos Contaminantes. 19,5 Obligatorio.
+Materia Cambio Climático y Gestión de Riesgos. 30 Obligatorio.
+Materia Gestión de Recursos y Ecosistemas. 30 Obligatorio.
+18 Módulo de Formación Complementaria. Materia Formación Complementaria. 18 Optativo.
+12 Módulo de Trabajo de Fin de Grado. Materia Trabajo Fin de Grado. 12 Trabajo Fin de Grado.
+Plan de estudios del Título de Graduado o Graduada en Inteligencia Artificial
+por la Universitat Politècnica de València
+Código RUCT: 1500343
+Resumen de las materias y distribución en créditos ECTS
+Tipo de materia Créditos
+Formación Básica. 60
+Obligatorias. 150
+Optativas. 18
+Prácticas Externas. 0
+Trabajo de Fin de Grado. 12
+Créditos Totales. 240
+27362-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 310 Martes 15 de diciembre de 2026 Sec. III. Pág. 171049
+Estructura de las enseñanzas
+ECTS módulo Módulo Materia ECTS materia Carácter
+Materia de Matemáticas. 18 Básico.
+60 Módulo Formación Básica. Materia de Estadística. 12 Básico.
+Materia de Informática. 30 Básico.
+Materia de Aprendizaje Estadístico. 6 Obligatorio.
+Materia de Computación. 12 Obligatorio.
+Materia de Infraestructura. 12 Obligatorio.
+Materia Representación del Conocimiento y
+24 Obligatorio.
+Razonamiento.
+Materia de Aspectos Éticos y Sociales de la IA. 6 Obligatorio.
+150 Módulo de Formación Obligatoria.
+Materia de Aprendizaje Automático. 30 Obligatorio.
+Materia de Gestión de Datos. 18 Obligatorio.
+Materia de Lenguaje Natural. 12 Obligatorio.
+Materia de Robótica. 12 Obligatorio.
+Materia de Proyectos de Inteligencia Artificial. 18 Obligatorio.
+18 Módulo de Formación Complementaria. Materia Formación Complementaria. 18 Optativo.
+12 Módulo Trabajo de Fin de Grado. Materia Trabajo Fin de Grado. 12 Trabajo Fin de Grado.
+Plan de estudios del Título de Graduado o Graduada en Ingeniería de Tecnología
+y Diseño Textil por la Universitat Politècnica de València
+Código RUCT: 1500383
+Resumen de las materias y distribución en créditos ECTS
+Tipo de materia Créditos
+Formación Básica. 60
+Obligatorias. 145,50
+Optativas. 22,50
+Prácticas Externas. 0
+Trabajo de Fin de Grado. 12
+Créditos Totales. 240
+27362-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 310 Martes 15 de diciembre de 2026 Sec. III. Pág. 171050
+Estructura de las enseñanzas
+ECTS módulo Módulo Materia ECTS materia Carácter
+Materia Matemáticas. 21 Básico.
+Materia Física. 15 Básico.
+Materia Expresión Gráfica. 6 Básico.
+60 Módulo Formación Básica.
+Materia Empresa. 6 Básico.
+Materia Informática. 6 Básico.
+Materia Química. 6 Básico.
+Materia Ingeniería Mecánica y de Materiales. 15 Obligatorio.
+Materia Ingeniería Eléctrica, Electrónica y
+15 Obligatorio.
+Automática.
+60 Módulo Común a la Rama Industrial.
+Materia Termodinámica y Mecánica de Fluidos. 10,5 Obligatorio.
+Materia Producción Industrial, Medio Ambiente y
+19,5 Obligatorio.
+Proyectos.
+Materia Materias Fibrosas e Hilatura. 18 Obligatorio.
+52,50 Módulo Tecnología Textil. Materia Procesos de Tejeduría y Confección. 18 Obligatorio.
+Materia Procesos Químico-Textiles. 16,5 Obligatorio.
+Materia Diseño, Composición y Análisis de
+12 Obligatorio.
+Productos Textiles.
+33 Módulo Diseño y Moda Textil. Materia Cultura, Prospectiva y Comunicación. 10,5 Obligatorio.
+Materia Diseño y Modelado Digital de Productos
+10,5 Obligatorio.
+Textiles.
+Materia Optatividad de Idiomas. 4,5 Optativo.
+22,5 Módulo Optatividad.
+Materia Optatividad de Intensificación. 18 Optativo.
+12 Módulo Trabajo Fin de Grado. Materia Trabajo Fin de Grado. 12 Trabajo Fin de Grado.
+Plan de estudios del Título de Graduado o Graduada en Ciencias y Tecnologías
+del Mar por la Universitat Politècnica de València
+Código RUCT: 1500345
+Resumen de las materias y distribución en créditos ECTS
+Tipo de materia Créditos
+Formación Básica. 66
+Obligatorias. 114
+Optativas. 48
+Prácticas Externas. 0
+Trabajo de Fin de Grado. 12
+Créditos Totales. 240
+27362-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 310 Martes 15 de diciembre de 2026 Sec. III. Pág. 171051
+Estructura de las enseñanzas
+ECTS módulo Módulo Materia ECTS materia Carácter
+Materia Ciencias Básicas del Medio Ambiente. 30 Básico.
+Materia Ampliación de Ciencias Básicas al Mar. 30 Básico.
+90 Módulo Instrumentales Básicas.
+Materia Ecología. 6 Básico.
+Materia Ciencias y Sostenibilidad Marina. 24 Obligatorio.
+Materia Ciencias y Técnicas Aplicadas al Mar. 30 Obligatorio.
+90 Módulo Instrumentales Orientadas. Materia Recursos y Aprovechamiento del Mar. 30 Obligatorio.
+Materia Tecnologías Instrumentales. 30 Obligatorio.
+Módulo Ciencias y Tecnologías
+48 Materia Optatividad I. 30 Optativo.
+Aplicadas.
+Materia Optatividad II. 18 Optativo.
+12 Módulo Trabajo Fin de Grado. Materia Trabajo Fin de Grado. 12 Trabajo Fin de Grado.
+Plan de estudios del Título de Graduado o Graduada en Química por la Universitat
+Politècnica de València
+Código RUCT: 1500335
+Resumen de las materias y distribución en créditos ECTS
+Tipo de materia Créditos
+Formación Básica. 60
+Obligatorias. 115,5
+Optativas. 48
+Prácticas Externas. 0
+Trabajo de Fin de Grado. 16,5
+Créditos Totales. 240
+Estructura de las enseñanzas
+ECTS módulo Módulo Materia ECTS materia Carácter
+Materia de Matemáticas. 6 Básico.
+Materia de Bioquímica y Biotecnología. 7,5 Básico.
+Materia de Física. 6 Básico.
+60 Módulo Formación Básica.
+Materia de Ingeniería Química. 7,5 Básico.
+Materia de Química General. 21 Básico.
+Materia de Operaciones Básicas de Laboratorio. 12 Básico. 27362-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 310 Martes 15 de diciembre de 2026 Sec. III. Pág. 171052
+ECTS módulo Módulo Materia ECTS materia Carácter
+Materia de Cálculo Numérico, Física y
+15 Obligatorio.
+Estadística Aplicadas.
+Materia de Tecnología Química. 10,5 Obligatorio.
+Materia de Química Física. 22,5 Obligatorio.
+115,5 Módulo Formación Específica.
+Materia de Química Analítica. 22,5 Obligatorio.
+Materia de Química Inorgánica. 22,5 Obligatorio.
+Materia de Química Orgánica. 22,5 Obligatorio.
+Materia de Intensificación. 30 Optativo.
+48 Módulo Optatividad.
+Materia de Formación Complementaria. 18 Optativo.
+16,5 Módulo Trabajo Académico. Materia de Trabajo Académico. 16,5 Trabajo Fin de Grado.
+Plan de estudios del Título de Máster Universitario en Ciencia de los Animales
+de Laboratorio por la Universitat Politècnica de València
+Código RUCT: 3500502
+Resumen de las materias y distribución en créditos ECTS
+Tipo de materia Créditos
+Obligatorias. 52
+Optativas. 0
+Prácticas Externas. 0
+Trabajo de Fin de Máster. 8
+Créditos Totales. 60
+Estructura de las enseñanzas
+ECTS módulo Módulo Materia ECTS materia Carácter
+Materia Ética y Bienestar. 4,5 Obligatorio.
+25,5 Módulo Formación Obligatoria. Materia Cría, Cuidado y Gestión de Animales. 12 Obligatorio.
+Materia Sedoanalgesia y Salud Animal. 9 Obligatorio.
+Materia Diseño de los Proyectos y
+10,5 Módulo Proyectos y Procedimientos. 10,5 Obligatorio.
+Procedimientos.
+16 Módulo Formación Complementaria. Materia Trabajo Bajo Supervisión. 16 Obligatorio.
+Trabajo Fin de
+8 Módulo Trabajo Fin de Máster. Materia Trabajo Fin de Máster. 8
+Máster.
+27362-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 310 Martes 15 de diciembre de 2026 Sec. III. Pág. 171053
+Plan de estudios del Título de Máster Universitario en Computational Engineering
+& Industrial Mathematics por la Universitat Politècnica de València
+Código RUCT: 3500443
+Resumen de las materias y distribución en créditos ECTS
+Tipo de materia Créditos
+Obligatorias. 30
+Optativas. 18
+Prácticas Externas. 0
+Trabajo de Fin de Máster. 12
+Créditos Totales. 60
+Estructura de las enseñanzas
+ECTS módulo Módulo Materia ECTS materia Carácter
+Materia Computational Engineering. 12 Obligatorio.
+30 Módulo Compulsory Courses.
+Materia Industrial Mathematics. 18 Obligatorio.
+18 Módulo Elective Courses. Materia Hot Topics and Applications. 18 Optativo.
+Trabajo Fin de
+12 Módulo Master's Thesis. Materia Master's Thesis. 12
+Máster.
+Plan de estudios del Título de Máster Universitario en Diseño Arquitectónico
+de Interiores por la Universitat Politècnica de València
+Código RUCT: 3500516
+Resumen de las materias y distribución en créditos ECTS
+Tipo de materia Créditos
+Obligatorias. 54
+Optativas. 27
+Prácticas Externas. 0
+Trabajo de Fin de Máster. 9
+Créditos Totales. 90
+27362-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 310 Martes 15 de diciembre de 2026 Sec. III. Pág. 171054
+Estructura de las enseñanzas
+ECTS módulo Módulo Materia ECTS materia Carácter
+Materia de Fundamentos Creativos y Culturales. 4,5 Obligatorio.
+Módulo Fundamentos del Diseño
+9
+Avanzado.
+Materia Fundamentos Técnicos del Diseño. 4,5 Obligatorio.
+Materia Instrumentos Innovadores de la
+4,5 Obligatorio.
+Empresa.
+Módulo Instrumentos del Diseño Materia Instrumentos Gráficos Innovadores. 4,5 Obligatorio.
+18
+Innovadores.
+Materia Instrumentos Técnicos Avanzados. 4,5 Obligatorio.
+Materia Instrumentos Comunicativos Avanzados. 4,5 Obligatorio.
+Materia Taller Profesional 1. 12 Obligatorio.
+24 Módulo Profesionalizante.
+Materia Taller Profesional 2. 12 Obligatorio.
+Materia Optatividad Introductoria. 9 Optativo.
+27 Módulo Optatividad.
+Materia Optatividad Específica. 18 Optativo.
+Materia Laboratorio de TFM. 3 Obligatorio.
+12 Módulo Trabajo Fin de Máster.
+Trabajo Fin de
+Materia Trabajo Fin de Máster. 9
+Máster.
+Plan de estudios del Título de Máster Universitario en Paisaje y Urbanismo
+por la Universitat Politècnica de València
+Código RUCT: 3500453
+Resumen de las materias y distribución en créditos ECTS
+Tipo de materia Créditos
+Obligatorias. 54
+Optativas. 27
+Prácticas Externas. 0
+Trabajo de Fin de Máster. 9
+Créditos Totales. 90
+Estructura de las enseñanzas
+ECTS módulo Módulo Materia ECTS materia Carácter
+Módulo Fundamentos de Urbanismo y Materia Paisaje, Urbanismo y Sostenibilidad:
+6 6 Obligatorio.
+Paisaje. Bases y Principios.
+Materia Planeamiento Estratégico, Territorial y
+15 Obligatorio.
+Urbano.
+Módulo Instrumentos de Intervención en
+34,5
+la Ciudad, el Territorio y el Paisaje.
+Materia Proyecto Urbano y Diseño de Espacios
+19,5 Obligatorio.
+Abiertos.
+6 Módulo Instrumentos de Gestión. Materia Gestión Urbanística y del Paisaje. 6 Obligatorio.
+Materia Herramientas y Técnicas Digitales para
+4,5 Módulo Herramientas y Técnicas. 4,5 Obligatorio.
+el Urbanismo y el Paisaje.
+27362-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 310 Martes 15 de diciembre de 2026 Sec. III. Pág. 171055
+ECTS módulo Módulo Materia ECTS materia Carácter
+Materia Optatividad Introductoria. 9 Optativo.
+27 Módulo Optatividad.
+Materia Optatividad Específica. 18 Optativo.
+Materia Laboratorio de TFM. 3 Obligatorio.
+12 Módulo Trabajo Fin de Máster.
+Trabajo Fin de
+Materia Trabajo Fin de Máster. 9
+Máster.
+Plan de estudios del Título de Máster Universitario en Quantum Information
+and Photonics por la Universitat Politècnica de València
+Código RUCT: 3500520
+Resumen de las materias y distribución en créditos ECTS
+Tipo de materia Créditos
+Obligatorias. 30
+Optativas. 18
+Prácticas Externas. 0
+Trabajo de Fin de Máster. 12
+Créditos Totales. 60
+Estructura de las enseñanzas
+ECTS módulo Módulo Materia ECTS materia Carácter
+Materia Solid State Physics. 6 Obligatorio.
+Materia Quantum Photonics. 6 Obligatorio.
+Materia Quantum Computing. 6 Obligatorio.
+Materia Information Theory. 3 Obligatorio.
+30 Módulo Compulsory Training.
+Materia Open Quantum Systems and
+3 Obligatorio.
+Thermodynamics.
+Materia Quantum Communications. 3 Obligatorio.
+Materia Integrated Photonics. 3 Obligatorio.
+Módulo Elective Courses and
+18 Materia Elective Courses and Externships. 18 Optativo.
+Externships.
+Trabajo Fin de
+12 Módulo Master Thesis. Materia Master's Thesis. 12
+Máster.
+27362-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 310 Martes 15 de diciembre de 2026 Sec. III. Pág. 171056
+Plan de estudios del Título de Máster Universitario en Responsabilidad
+y Sostenibilidad Corporativa por la Universitat Politècnica de València
+Código RUCT: 3500536
+Resumen de las materias y distribución en créditos ECTS
+Tipo de materia Créditos
+Obligatorias. 54
+Optativas. 0
+Prácticas Externas. 0
+Trabajo de Fin de Máster. 6
+Créditos Totales. 60
+Estructura de las enseñanzas
+ECTS módulo Módulo Materia ECTS materia Carácter
+Materia Ética, Responsabilidad y Sostenibilidad
+4,5 Obligatorio.
+Corporativa.
+Materia Gestión Empresarial y Sostenibilidad
+4,5 Obligatorio.
+Corporativa.
+Materia Gestión de Operaciones Sostenible. 4,5 Obligatorio.
+Materia Sostenibilidad Ambiental de las
+4,5 Obligatorio.
+Organizaciones.
+Materia Normas y Principios Jurídicos de la
+4,5 Obligatorio.
+RSC.
+45 Módulo Formación Obligatoria.
+Materia Modelos de Gestión y Memorias de
+4,5 Obligatorio.
+Sostenibilidad.
+Materia Inversión Socialmente Responsable y
+4,5 Obligatorio.
+Finanzas Éticas.
+Materia Gestión de la Diversidad e Igualdad de
+4,5 Obligatorio.
+Oportunidades.
+Materia Comunicación y Reputación Corporativa. 4,5 Obligatorio.
+Materia Gobierno Corporativo. 4,5 Obligatorio.
+9 Módulo Formación Complementaria. Materia Formación Complementaria. 9 Obligatorio.
+Trabajo Fin de
+6 Módulo Trabajo Final de Máster. Materia Trabajo Final de Máster. 6
+Máster.
+27362-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+
+BOLETÍN OFICIAL DEL ESTADO
+Núm. 310 Martes 15 de diciembre de 2026 Sec. III. Pág. 171057
+Plan de estudios del Título de Máster Universitario en Sistemas de Aeronaves
+no Tripuladas y Tecnologías Asociadas por la Universitat Politècnica de València
+Código RUCT: 3500446
+Resumen de las materias y distribución en créditos ECTS
+Tipo de materia Créditos
+Obligatorias. 60
+Optativas. 18
+Prácticas Externas. 0
+Trabajo de Fin de Máster. 12
+Créditos Totales. 90
+Estructura de las enseñanzas
+ECTS módulo Módulo Materia ECTS materia Carácter
+Materia Aeronaves, Sistemas y Propulsión. 9 Obligatorio.
+Módulo Diseño, Misión y
+15
+Aeronavegabilidad.
+Materia Diseño, Fabricación y Mantenimiento. 6 Obligatorio.
+Materia Normativa y Regulación. 3 Obligatorio.
+Materia Procedimientos, Seguridad Operacional
+15 Módulo Operaciones de Vuelo. 9 Obligatorio.
+y Certificación.
+Materia Gestión del Espacio Aéreo. 3 Obligatorio.
+Sistemas Geoespaciales Aplicados a UAS. 4,5 Obligatorio.
+Módulo Tecnologías Asociadas a las
+Tratamiento y Análisis de la Información. 7,5 Obligatorio.
+18 Aplicaciones de Sistemas de Aeronaves
+no Tripuladas. Aplicaciones de los UAS en el Ámbito de la
+6 Obligatorio.
+Ingeniería y la Logística.
+Módulo Gestión del Espacio Aéreo (U- Gestión del Espacio Aéreo (U-Space) y sus
+6 6 Obligatorio.
+space). Aplicaciones.
+Movilidad Aérea: Tipología, Ordenamiento e
+6 Módulo Movilidad Aérea. 6 Obligatorio.
+Integración con U-Space.
+Módulo Estudios Formativos
+18 Optatividad General. 18 Optativo.
+Complementarios.
+Trabajo Fin de
+12 Módulo Trabajo de Fin de Máster. Trabajo de Fin de Máster. 12
+Máster.
+27362-6202-A-EOB
+:evc
+se.eob.www//:sptth
+ne
+elbacifireV
+https://www.boe.es BOLETÍN OFICIAL DEL ESTADO D. L.: M-1/1958 - ISSN: 0212-033X
