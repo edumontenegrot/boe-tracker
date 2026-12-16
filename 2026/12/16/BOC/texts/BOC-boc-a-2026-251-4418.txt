@@ -1,0 +1,1743 @@
+Boletín Oficial de Canarias núm. 251 46271 Miércoles 16 de diciembre de 2026
+III. Otras Resoluciones
+Consejería de Transición Ecológica y Energía
+4418 Dirección General de Calidad Ambiental.- Resolución de 28 de agosto de 2026, por
+la que se formula el Informe de Impacto Ambiental del proyecto denominado “Planta
+de generación con grupos de emergencia 14,8 MW-Planta Tigaiga”, promovido por
+Disa Generación, S.L.U., en el término municipal de Los Realejos, Tenerife.- Expte.
+39/2026-0515085654.
+ANTECEDENTES
+Primero.- Con fecha 28 de abril de 2026 (Registro interno n.º 145128/2026), la
+Dirección General de Energía (en adelante, DGE), como órgano sustantivo, remitió a
+este centro directivo la solicitud de inicio del procedimiento de evaluación de impacto
+ambiental simplificada del proyecto denominado “Planta de generación con grupos de
+emergencia 14,8 MW-Planta Tigaiga”, promovido por la entidad Disa Generación, S.L.U.,
+en el término municipal de Los Realejos, isla de Tenerife.
+La documentación aportada es la siguiente:
+1.1. Solicitud de inicio del procedimiento de evaluación de impacto ambiental
+simplificado del promotor ante el órgano sustantivo, de fecha 13 de marzo de 2026 (n.º
+General: 551281).
+Se encuentra firmada digitalmente por D. Santiago Rull Cullen, Consejero Delegado,
+en representación de Disa Generación, S.L.U., sin que se haya podido verificar su validez.
+1.2. Documento Ambiental (en adelante, DA) de proyecto “Planta de generación con
+grupos de emergencia 14,8 MW-Planta Tigaiga”, firmado digitalmente en marzo de 2026
+y cuyo autor responsable es D. Óscar Sánchez-Morate González de Vega (Ingeniero de
+Montes, colegiado 3.949 y Licenciado en Ciencias Ambientales).
+1.3. El proyecto de “Planta de generación con grupos de emergencia 14,8 MW-Planta
+Tigaiga”, firmado por D. Jesús Martínez García el día 6 de abril de 2026, Ingeniero
+Industrial colegiado 3.005, no se puede verificar su validez.
+1.4. Adenda modificación LSAT Planta de generación con grupos de emergencia
+14,8 MW-Planta Tigaiga, firmada por D. Jesús Martínez García el día 6 de marzo de 2026,
+Ingeniero Industrial colegiado 3.005, no se puede verificar su validez.
+Segundo.- El día 2 de junio de 2026 (n.º comunicación: 194155) la DGE remite
+contestación al requerimiento de subsanación de la Dirección General de Calidad Ambiental
+(en adelante, DGCA), con la adenda de modificación LSAT y el proyecto, firmados mediante
+certificado digital válido por su autor. A su vez, la documentación remitida incorpora
+asimismo la corrección de la fecha consignada en el capítulo correspondiente a Mediciones
+y Presupuesto. Estudio de Seguridad y Salud.
+Una vez completada la documentación y comprobado que reúne el contenido mínimo
+exigido por el artículo 45 de la Ley 21/2013, de 9 de diciembre, de evaluación ambiental
+(en adelante LEA), con fecha 2 de junio de 2026 se acordó el inicio del procedimiento de
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46272 Miércoles 16 de diciembre de 2026
+evaluación de impacto ambiental simplificada del proyecto de referencia, comunicando
+dicho acto administrativo al órgano sustantivo y promotor. Posteriormente, se procedió a
+la realización del trámite de consultas previsto en el artículo 46 de la citada LEA.
+CONSIDERACIONES TÉCNICAS
+Primera.- Objeto, descripción y ubicación del proyecto.
+1.1. Objeto y descripción técnica del proyecto.
+A la vista del riesgo de cobertura de la demanda eléctrica en el corto plazo, puesto
+de manifiesto por el Operador del Sistema, de lo dispuesto en el artículo 59 del Real
+Decreto 738/2015, de 31 de julio, y de lo acordado en la declaración de emergencia energética
+de la Comunidad Autónoma de Canarias, la Consejería de Transición Ecológica y Energía
+presenta propuestas para la instalación de potencia de generación adicional gestionable, con
+el fin de cubrir las necesidades de emergencia en los sistemas eléctricos de Canarias.
+La documentación presentada señala expresamente que la instalación tendrá carácter
+temporal, previéndose un periodo de funcionamiento de tres años vinculado a la situación
+de emergencia energética, sin perjuicio de las autorizaciones y decisiones que pudieran
+adoptarse por los órganos competentes.
+En ese contexto, Disa Generación, S.L.U. plantea la ejecución de diversas instalaciones
+de producción eléctrica mediante grupos de emergencia, diseñadas para cubrir situaciones
+de emergencia del sistema eléctrico de las centrales térmicas en Canarias. La instalación
+de estas potencias adicionales se ha propuesto como medida urgente para contribuir a la
+estabilidad del sistema eléctrico en Gran Canaria, Tenerife y Lanzarote-Fuerteventura.
+El proyecto consiste en la instalación de una Planta para la generación de energía
+eléctrica formada por 8 grupos de emergencia modulares con una potencia total de 14,8
+MW, así como de todos sus sistemas auxiliares, de manera que estarán preparados para
+operar automáticamente en caso de fallos en el suministro eléctrico de la red principal,
+garantizando así la estabilidad del sistema en situaciones críticas.
+El combustible empleado en la instalación es propano, y los grupos generadores estarán
+optimizados para ofrecer el máximo rendimiento durante los periodos de operación.
+Con relación al propano, se almacena en depósitos construidos para esta actividad y la
+combustión del producto. Estos equipos pueden consumir indistintamente propano o biopropano.
+La superficie total de ocupación de la Planta de generación es de 22.262 m².
+El proyecto incluiría las siguientes instalaciones:
+Área de almacenamiento:
+- 2 depósitos horizontales de 200 m3 de almacenamiento de propano.
+- Sistema de vaporización.
+- Un módulo de calefacción.
+- Un vaso de expansión.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46273 Miércoles 16 de diciembre de 2026
+- Una bomba de trasiego.
+- 1 esfera de 200 m3 de almacenamiento de propano.
+Figura 1. Disposición en la parcela de los elementos que componen el proyecto de referencia.
+Cargadero de cisternas de propano:
+- Descargadero de cisternas para el trasvase de propano.
+Grupo de motores:
+- 8 motores con una potencia nominal total de 14,8 MW, con todos sus auxiliares. Son
+contenedores modulares del fabricante MWM, o similar, motor modelo TCG3020V20Z,
+o similar, de Ciclo Otto gas, de cuatro tiempos, con sobrealimentación mediante turbo, y
+alternador Marelli MJH 630 LA4 o similar, de potencia 1880 kWe (cos phi 1) a 11.000V
+y 50Hz.
+El contenedor tiene unas dimensiones de 14,5 x 3,2 x 3,2 m.
+- Sistema de Acondicionamiento del gas (ERM y calentadores).
+- Grupo de regulación.
+Edificio auxiliar-eléctrico:
+- Edificio de superficie 205,16 m2 distribuido en una planta para la ubicación de la
+sala de control y aseo, sala de celdas, sala de transformador, sala de BT y sala de control y
+comunicaciones.
+Servicios auxiliares:
+- Depósito de almacenamiento de agua para instalación de protección contra incendios.
+- Grupo de bombeo de agua contra incendios.
+- Grupo electrógeno.
+- Sistema de control.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46274 Miércoles 16 de diciembre de 2026
+- Instalación eléctrica: iluminación exterior, sistema de protección contra descargas
+atmosféricas, red de tierras y servicios auxiliares.
+- Red de pluviales y de drenajes.
+Subestación eléctrica (SET) e instalación de enlaces con SET Realejos 20 kV-Endesa:
+- Subestación elevadora “SET Los Realejos 20/11 kV”
+- Línea e instalaciones de enlace de 20 kV entre SET Los Realejos 20/11 kV y la
+Subestación Realejos 20 kV-Endesa.
+El proyecto comprende igualmente las actuaciones de obra civil consistente en
+acondicionamiento del terreno, cimentaciones, movimientos de tierras correspondientes,
+Subestación eléctrica (SET) e instalación de enlaces con SET Realejos 20 kV-ENDESA:
+desmonte y terraplenado de la plataforma hasta alcanzar las cotas de explanación previstas,
+urban-i Szaucbieósnta, cipóanv eilmeveandtoorsa, “SgEraTv LaO, Sa RcEerAaLsE, JOseSñ a2l0i/z1a1c kióVn” viaria, saneamiento y cierre
+perim-e tLríanle.a e instalaciones de enlace de 20 kV entre SET LOS REALEJOS 20/11 kV y la
+SUBESTACIÓN REALEJOS 20 kV - ENDESA.
+1.2. Ubicación del proyecto.
+El proyecto comprende igualmente las actuaciones de obra civil consistente en
+acondicionamiento del terreno, cimentaciones, movimientos de tierras correspondientes,
+Sdeegsúmno lnote i nyd tiecraradpole ennad eol dper olay epclattoa ftoércmnai choa syta e anl cealn zDaAr l,a sla c oPtlaasn dtae deex pglaennaecriaócni ópnre vciostna s,
+grupousr bdaen iezmaceiórgne, npcaivaim seen utobsi,c ag reanva e, la tcéerrmasin, soe mñaulinziacciipóanl v diaer iLa,o ssa Rneeaamleijeonst,o eyn c cieornrec rpeetroim, eentr aell.
+Polígono Industrial de la Gañanía-San Benito, en una parcela de 22.262 m2 de superficie,
+1.2. Ubicación del proyecto.
+con referencias catastrales 38031A010000490000AQ y 38031A010001380000AW, en las
+Según lo indicado en el Proyecto técnico y en el DA, la Planta de generación con grupos de
+parceelamse 4rg9e ync 1ia3 8s.e ubica en el término municipal de Los Realejos, en concreto, en el Polígono
+Industrial de la Gañanía-San Benito, en una parcela de 22.262 m2 de superficie, con referencias
+catastrales 38031A010000490000AQ y 38031A010001380000AW, en las parcelas 49 y 138.
+La parcela objeto del proyecto tiene una superficie aproximada de 22.262 m², si bien la
+implantación efectiva de las instalaciones previstas en la parcela ocuparía aproximadamente
+La parcela objeto del proyecto tiene una superficie aproximada de 22.262 m², si bien la
+6.965im,9p8l amnta²,c iócno rerefescptoivnad dieen ldaos ienls tarelasctioo nae se psrpeavcisiotass leibnr leas ,p avricaelleas oicnutpearriíoar easp ryo xizmoandaasm deen te
+manio6.b9r6a5s,.9 S8e mgú²,n c oerlr pesropoynedciteon, dloas e cl oreosrtdoe an aedspaas cUioTsM lib dreesl, e vmiaplelsa zinatmeriioernetso ys ezroínaans X d:e 3 m4a5n.7io9b7ra, s.
+Según el proyecto, las coordenadas UTM del emplazamiento serían X: 345.797, Y: 3.140.344.
+Y: 3.140.344.
+Figura 2. En línea de color negro discontinua, se identifica la parcela objeto del proyecto, de unos 22.262 m² de superficie.
+SEGUNDA. Áreas Protegidas
+4
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+En la dirección https://sede.gobiernodecanarias.org/sede/verifica_doc?codigo_nde=
+puede ser comprobada la autenticidad de esta copia, mediante el número de
+documento electrónico siguiente:
+RP001-000YO6f7ovgn7uBuCgd6oTAHg==
+
+Boletín Oficial de Canarias núm. 251 46275 Miércoles 16 de diciembre de 2026
+Segunda.- Áreas protegidas.
+Todo el ámbito de actuación está fuera de los límites de los espacios incluidos en la Red
+Canaria de Espacios Naturales Protegidos y fuera de espacios Red Natura 2000. También
+queda fuera de los límites de las Áreas Prioritarias de reproducción, alimentación, dispersión
+y concentración de las especies amenazadas de la avifauna de Canarias (delimitadas
+mediante Orden de 15.5.2015), a los efectos de aplicación del Real Decreto 1432/2008, de
+29 de agosto, por el que se establecen medidas para la protección de la avifauna contra la
+Todo el ámbito de actuación está fuera de los límites de los espacios incluidos en la Red
+cCoalnisairóian yd elaE eslpeacctrioosc uNcaiótunr aelne slí nPeroatse eglidéoctsriyca fsu edrea a dltea teesnpsaicóino.s Red Natura 2000. También
+quedafuera de loslímites de las Áreas Prioritarias de reproducción,alimentación, dispersión y
+concEeln etrsapcaiócniod ep rloatsegeisdpoe cmieáss a cmeerncaanzaod saes ednecluae anvtirfaa uan au ndoesC 1a.n3a6r0ia sm ( dael linmoitraedsates (mdeisdtiaanncteia
+Orden de15demayo de2015), a losefectos deaplicación del Real Decreto 1432/2008, de29
+medida en línea recta), en concreto, el Monumento Natural Montaña de los Frailes (T-27).
+deagosto,por el que se establecenmedidasparalaprotección dela avifauna contra la colisión
+y la electrocución en líneas eléctricas dealta tensión.
+Tercera.- Modalidad de Evaluación de Impacto Ambiental aplicable al proyecto
+dEel ersepfearceion pcrioat.egido más cercano se encuentra a unos 1.360 m al noreste (distancia medida en
+línea recta), en concreto, el Monumento Natural Montaña de los Frailes (T-27).
+El proyecto se encuentra incluido en el Anexo II, Grupo 4. Industria energética:
+TERCERA. Modalidad de Evaluación de Impacto Ambiental aplicable al proyecto de
+epígrafes a) Instalaciones industriales para la producción de electricidad, vapor y agua
+referencia.
+caliente (proyectos no incluidos en el Anexo I), y el epígrafe m) Almacenamiento sobre el
+tEelrrpernooy epcatora s ues oe nicnudeunsttrraiailn dcleu icdoomebnu estl iAbnleesx ofóIsIi,l eGsr unpoo i n4c.lIunidduosst reian eenl eArgnéetxicoa I:, edpeíg lraa fLeEsA a )y
+lIan smtaoladciifiocnaecsi óinnd duset rsiualse As npeaxrao sla I ,p IrIo dyu IcIcIi,ó mn eddeiaenletcet rRiceidaal dD, evcarpeotor y4 4a5g/u2a0 c2a3l,i ednete 1 3(p rdoey ejucntoiso.
+no incluidos en el anexo I), y el epígrafe m) Almacenamiento sobre el terreno para uso
+industrial decombustibles fósiles noincluidosenel anexoI, dela LEA y la modificación desus
+Por tanto, atendiendo a lo establecido en el artículo 7.2 apartado a) de la citada LEA, el
+anexos I, II y III, mediante Real Decreto 445/2023, de 13 de junio.
+proyecto debe someterse al procedimiento de evaluación de impacto ambiental simplificado.
+Por tanto, atendiendo a lo establecido en el artículo 7.2 apartado a) de la citada LEA, el
+proyCecutaor dteab.-e sRoemsuetletarsdeo a l dperol cterdáimmieitnet oddee ecvoanlusuacltióans dae ilmasp aActdo maminbiisetnrtaacl sioimnpelsif icPaúdbo.licas
+afectadas y a las personas interesadas.
+CUARTA. Resultado del trámite de consultas a las Administraciones Públicas afectadas y
+a las personas interesadas.
+De conformidad con lo previsto en el artículo 46 de la LEA, se procedió a realizar,
+pDoer cponarfoterm didea desctoan Dlo iprerecvciisóton eGn eenlearratílc udloe 4C6adleidlaad L EAAm, sbeie pnrtoacl ed(eión aa rdeeallaiznatre,,p oDr GpCarAte) ,d ee l
+ceosrtareDspiroencdciióenn tGe etnráemrailt ed ed eC acolidnasdulAtams bcieonmtaeln (zeann addoe elal ndteía, 4D GdeC Aju),nieol cdoer r2e0s2p6o.ndiente trámite
+de consultas comenzando el día 04/06/2026.
+En la tabla siguiente se relacionan los organismos y entidades consultados y las
+En la tabla siguiente se relacionan los organismos y entidades consultados y las respuestas
+respuestas recibidas.
+recibidas.
+ADMINISTRACIONES Y ENTIDADES Respuestas
+GOBIERNO DE CANARIAS.
+1.Consejería de Transición Ecológica y Energía
+-Viceconsejería de Transición Ecológica, Lucha contra el
+Cambio Climático y Energía
+Servicio de Cambio Climático e Información Ambiental 10/07/2026
+Dirección General de Calidad Ambiental
+Servicio de Prevención y Control de la Contaminación
+Servicio de Residuos 10/06/2026
+Servicio de Contaminación de Aguas y Suelos
+Dirección General del Medio Natural
+Servicio de Biodiversidad
+Servicio de Planificación del Medio Natural
+Dirección General de Energía
+Servicio de Eficiencia Energética y Nuevas Energías
+Servicio de Transporte y Generación en Régimen Ordinario
+Servicio de Desarrollo Energético
+Servicio de Instalaciones Energéticas
+2. Consejería de Política Territorial, Cohesión Territorial y Aguas
+-Viceconsejería de Planificación Territorial y Reto Demográfico
+En la dirección https://sede.gobiernodecanarias.org/sede/verifica_doc?codigo_nde=
+p d u o e cu d m e e s n e t r o c e om lec p t r r o ó b n a ic d o a s la ig u a i u e t n e t n eSt : iciedardv diec eiosta Tcoépica,n miecdoian dte eel nEúmsetrroa dteegia e Información Territorial
+RP001-000YO6f7ovDgnir7eucBcuCiógnd 6GoTeAnHegr=a=l de Ordenación del Territorio y Cohesión Territorial 13/07/2026
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+Servicio Técnico de Planeamiento Territorial Occidental
+Servicio Técnico de Planeamiento Urbanístico Occidental
+Servicio Técnico de Ordenación del Suelo Rústico y Espacios
+Naturales Protegidos
+-Viceconsejería de Emergencias y Aguas
+Dirección General de Aguas
+Dirección General de Emergencias 21/08/2026
+3. Consejería de Obras Públicas, Vivienda y Movilidad
+Viceconsejería de Infraestructura Viaria 05/08/2026
+4. Consejería de Universidades, Ciencia e Innovación y Cultura
+Dirección General de Cultura y Patrimonio Cultural 22/07/2026
+5.Consejería de Sanidad
+Dirección General de Salud Pública 16/07/2026
+Servicio de Sanidad Ambiental
+6. Consejería de Economía, Industria, Comercio y Autónomos
+Dirección General de Comercio y Consumo 23/06/2026
+Dirección General de Industria
+7.Consejería de Presidencia, Administraciones Públicas, Justicia
+y Seguridad
+Dirección General de Seguridad
+8.Consejería de Agricultura, Ganadería, Pesca y Soberanía
+Alimentaria
+Dirección General de Agricultura
+Dirección General de Ganadería
+CABILDO DE TENERIFE
+1. Consejería Insular de Presidencia, Administraciones y Servicio
+Público, Planificación Territorial y Patrimonio Histórico
+Dirección Insular de Planificación Territorial, Paisaje y Patrimonio
+Histórico
+Servicio Técnico de Planificación Territorial 10/08/2026
+Servicio Administrativo de Patrimonio Histórico
+2.Consejería Insular del Medio Natural, Sostenibilidad, Seguridad
+y Emergencias
+Dirección Insular de Seguridad y Emergencias
+Servicio Técnico de Seguridad y Protección Civil
+Consejo Insular de Aguas de Tenerife (CIATF)
+Dirección Insular del Medio Natural
+Servicio Técnico de Gestión Ambiental
+Servicio Técnico de Sostenibilidad, Cambio Climático y Educación
+Ambiental
+3. Consejería Insular de Industria, Comercio, Sector Primario y
+Bienestar Animal.
+Consejería con Delegación en Sector Primario y Bienestar Animal
+
+Boletín Oficial de Canarias núm. 251 46276 Miércoles 16 de diciembre de 2026
+Servicio de Transporte y Generación en Régimen Ordinario
+Servicio de Desarrollo Energético
+Servicio de Instalaciones Energéticas
+2. Consejería de Política Territorial, Cohesión Territorial y Aguas
+-Viceconsejería de Planificación Territorial y Reto Demográfico
+Servicio Técnico de Estrategia e Información Territorial
+Dirección General de Ordenación del Territorio y Cohesión Territorial 13/07/2026
+Servicio Técnico de Planeamiento Territorial Occidental
+Servicio Técnico de Planeamiento Urbanístico Occidental
+Servicio Técnico de Ordenación del Suelo Rústico y Espacios
+Naturales Protegidos
+-Viceconsejería de Emergencias y Aguas
+Dirección General de Aguas
+Dirección General de Emergencias 21/08/2026
+3. Consejería de Obras Públicas, Vivienda y Movilidad
+Viceconsejería de Infraestructura Viaria 05/08/2026
+4. Consejería de Universidades, Ciencia e Innovación y Cultura
+Dirección General de Cultura y Patrimonio Cultural 22/07/2026
+5.Consejería de Sanidad
+Dirección General de Salud Pública 16/07/2026
+Servicio de Sanidad Ambiental
+6. Consejería de Economía, Industria, Comercio y Autónomos
+Dirección General de Comercio y Consumo 23/06/2026
+Dirección General de Industria
+7.Consejería de Presidencia, Administraciones Públicas, Justicia
+y Seguridad
+Dirección General de Seguridad
+8.Consejería de Agricultura, Ganadería, Pesca y Soberanía
+Alimentaria
+Dirección General de Agricultura
+Dirección General de Ganadería
+CABILDO DE TENERIFE
+1. Consejería Insular de Presidencia, Administraciones y Servicio
+Público, Planificación Territorial y Patrimonio Histórico
+Dirección Insular de Planificación Territorial, Paisaje y Patrimonio
+Histórico
+Servicio Técnico de Planificación Territorial 10/08/2026
+Servicio Administrativo de Patrimonio Histórico
+2.Consejería Insular del Medio Natural, Sostenibilidad, Seguridad
+y Emergencias
+Dirección Insular de Seguridad y Emergencias
+Servicio Técnico de Seguridad y Protección Civil
+Consejo Insular de Aguas de Tenerife (CIATF)
+Dirección Insular del Medio Natural
+Servicio Técnico de Gestión Ambiental
+Servicio Técnico de Sostenibilidad, Cambio Climático y Educación
+Ambiental
+3. Consejería Insular de Industria, Comercio, Sector Primario y
+Bienestar Animal.
+Consejería con Delegación en Sector Primario y Bienestar Animal
+Servicio Técnico de Estructuras Agrarias
+Servicio Técnico de Agricultura y Desarrollo Rural
+AYUNTAMIENTO DE LOS REALEJOS
+Ayuntamiento (y traslado a asociaciones de vecinos afectados, si las
+19/06/2026
+hubiera)
+OTRAS ENTIDADES
+E-Distribución Redes Digitales S.L.U.
+Red Eléctrica de España, S.A.U.(REE) 07/07/2026
+Retevisión (Cellnex Telecom) 02/07/2026
+Telefónica de España, S.A.U.
+Asociación Española para la Conservación y Estudio de Murciélagos
+(SECEMU)
+Sociedad Española de Ornitología (SEO BirdLife)
+Federación Ben Magec-Ecologistas en Acción
+AsociaciónTinerfeña de Amigos de la Naturaleza (ATAN)
+Grupo de Ornitología e Historia Natural de las Islas Canarias
+(GOHNIC)
+Asociación Tagoror Achinech
+Consorcio de Bomberos de Tenerife
+Asociación para la Conservación de la Biodiversidad Canaria (ACBC)
+A continuación se resumen los informes y observaciones recibidos en el citado trámite de
+consultas:
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+a) Cabildo de Tenerife. Tras conceder ampliación del plazo para responder a la consulta, con
+fecha 10/08/26 (registro 1694016) la institución insular notifica el Acuerdo del Consejo de
+Gobierno Insular, del cual se extraelo siguiente:
+«[…] A)En relación con la adecuación al planeamiento insular.
+Por el Servicio Técnico de Planificación y Gestión Territorial se informa el siguiente tenor literal:
+«(…)
+En relación con las consideraciones de carácter ambiental y territorial derivadas de las
+disposiciones del PlanInsular de Ordenación de Tenerife (PIOT):
+Se considera que la localización de laAlternativa 1 del DA es claramente peor desde el punto
+de vista territorial, al estar en un entorno de carácter agrícola y adyacente a una vía a lo largo
+de la que se han desarrollado construcciones de tipología residencial a borde de camino. Se
+entiende un acierto descartar la alternativa 1 en el DA. Se estima que las alternativas 2 y 3
+serían ambas posibles. No se aprecia incompatibilidad del proyecto que desarrolla la
+Alternativa 3elegida con las disposiciones territoriales del PIOT.
+En relación con las disposiciones sectoriales del PIOT
+Para todas las alternativas se prevé que la línea evacuación discurra enterrada y canalizada.
+Enla Alternativa2, la planta degeneracióncon gruposdeemergencia se implantasobre suelo
+que ya está urbanizado y la línea de evacuación discurre, a lo largo de su recorrido por viario
+asfaltado. En la Alternativa 3 elegida, parte del trazado de la línea de evacuación pasa por la
+misma parcela sin urbanizar sobre la que se ubica la planta y el resto por viario asfaltado. Se
+comprueba en el visor de IDE Tenerife que el suelo de esa parcela, ocupado por la planta de
+generación proyectada, así como por la LSAT se encuentra antropizado y degradado, con
+7
+En la dirección https://sede.gobiernodecanarias.org/sede/verifica_doc?codigo_nde=
+puede ser comprobada la autenticidad de esta copia, mediante el número de
+documento electrónico siguiente:
+RP001-000YO6f7ovgn7uBuCgd6oTAHg==
+
+Boletín Oficial de Canarias núm. 251 46277 Miércoles 16 de diciembre de 2026
+A continuación se resumen los informes y observaciones recibidos en el citado trámite
+de consultas:
+a) Cabildo de Tenerife. Tras conceder ampliación del plazo para responder a la consulta,
+con fecha 10 de agosto de 2026 (registro n.º 1694016) la institución insular notifica el
+Acuerdo del Consejo de Gobierno Insular, del cual se extrae lo siguiente:
+“[…] A) En relación con la adecuación al planeamiento insular.
+Por el Servicio Técnico de Planificación y Gestión Territorial se informa el siguiente
+tenor literal:
+“(…)
+En relación con las consideraciones de carácter ambiental y territorial derivadas de las
+disposiciones del Plan Insular de Ordenación de Tenerife (PIOT):
+Se considera que la localización de la Alternativa 1 del DA es claramente peor desde
+el punto de vista territorial, al estar en un entorno de carácter agrícola y adyacente a una
+vía a lo largo de la que se han desarrollado construcciones de tipología residencial a borde
+de camino. Se entiende un acierto descartar la Alternativa 1 en el DA. Se estima que las
+alternativas 2 y 3 serían ambas posibles. No se aprecia incompatibilidad del proyecto que
+desarrolla la Alternativa 3 elegida con las disposiciones territoriales del PIOT.
+En relación con las disposiciones sectoriales del PIOT.
+Para todas las alternativas se prevé que la línea evacuación discurra enterrada y
+canalizada. En la Alternativa 2, la planta de generación con grupos de emergencia se
+implanta sobre suelo que ya está urbanizado y la línea de evacuación discurre, a lo largo de
+su recorrido por viario asfaltado. En la Alternativa 3 elegida, parte del trazado de la línea
+de evacuación pasa por la misma parcela sin urbanizar sobre la que se ubica la planta y el
+resto por viario asfaltado. Se comprueba en el visor de IDE Tenerife que el suelo de esa
+parcela, ocupado por la planta de generación proyectada, así como por la LSAT se encuentra
+antropizado y degradado, con tierras removidas, por lo que la ejecución de una zanja para
+la canalización carecería de efectos significativos. No se aprecia incompatibilidad del
+proyecto que desarrolla la Alternativa 3 elegida con las disposiciones sectoriales del PIOT”.
+B) En relación con las competencias en patrimonio cultural.
+Por el Servicio Administrativo de Patrimonio Cultural se informa la conclusión con el
+siguiente tenor: “(…)
+Se considera que la Alternativa 3 seleccionada no genera afecciones al patrimonio
+histórico y se informa favorablemente la misma. Tampoco la Alternativa 2, desarrollada
+en un ámbito igualmente transformado tampoco genera afecciones patrimoniales, mientras
+que la Alternativa 1 requeriría de un estudio patrimonial específico, atendiendo a que se
+encuentra mucho menos transformado que las anteriores”
+C) En relación con las competencias en materia de agricultura.
+«...el documento ambiental contempla el “control y seguimiento de la retirada de tierra
+vegetal en la superficie afectada” (p. 140 EIA), y el Programa de Vigilancia Ambiental
+incluye medidas de control.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46278 Miércoles 16 de diciembre de 2026
+Como elementos de juicio al respecto, cabe mencionar que la Ley 42/2007, de 13 de
+diciembre, del Patrimonio Natural y de la Biodiversidad, incluye entre los recursos naturales “el
+suelo, subsuelo y las tierras por su capacidad de uso mayor: agrícolas, pecuarias…”. Por
+su parte, la Estrategia de la UE para la Biodiversidad establece que “El suelo es un recurso
+no renovable de enorme importancia, vital para la salud humana y económica y para la
+producción de alimentos y nuevos medicamentos”».
+D) En relación con las competencias en ganadería y pesca.
+Por el Servicio Técnico de Ganadería y Pesca se informa el siguiente tenor literal: “(…)
+En base a la información que obra en poder de este Servicio Técnico en relación a las
+posibles explotaciones ganaderas existentes en el ámbito afectado, se constata que a priori
+no se verá afectada ninguna explotación ganadera por la planificación prevista.
+Por ello, y viendo el alcance del proyecto “Planta de Generación con grupos de
+emergencia 14,8 MW Tigaiga”, en el término municipal de Los Realejos, este Servicio
+Técnico de Ganadería y Pesca no observa, en relación con sus competencias genéricas
+-fomento de la ganadería-, ningún inconveniente respecto al mismo, entendiendo que
+afecta a un Suelo Urbanizable No Ordenado-Industrial 01 del municipio, por lo que no
+compromete ninguna zona con especial interés ganadero”.
+b) Ayuntamiento de Los Realejos. “...El Consejo Rector del Organismo Autónomo
+Gerencia Municipal de Urbanismo del Ayuntamiento de Los Realejos, celebrado el día 16
+de junio de 2026, se adoptó entre otros el siguiente Acuerdo:
+2. Prestar conformidad al informe del arquitecto relativo al documento ambiental
+del proyecto denominado “Planta de Generación con grupos de emergencia 14,8 MW
+Tigaiga”.- Visto el oficio de fecha 9 de junio de 2026, presentado por la Dirección General
+de Calidad Ambiental del Gobierno de Canarias, de trámite de consultas en relación con
+el Documento Ambiental del Proyecto denominado “Planta de Generación con Grupos de
+Emergencia 14,8 MW- Tigaiga”, en el término municipal de Los Realejos, isla de Tenerife,
+promovido por Disa Generación, S.L.U. (Expte. Platea 39/2026-0515085654)”.
+c) La Dirección General de Comercio y Consumo de la Consejería de Economía,
+Industria, Comercio y Autónomos del Gobierno de Canarias indica que: “...no puede emitir
+consideraciones oportunas al mismo, al no haber sido aprobado hasta la fecha, el Plan
+Territorial de Grandes Equipamientos Comerciales de la isla de Tenerife”.
+d) Retevisión informa que: “[…] no habrá afectaciones en los servicios prestados por
+esta parte, por lo que no se desea mantener oposición al citado proyecto”.
+e) Red Eléctrica expone que: “[…] -En cuanto a la ubicación de la planta Tigaiga, no
+presenta oposición a la misma al no existir afecciones a instalaciones titularidad de Red
+Eléctrica”.
+f) El Servicio de Cambio Climático e Información Ambiental, una vez examinada la
+documentación, indica que “...el proyecto cumple de manera parcial con el artículo 55
+de la LCCTEC, identificándose aspectos que requieren desarrollo y concreción en fases
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46279 Miércoles 16 de diciembre de 2026
+posteriores del procedimiento. Por ello, el pronunciamiento es favorable condicionado,
+quedando supeditada su suficiencia definitiva a las cuestiones señaladas:
+A) El proyecto presenta deficiencias en relación con el artículo 55.1.a) de la LCCTEC
+en los siguientes aspectos:
+• El promotor deberá incorporar al DA una justificación específica de vulnerabilidad
+climática que no se limite a la caracterización histórica o territorial de los riesgos, sino que
+analice su evolución previsible bajo escenarios climáticos futuros.
+• Completar el análisis sobre el clima previsible para determinar la vulnerabilidad
+del proyecto, complementando las proyecciones climáticas dinámicas obtenidas por el
+Grupo GOTA de la ULL1, las cuales presentan una resolución de 3 km, con los métodos
+estadísticos expuestos en el visor AdapteCCa2 del MITECO que, tras su actualización,
+utiliza Proyecciones CMIP6 en estaciones (métodos estadísticos), una mayor resolución
+con la que se pretende capturar mejor la heterogeneidad insular, siendo proyecciones que
+provienen de regionalización estadística aplicada a modelos globales CMIP6, además de
+varios periodos de referencia para distintas variables climáticas.
+• Asimismo, deberá incorporar un apartado específico sobre vulnerabilidad por falta
+de suministros, dado que la infraestructura depende de propano, accesos logísticos para
+cisternas, agua para protección contra incendios, alimentación eléctrica auxiliar, sistemas
+de control y evacuación eléctrica.
+• Finalmente, deberá reforzar el Programa de Vigilancia y Seguimiento Ambiental
+incorporando indicadores específicos de adaptación climática.
+B) Con respecto al artículo 55.1.b) de la LCCTEC, cumple parcialmente, por lo que se
+debe incorporar los siguientes aspectos:
+• El promotor deberá incorporar un apartado específico de evaluación de emisiones de
+gases de efecto invernadero y balance de carbono. Dicho apartado deberá cuantificar las
+emisiones del proyecto en toneladas de CO₂ equivalente, diferenciando expresamente la
+fase de construcción y la fase de explotación.
+• El promotor también deberá evaluar el impacto del proyecto sobre el stock de carbono
+del territorio afectado.
+• Deberá reforzar el Programa de Vigilancia y Seguimiento Ambiental con indicadores
+climáticos específicos.
+C) En relación al artículo 55.1.d) de la LCCTEC, cumple parcialmente, por lo que se
+debe incorporar los siguientes aspectos:
+• Se deberá incorporar un apartado específico de evaluación integrada de valores
+ambientales concurrente y beneficio sobre la acción climática.
+• Asimismo, deberá cuantificar, en la medida de lo posible, el beneficio climático
+mediato del proyecto.
+• Deberá integrar de forma expresa la ponderación entre el coste ambiental local y el
+beneficio climático o energético global del proyecto.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46280 Miércoles 16 de diciembre de 2026
+D) En relación a otros artículos de la LCCTEC en la documentación presentada:
+• Respecto al artículo 45.2, se deberá justificar que los grupos con generación de
+combustible fósil solo son necesarios como respaldo del sistema eléctrico insular y no como
+generación ordinaria. También debe acreditarse que no existen alternativas renovables o no
+fósiles suficientes, y controlar documentalmente cuándo y por qué opera la planta. Además,
+deberán revisarse periódicamente alternativas renovables como el biopropano para reducir
+la huella climática.
+• En relación al artículo 46, se podría concretar el uso futuro de biopropano como
+medida ambiental real, acreditando la compatibilidad técnica de la instalación y revisando
+periódicamente la sustitución progresiva del propano fósil por combustibles renovables
+certificados.
+• Se sugiere elaborar el correspondiente plan de adaptación climática para infraestructuras
+clave para el funcionamiento socioeconómico de la isla y la continuidad del suministro
+eléctrico ante riesgos extremos, de conformidad con el artículo 62, incluyendo medidas de
+resiliencia por su función energética de respaldo.
+• Se deberá analizar si las superficies del proyecto pueden aprovecharse para instalar
+renovables, autoconsumo o almacenamiento, conforme al artículo 39 de la LCCTEC. Si es
+viable, deberán preverse espacios e instalaciones compatibles; si no lo es, deberá justificarse
+claramente la inviabilidad y las alternativas estudiadas”.
+g) La Dirección General de Ordenación del Territorio y Cohesión Territorial (en adelante
+DGOTCT) remite informe técnico del Servicio de Estrategia e Información Territorial, con
+las siguientes conclusiones: “[…] Las consideraciones que se indican tienen relación con
+los datos obrantes en el Archivo de Planeamiento de esta Dirección General de Ordenación
+del Territorio y Cohesión Territorial, así como con la información gráfica integrada en
+el Sistema de Información Territorial de Canarias (SITCAN) a través del Visor de la
+Infraestructura de Datos Espaciales de Canarias (IDECanarias), todo ello en el ámbito de
+las competencias de este Servicio.
+- Indicar que el cumplimiento de la normativa urbanística y territorial, de la totalidad
+del contenido del proyecto previsto, se debe de justificar con los instrumentos aprobados
+definitivamente.
+A este respecto, indicar que de los datos obtenidos del planeamiento aprobado
+definitivamente, en la parcela catastral donde se pretende ejecutar la planta de generación
+y parte de la línea de evacuación, será necesario previamente, redactar y aprobar el
+instrumento de desarrollo correspondiente, así como realizar los proyectos y trámites de
+gestión urbanística para que dicho suelo pueda obtener la condición de solar, así como los
+títulos habilitantes municipales.
+No consta viabilidad urbanística emitida por el Ayuntamiento de Los Realejos.
+- Dado que pudieran existir otros instrumentos territoriales y/o urbanísticos, aprobados
+definitivamente que pueden afectar al ámbito de actuación objeto de este informe técnico,
+así como sentencias, resoluciones, suspensiones de planeamiento y otros de los cuales
+no se tiene documentación o constancia en este Servicio al no haber sido trasladadas o
+comunicadas al mismo por la administración competente; se entiende necesario, que en
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46281 Miércoles 16 de diciembre de 2026
+su caso, el proyecto incluyese aquellas autorizaciones y concesiones necesarias para la
+ejecución del proyecto por la autoridad competente, como por ejemplo la cédula urbanística
+o viabilidad urbanística emitida por el Ayuntamiento de Los Realejos.
+- El proyecto no recoge las autorizaciones del titular/es de las vías y parcelas donde se
+pretende ejecutar la línea de evacuación, así como autorizaciones del titular/es de la parcela
+donde se prevé la planta de generación.
+- Aclaración sobre la parcela catastral donde se pretende realizar la planta de generación
+proyectada, dada las discrepancias existentes entre la documentación presentada y la
+obtenida de la sede electrónica del Catastro.
+- Respecto a los Espacios Naturales, la documentación presentada hace referencia a
+los mas cercanos a la zona de actuación, sin que el presente informe entre a valorar la
+justificación sobre su posible afección”.
+h) El Servicio de Residuos, pronuncia el siguiente parecer técnico: “[…] Sin embargo,
+se le recuerda que al tratarse de un Proyecto de construcción, el mismo deberá cumplir
+con lo establecido en el Real Decreto 105/2008, de 1 de febrero, por el que se regula la
+producción y gestión de los residuos de construcción y demolición, y más específicamente
+con los artículos 4, 5 y 6 de dicha norma.
+Asimismo, se deberá de atender a lo dispuesto en la Orden APM/1007/2017, de 10 de
+octubre, sobre normas generales de valorización de materiales naturales excavados para su
+utilización en operaciones de relleno y obras distintas a aquellas en las que se generaron,
+en particular, las obligaciones señaladas en los artículos 4 y 5.
+Por otra parte, como productor de residuos peligrosos y no peligrosos durante la fase de
+construcción le es de aplicación la LRSCEC. Por lo tanto, en su momento deberán presentar,
+ante la Dirección General de Calidad Ambiental, la correspondiente comunicación previa
+de la actividad de producción de residuos, peligrosos y/o no peligrosos, en su caso.
+Asimismo, como productor de residuos peligrosos y/o no peligrosos, en su caso, estará
+obligado a cumplir durante el ejercicio de la actividad con toda la normativa sectorial en
+materia de residuos, enfatizando en este caso los artículos 20 y 21 de la LRSCEC, que
+establecen las obligaciones del productor en cuanto a la gestión de sus residuos, así como
+al almacenamiento, mezcla, envasado y etiquetado de residuos, respectivamente.
+Se deberá llevar a cabo durante la fase de obras y fase operativa un correcto registro
+cronológico de los residuos que se generen, con justificación de su destino a gestor
+autorizado, en cumplimiento de sus obligaciones como productor de residuos. No se pueden
+destinar a vertedero los residuos valorizables y para los cuáles existan gestores autorizados.
+Por otro lado, y considerando la posible afección del suelo, deberá de determinar si la
+actividad se encuentra incluida en el Anexo I del Real Decreto 9/2005, de 14 de enero, por
+el que se establece la relación de actividades potencialmente contaminantes del suelo y los
+criterios y estándares para la declaración de suelos contaminados, y, en ese caso, estarán
+obligados a remitir a esta Dirección General, un informe preliminar de situación para cada
+uno de los suelos en los que se desarrolla dicha actividad, con el alcance y contenido
+mínimo que se recoge en el Anexo II del citado RD, tal y como se indica en su artículo 3”.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46282 Miércoles 16 de diciembre de 2026
+i) La Dirección General de Salud Pública emite informe en relación a sus competencias
+con las siguientes consideraciones: “[…] 1. Emisiones a la atmósfera: gases y material
+particulado: durante la etapa de construcción, existen varias viviendas a menos de 50 m del
+área de construcción pudiendo resultar afectadas por las acciones a realizar. El promotor
+deberá verificar y certificar que en estas zonas se están cumpliendo los estándares de calidad
+del aire establecidos, con el objetivo de proteger la salud de las personas.
+A menos de 300 metros se encuentra la carretera TF-324, ubicada al sur, que podría verse
+afectada por la emisión de material particulado generado por la obra. Esto implicaría una
+posible disminución de la visibilidad, aumentando así el riesgo de accidentes. Por ello, se
+recomienda suspender las actividades que produzcan mayores niveles de material particulado
+en el aire durante los días en los que las condiciones ambientales y climáticas sean adversas,
+como en episodios de intrusión de polvo sahariano o durante periodos de vientos fuertes.
+En la etapa operativa, la influencia en la calidad del aire se manifestará a través de las
+emisiones que producirán los motores de emergencia que funcionan con biopropano. Estos
+motores liberarán gases como dióxido de nitrógeno (NO ), dióxido de carbono (CO ) y
+2 2
+otros compuestos volátiles (COV) durante su funcionamiento, así como, las operaciones
+s
+de mantenimiento y el transporte de combustible.
+La estación de medición de calidad del aire más cercana por distancia al área de influencia
+es la Balsa de Zamora-Los Realejos, situada a 240 m al noreste de la futura instalación. Los
+datos de calidad del aire disponibles en la página del Gobierno de Canarias, en cuyos informes
+especiales de esta estación para los años 2023 y 2024 no se registraron superaciones de NO,
+x
+CO, cumpliendo así con los valores límite establecidos. Sin embargo, en relación a las PM ,
+10
+en 2024, 2023 se produjeron 26 y 41 superaciones, respectivamente, del valor límite diario
+para la protección de la salud humana, así como la superación del valor límite anual para la
+protección de la salud humana en 2023 (6 más de la permitida por la normativa en el año).
+El promotor lleva a cabo un análisis sobre la dispersión de contaminantes atmosféricos
+y concluye que las emisiones generadas por la planta de emergencia tienen un impacto
+localizado y de baja relevancia, siendo compatibles con el entorno industrial y urbano
+circundante, siempre y cuando se garantice el adecuado funcionamiento de los sistemas de
+control de emisiones junto con las medidas preventivas establecidas.
+El documento propone llevar a cabo, durante la fase operativa, un estudio específico
+sobre la calidad del aire. Este análisis debe basarse en la modelización de la dispersión de
+los contaminantes CO y NO emitidos por los motogeneradores, de acuerdo con su ficha
+2
+técnica, considerando, tanto el funcionamiento simultáneo de los ocho grupos electrógenos
+como los posibles efectos asociados a la operación conjunta con otras instalaciones de
+características similares en la zona. En el caso de que no se cumplan se implementarán
+medidas para reducir y mitigar el impacto. Este Centro Directivo considera de obligado
+cumplimiento estas mediciones para salvaguardar la salud de las personas y asegurar en
+todo momento el cumplimiento de la normativa vigente en materia de calidad del aire,
+teniendo en cuenta la interacción de la zona con otras actividades industriales.
+2. Ruido y vibraciones:
+Durante la fase de obra se generarán emisiones intermitentes y de diversa intensidad
+y frecuencia derivadas de las distintas actuaciones (movimientos de tierras, excavaciones,
+vehículos y maquinaria pesada, etc.), que producirán en zonas cercanas a los focos de
+emisión un aumento de los niveles de inmisión en el entorno.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46283 Miércoles 16 de diciembre de 2026
+El promotor estima que el nivel de emisión de ruidos a 5 m de la zona de obras con
+maquinaria en actividad (excavadoras) es de 75 dB(A), por lo tanto, se deberá poner todos
+los medios y técnicas disponibles para que se cumpla con los niveles de ruido establecidos
+normativamente.
+Este Centro Directivo considera de obligado cumplimiento estas mediciones para
+salvaguardar la salud de las personas y asegurar en todo momento el cumplimiento de la
+normativa vigente en materia de calidad del ruido.
+3. Residuos:
+El promotor lleva a cabo un análisis sobre la gestión de los residuos generados,
+proponiendo las soluciones más efectivas para maximizar su aprovechamiento y reducir al
+mínimo el impacto ambiental; establece una serie de medidas preventivas y correctoras en
+este apartado que serán de obligado cumplimiento.
+4. Exposición a campos electromagnéticos:
+El promotor aporta un análisis basado en simulaciones y cálculos que evalúan los campos
+eléctricos y magnéticos generados por la subestación y las líneas eléctricas asociadas. Los
+resultados de dichos análisis concluyen que los niveles de radiación emitidos permanecerán
+por debajo de los límites preventivos establecidos, siempre y cuando se implementen las
+medidas correctoras contempladas en el diseño de la instalación.
+5. Riesgo de accidentes, incendio y explosión:
+Es importante señalar que, a aproximadamente 150 m al noroeste de la futura instalación,
+se ubica una gasolinera y a 200 m al norte está previsto el establecimiento de otra planta
+de emergencia con otro tipo de combustible. En este contexto, el posible riesgo de efecto
+dominó está estrictamente contemplado bajo lo estipulado por la Directiva Seveso III en
+España (Real Decreto 840/2015). Los polígonos industriales presentan una serie de factores
+de riesgo específicos, como canalizaciones compartidas, tráfico pesado y acumulación
+de sustancias combustibles, lo cual incrementa la probabilidad de que un incidente en el
+almacén de propano pueda tener repercusiones en la gasolinera y la planta de emergencia,
+o viceversa. Por lo cual, se debe tener en consideración que los efectos derivados de un
+accidente podrán verse incrementados. Por esta razón, resulta indispensable llevar a cabo
+una evaluación integral de riesgos que analice los escenarios de operación simultánea y los
+posibles efectos en cascada entre ambas plantas, con el objetivo de asegurar una protección
+adecuada para la Salud Pública.
+6. Percepción del riesgo en los residentes del entorno:
+En la documentación trasladada por el órgano sustantivo no consta si la población del
+término municipal de Los Realejos conoce este proyecto, si en caso de conocerlo existe
+una percepción del riesgo relacionado con él, o si existen grupos organizados que lo hayan
+valorado, siendo estos criterios de peso en el ámbito de la evaluación en salud pública a la
+hora de estimar su potencial impacto en la calidad de vida de los vecinos de la zona. No
+obstante, se tiene constancia de quejas vecinales y de la formación de grupos organizados
+que han manifestado su descontento con instalaciones vinculadas a este tipo de proyectos.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46284 Miércoles 16 de diciembre de 2026
+7. Sinergias:
+Como ya se ha mencionado, se tiene conocimiento de que en las cercanías de la zona
+de instalación está previsto que se construya otra planta de emergencia con 8 grupos
+electrógenos de gasoil con la misma funcionalidad, ubicada a unos 200 metros al norte.
+Dado el alcance del proyecto y considerando que la instalación estará ubicada en una
+zona industrial junto con otra planta de emergencia, además de la posibilidad de que ambas
+plantas de generación de energía operen simultáneamente, sumado a la proximidad de
+viviendas de uso residencial y la incertidumbre sobre los momentos de funcionamiento de
+los motores de emergencia y las horas específicas de actividad, se considera imprescindible
+realizar un estudio de ruido y de calidad del aire una vez finalizada la construcción de las
+instalaciones. Estos estudios deberán verificar el cumplimiento de los niveles máximos de
+inmisión establecidos por la Ley 37/2003, de 17 de noviembre, del Ruido, tanto para el
+índice de inmisión en horarios nocturnos como diurnos, así como los parámetros de calidad
+del aire estipulados en el Real Decreto 102/2011, de 28 de enero, que determina los valores
+límites y objetivos para garantizar la calidad ambiental.
+Esto permitirá determinar la necesidad de implementar medidas preventivas y/o
+correctivas adecuadas para resguardar la salud y el bienestar de las personas.
+Al tratarse de un proyecto de carácter temporal para garantizar el suministro eléctrico
+a corto plazo ante una situación de riesgo cierto de cobertura energética, este informe de
+evaluación de impacto en salud, queda condicionado al periodo de vigencia específico de
+3 años de uso de la planta, puesto que el análisis llevado a cabo por este servicio se ajusta
+a unas estimaciones de operatividad en ese intervalo temporal, en el supuesto de que se
+amplíe la vida útil de la instalación, se deberá presentar nueva información sobre la misma
+para un análisis de los impactos a largo plazo”.
+j) La Dirección General de Cultura y Patrimonio Cultural emite las siguientes
+conclusiones: “[…] Primero.- No se identifica, con la documentación aportada, afección
+directa sobre bienes declarados Bien de Interés Cultural ni sobre bienes patrimoniales
+inventariados en el ámbito inmediato del proyecto.
+Segundo.- La documentación ambiental valora la afección al patrimonio cultural como
+no significativa o inexistente, si bien dicha valoración debe completarse con cautelas
+patrimoniales específicas durante la fase de ejecución.
+Tercero.- La parcela objeto de implantación aparece en la imagen del Documento
+Ambiental en un estado que no coincide plenamente con la situación actual observable en
+la ortofoto territorial de GRAFCAN, donde se aprecia que el ámbito se encuentra totalmente
+arrasado.
+Cuarto.- La documentación examinada no permite determinar quién ejecutó el
+arrasamiento actualmente observable en la parcela, ni si este fue realizado por el promotor,
+por la propiedad o por terceros. Tampoco consta acreditación expresa de las autorizaciones
+que hubieran amparado dichos trabajos.
+Quinto.- La valoración patrimonial resulta no concluyente con la documentación
+actualmente aportada, por lo que deberá requerirse al promotor la aclaración documental
+del origen, fecha, alcance y cobertura autorizatoria de las actuaciones de arrasamiento o de
+los movimientos de tierra ya ejecutados en la parcela.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46285 Miércoles 16 de diciembre de 2026
+Sexto.- El estado arrasado de la parcela reduce la probabilidad de conservación de
+evidencias patrimoniales superficiales, pero no excluye la posibilidad de afección a restos,
+materiales o contextos subsuperficiales durante los movimientos de tierra pendientes.
+Séptimo.- Se considera necesario mantener control arqueológico preventivo durante
+todas las actuaciones que impliquen remoción del terreno, tanto en el recinto de la planta
+como en el trazado de la LSAT y zonas auxiliares de obra.
+Octavo.- En caso de aparición de restos o indicios de valor patrimonial, deberán
+paralizarse inmediatamente los trabajos en la zona afectada y comunicarse la incidencia
+al Cabildo Insular de Tenerife y al órgano competente en materia de patrimonio cultural.
+Noveno.- Dado que la valoración patrimonial resulta no concluyente con la documentación
+actualmente aportada, no es posible emitir un pronunciamiento suficientemente fundamentado
+sobre la necesidad de someter el proyecto a evaluación de impacto ambiental ordinaria por
+razones vinculadas al patrimonio cultural. Dicho pronunciamiento deberá posponerse hasta
+que se aclare documentalmente el origen, la fecha, el alcance y la cobertura autorizatoria de
+las actuaciones de arrasamiento o movimientos de tierra ya ejecutadas, y se complete la
+información patrimonial necesaria”.
+k) La Viceconsejería de Infraestructuras, traslada informe técnico indicando que:
+“[…]
+• Deberá de evitarse y/o minimizarse la afección de los trabajos previstos al normal
+funcionamiento de las carreteras clasificadas como de interés regional en las inmediaciones
+del ámbito.
+• En caso de necesitar hacer un uso especial de las carreteras de interés regional, estos
+requerirán autorización, las cuales son otorgadas por el correspondiente Cabildo Insular,
+conforme al Decreto 112/2002, de 9 de agosto, de traspaso de funciones de la Administración
+Pública de la Comunidad Autónoma de Canarias a los Cabildos Insulares en materia de
+explotación, uso y defensa y régimen sancionador de las carreteras de interés regional.
+Además de la correspondiente autorización, deberán de preverse los usos especiales de la
+vía en momentos en que la afección al trafico sea mínima”.
+l) La Dirección General de Emergencias reporta el siguiente parecer técnico:
+“[…] 1) La valoración del riesgo de incendio forestal aportada por el promotor deberá
+revisarse, por resultar la conclusión de riesgo nulo incompatible con los datos de las fuentes
+oficiales citadas en el propio documento ambiental. En particular, el visor de incendios
+del Gobierno de Canarias asigna a la parcela una peligrosidad media y un riesgo total
+moderado-alto, debiendo adoptarse las medidas de protección específicas que se deriven de
+una valoración correcta de dicho riesgo, incluyendo la interacción con los focos de ignición
+propios de la instalación.
+2) En cuanto a los riesgos tecnológicos, al colindar la parcela del proyecto con la
+carretera TF-324 Carretera Nueva, por donde discurren mercancías peligrosas de hasta
+doce (12) clases ADR, deberá analizarse la vulnerabilidad de la instalación frente a posibles
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46286 Miércoles 16 de diciembre de 2026
+accidentes asociados a dicha infraestructura, con especial atención a las mercancías de
+clase 2 (gases) y clase 3 (líquidos inflamables) por su mayor potencial de interacción con
+la instalación proyectada.
+3) El Documento Ambiental analiza los riesgos tecnológicos. No obstante, no se ha
+tenido en consideración que el tránsito de los propios vehículos de transporte para el
+abastecimiento de los depósitos de propano, convierten a las vías de acceso a la instalación
+en rutas de mercancías peligrosas.
+4) Se estima oportuno que el documento ambiental incorpore información relativa a
+las medidas previstas para la detección, confinamiento y control de incidentes asociados
+al almacenamiento y manejo de propano y al funcionamiento de los grupos de motores
+térmicos, así como a las condiciones de accesibilidad para los servicios de emergencia,
+incluyendo la disponibilidad de recursos hídricos para extinción.
+5) Se deberá comunicar a los responsables de las instalaciones identificadas en el
+documento ambiental como instalaciones de riesgo químico de la presencia de esta nueva
+planta de generación eléctrica, y de los riesgos asociados con la misma, para que procedan
+a actualizar su plan de autoprotección (PAU), incluyendo este nuevo riesgo externo”.
+Quinta.- Análisis de alternativas.
+El DA recoge un análisis de alternativas, en el que, además de la Alternativa 0 -no
+construcción de la planta-, considera, otras tres alternativas las cuales difieren entre ellas
+en: la ubicación de la Planta, el trazado de la línea de media tensión de evacuación de la
+electricidad generada en la misma, así como a la SET Realejos 20 kV a la que se conectarían.
+En las tres alternativas se mantiene el mismo diseño de la Planta (los elementos que la
+forman descritos en el apartado 1.1 y la potencia que generaría, 14,8 MW).
+En relación a la Alternativa 0 -o de no ejecución del proyecto-, el promotor descarta
+esta opción argumentando que ello implicaría que la empresa (DISA) vería limitada su
+capacidad para responder de manera confiable a situaciones de emergencia energética
+afectando, por ello, a su capacidad operativa. Asimismo, aumentaría su dependencia de
+instalaciones externas o menos eficientes, lo que impactaría negativamente en su capacidad
+de ofrecer un servicio de calidad que pueda garantizar la seguridad y estabilidad de sus
+operaciones.
+El DA indica que para la ponderación y selección de las otras tres alternativas
+planteadas, se han establecido una serie de criterios técnicos y ambientales relativos
+al estudio de la potencial afección a espacios protegidos (Red Natura 2000 y Espacios
+Naturales Protegidos), a la vegetación presente y el uso del suelo, a la red hidrográfica
+presente, a las infraestructuras existentes, así como establecer la máxima distancia posible
+en torno a edificaciones rurales y a núcleos de población.
+-Alternativa 1: tanto la Planta de generación con grupos de emergencias como su LSAT
+se ubica íntegramente en el término municipal de Los Realejos. La Planta ocupa un total de
+1,7 ha de vallado perimetral. La LSAT tendrá un longitud de 721,5 m en soterrado, desde
+el interior de la Planta hasta el punto de conexión en la SET 20 kV, propiedad de Endesa
+(UTM X:345.831; Y: 3.140.623).
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46287 Miércoles 16 de diciembre de 2026
+-Alternativa 2: del mismo modo que en la Alternativa 1, la Planta y su línea eléctrica de
+evacu- aAcilótenr snea tsivitúaa 2 e: nd eell Tm.Mis mdeo Lmoso dRoe aqluejeo se.n L laa PAlaltnetran oactiuvpaa 1u,n l ato Ptalla dneta 0 y,9 s5u H laín deea vealéllcatdroic a
+pdeeri meveatrcaul.a Lcaió LnS sAeT s itetúnad reán u enl tloénrmgitiundo dmeu 4n2i2c,i6p aml ,d dee Lsdoes Rele ianlteejroiosr. dLea l aP lPalnatnat ao chuapstaa u enl ptoutnatlo d e
+de conexión en la SET 20kV, propiedad de Endesa (UTM X:345.826; Y: 3.140.629).
+0,95 ha de vallado perimetral. La LSAT tendrá un longitud de 422,6 m, desde el interior de la
+-Alternativa 2: del mismo modo que en la Alternativa 1, la Planta y su línea eléctrica de
+Planta hasta el punto de conexión en la SET 20 kV, propiedad de Endesa (UTM X:345.826;
+evacuación se sitúa en el T.M de Los Realejos. La Planta ocupa un total de 0,95 Ha de vallado
+Y: 3.1p4e0ri.m62et9ra)l.. La LSAT tendrá un longitud de 422,6 m, desde el interior de la Planta hasta el punto
+de conexión en la SET 20kV, propiedad de Endesa (UTM X:345.826; Y: 3.140.629).
+-Alternativa 3: tanto la Planta como la línea eléctrica de evacuación se sitúa en el Polígono
+Industrial de La Gañanía, dentro del municipio de Los Realejos. La Planta ocupa un total de
+-Alternativa 3: tanto la Planta como la línea eléctrica de evacuación se sitúa en el Polígono
+0,69 Ha de vallado perimetral. La LSAT tendrá un longitud soterrada de 465,7 m, desde el
+interio-Ar I d nltd eeu rs lna tra i P atil l va dan e t a L3 a:h G atas ant ñ atao n e í l al a, p u dPe nln tao trn o dt ae d e cc l oo mmn u e nox ic ió ilpan io el íd nne e l L aao s Se lE RéT eca t2rlei0cjo kas V . , d L pea r o Pepvla iae ncd taua ad occ d uióp ena E usn ned t e oss tia atúl d (aU e eTnM el
+0,69 Ha de vallado perimetral. La LSAT tendrá un longitud soterrada de 465,7 m, desde el
+XP:3o4lí5g.8o2n7o; IYn: d3u.1s4tr0ia.5l 9d0e) .La Gañanía, dentro del municipio de Los Realejos. La Planta ocupa
+interior de la Planta hasta el punto de conexión en la SET 20kV, propiedad de Endesa (UTM
+un totaXl: 3d4e5 .082,679; Y h: a3 .1d4e0 .v5a9l0la).do perimetral. La LSAT tendrá un longitud soterrada de 465,7 m,
+desde el interior de la Planta hasta el punto de conexión en la SET 20 kV, propiedad de
+Endesa (UTM X:345.827; Y: 3.140.590).
+17 17
+En la dirección https://sede.gobiernodecanarias.org/sede/verifica_doc?codigo_nde=
+En la dirección phutetpdse: /s/esre cdoem.gporobbieardnao lda eacuatennatirciaidsa.do rdge/ seesdtae c/voepriaif,i cmae_ddiaonct?ec eol dniúgmoe_rnod dee=
+p d u o e cu d m e e s n e t r o c o el m ec pd t orRr oc óP ub n ma0ic de 0o an 1 t s ola i- g e 0u ale i u0e ctt n e0 ró t nYe nt : ii Occoi6d s faigd7 u odieev n teg es: nta7 ucoBpuiaC, gmde6dioanTtAe Hegl n=ú=mero de
+RP001-000YO6f7ovgn7uBuCgd6oTAHg==
+Tras la valoración ambiental de las distintas alternativas planteadas, el DA descarta la
+Alternativa 0 argumentando que no es viable a la vista del riesgo de cobertura de la demanda
+https://sede.gobiernodeecléancatrriiacs.aor ge/bnoc el corto plazo, y no estaría acorde a la situación de emergencia energética boc-a-2026-251-4418
+existente en la isla. Se decanta por la Alternativa 3 y justifica que es ambientalmente la más
+favorable, puesto que se presenta como la de menor superficie de ocupación entre las
+opciones consideradas, afectando principalmente a terrenos con escasa o nula vegetación y
+cultivos, sin interferir con formaciones de vegetación natural de interés, ni Hábitats de Interés
+Comunitario, según la documentación aportada por el promotor.
+Para el evaluador, la A lternativa 3 presenta la mayor separación respecto de las edificaciones
+existentes entre las alternativas analizadas, lo que minimiza la interacción directa con áreas
+habitadas. Las distancias a los espacios protegidos son superiores a las de las otras
+alternativas, evitando cualquier ocupación directa de estos lugares. Del mismo modo, no se
+afecta a Bienes de Interés Cultural ni a Montes de Utilidad Pública, y el impacto paisajístico se
+reduce gracias a que la implantación se encuentra integrada en una zona industrial.
+SEXTA. Análisis de los criterios del apartado A del Anexo III, de la LEA mencionados en
+el artículo 47.2 para determinar si un proyecto del Anexo II debe someterse a evaluación
+de impacto ambiental ordinaria.
+6.1 Características del proyecto, en particular desde el punto de vista de:
+a) Las dimensiones y el diseño del conjunto del proyecto. La empresa DISA GENERACIÓN ha
+diseñado este proyecto de Planta de generación de potencia eléctrica adicional para casos de
+emergencia, cuya ubicación estaría en el Polígono Industrial de la Gañanía-San Benito (T.M. de
+Los Realejos), en una parcela de 22.262 m2 de superficie. Ocuparía, dentro de esa parcela, una
+superficie de unos 6.965,98 m2. Se instala una conducción eléctrica de evacuación de la
+energía eléctrica generada en la Planta de emergencia, que conecta dicha Planta con la
+18
+En la dirección https://sede.gobiernodecanarias.org/sede/verifica_doc?codigo_nde=
+puede ser comprobada la autenticidad de esta copia, mediante el número de
+documento electrónico siguiente:
+RP001-000YO6f7ovgn7uBuCgd6oTAHg==
+
+Boletín Oficial de Canarias núm. 251 46288 Miércoles 16 de diciembre de 2026
+Tras la valoración ambiental de las distintas alternativas planteadas, el DA descarta la
+Alternativa 0 argumentando que no es viable a la vista del riesgo de cobertura de la demanda
+eléctrica en el corto plazo, y no estaría acorde a la situación de emergencia energética
+existente en la isla. Se decanta por la Alternativa 3 y justifica que es ambientalmente la
+más favorable, puesto que se presenta como la de menor superficie de ocupación entre las
+opciones consideradas, afectando principalmente a terrenos con escasa o nula vegetación
+y cultivos, sin interferir con formaciones de vegetación natural de interés, ni Hábitats de
+Interés Comunitario, según la documentación aportada por el promotor.
+Para el evaluador, la Alternativa 3 presenta la mayor separación respecto de las
+edificaciones existentes entre las alternativas analizadas, lo que minimiza la interacción
+directa con áreas habitadas. Las distancias a los espacios protegidos son superiores a las
+de las otras alternativas, evitando cualquier ocupación directa de estos lugares. Del mismo
+modo, no se afecta a Bienes de Interés Cultural ni a Montes de Utilidad Pública, y el
+impacto paisajístico se reduce gracias a que la implantación se encuentra integrada en una
+zona industrial.
+Sexta.- Análisis de los criterios del apartado A) del Anexo III, de la LEA
+mencionados en el artículo 47.2 para determinar si un proyecto del Anexo II debe
+someterse a evaluación de impacto ambiental ordinaria.
+6.1. Características del proyecto, en particular desde el punto de vista de:
+a) Las dimensiones y el diseño del conjunto del proyecto. La empresa Disa Generación ha
+diseñado este proyecto de Planta de generación de potencia eléctrica adicional para casos
+de emergencia, cuya ubicación estaría en el Polígono Industrial de la Gañanía-San Benito
+(término municipal de Los Realejos), en una parcela de 22.262 m2 de superficie. Ocuparía,
+dentro de esa parcela, una superficie de unos 6.965,98 m2. Se instala una conducción
+eléctrica de evacuación de la energía eléctrica generada en la Planta de emergencia, que
+conecta dicha Planta con la subestación transformadora SET Los Realejos propiedad de
+Endesa, ubicada en la zona norte de la parcela, con una superficie de 703,23 m², próxima a
+la parcela de DISA. Dicha conducción es una Línea de Alta Tensión que discurre soterrada,
+con una longitud de unos 429,7 m hasta la conexión citada SET Los Realejos-Endesa, según
+la Adenda Modificación LSAT.
+b) La acumulación con otros proyectos, existentes y/o aprobados. El contexto
+espacial de ubicación del proyecto se caracteriza por la coexistencia de usos relacionados
+con la actividad propia de un polígono industrial de reciente urbanización (Proyecto de
+Urbanización aprobado por Decreto de Alcaldía n.º 3361/02 del 30.8 y Recepción definitiva
+de fecha 22.12.2010).
+En el polígono de la Gañanía al menos están presentes las siguientes instalaciones en
+funcionamiento (identificadas a través del navegador geográfico que suministra el visor
+de IDECanarias, producido por el Gobierno de Canarias y gestionado por GRAFCAN): la
+subestación Los Realejos de Endesa y REE, la Balsa de La Cruz Santa (infraestructura
+de Balten, S.A.), dos establecimientos comerciales de entidad, una planta embotelladora,
+naves industriales que, entre otras, alojan empresas de desatascos y de gestión de residuos,
+de venta de pinturas para el automóvil, de venta de vehículos, ferretería, un estacionamiento
+de guaguas, una ITV, un nido de empresas, una parcela ocupada por una campa de vehículos,
+una Planta de Generación de Emergencia de Sampol, una institución pública (la Casa del
+Emprendedor) y, a unos 150 m una gasolinera y una instalación de gas butano de Repsol.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46289 Miércoles 16 de diciembre de 2026
+c) La utilidad de recursos naturales, en particular la tierra, el suelo, el agua y la
+biodiversidad. En relación a la utilización de recursos naturales el DA indica que se trata de
+una parcela con terrenos de escasa vegetación, que incluyen suelos áridos o con acumulación
+de materiales, rodeado de parcelas de uso agrario e instalaciones industriales consolidadas.
+Por lo expuesto, la instalación de la Planta y la LSAT (que discurre soterrada por vías
+ya existentes) no consume suelo como recurso natural, y es por eso que el DA valora el
+impacto del proyecto sobre este recurso natural y sobre la geodiversidad, suelo y subsuelo
+del entorno como “moderado”. No obstante, establece medidas preventivas y correctoras
+durante la fase de construcción y de funcionamiento para evitar afecciones a dicho recurso.
+En relación al recurso agua, el DA indica que el proyecto no tendrá afección directa
+sobre los barrancos del entorno: uno situado al suroeste de la Planta, a unos 375 m (Barranco
+de Palo Blanco). En cuanto al consumo de dicho recurso, el DA indica que este es el
+correspondiente a los riegos de prevención de dispersión de polvo (partículas PM y PM )
+10 2,5
+en fase de construcción, y el correspondiente al abastecimiento para el consumo humano
+en las oficinas y el correspondiente para el funcionamiento de los sistemas de prevención y
+control de incendios. Establece, además, medidas preventivas y correctoras durante la fase
+de construcción y de funcionamiento para evitar afecciones.
+En relación a la biodiversidad presente en el ámbito de actuación, es posible hallar
+muestras de la cubierta vegetal original, debido a las condiciones ambientales actuales de
+la parcela, que ya se han indicado. Por tanto, se produciría afección a ejemplares propios
+de la vegetación potencial de la zona, y, por tanto, a especies de flora protegida, y a hábitats
+de interés comunitario, por estar estos valores ambientales presentes.
+Es por ello que el DA valora la existencia de posibles impactos indirectos a los
+espacios de la Red Natura, ya que las emisiones atmosféricas generadas por los motores de
+emergencia pueden liberar gases contaminantes como NO , SO y partículas, que podrían
+x 2
+dispersarse y afectar la calidad del aire en espacios protegidos como la ZEPA Montes y
+Cumbres de Tenerife (a 1,8 km) o la ZEC Rambla de Castro (a 2,3 km). Esto podría tener un
+impacto en especies vegetales o fauna protegida. En cuanto al riesgo de vertidos, respecto
+al uso de recursos naturales, se considera que su impacto no sería significativo para los
+ecosistemas hídricos cercanos.
+Sin embargo, en relación a la fauna presente en la zona, hay que señalar que si bien
+la transformación de las condiciones naturales del terreno determina la existencia de un
+hábitat poco favorable a la presencia de fauna protegida, la consulta del Banco de Datos de
+Biodiversidad de Canarias arroja para las cuadrículas de referencia la potencial presencia
+de varias especies amenazadas, concretamente (Actitis hypoleucos) Andarríos chico, (Anas
+crecca) Cerceta común, (Ardea cinerea) Garza real, (Aythya fuligula) Porrón moñudo,
+(Ciconia ciconia) Cigüeña blanca, (Egretta garzetta) Garceta común, (Fulica atra) Focha
+común, (Gallinula chloropus) Gallineta común, Polla de agua, (Motacilla alba alba) Lavandera
+blanca, (Platalea leucorodia) Espátula común y (Tringa erythropus) Archibebe oscuro.
+En relación a la avifauna presente, el DA evalúa, entre otros, el potencial impacto
+que podría tener la presencia del vallado perimetral de la parcela sobre las especies de
+aves presentes en la zona, entendiendo que esta infraestructura podría tener un impacto
+significativo si no se adoptan una serie de medidas relacionadas con el diseño de dicha valla
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46290 Miércoles 16 de diciembre de 2026
+perimetral para mejorar la visibilidad del vallado así como para evitar elementos cortantes
+en el mismo. Dichas medidas se explicitan en el DA (epígrafe 7.1.6). Se entiende que el
+Proyecto Técnico debe recoger estas medidas preventivas en su diseño y presupuestarlas,
+con el objetivo de que puedan implantarse.
+Además de lo anterior, debe indicarse que si bien en el DA se incluye la realización
+de “una prospección de nidos de especies nidificantes en el suelo”, esta medida no se
+presupuesta en el DA (apartado 7.5 Valoración económica de las medidas y seguimiento).
+Por tanto, debe incluirse con el objetivo de que pueda llevarse a cabo.
+En relación a la recuperación ambiental del ámbito, el DA incluye la previsión
+general de llevar a cabo la restauración de “todas aquellas superficies no necesarias para
+la fase de funcionamiento, tales como acopios, vertederos, instalaciones auxiliares o
+viales temporales”, destinándose una partida presupuestaria a tal fin (Plan de Vigilancia
+Ambiental). En relación a esta medida, si bien se considera adecuada dado el estado actual
+de los terrenos afectados, se entiende que han de definirse las acciones concretas de dicho
+Plan, incluyendo la relación de especies a emplear, descartándose la selección de especies
+con comportamiento invasor demostrado o potencial de acuerdo a la normativa vigente y
+bibliografía de referencia. Y una vez definidas, elaborar el correspondiente presupuesto
+para su ejecución.
+d) La Generación de residuos. El DA incluye un Anexo IV de Estudio de Gestión de
+Residuos en el que indica en formato tabla una “Estimación de la cantidad de residuos de
+construcción y demolición que se generarán en la obra”, pero solo teniendo en cuenta la fase
+de obra del proyecto, de manera que presenta un listado de los residuos y el peso y volumen
+estimado de generación de cada uno de ellos, clasificándolos según el tipo de material
+(Decisión 2014/955/UE. Lista europea de Residuos), y asignándoles su correspondiente
+código LER. Entre esos residuos señala que “Durante la fase de funcionamiento se podrían
+generar residuos peligrosos (aceites minerales, trapos impregnados, etc.) del mantenimiento de
+los motores y maquinaria auxiliar”.
+Además incluye una serie de medidas para la gestión de los residuos identificados, entre
+ellas, la necesidad de disponer de un punto limpio para la gestión de esos residuos. Sin
+embargo, esta zona no se refleja ni el proyecto ni en los planos facilitados. Es necesario que
+el ámbito de actuación disponga de una zona destinada a un punto limpio para la correcta
+segregación de los residuos. Asimismo, el promotor debe tomar las medidas necesarias
+para evitar la contaminación de aguas subterráneas e incluir en el Programa de Vigilancia
+Ambiental actuaciones ante posibles derrames accidentales. Con especial atención, al
+control y correcto funcionamiento de los sistemas de impermeabilización en las zonas en
+las que se ubiquen los contenedores y/o depósitos.
+El Servicio de Residuos de este Centro Directivo, al ser consultado, incluyó en su
+informe una relación de la normativa sectorial que le es de aplicación al proyecto en tanto
+que la actividad produce residuos peligrosos y no peligrosos, tanto en fase de construcción
+como de funcionamiento. De manera concreta señala que el proyecto debe cumplir con lo
+establecido en el Real Decreto 105/2008, de 1 de febrero, por el que se regula la producción
+y gestión de los residuos de construcción y demolición, y más específicamente con los
+artículos 4, 5 y 6 de dicha norma. Además, indica que dicho proyecto debe atender a
+las obligaciones señaladas en los artículos 4 y 5 de la Orden APM/1007/2017, de 10 de
+octubre, sobre normas generales de valorización de materiales naturales excavados para su
+utilización en operaciones de relleno y obras distintas a aquellas en las que se generaron.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46291 Miércoles 16 de diciembre de 2026
+Asimismo, señala que al tratarse de un productor de residuos peligrosos y no
+peligrosos durante la fase de construcción, el promotor debe presentar, en su momento,
+la correspondiente comunicación previa de la actividad de producción de ese tipo de
+residuos, atendiendo a lo establecido en la Ley 7/2022, de 8 de abril, de residuos y suelos
+contaminados para una economía circular (LESCEC). Además recuerda que el promotor
+esta obligado a cumplir, durante el ejercicio de la actividad, con toda la normativa sectorial
+en materia de residuos, y pone énfasis en su deber de cumplir las obligaciones en cuanto
+a la gestión de sus residuos, su almacenamiento, mezcla, envasado y etiquetado de los
+mismos, atendiendo a la citada LESCEC, concretamente a sus artículos 20 y 21.
+Por último, el informe indica que considerando la posible afección del suelo, el
+promotor deberá determinar si la actividad se encuentra incluida en el Anexo I del
+Real Decreto 9/2005, de 14 de enero, por el que se establece la relación de actividades
+potencialmente contaminantes del suelo y los criterios y estándares para la declaración de
+suelos y contaminados y, si fuese el caso, señala que el promotor estará obligado a remitir
+a esta Dirección General un informe preliminar de situación para cada uno de los suelos en
+los que se desarrolla dicha actividad, con el alcance y contenido mínimo que se recoge en
+el Anexo II de citado RD, tal y como se indica en su artículo 3.
+e) La contaminación y otras perturbaciones. Contaminación atmosférica:
+Aunque el propano es considerado un combustible “más limpio” en comparación con
+los combustibles fósiles tradicionales, sigue siendo fuente de emisión de contaminantes
+durante su combustión: gases como el monóxido de Carbono (CO), óxido de nitrógeno
+(NO ) y otros compuestos orgánicos volátiles (COV). Es por ello que el principal impacto
+x s
+durante el funcionamiento de los motores de emergencia de la Planta de Tigaiga, se genera
+sobre la calidad del aire por emisiones e inmisiones de esos gases, así como por el ruido
+generado al funcionar dichos motores. El DA recuerda, en relación a estas perturbaciones,
+que la Planta de emergencia se instala en un suelo cuyo uso establecido es el uso industrial.
+No obstante, dicho DA incluye un anexo (Anexo V) en el que se recoge un estudio de
+dispersión de contaminantes atmosféricos generados por el funcionamiento de la Planta
+de generación para emergencias. En la modelización realizada, el DA considera solo las
+emisiones de CO y del NO indicando que “el resto de contaminantes, o no se generan
+2
+durante la operación (caso del SO ) o no disponen de un valor límite legislativo para la
+2
+salud humana por ser inocuos para ella (O , H O, por ejemplo)” . En cuanto a las horas
+2 2
+de funcionamiento de cada uno de los motores para la modelización, el DA estima que cada uno
+de ellos funcione aproximadamente 1.000 horas/año. De acuerdo con dicha estimación, y en
+un escenario desfavorable, se ha considerado que cada uno de los motogeneradores actuará
+durante 3 horas al día, los 365 días al año. Además, para poder evaluar la concentración
+de inmisiones dicho modelo ha establecido una malla de receptores (10.201 receptores)
+ubicados equidistantes y un área de cobertura de 10.000 hectáreas.
+También, con el objetivo de conocer la calidad del aire actualmente en la zona
+(contaminación de fondo) se han tomado en consideración los datos recogidos de la estación
+“Balsa de Zamora-Los Realejos” perteneciente a la red de estaciones para la medición de
+la calidad del aire existentes en Canarias.
+Las conclusiones de dicha modelización son, de manera resumida, que: “Los resultados
+para las concentraciones de monóxido de Carbono (CO) emitidas durante la fase de
+operación permiten confirmar que son de poca entidad, siendo los óxidos de nitrógeno
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46292 Miércoles 16 de diciembre de 2026
+(concretamente del dióxido de nitrógeno) el contaminante más relevante y que necesitaría
+de mayor consideración.” Y que “...La incertidumbre de este tipo de modelizaciones
+(construida mayoritariamente por fuentes dispersas) conlleva que los resultados predichos
+deben considerarse como aproximaciones a los valores reales ( o a su orden de magnitud),
+resultando más útiles para determinar las áreas más sensibles que para toma de decisiones
+desde un punto de vista cualitativo”.
+El DA valora este potencial impacto como moderado, e indica que “el impacto en la
+calidad del aire durante la explotación las emisiones de la planta de emergencia presentan
+un impacto localizado y de baja significancia, siendo compatibles con el entorno industrial
+y urbano circundante, siempre que se mantenga el correcto funcionamiento de los sistemas
+de control de emisiones y las medidas preventivas establecidas”. Establece en el Programa
+de Vigilancia y Seguimiento Ambiental medidas de control de las emisiones de gases de la
+maquinaria.
+En el proyecto técnico no se definen los datos técnicos (ficha técnica) de los motores-
+generadores, respecto a las emisiones acústicas y las emisiones de contaminantes generados
+(NO, CO, CO, partículas finas), así como tampoco hay un estudio de posible efecto
+x 2
+multiplicador al utilizar los ocho motores de forma simultánea. En el DA, dentro del Anexo V
+se incluye un “Estudio de dispersión de contaminantes atmosféricos” que detalla la ficha técnica
+de los motores TCG 3020 V20, las emisiones brutas de NO son de 250 mg/Nm, y se obtienen
+X 3
+como resultado de ese estudio una zona próxima afectada por una alta concentración de NO.
+2
+Señalar que no se especifica las condiciones de funcionamiento que se han tenido en
+cuenta para realizar la modelización del estudio de dispersión de contaminantes.
+Además recordar, que la actividad de “generación de electricidad para la distribución
+por red pública” está sujeta a autorización de actividad potencialmente contaminadora
+(artículo 13 de la Ley 34/2007, de 15 de noviembre, de calidad del aire y protección de
+la atmósfera) y obligada al cumplimiento de los requisitos y obligaciones establecidos en
+el Real Decreto 1042/2017, de 22 de diciembre, sobre limitaciones de las emisiones a
+la atmósfera de determinados agentes contaminantes procedentes de las instalaciones de
+combustión medianas y por el cual se actualiza el Anexo IV de la Ley 34/2007, de 15 de
+noviembre, de calidad del aire y protección de la atmósfera.
+En relación a la emisión de partículas de polvo (partículas PM y PM ) en la fase de
+10 2,5
+construcción y desmantelamiento de la Planta, el DA indica que los movimientos de tierra
+para acondicionar el terreno serán poco significativos dado que se trata de un suelo vegetal
+con maleza e importante acumulación de tierra consecuencia de actividad industrial previa.
+No obstante, valora este potencial impacto sobre la calidad del aire como moderado (durante
+la fase de construcción) y establece como medidas correctoras los riegos periódicos de las
+zonas así como la reducción de la velocidad de circulación de la maquinaria y los vehículos
+a máx. 30 km/h. En fase de funcionamiento de la actividad del DA considera que este
+impacto, si se produjese, será poco significativo.
+En relación al ruido, sobre todo durante la fase de construcción y en los episodios
+puntuales de funcionamiento de la Planta, se produce un aumento de los niveles sonoros
+de la zona. El DA considera este impacto de baja magnitud dado el alcance restringido de
+la perturbación sonora y la distancia existente entre la zona de construcción y los núcleos
+de población. No obstante, establece en el Programa de vigilancia y seguimiento ambiental
+del proyecto una serie de medidas de control de los niveles de emisión sonora y realizar
+mediciones si hay quejas suficientes, etc.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46293 Miércoles 16 de diciembre de 2026
+En relación al estudio del ruido, se estima necesario que el estudio acústico en la fase
+de operación se realice con datos de la ficha técnica de los motores, trabajando de forma
+simultánea, en el caso de que no se haya hecho así, puesto que no se especifica.
+Además de todo lo anterior, indicar que no constan en el DA datos técnicos de la
+Subestación Transformadora (SET Los Realejos 20/11 kV) prevista respecto a emisiones
+acústicas, emisiones de contaminantes generados o emisiones electromagnéticas, para
+poder hacer las valoraciones ambientales correspondientes.
+f) Los riesgos de accidentes graves y/o catástrofes relevantes para el proyecto en
+cuestión, incluidos los provocados por el cambio climático, de conformidad con los
+conocimientos científicos. El DA presenta un epígrafe específico denominado “Documento
+10. Vulnerabilidad del proyecto frente a riesgos de accidentes graves y/o catástrofes”. En él
+se han analizado varias variables de riesgos naturales (sísmico, volcánico, por movimientos
+del terreno, etc.) y para todas ellas este tiene, en la zona de estudio, una consideración baja,
+excepto para: (1) el riesgo sísmico, ya que el DA establece que “el proyecto se ubica en
+una zona de riesgo medio-bajo, con intensidad VI, por tanto, la probabilidad de riesgo se
+considera media”; y (2) para una probabilidad “media” de rachas de viento intensas.
+En una matriz de impactos adjunta, el DA valora que la probabilidad de explosión es
+“baja”, la vulnerabilidad “media” y el perjuicio “media”, por lo que hace una valoración de
+impactos como “compatible”.
+- “Dado que el proyecto se encuentra en la zona Industrial la Gañanía-San Benito,
+se considera que el proyecto se encuentra en una zona de medio riesgo de incendio
+tecnológico”.
+En este caso, el DA valora que la probabilidad de incendio es “media”, la vulnerabilidad
+“media” y el perjuicio “media” por lo que hace una valoración del impacto como “moderado”.
+- “Si bien el proyecto se ubica en la zona Industrial la Gañanía-San Benito, cuya
+principal mercancía son gasóleos y fuelóleos, por lo que la zona se considera como un área
+de alerta probable y de riesgo químico asociado a instalaciones químicas superiores con
+riesgo de dispersión inflamable y explosiva por orificio.
+- Según los datos del sistema de Información Territorial de Canarias no se han
+identificado otros establecimientos, instalaciones o zonas de protección por riesgo químico
+en las proximidades del proyecto. Sin embargo, al sur del proyecto se encuentra la carretera
+TF-324 que presenta un riesgo medio-bajo por transporte de mercancías peligrosas (Clase
+3: Líquidos inflamables). Por tanto, el impacto se considera bajo”.
+Y el análisis concluye de la siguiente manera:
+“- Que el presente análisis de vulnerabilidad del proyecto cumple con la vigente Ley
+9/2018, de 5 de diciembre, por la que se modifica la Ley 21/2013, de 9 diciembre, de
+evaluación ambiental; la Ley 21/2015, de 20 de julio, por la que se modifica la Ley 43/2003,
+de 21 de noviembre, de Montes, y la Ley 21/2005, de 9 de marzo, por la que se regula el
+régimen del comercio de derechos de emisión de gases de efecto invernadero, habiéndose
+analizado la vulnerabilidad del proyecto frente a catástrofes y accidentes graves según lo
+definido en el artículo 5 de dicha Ley.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46294 Miércoles 16 de diciembre de 2026
+- El análisis de vulnerabilidad del proyecto frente a riesgos naturales y antrópicos
+indica que los niveles de riesgo más altos se asocian a erupciones volcánicas, así como, en
+menor medida, a explosiones externas o incendios. Aunque la probabilidad de ocurrencia
+de estos eventos es baja o moderada según el caso, se han definido medidas preventivas y
+de mitigación específicas para reducir su impacto potencial sobre la planta de generación
+y garantizar la seguridad de las personas y de las instalaciones durante todas las fases del
+proyecto. Se recomiendan las siguientes medidas preventivas y de mitigación:
+• Disponer de un plan de emergencia que contemple la evacuación rápida y segura del
+personal ante incidentes externos.
+• Mantener despejadas y operativas las vías de acceso y evacuación durante todas las
+fases del proyecto, garantizando su uso inmediato en caso de emergencia.
+• Mantener limpios y operativos los canales y cunetas de evacuación para garantizar el
+flujo adecuado de agua.
+• Incluir en la planificación de mantenimiento procedimientos específicos para la
+limpieza de cenizas, asegurando el uso de equipos adecuados y la formación del personal”.
+Además de lo anterior, valorar el riesgo asociado con una actividad industrial de
+generación eléctrica, que utilizará un gas inflamable (propano), e inscrita en un entorno
+industrial, en el que se ubican tres instalaciones de riesgo químico de nivel inferior
+(gasolinera, instalación de gas butano y Planta de Emergencia Los Realejos), y a 1,5 km
+una Pirotecnia Hermanos Toste, como de “no se han identificado otros establecimientos,
+instalaciones o zonas de protección por riesgo químico en las proximidades del proyecto”,
+no parece coherente con la situación expuesta.
+Se considera que por el propio funcionamiento y la naturaleza de la actividad
+proyectada, así como por su ubicación en el interior de una zona industrial, existen los
+siguientes riesgos asociados:
+- Por explosión. Este riesgo es inherente a este tipo de instalación, ya sea por eventual
+mal funcionamiento de la instalación, o por contar con depósitos de propano. Por eso, dada
+la ubicación de la instalación dentro de un polígono industrial no se entiende la valoración
+como “media” de la vulnerabilidad del proyecto, ni su perjuicio potencial en caso de
+accidente grave como “media”. Por eso, se entiende necesario que se amplíe el análisis de
+esta posibilidad, especialmente en relación con la posibilidad de efecto dominó.
+-Por incendio tecnológico: hay que considerar que la instalación en sí tiene características
+industriales, por lo que presenta un riesgo intrínseco de accidentes graves derivados del
+propio proceso de generación energética, que no se debe ignorar.
+Por otra parte, si bien en la parcela donde se ubicará la planta de generación de
+emergencias no existen rutas de mercancías peligrosas, el propio DA, como ya se ha
+indicado, señala que: “Sin embargo, al sur del proyecto se encuentra la carretera TF-324 que
+presenta un riesgo medio-bajo por transporte de mercancías peligrosas (Clase 3: Líquidos
+inflamables). Por tanto, el impacto se considera bajo”.
+Además, el paso de los propios vehículos de transporte para el abastecimiento de los
+depósitos de propano previstos, convierten a las vías de acceso a la instalación en rutas de
+mercancías peligrosas por sí mismas, sin que este riesgo se haya analizado en profundidad
+en el DA.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46295 Miércoles 16 de diciembre de 2026
+- Por efecto dominó sobre otras instalaciones cercanas. En el análisis de riesgos no se
+ha considerado la existencia de otras construcciones, instalaciones y actividades cercanas
+sobre las que, en caso de accidente, se pudiera producir un efecto dominó, multiplicando
+las consecuencias del mismo, como son:
+• La cercana carretera TF-324, por la que transitan mercancías peligrosas (Clase 3
+líquidos inflamables), con base en los informes anuales realizados por los Consejeros de
+Seguridad y remitidos a los órganos competentes en materia de transporte, y en el marco
+del Plan de Emergencias del Transporte de Mercancías Peligrosas por Carretera de la
+Comunidad Autónoma de Canarias (PEMERCA), aprobado por Decreto 9/2014, de 6 de
+febrero (BOC n.º 38, del martes 25.2.2014), situada a menos de 1 km de la parcela objeto
+de intervención.
+• Instalación de gas butano de Repsol.
+• Gasolinera a unos 150 m de distancia aproximada.
+• Subestación eléctrica SET Los Realejos 20/11 kV.
+• Planta de emergencia Los Realejos.
+Es por todo lo anterior, que se debe ampliar el contenido del apartado 10 “Vulnerabilidad
+del proyecto frente a riesgos de accidentes graves y/o catástrofes” para realizar una mejor
+valoración de las cuestiones planteadas en este apartado.
+g) Los riesgos para la salud humana (por ejemplo, debido a la contaminación del agua,
+del aire o la contaminación electromagnética). Para la valoración de estos riesgos se toma
+como referencia lo indicado en el Informe emitido por la Dirección General de Salud
+Pública, de manera que:
+- Por norma general se considera potencialmente afectada por las emisiones de una
+actividad a la población que se encuentre en un radio de 2.000 m, sin menos cabo de que
+esta distancia puede variar en función de su naturaleza y de las condiciones del entorno.
+El núcleo poblacional más cercano a la parcela de actuación sería la Cruz Santa, a
+menos de 250 m de distancia de los equipos. Además, hay que tener en cuenta el resto de
+actividades dentro del Polígono Industrial la Gañanía-Los Realejos en el radio de 2 km ya
+indicado: Planta de Generación de Emergencia Los Realejos, Subestación eléctrica SET
+Los Realejos, Pirotecnia Hermanos Toste, gasolineras, etc.
+- Valoración de las exposiciones con potencial impacto en la salud y bienestar de las
+personas:
+Durante la etapa de construcción, el promotor debe verificar y certificar que se están
+cumpliendo los estándares de calidad del aire establecidos, con el objetivo de proteger
+la salud de las personas y garantizar en todo momento, el cumplimiento de la normativa
+vigente en materia de calidad del aire.
+En la etapa operativa, hay una estación de medición de calidad del aire en el área de
+influencia de la futura instalación, la más cercana por distancia es la Balsa de Zamora-
+Los Realejos al noreste de la futura Planta. Los datos de calidad del aire disponibles del
+Gobierno de Canarias para esa estación indicaron que para los años 2023, 2024, y 2025
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46296 Miércoles 16 de diciembre de 2026
+no se registraron superaciones de los valores límite establecidos de NO , SO ni CO. Sin
+x x
+embargo, en relación a las partículas PM , en 2023 y 2024, sí se produjeron superaciones
+10
+del valor límite diario para la protección de la salud humana, así como la superación del
+valor límite anual para la protección de la salud humana en 2023.
+Teniendo esto en cuenta y que el DA confirma en sus estimaciones que habrán
+superaciones de los valores límite de NO en las zonas colindantes a la parcela, se considera
+2
+necesario la ejecución de un estudio de dispersión de ese gas contaminante en detalle, que
+evalúe si durante el funcionamiento de los motores se cumplen o no, con los estándares
+establecidos y, en el caso de que no se cumplan, se implementen medidas para reducir y
+mitigar el impacto.
+- En cuanto al ruido y vibraciones, dada la magnitud del proyecto, que la instalación
+se localizará en una zona industrial, y que se desconocen los momentos de funcionamiento
+de los motores de emergencia y las horas exactas de actuación, se considera de obligado
+cumplimiento los umbrales de inmisión estipulados por la Ley 37/2003, de ruido, para
+sectores del territorio con predominancia de suelo de uso industrial.
+- En cuanto a exposición a campos electromagnéticos, dado que el DA no realiza
+ninguna evaluación al respecto, cabe señalar que atendiendo a lo establecido por el
+Consejo 1999/519/CE, de 12 de julio, relativo a la exposición del público en general de
+campos electromagnéticos, las instalaciones proyectadas deben cumplir con los límites de
+exposición establecidos en el Recomendación de dicho Consejo, 5000V/m para el campo
+eléctrico y 100µT para la densidad de flujo electromagnético.
+- En relación al riesgo de accidentes, incendios y explosión, se considera necesario que
+el promotor, realice una evaluación sobre los impactos derivados de accidentes ocasionados
+por incendios y explosiones, concluyendo que el riesgo asociado es medio para incendios
+y para explosión, con una vulnerabilidad y peligrosidad reducidas en relación al proyecto
+frente a posibles catástrofes y accidentes graves. Además, realice un análisis de riesgo
+sobre los distintos tipos de escenarios de accidentes graves relacionados con la actividad
+a realizar, así como cualquier otra medida que considere adecuada para la protección de la
+salud, el bienestar de las personas y la protección del medio natural.
+Es importante señalar que, aproximadamente a 150 m al noroeste de la futura instalación,
+se ubica una gasolinera y a 200 m al norte se encuentra otra planta de emergencia con
+otro tipo de combustible. En este contexto, el posible riesgo de efecto dominó está
+estrictamente contemplado bajo lo estipulado por la Directiva Seveso III en España [Real
+Decreto 840/2015]. Los polígonos industriales presentan una serie de factores de riesgo
+específicos, como canalizaciones compartidas, tráfico pesado y acumulación de sustancias
+combustibles, lo cual incrementa la probabilidad de que un incidente en el almacén de
+propano pueda tener repercusiones en la gasolinera y la planta de emergencia, o viceversa.
+Por lo cual, se debe tener en consideración que los efectos derivados de un accidente podrán
+verse incrementados. Por esta razón, resulta indispensable llevar a cabo una evaluación
+integral de riesgos que analice los escenarios de operación simultánea y los posibles efectos
+en cascada entre ambas plantas, con el objetivo de asegurar una protección adecuada para
+la Salud Pública.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46297 Miércoles 16 de diciembre de 2026
+- Contaminación del agua y del suelo. La gestión y almacenamiento de residuos sólidos y
+peligrosos, combustibles, aceites lubricantes y térmicos.
+Dado el tipo de actividad se pueden generar residuos por el uso de maquinaria, de la
+retirada de escombros y materiales así como los generados por los propios trabajadores
+de la obra. El depósito de estos debe ser gestionado, trasladado y almacenado en zonas
+para vertidos autorizados. El promotor debe tomar las medidas necesarias para evitar la
+contaminación de aguas subterráneas e incluir en el programa de vigilancia ambiental
+actuaciones ante posibles derrames accidentales.
+6.2. Ubicación de los proyectos: la sensibilidad medioambiental de las áreas geográficas,
+que puedan verse afectadas por los proyectos, deberá considerarse teniendo en cuenta los
+principios de sostenibilidad, en particular:
+a) El uso aprobado y presente del suelo. En relación al Plan General de Ordenación
+del municipio de Los Realejos, se aprueba definitivamente el día 1 de octubre de 2025,
+publicado en el BOP de 28 de noviembre de 2025 y entrada en vigor el 23 de diciembre
+de 2025. La documentación planimétrica de ordenación estructural y/o pormenorizada
+de dicho Plan atribuye al suelo donde se pretende el emplazamiento del proyecto la
+clasificación del Suelo Urbanizable Sectorizado No Ordenado Industrial-01 (SUSNO
+IND-01). Ahora bien, según informa el Ayuntamiento de Los Realejos este sector, no está
+ordenado ni se ha desarrollado, no cuenta con Plan Parcial ni está en tramitación. El trazado
+eléctrico modificado discurre íntegramente por Suelo Urbano Consolidado (SUCO), siendo
+compatible.
+Respecto a las disposiciones territoriales del Plan Insular de Ordenación de Tenerife
+(PIOT) cabe señalar que:
+La planta de generación de electricidad, la subestación y la línea de evacuación, se
+encuentra en una zona regulada según las Áreas de Expansión Urbana, y en el plano de
+Zonificación Ambiental, como una zona C-D_Zona C/D conforme al artículo 8 del Decreto
+6/1997, de 21 de enero.
+Y con respecto al Plan General de Ordenación de Los Realejos, establece una
+clasificación de suelo para la planta de generación y dos para la línea de evacuación:
+Planta de Generación: suelo urbanizable no ordenado. Industrial 01 (SUNOR IND-01).
+Línea de evacuación: Suelo Urbano consolidado (SUCO) (Industrial) y Suelo
+Urbanizable no ordenado. Industrial 01 (SUNOR IND-01).
+b) La abundancia relativa, la disponibilidad, la calidad y la capacidad regenerativa de
+los recursos naturales de la zona y su subsuelo (incluidos el suelo, la tierra, el agua y la
+biodiversidad). El terreno en el que se desarrollaría el proyecto se clasifica como industrial
+y se localiza en el Polígono Industrial de la Gañanía-San Benito, lo que lo convierte en
+un emplazamiento predominantemente antropizado, caracterizado por la presencia de
+infraestructuras industriales.
+c) La capacidad de absorción del medio natural, con especial atención a las áreas
+siguientes:
+1.º) Humedales. Zonas ribereñas, desembocaduras de ríos. No corresponde.
+2.º) Zonas costeras y medio marino. Como ya se ha indicado en apartados anteriores el
+Proyecto se desarrolla en una parcela del Polígono Industrial de Gañanía_San Benito, sin
+que la parcela en cuestión se sitúe en linea de costa, ni afecte directamente a zonas marinas
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46298 Miércoles 16 de diciembre de 2026
+que estén incluidas en algunas figuras de protección recogidas en al Directiva 92/43/CEE.
+La parcela de actuación del proyecto dista de la costa unos 2.580 m medidos en línea recta,
+si bien dicho frente de costa Longuera-Toscal está ocupado por calas de gran belleza como
+la playa de Los Roques y atractivos naturales como los acantilados de Méndez, por donde
+discurre uno de los senderos más transitados de la isla, el del Agua, que partiendo del Hotel
+Maritim llega hasta Rambla de Castro.
+El DA indica que la actividad a desarrollar en la Planta de generación para emergencias
+no tendrá, en condiciones de funcionamiento normal de esta, por qué afectar al litoral ni al
+medio marino.
+3.º) Áreas de montaña y de bosque. No corresponde.
+4.º) Reservas naturales y parques. El ámbito de ubicación del proyecto se sitúa fuera de
+áreas protegidas declaradas como Reserva Naturales o Parques.
+5.º) Áreas clasificadas o protegidas por la legislación del estado o de las Comunidades
+Autónomas; lugares Red Natura 2000. El ámbito de ubicación del proyecto se sitúa fuera de
+los límites de los espacios recogidos en la Red Canaria de Espacios Naturales Protegidos, y
+fuera de los límites de espacios Red Natura 2000. Tampoco se han detectado en la parcela,
+formaciones vegetales correspondientes a los hábitats de interés comunitario incluidos en
+el Anexo I de la Directiva 92/43/CEE.
+6.º) Áreas en las que se han rebasado ya los objetivos de calidad medioambiental
+establecidos en la legislación aplicable, y pertinentes para el proyecto, o en las que
+se considere que se ha producido un incumplimiento de dichas normas de calidad
+medioambientales. Como ya se ha indicado la Planta de Generación para emergencias se
+sitúa en una parcela de carácter industrial dentro de un Polígono Industrial de pequeña
+extensión (unas 14 hectáreas), en donde se desarrollan actividades industriales, logísticas y
+comerciales y que aún está en desarrollo.
+7.º) Áreas de gran densidad demográfica. El núcleo poblacional principal y más cercano
+al Polígono Industrial es La Cruz Santa (unos 3.500 habitantes), de manera que la distancia
+de la parcela a dicho núcleo serían unos 250 m, medidos en línea recta hacia el sureste.
+8.º) Paisajes y lugares con significación histórica, cultural y/o arqueológica. En relación
+al paisaje, el DA concluye que dado que el proyecto se ubica en un Polígono Industrial, o
+sea que el área tiene características que minimizan la relevancia de los impactos visuales en
+términos de sensibilidad del paisaje, la combinación de una calidad media y una capacidad
+de absorción alta, hace que el emplazamiento sea adecuado para un proyecto industrial
+como Tigaiga, ya que es poco probable que el impacto visual cause conflictos significativos
+o comprometa valores paisajísticos importantes.
+Además, el DA indica que no existen elementos de interés patrimonial directamente
+afectados por las obras de la planta de generación para emergencias. Y en este mismo
+sentido el Servicio Administrativo de Patrimonio Histórico del Cabildo de Tenerife ha
+informado que el proyecto no genera afecciones al patrimonio histórico y se informa
+favorablemente la misma.
+Sin embargo, el promotor debe aclarar lo indicado por la Dirección General de Cultura y
+Patrimonio Cultural, en el apartado j) del punto 3 del presente informe.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46299 Miércoles 16 de diciembre de 2026
+9.º) Áreas con potencial afección al patrimonio cultural. Como ya se ha indicado, el
+DA indica que se realizará una prospección arqueológica superficial de las inmediaciones
+de la planta de generación y sus infraestructuras, con el fin de identificar cualquier vestigio
+histórico o cultural. La información recopilada se entregará a la administración competente
+para su análisis y consideración.
+El Servicio Administrativo de Patrimonio Cultural del Cabildo de Tenerife explicita
+que “Se considera que la Alternativa 3 seleccionada no genera afecciones al patrimonio
+histórico y se informa favorablemente la misma. Tampoco la Alternativa 2, desarrollada
+en un ámbito igualmente transformado tampoco genera afecciones patrimoniales, mientras
+que la Alternativa 1 requeriría de un estudio patrimonial específico, atendiendo a que se
+encuentra mucho menos transformado que las anteriores”.
+No obstante, se recuerda que cualquier hallazgo arqueológico de carácter casual que
+se produzca durante la ejecución del mismo, supondrá la paralización inmediata de los
+trabajos y su comunicación a este Servicio de Patrimonio del Cabildo, en virtud de lo
+dispuesto en el artículo 94 de la Ley 11/2019, de 25 de abril, de Patrimonio Cultural de
+Canarias”.
+10.º) Masas de agua superficiales y subterráneas contempladas en la planificación
+hidrológica y sus respectivos objetivos ambientales.
+El DA indica, respecto a la zonificación de las aguas subterráneas de la isla de Tenerife,
+que el ámbito de actuación se sitúa por completo sobre una masa de agua subterránea
+denominada “Masa Compleja de Medianías y Costa N-NE” (ES124MSBTES70TF001).
+Y en cuanto a la hidrología superficial, el DA indica que las aguas superficiales son de
+carácter estacional y discurren por barrancos de categoría variable. No se han detectado
+cursos de agua a menos de 300 m del proyecto. Los cauces más cercanos al vallado se
+encuentran a distancias superiores, destacando: el Barranco de Gordejuela (el Mocán) y el
+Barranco de Palo Blanco en la Cuenca del Palo Blanco.
+6.3. Características del potencial impacto: los potenciales efectos significativos de los
+proyectos en el medio ambiente, deben considerarse en relación con los criterios establecidos en
+los apartados 1 y 2, y teniendo presente el impacto del proyecto sobre los factores señalados en el
+artículo 45, apartado 1.e), teniendo en cuenta:
+a) La magnitud y el alcance espacial del impacto (por ejemplo, área geográfica y
+tamaño de la población que pueda verse afectada). Al tratarse de obras de escasa entidad
+(movimientos de tierras + instalación de elementos de la planta + tráfico y uso de maquinaria
+ligera y pesada) y situarse la población más cercana, a 250 m de los equipos, en la Cruz
+Santa, durante la fase de obras, la magnitud del impacto es baja y no supondrá un impacto
+apreciable sobre la población.
+Por su parte, en las fases de funcionamiento y de cese de la actividad, las acciones
+asociadas (funcionamiento de la planta de generación + mantenimiento de vehículos e
+instalación + control de niveles de emisión; desmantelamiento de la planta y restitución de
+la parcela + retirada y gestión de los residuos generados), no suponen impacto apreciable
+sobre la población, dado que la magnitud es baja, según indica el DA.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46300 Miércoles 16 de diciembre de 2026
+b) La naturaleza del impacto. El evaluador identifica que los impactos derivados del
+desarrollo de las acciones durante las fases del presente proyecto, son de escasa entidad
+o nada significativos para las siguientes variables ambientales: flora y vegetación, fauna,
+biodiversidad, geodiversidad, el suelo, subsuelo, el agua, el medio marino, el clima, el
+paisaje, sobre los bienes materiales, el patrimonio y los espacios Red Natura 2000, por lo
+que las actuaciones no inciden directa o indirectamente de forma negativa o positiva sobre
+el estado de cada uno de esos parámetros ambientales.
+Por el contrario, hay acciones del proyecto que ocasionan impactos de naturaleza
+moderada o poco significativa, es el caso de la emisión e inmisión de ruido, la calidad del
+aire (emisiones a la atmósfera) y el cambio climático, aunque indica que con la adopción de
+medidas correctoras la tendencia del impacto es la de minimizar su grado de significación.
+c) El carácter transfronterizo del impacto. No aplicable al presente proyecto.
+d) La intensidad y complejidad del impacto. Con la implementación adecuada de
+las medidas preventivas y correctoras establecidas en el DA y su adecuado seguimiento
+ambiental, no son previsibles impactos negativos potenciales de gran magnitud.
+e) La probabilidad del impacto. El DA indica que la probabilidad de que se produzcan
+los impactos descritos es baja.
+f) El inicio previsto y duración, frecuencia y reversibilidad del impacto. El DA indica
+que la duración estimada de las obras serán de 8 meses y según la Dirección General de
+Energía, se prevé que la Planta de generación para emergencias es de carácter temporal, de
+manera que lo previsto es que esté operativa 3 años, durante los cuales funcionaría solo en
+caso de emergencia de suministro eléctrico.
+g) La acumulación del impacto con los impactos de otros proyectos existentes y/o
+aprobados, véase apartado 4.1.b) de este informe.
+h) La posibilidad de reducir el impacto de manera eficaz. Con el cumplimiento de las
+medidas preventivas, correctoras y/o compensatorias detalladas en el DA, y las medidas
+preventivas adicionales recogidas en el apartado de conclusiones de este informe, fruto del
+procedimiento de evaluación de impacto ambiental llevado a cabo en este Centro Directivo,
+se entiende que se minimizarían los posibles efectos negativos del proyecto sobre el medio
+ambiente.
+Ahora bien, para poder llevarlas a cabo y que haya una reducción eficiente de los
+posibles impactos, es necesario que se revise el presupuesto del proyecto en lo que al
+coste de las medidas ambientales se refiere, de las tres fases del mismo y del programa de
+Vigilancia Ambiental y a fin de garantizar su implementación efectiva, y además incorporar
+a dicho presupuesto las partidas definitivas del conjunto de medidas que finalmente se
+determinen tras la tramitación ambiental de este proyecto, incluido las medidas de vigilancia
+y seguimiento.
+En conclusión y a la vista de todo lo anterior, se considera que el proyecto denominado
+“Planta de generación con grupos de emergencia 14,8 MW-Planta Tigaiga”, promovido
+por Disa Generación, S.L.U., en el término municipal de Los Realejos, isla de Tenerife,
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46301 Miércoles 16 de diciembre de 2026
+no tendría efectos adversos significativos sobre el medio ambiente de acuerdo con lo
+establecido en el artículo 47.2.b) de la LEA, siempre y cuando:
+• se cumplan los términos constructivos presentados;
+• se realice un correcto y estricto cumplimiento de las medidas preventivas y correctoras
+incluidas en el Documento Ambiental del proyecto;
+• se realice un seguimiento ambiental del proyecto que garantice el cumplimiento de
+estas medidas a través de la implantación del Programa de Vigilancia Ambiental (PVA)
+propuesto en el DA;
+• y se incluyan y cumplan las prescripciones ambientales adicionales que se incorporan
+en el anexo.
+FUNDAMENTOS JURÍDICOS
+Primero.- El artículo 9.1 de la LEA establece que “Los planes y los programas incluidos
+en el ámbito de aplicación de esta ley deberán someterse a una evaluación ambiental antes de
+su adopción o aprobación. Asimismo, los proyectos incluidos en el ámbito de aplicación de
+esta ley que puedan tener efectos significativos en el medio ambiente, en virtud, entre otras
+cosas, de su naturaleza, dimensiones o localización, deberán someterse a una evaluación
+ambiental antes de su autorización, o bien, si procede, en el caso de proyectos, antes de
+la presentación de una declaración responsable o de una comunicación previa a las que se
+refiere el artículo 69 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo
+Común de las Administraciones Públicas”.
+En este sentido, señala el mismo precepto que “Carecerán de validez los actos de
+adopción, aprobación o autorización de los planes, programas y proyectos que, estando
+incluidos en el ámbito de aplicación de esta ley no se hayan sometido a evaluación
+ambiental, sin perjuicio de las sanciones que, en su caso, puedan corresponder”.
+El proyecto de referencia, según la consideración técnica tercera, le corresponde
+una evaluación de impacto ambiental simplificada, en aplicación del artículo 7.2.a) de la
+LEA, al incluirse en el Anexo II, Grupo 4. Industria energética: epígrafes a) Instalaciones
+industriales para la producción de electricidad, vapor y agua caliente [proyectos no incluidos
+en el Anexo I), y m)], almacenamiento sobre terreno para uso industrial de combustibles
+fósiles no incluidos en el Anexo I, y la modificación de sus Anexos I, II y III, mediante el
+Real Decreto 445/2023, de 13 de junio.
+En cuanto al procedimiento de evaluación de impacto ambiental en su modalidad
+simplificada, el apartado 2 del artículo 47 de la LEA establece lo siguiente:
+“2. El órgano ambiental, teniendo en cuenta la información facilitada por el promotor,
+el resultado de las consultas realizadas y, en su caso, los resultados de verificaciones
+preliminares o evaluaciones de los efectos medioambientales realizadas de acuerdo con
+otra legislación, resolverá mediante la emisión del informe de impacto ambiental, que
+podrá determinar de forma motivada de acuerdo con los criterios del Anexo III que:
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46302 Miércoles 16 de diciembre de 2026
+a) El proyecto debe someterse a una evaluación de impacto ambiental ordinaria porque
+podría tener efectos significativos sobre el medio ambiente. En este caso, el promotor
+elaborará el estudio de impacto ambiental conforme al artículo 35. Para ello, el promotor
+podrá solicitar al órgano ambiental el documento de alcance del estudio de impacto
+ambiental en los términos del artículo 34.
+b) El proyecto no tiene efectos adversos significativos sobre el medio ambiente, en
+los términos establecidos en el informe de impacto ambiental, que indicará al menos, las
+características del proyecto y las medidas previstas para prevenir lo que, de otro modo,
+podrían haber sido efectos adversos significativos para el medio ambiente.
+c) No es posible dictar una resolución fundada sobre los posibles efectos adversos
+del proyecto sobre el medio ambiente, al no disponer el órgano ambiental de elementos
+de juicio suficientes, procediéndose a la terminación del procedimiento con archivo de
+actuaciones”.
+En el presente supuesto y de acuerdo a las conclusiones del apartado de consideraciones
+técnicas, procede resolver que el proyecto no tiene efectos adversos significativos sobre el
+medio ambiente.
+Por su parte, en el apartado 3 de este artículo se recoge la obligación de publicación
+del informe de impacto ambiental en el diario oficial que corresponda, sin perjuicio de su
+publicación en la sede electrónica del órgano ambiental. Por tanto, procederá la publicación
+del presente informe de impacto ambiental en el Boletín Oficial de Canarias.
+En cuanto a su vigencia, el apartado 4 establece que “En el supuesto previsto en
+el apartado 2.b) el informe de impacto ambiental perderá su vigencia y cesará en la
+producción de los efectos que le son propios si, una vez publicado en el Boletín Oficial
+del Estado o diario oficial correspondiente, no se hubiera procedido a la autorización del
+proyecto en el plazo máximo de cuatro años desde su publicación, salvo que se acuerde la
+prórroga de la vigencia del informe de impacto ambiental en los términos previstos en los
+siguientes apartados”. En virtud de esta previsión y a la vista de la conclusión del apartado
+de Conclusiones, procede establecer una vigencia de cuatro años a contar desde la fecha de
+su publicación.
+Transcurrido dicho plazo sin que el proyecto sea autorizado, el IIA cesará en sus efectos
+salvo que se acuerde la prórroga de su vigencia, conforme a las determinaciones de la
+Ley 21/2013.
+Finalmente y sobre su naturaleza jurídica, según el artículo 5.3.e) de la LEA, el informe
+de impacto ambiental es un “informe preceptivo y determinante del órgano ambiental con
+el que finaliza la evaluación de impacto ambiental simplificada”. Por tanto no procede en
+Derecho el recurso en vía administrativa, por ser acto de trámite, sin perjuicio de los que
+procedan frente al acto, en su caso, de autorización del proyecto.
+Segundo.- En cuanto a la competencia, el apartado 4 de la disposición adicional primera
+de la Ley 4/2017, de 13 de julio, del Suelo y de los Espacios Naturales Protegidos de
+Canarias, en la redacción dada por el Decreto ley 3/2025, de 21 de abril, para la agilización
+de la tramitación de licencias urbanísticas y el impulso de la construcción de viviendas, se
+establece lo siguiente:
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46303 Miércoles 16 de diciembre de 2026
+“A los efectos de la presente ley, el órgano ambiental será el que designe la Administración
+competente para autorizar o aprobar el proyecto, o en su caso para controlar la actividad
+de los proyectos sujetos a declaración responsable o comunicación previa, debiendo
+garantizarse la debida separación funcional y orgánica respecto del órgano sustantivo en
+los términos previstos en la legislación estatal básica.
+En el ámbito de la Administración autonómica, el órgano ambiental residirá en
+el Departamento con competencia en materia de medio ambiente y será la Dirección
+General de Transición Ecológica y Lucha Contra el Cambio Climático. No obstante, esta
+designación específica podrá ser objeto de modificación en el Reglamento Orgánico de
+dicho Departamento [...]”.
+Por tanto, al tratarse de un proyecto cuya autorización compete a un órgano de la
+Administración Autonómica, como es la Dirección General de Energía, el órgano ambiental
+resulta ser la Dirección General de Calidad Ambiental en base al artículo 15.f) del Decreto
+1/2026, de 26 de marzo, por el que se aprueba el Reglamento Orgánico de la Consejería de
+Transición Ecológica y Energía.
+El artículo 27 del Decreto 212/1991, de 11 de septiembre, de organización de los
+Departamentos de la Administración Autonómica de Canarias, se refiere en su apartado
+1.a) a la función de los jefes de servicio de “instruir y formular la propuesta de resolución
+en aquellos procedimientos en que deban resolver los órganos departamentales a que estén
+adscritos”, estimándose que en el presente supuesto dicha actuación recae en el Jefe del
+Servicio de Impacto Ambiental, adscrito a esta Dirección General.
+En virtud de los antecedentes, consideraciones técnicas y fundamentos jurídicos
+precedentes, y teniendo en cuenta la propuesta del Jefe de Servicio de Impacto Ambiental
+de la Dirección General de Calidad Ambiental,
+RESUELVO:
+Primero.- Formular el Informe de Impacto Ambiental del proyecto denominado
+“Planta de generación con grupos de emergencia 14,8 MW-Planta Tigaiga”, promovido
+por Disa Generación, S.L.U., en el término municipal de Los Realejos, isla de Tenerife,
+determinando que, a los solos efectos ambientales, el proyecto no debe someterse a una
+evaluación de impacto ambiental ordinaria, siempre y cuando se cumplan los términos
+constructivos presentados, se realice un correcto y estricto cumplimiento de las medidas
+preventivas y correctoras incluidas en el Documento Ambiental del Proyecto, se realice
+un seguimiento ambiental del proyecto que garantice el cumplimiento de estas medidas a
+través de la implantación del Programa de Vigilancia Ambiental (PVA) propuesto en el DA
+y se incluyan y cumplan las prescripciones ambientales adicionales contenidas en el anexo.
+Segundo.- Establecer para el presente Informe de Impacto Ambiental una vigencia de
+cuatro años, a contar desde la fecha de su publicación en el Boletín Oficial de Canarias.
+Tercero.- A través de la evaluación de impacto ambiental simplificada, se han analizado
+los efectos del proyecto sobre el medio ambiente y, en particular, sobre los siguientes factores:
+población, salud humana, flora y vegetación, fauna, biodiversidad, geodiversidad, tierra,
+suelo, subsuelo, aire, agua, clima, cambio climático, paisaje, bienes materiales, incluido
+el patrimonio cultural, y la interacción entre todos los factores mencionados. Por tanto, se
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46304 Miércoles 16 de diciembre de 2026
+considera que el informe de impacto ambiental, no debe incorporar pronunciamiento alguno
+sobre cuestiones de índole urbanística y/o territorial, procedimientos judiciales en curso, ni
+sobre la titularidad de los terrenos afectados por el proyecto.
+Cuarto.- Notificar la presente Resolución a la entidad promotora Disa Generación, S.L.U., a
+la Dirección General de Energía, al Excmo. Cabildo Insular de Tenerife, al Ayuntamiento
+de Los Realejos y a la Agencia Canaria de Protección del Medio Natural.
+Quinto.- Publicar la presente Resolución mediante anuncio en el Boletín Oficial de
+Canarias y en la sede electrónica de la Consejería de Transición Ecológica y Energía.
+Canarias, a 28 de agosto de 2026.- El Director General de Calidad Ambiental, Ángel
+Pablo Montañés Ríos.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46305 Miércoles 16 de diciembre de 2026
+ANEXO
+PRESCRIPCIONES AMBIENTALES ADICIONALES
+Tras el análisis técnico realizado de la documentación recibida se considera necesario
+añadir al proyecto y al DA las siguientes prescripciones adicionales, que el promotor debe
+integrar, presupuestar y dar cumplimiento junto con el conjunto de las medidas preventivas
+y correctoras contempladas en el DA. Así como, las consideraciones emitidas en los
+informes recibidos durante el trámite de consultas a las Administraciones públicas afectadas
+y personas interesadas, siempre que no resulten contrarias a las prescripciones adicionales.
+Lo anterior, no le exime de la obligación de solicitar y obtener todas las autorizaciones
+ambientales y sectoriales que resulten legalmente exigibles, ni del cumplimiento de la
+legislación ambiental vigente.
+Será responsabilidad exclusiva del promotor la corrección de cualquier alteración o
+perjuicio ambiental causado por el desarrollo del proyecto. En caso de producirse cualquier
+incidencia ambiental, deberá actuar de forma inmediata, adoptando las medidas necesarias
+para restablecer el equilibrio del medio afectado y evitar mayores daños. Deberán tenerse
+en cuenta a este respecto las obligaciones para el operador contenidas en la Ley 26/2007,
+de 23 de octubre, de Responsabilidad Medioambiental.
+1. Con la finalidad de evitar la generación de impactos innecesarios derivados de la
+producción de campos magnéticos en el entorno de las instalaciones de AT, así como
+los originados de la sinergia y acumulación de la instalación eléctrica objeto de estudio
+con los producidos en la existente Planta de Generación de Emergencia de Los Realejos
+de 14,68 MW, el promotor debe realizar un estudio específico de medición de campos
+magnéticos en la fase inicial de funcionamiento del proyecto con la finalidad de determinar
+la exposición a radiaciones no ionizantes y evaluar los riesgos asociados.
+El estudio debe considerar la acumulación con otras instalaciones eléctricas del entorno,
+estimando el efecto de los campos magnéticos generados sobre la salud de los usuarios y
+trabajadores de las propias empresas y de las parcelas contiguas.
+Además de los resultados obtenidos, el estudio específico debe detallar la metodología
+empleada en las mediciones y, si fuera necesario, adoptar las correspondientes medidas
+correctoras dirigidas a la reducción de las potenciales afecciones negativas y el seguimiento
+de estas medidas que debe incorporarse en el PVA.
+2. En relación con el ruido y las vibraciones y siguiendo las apreciaciones aportadas por
+la Dirección de Salud Pública, previo al inicio de las obras, debe realizarse un estudio de
+impacto acústico del proyecto para sus distintas fases e implementarlo con todos los focos
+emisores.
+En este sentido, dicho estudio debe proponer distintos escenarios y/o casuísticas, por
+ejemplo: en fase de obras, el funcionamiento conjunto de 2 máquinas, de 4 máquinas,
+etcétera y, en fase de funcionamiento del proyecto, analizar la emisión acústica de la
+planta de generación con los 8 grupos electrógenos en funcionamiento en situación de
+emergencia, considerando el ruido ambiental de base, estimando a su vez el impacto
+sinérgico y acumulativo para este parámetro ambiental.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46306 Miércoles 16 de diciembre de 2026
+Por otro lado, también resulta necesario determinar los valores de inmisión por
+ruidos en fase de obras y de funcionamiento para los escenarios expuestos, respecto a las
+principales entidades de población, tomando como valores límite de inmisión de ruido los
+referenciados en la normativa específica de aplicación para esta materia.
+Si del resultado del anterior se detecta el incumplimiento de los valores límite de
+inmisión, deben adoptarse medidas específicas que permitan alcanzar valores permitidos.
+Así como, asegurar la existencia de canales de comunicación accesibles y bien definidos
+con los residentes del área.
+3. Con anterioridad al inicio de las obras de ejecución, el titular del proyecto debe
+predecir y valorar los efectos de un accidente en la planta de emergencia sobre las
+instalaciones industriales cercanas, así como qué efectos podría tener sobre la planta
+generadora un accidente en las instalaciones próximas, tomando en consideración el efecto
+dominó o escalar de un accidente en el contexto territorial de implantación de la planta de
+emergencia.
+Conocer lo anterior conduce al titular del proyecto a adoptar medidas protectoras de
+seguridad adicionales necesarias para el reforzamiento de sus sistemas de protección qué,
+además, deben ponerse en conocimiento de las instalaciones del entorno, en especial las
+relativas a riesgo de nivel superior. En aras de la adopción de las debidas cautelas, deben
+preverse medidas para la detección, confinamiento y control de incidentes asociados al
+almacenamiento y manejo de propano y al funcionamiento de los grupos de motores térmicos,
+así como tener en consideración las condiciones de accesibilidad para los servicios de
+emergencia, los tiempos de respuesta y la disponibilidad de recursos hídricos. La valoración
+resultante debe obtener el informe favorable de la Dirección General de Emergencias.
+Asimismo, en ese mismo marco temporal, debe elaborarse por personal técnico acreditado
+por el Gobierno de Canarias, el correspondiente Plan de Autoprotección que, una vez haya
+sido supervisado administrativamente según lo previsto en el Reglamento de Autoprotección
+exigible a determinadas actividades, centros o establecimientos que puedan dar origen a
+situaciones de emergencia en la Comunidad Autónoma de Canarias (aprobado mediante
+Decreto 67/2015, de 30 de abril -BOC n.º 98, de 25.5.2015-), debe quedar inscrito en el
+Registro de Planes de Autoprotección de Canarias. La actividad también está sujeta a las
+determinaciones del Real Decreto 840/2015, de 21 de septiembre, por el se aprueban medidas
+de control de los riesgos inherentes a los accidentes graves en los que intervengan sustancias
+peligrosas, por lo que en virtud de su artículo 10 debe elaborar un informe de seguridad.
+4. Dado que se desconoce la operatividad anual (horas/año) de funcionamiento de
+la planta de generación, a lo que se añade la proximidad de núcleos residenciales y de
+otras actividades e instalaciones en funcionamiento (de carácter industrial, comercial,
+almacenaje, etcétera) e incluso la probable simultaneidad funcional y temporal con la planta
+de emergencia Los Realejos situada a 200 m, además de la incorporación de los sistemas
+de reducción catalítica selectiva se deben adoptar otras medidas preventivas, correctoras
+o compensatorias que prevean, reduzcan e incluso eliminen los impactos acumulativos
+derivados de las emisiones de NO a la atmósfera, en el contexto del cumplimiento de
+x
+la normativa sectorial de aplicación. En este sentido, la valoración resultante del análisis
+anterior debe ser objeto de conocimiento de la DGSP, para en su caso, emisión de informe
+técnico.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418
+
+Boletín Oficial de Canarias núm. 251 46307 Miércoles 16 de diciembre de 2026
+5. Todas las determinaciones de índole ambiental contenidas en las propias
+determinaciones del Documento Ambiental del proyecto, así como aquellas derivadas de
+las presentes prescripciones ambientales incluyendo el Programa de Vigilancia Ambiental,
+que precisen del correspondiente gasto económico, tendrán fiel reflejo en un capítulo
+específico. Esta determinación se hará extensible, asimismo, a todas aquellas eventuales
+modificaciones que pudiera sufrir dicho proyecto.
+6. Se debe plantar árboles de hoja perenne que ofrezcan densidad y altura, para crear
+una barrera vegetal o pantalla protectora en el perímetro de la planta. Algunas opciones
+son el ciprés, la arizónica, el laurel, el ligustro o la photinia. Las barreras vegetales ofrecen
+múltiples beneficios, incluyendo la reducción del ruido y la contaminación del aire, la
+protección del suelo contra la erosión, y el control de plagas y enfermedades. Además,
+contribuyen al paisaje y al confort térmico, y ayudan a mitigar el cambio climático al
+capturar dióxido de carbono.
+7. A la vista de la presencia de especies de la avifauna, en su mayoría especies asociadas
+al recurso de la balsa de agua cercana al ámbito de actuación, previo al inicio de la fase de
+obras y por parte de técnico especializado, deben realizarse prospecciones ornitológicas en
+el contexto de la parcela y su periferia para que, si fuera necesario, adaptar el cronograma
+de actuaciones y acciones del proyecto, a las etapas de reproducción y nidificación de las
+especies de avifauna presentes.
+8. Al objeto de mitigar las emisiones acústicas, atmosféricas, el impacto visual, los
+riesgos sobre la población circundante (incendio y explosión), se considera necesario que
+el promotor estudie la viabilidad de las siguientes acciones, para poder garantizar la calidad
+de vida de las personas, y la no afección al medioambiente en los términos establecidos en
+el presente informe de impacto ambiental y en concreto:
+• Adaptación y mejora de las viviendas del entorno circundante, en aras disminuir la
+afección acústica de la planta de generación.
+• Rediseñar la ubicación exacta de los componentes de la planta en la parcela, en aras
+de aumentar la distancia a las viviendas próximas al ámbito de actuación.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4418

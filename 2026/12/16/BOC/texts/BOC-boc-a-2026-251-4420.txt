@@ -1,0 +1,291 @@
+Boletín Oficial de Canarias núm. 251 46334 Miércoles 16 de diciembre de 2026
+III. Otras Resoluciones
+Consejería de Transición Ecológica y Energía
+4420 Dirección General de Energía.- Resolución de 24 de noviembre de 2026, por la que
+se concede la autorización administrativa de la instalación eléctrica de alta tensión
+denominada “Ampliación de la subestación Playa Blanca a 132 kV”, en el término
+municipal de Yaiza, Lanzarote.- Expte. AT26/001.
+ANTECEDENTES DE HECHO
+1.º) Solicitud.
+Con fecha 14 de enero de 2026, la entidad Red Eléctrica de España, S.A.U. (en lo
+sucesivo Red Eléctrica), presenta ante la Dirección General de Energía del Gobierno de
+Canarias solicitud de autorización administrativa para la ejecución de las actuaciones
+contempladas en el proyecto denominado “Ampliación de la subestación Playa Blanca
+132 kV. Nueva reactancia 9 MVAr”, en el término municipal de Yaiza, isla de Lanzarote,
+con n.º de visado GC118238/00, de fecha 9 de enero de 2026, del Colegio Oficial de
+Ingenieros Industriales de Canarias Oriental, asignándose el n.º de expediente AT26/001.
+2.º) Descripción de las instalaciones proyectadas.
+El objeto del proyecto consiste en la ampliación de la subestación Playa Blanca 132 kV,
+de tipo GIS, con configuración de interruptor y medio, mediante la instalación de una nueva
+reactancia trifásica de 9 MVAr, denominada RPT2, destinada a la compensación de energía
+reactiva y al control de tensión de la red de transporte.
+La actuación comprende la ampliación de la barra GIS existente y la instalación de una
+nueva posición de reactancia en la calle 4, conectada en configuración de barra simple,
+mediante un interruptor de tecnología AIS de intemperie.
+La nueva reactancia presenta las siguientes características técnicas:
+• Denominación: RPT2.
+• Número de unidades: 1.
+• Tipo: reactancia trifásica.
+• Potencia nominal: 9 MVAr.
+• Tensión nominal: 132 kV.
+• Instalación: intemperie.
+• Configuración: trifásica.
+• Conexión: estrella rígidamente puesta a tierra.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4420
+
+Boletín Oficial de Canarias núm. 251 46335 Miércoles 16 de diciembre de 2026
+La nueva posición de reactancia estará equipada con un interruptor automático
+de tecnología AIS, con tensión más elevada para el material de 145 kV, intensidad de
+cortocircuito de corta duración de 31,5 kA, cámara de corte en SF6 y mando monopolar
+a resorte. Asimismo, contará con transformadores de intensidad, pararrayos de 10 kA,
+seccionadores y demás aparamenta necesaria para su conexión y funcionamiento.
+La conexión entre la reactancia y la instalación GIS se realizará mediante un circuito
+subterráneo de 132 kV, constituido por tres cables unipolares de aluminio de 630 mm²,
+con aislamiento XLPE, tipo RHE-RA+2OL 76/132 kV 1x630KAL+H135+8FO, con una
+longitud de 80 metros por fase, equivalente a 240 metros de cable, instalados en disposición
+de tresbolillo en zanja.
+Las actuaciones incluyen la adecuación de los sistemas de protección, control y telecontrol,
+la ampliación de la red de puesta a tierra, así como la ejecución de cimentaciones, estructuras
+metálicas y demás obras civiles necesarias para la instalación de los nuevos equipos.
+La ampliación se realizará dentro del recinto de la subestación existente, sin necesidad
+de construir nuevos edificios de mando y control ni modificar su cerramiento.
+3.º) Información pública.
+Mediante anuncio de la Dirección General de Energía, de fecha 30 de enero de 2026,
+publicado en el Boletín Oficial de Canarias n.º 31, de 16 de febrero de 2026, y en la sede
+electrónica de la Consejería de Transición Ecológica y Energía del Gobierno de Canarias
+el 30 de enero de 2026, se sometió a información pública, durante el plazo de treinta
+(30) días contados a partir del siguiente al de su publicación, la solicitud de autorización
+administrativa del expediente de referencia, con el fin de que cualquier persona física o
+jurídica pudiera consultarlo en la sede electrónica de la Consejería y en las dependencias de
+la Consejería de Transición Ecológica y Energía del Gobierno de Canarias en Las Palmas
+de Gran Canaria, sin que se hayan presentado alegaciones dentro del referido plazo.
+4.º) Informes solicitados y respuestas recibidas.
+Durante la tramitación del expediente, se ha solicitado la emisión de informes a las
+siguientes Administraciones y Organismos:
+1. Ayuntamiento de Yaiza: se solicita emisión de informe en un plazo máximo de un
+mes mediante oficio de fecha 26 de enero de 2026, constando acuse de recibo de la misma
+fecha. Con fecha 22 de mayo de 2026 se reitera la solicitud de informe, constando su
+recepción el 25 de mayo de 2026, sin que se haya recibido respuesta.
+2. Cabildo Insular de Lanzarote: mediante oficio de fecha 26 de enero de 2026 se
+solicita emisión de informe en un plazo máximo de un mes, constando acuse de recibo de
+la misma fecha, recibiéndose los siguientes informes:
+• Con fecha 6 de febrero de 2026 se recibe informe del Área de Carreteras, en el que
+se manifiesta que la subestación objeto de ampliación no es colindante con carreteras de
+titularidad insular, por lo que no existen extremos sobre los que informar. Dicho informe se
+traslada a Red Eléctrica el 9 de febrero de 2026, recibiéndose respuesta el 12 de febrero de
+2026, en la que manifiesta que toma razón de su contenido.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4420
+
+Boletín Oficial de Canarias núm. 251 46336 Miércoles 16 de diciembre de 2026
+• Con fecha 27 de febrero de 2026 se recibe informe del Cabildo Insular de Lanzarote,
+de fecha 26 de febrero de 2026, que recoge las consideraciones de las áreas de Medio
+Ambiente y de Ordenación del Territorio y Política Territorial.
+El Área de Medio Ambiente señala que la actuación se localiza fuera de los espacios
+protegidos de la Red Canaria y de la Red Natura 2000, si bien advierte de la posible afección
+a especies protegidas, entre ellas el guirre y la hubara. Considera necesario disponer del
+informe o autorización de la Dirección General del Medio Natural y realizar una adecuada
+evaluación ambiental que permita descartar posibles afecciones a dichas especies, indicando
+que, por aplicación del principio de prevención y cautela, debe posponerse la decisión hasta
+que se aclaren estos extremos.
+Por su parte, el Área de Ordenación del Territorio y Política Territorial concluye que
+la actuación está vinculada a un Sistema General Insular previsto en el Plan Insular de
+Ordenación de Lanzarote, que constituye un uso tolerado en el Suelo Rústico Residual y
+que no supone nuevas edificaciones ni incremento de la superficie construida, considerando
+el proyecto compatible con el planeamiento insular.
+El citado informe se traslada a Red Eléctrica mediante oficio de 4 de marzo de 2026,
+recibiéndose respuesta el 5 de marzo de 2026, en la que manifiesta su conformidad con las
+conclusiones relativas a la compatibilidad territorial de la actuación. Dicha respuesta se
+remite al Cabildo Insular de Lanzarote mediante oficio de 9 de marzo de 2026.
+3. Ministerio para la Transición Ecológica y el Reto Demográfico: se solicita emisión
+de informe en un plazo máximo de veinte días mediante oficio de fecha 26 de enero de
+2026, reiterándose dicha solicitud el 22 de mayo de 2026.
+Con fecha 8 de septiembre de 2026 se recibe informe de la Dirección General de Política
+Energética y Minas, de fecha 7 de septiembre de 2026, en el que se informa favorablemente
+a los efectos previstos en el artículo 35.2 de la Ley 24/2013, de 26 de diciembre, en el
+artículo 114 del Real Decreto 1955/2000, de 1 de diciembre, y en el artículo 16.1.a) de la
+Circular 5/2019, de 5 de diciembre.
+El informe señala que las actuaciones se encuentran contempladas en el Plan de
+Desarrollo de la Red de Transporte de Energía Eléctrica 2021-2026 y sus modificaciones
+posteriores.
+Dicho informe se traslada a Red Eléctrica mediante oficio de fecha 10 de septiembre de
+2026, recibiéndose respuesta de la misma fecha, en la que manifiesta que toma razón del
+informe favorable emitido.
+4. E-Distribución Redes Digitales, S.L.U.: se solicita emisión de informe en un plazo
+máximo de veinte días mediante oficio de fecha 26 de enero de 2026, constando acuse de
+recibo de 27 de enero de 2026, sin que se haya recibido respuesta.
+FUNDAMENTOS JURÍDICOS
+I. La ejecución de las instalaciones contempladas en el expediente de referencia requiere
+de autorización administrativa de acuerdo con lo establecido en el artículo 6 del Reglamento
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4420
+
+Boletín Oficial de Canarias núm. 251 46337 Miércoles 16 de diciembre de 2026
+por el que se regulan los procedimientos administrativos relativos a la ejecución y puesta en
+servicio de las instalaciones eléctricas en Canarias, aprobado por el Decreto 141/2009, de
+10 de noviembre, y en el resto de normativa vigente, en particular la Ley 24/2013, de 26 de
+diciembre, del Sector Eléctrico; la Ley 11/1997, de 2 de diciembre, de regulación del Sector
+Eléctrico Canario; la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo
+Común de las Administraciones Públicas; el Real Decreto 1955/2000, de 1 de diciembre, por
+el que se regulan las actividades del transporte, distribución, comercialización, suministro
+y procedimientos de autorización de instalaciones de energía eléctrica; el Real Decreto
+223/2008, de 15 de febrero, por el que se aprueban el Reglamento sobre condiciones
+técnicas y garantías de seguridad en líneas eléctricas de alta tensión y sus instrucciones
+técnicas complementarias ITC-LAT 01 a 09, y el Real Decreto 337/2014, de 9 de mayo,
+por el que se aprueban el Reglamento sobre condiciones técnicas y garantías de seguridad
+en instalaciones eléctricas de alta tensión y sus Instrucciones Técnicas Complementarias
+ITC-RAT 01 a 23.
+II. Las instalaciones proyectadas se encuentran contempladas en el Plan de Desarrollo
+de la Red de Transporte de Energía Eléctrica 2021-2026, aprobado mediante Acuerdo del
+Consejo de Ministros de 22 de marzo de 2022, publicado por Resolución de 8 de abril de
+2022 de la Secretaría de Estado de Energía (BOE n.º 93, de 19.4.2022). La citada actuación
+se incorpora a dicho plan mediante la Resolución de 10 de julio de 2025, de la Secretaría de
+Estado de Energía, por la que se publica el Acuerdo del Consejo de Ministros de 8 de julio
+de 2025, para aumentar la resiliencia de la red de transporte de energía eléctrica.
+III. En relación con la garantía del suministro de energía, la normativa vigente vela por
+que todos los ciudadanos tengan acceso a dicho suministro en condiciones satisfactorias,
+garantizando que tal servicio cuente con los parámetros de calidad necesarios para que el
+usuario final pueda utilizar la energía en las condiciones adecuadas a sus necesidades o las
+de sus instalaciones, contribuyendo las instalaciones proyectadas a la consecución de tal
+objetivo por su contribución a la cobertura de la demanda.
+IV. La Ley 11/1997, de 2 de diciembre, de regulación del Sector Eléctrico Canario, dispone,
+en su disposición adicional sexta, apartado primero, que “Los proyectos de instalaciones
+de la red de transporte de energía eléctrica incluidas y aprobadas en la planificación
+eléctrica se remitirán a los ayuntamientos y al cabildo insular correspondientes, al objeto
+de que informe sobre la adaptación de dichos proyectos al planeamiento que resulte de
+aplicación. Este informe se emitirá en el plazo de un mes, pasado el cual se entenderá
+evacuado en sentido favorable”, y el apartado tercero de esa misma disposición exceptúa
+del sometimiento a licencia o a cualquier otro acto de control preventivo municipal a este
+tipo de instalaciones siempre que se haya seguido lo previsto en el apartado primero antes
+transcrito y ello sin perjuicio del abono de las posibles tasas o impuestos municipales.
+Se ha consultado al Ayuntamiento de Yaiza y al Cabildo Insular de Lanzarote en
+los términos establecidos en la disposición adicional sexta de la Ley 11/1997, de 2 de diciembre,
+de regulación del Sector Eléctrico Canario.
+El Cabildo Insular de Lanzarote, a través de su Área de Ordenación del Territorio
+y Política Territorial, concluye que el proyecto es compatible con el Plan Insular de
+Ordenación de Lanzarote. Por su parte, el Ayuntamiento de Yaiza no ha emitido respuesta
+dentro del plazo legalmente establecido, por lo que se entiende evacuado el trámite de
+informe sobre la adaptación del proyecto al planeamiento en sentido favorable, conforme a
+lo dispuesto en la normativa aplicable.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4420
+
+Boletín Oficial de Canarias núm. 251 46338 Miércoles 16 de diciembre de 2026
+V. La subestación eléctrica Playa Blanca 132 kV fue sometida al procedimiento de
+evaluación de impacto ambiental, contando con Declaración de Impacto Ambiental
+condicionada, aprobada mediante Acuerdo de la Comisión de Ordenación del Territorio y
+Medio Ambiente de Canarias (COTMAC), de fecha 22 de diciembre de 2014, posteriormente
+modificada mediante Orden n.º 115/2018, de 7 de mayo, de la Consejera de Política
+Territorial, Sostenibilidad y Seguridad.
+Asimismo, mediante Resolución n.º 1624/2016, de 24 de octubre, se autorizó el
+reformado del proyecto de la subestación eléctrica Playa Blanca a 132 kV, expediente
+AT10R068, que contemplaba, entre otras instalaciones, una reactancia de 132 kV y 9 MVAr.
+Las actuaciones contempladas en el presente expediente se desarrollarán íntegramente
+dentro del recinto de la subestación existente, sin incrementar la superficie ocupada ni
+afectar a nuevos terrenos. La ampliación se limita a la incorporación de nuevos equipos
+eléctricos y sus instalaciones auxiliares dentro del perímetro actual, sin necesidad de
+construir nuevos edificios ni modificar el cerramiento existente. En particular, la nueva
+reactancia trifásica de 9 MVAr, denominada RPT2, se ubicará junto a otra reactancia de
+iguales características previamente autorizada.
+Los efectos ambientales asociados a la implantación y funcionamiento de la subestación
+en dicho emplazamiento ya fueron objeto de evaluación ambiental y considerados
+mediante las medidas protectoras, correctoras y demás condicionantes establecidos en la
+correspondiente Declaración de Impacto Ambiental.
+En relación con lo dispuesto en el artículo 7.2.c) de la Ley 21/2013, de 9 de diciembre,
+de evaluación ambiental, relativo a las modificaciones de proyectos que puedan tener efectos
+adversos significativos sobre el medio ambiente, cabe señalar que las actuaciones proyectadas
+no suponen una ampliación del ámbito territorial afectado ni la ocupación de nuevos espacios
+naturales o hábitats. Asimismo, por sus características y alcance, no se prevén incrementos
+significativos de emisiones a la atmósfera, vertidos, generación de residuos o utilización
+de recursos naturales. El proyecto incorpora medidas de prevención y control ambiental,
+incluyendo sistemas de recogida y contención de posibles derrames de aceite, medidas de
+protección contra incendios y gestión de los residuos generados durante las obras.
+Por otra parte, la instalación se localiza fuera de los espacios protegidos de la Red
+Canaria y de la Red Natura 2000, sin que la ampliación implique la ejecución de nuevas
+líneas eléctricas aéreas ni la ocupación de terrenos exteriores a la subestación. Tampoco
+se contemplan actuaciones exteriores que supongan nuevas afecciones territoriales o
+patrimoniales.
+En consecuencia, atendiendo a las características de la ampliación proyectada, su
+localización dentro de una infraestructura existente y previamente evaluada ambientalmente,
+así como las medidas preventivas previstas, se considera que no se producen modificaciones
+de entidad suficiente para generar nuevos efectos ambientales adversos significativos en los
+términos del artículo 7.2.c) de la Ley 21/2013, de 9 de diciembre, debiendo mantenerse el
+cumplimiento de los condicionantes de la Declaración de Impacto Ambiental que resulten
+aplicables.
+VI. El Decreto 1/2026, de 26 de enero, por el que se aprueba el Reglamento Orgánico
+de la Consejería de Transición Ecológica y Energía y se crea y regula el Consejo para
+la Transición Energética de Canarias, establece que la Dirección General de Energía
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4420
+
+Boletín Oficial de Canarias núm. 251 46339 Miércoles 16 de diciembre de 2026
+tiene atribuidas las competencias para la concesión de autorizaciones y la tramitación de
+comunicaciones previas y declaraciones responsables en materia energética, ejerciendo
+exclusivamente sobre las mismas las atribuciones sectoriales en materia de energía.
+PROPUESTA DE RESOLUCIÓN
+Primero.- Otorgar la autorización administrativa para la ejecución de las instalaciones
+contempladas en el proyecto denominado “Ampliación de la subestación Playa Blanca
+132 kV. Nueva reactancia 9 MVAr”, en el término municipal de Yaiza, isla de Lanzarote, con
+n.º de visado GC118238/00, de fecha 9 de enero de 2026, del Colegio Oficial de Ingenieros
+Industriales de Canarias Oriental, promovido por Red Eléctrica de España, S.A.U.,
+expediente AT26/001, de conformidad con lo establecido en el artículo 11 del Reglamento
+por el que se regulan los procedimientos administrativos relativos a la ejecución y puesta
+en servicio de las instalaciones eléctricas en Canarias, aprobado por el Decreto 141/2009,
+de 10 de noviembre, y resto de normativa de aplicación.
+Segundo.- El plazo máximo para presentar la solicitud de puesta en servicio de las
+instalaciones será de 18 meses, contados a partir de la notificación de la presente Resolución.
+Dicha solicitud se ajustará a los términos previstos en el artículo 14 del Reglamento
+aprobado por el Decreto 141/2009, de 10 de noviembre.
+Tercero.- La ejecución de las instalaciones se ajustará estrictamente al proyecto
+identificado en la presente Resolución, excepto las modificaciones no sustanciales, que
+deberán contemplarse como anexos al Certificado de Dirección y Finalización de Obra
+según lo indicado en el artículo 45 del Reglamento aprobado por el Decreto 141/2009, de
+10 de noviembre. Cualquier modificación sustancial de las características de la instalación
+autorizada exigirá nueva resolución de autorización administrativa, de acuerdo con lo
+establecido en el artículo 45.5 de dicho Reglamento.
+Cuarto.- Las obras se ejecutarán de conformidad con los condicionados técnicos
+emitidos por los organismos afectados.
+Quinto.- La instalación deberá ser ejecutada por instalador o empresa instaladora en
+alta tensión.
+Sexto.- Durante el desarrollo y ejecución de las instalaciones, se deberá cumplir lo
+establecido en el Real Decreto 1627/1997, de 24 de octubre, por el que se establecen
+disposiciones mínimas de seguridad y salud en las obras de construcción.
+Séptimo.- Esta autorización se concede con los efectos previstos en la disposición
+adicional sexta de la Ley 11/1997, de 2 de diciembre, de regulación del Sector Eléctrico
+Canario, estando exceptuada, por tanto, del sometimiento a licencia o a cualquier otro
+acto de control preventivo municipal, sin perjuicio de la obtención de cualquier otra
+autorización o intervención exigible por la legislación vigente, cuyo otorgamiento competa
+a otras Administraciones y Organismos Públicos.
+Octavo.- Previo al comienzo de las obras de ejecución de las instalaciones proyectadas,
+el promotor constituirá las garantías necesarias, de acuerdo con la legislación vigente,
+asegurando las coberturas por daños que la ejecución del proyecto pudiera causar a terceros.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4420
+
+Boletín Oficial de Canarias núm. 251 46340 Miércoles 16 de diciembre de 2026
+Noveno.- Previos los trámites legales oportunos, la Administración podrá declarar
+la nulidad de esta autorización si se comprobase la inexactitud de las declaraciones del
+solicitante que figuran en el expediente, conforme a lo dispuesto en el artículo 4.3 del
+Reglamento aprobado por el Decreto 141/2009, de 10 de noviembre, así como en el
+artículo 69.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de
+las Administraciones Públicas.
+Décimo.- En materia de caducidad, se estará a lo dispuesto en el artículo 11 del
+Reglamento aprobado por el Decreto 141/2009, de 10 de noviembre y en el artículo 95
+de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las
+Administraciones Públicas.- En Las Palmas de Gran Canaria.- La Jefa de Servicio de
+Transporte y Generación en Régimen Ordinario, Alejandra Rodríguez Alloza.
+Vistos los antecedentes mencionados y en virtud de las competencias que me han sido
+conferidas,
+RESUELVO:
+Primero.- Aceptar en todos sus términos la propuesta anterior.
+Segundo.- Notificar la presente Resolución al promotor, a los organismos que
+informaron o debieron informar en el procedimiento y a los interesados cuyos derechos e
+intereses resulten afectados por la misma.
+Tercero.- Publicar la presente Resolución en el Boletín Oficial de Canarias.
+Contra la presente Resolución, que no pone fin a la vía administrativa, se podrá interponer
+recurso de alzada ante la Ilma. Sra. Viceconsejera de Transición Ecológica, Lucha contra el
+Cambio Climático y Energía, en el plazo de un mes desde el día siguiente a la recepción de la
+notificación de la misma, conforme a lo establecido en el artículo 122 de la Ley 39/2015, de
+1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas,
+sin perjuicio de cualquier otro recurso que pudiera interponerse.
+Este recurso podrá presentarse en la sede electrónica del Gobierno de Canarias, a través
+del procedimiento número 7590 (https://sede.gobiernodecanarias.org/sede/tramites/7590).
+Las Palmas de Gran Canaria, a 24 de noviembre de 2026.- El Director General de
+Energía, p.d. (Orden n.º 364/2026, de 30.10.2026), el Director General del Medio Natural,
+Miguel Ángel Morcuende Hurtado.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-251-4420
