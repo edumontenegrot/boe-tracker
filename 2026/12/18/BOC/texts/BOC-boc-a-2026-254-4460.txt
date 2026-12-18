@@ -1,0 +1,852 @@
+Boletín Oficial de Canarias núm. 254 47378 Viernes 18 de diciembre de 2026
+III. Otras Resoluciones
+Consejería de Transición Ecológica y Energía
+4460 Dirección General de Calidad Ambiental.- Resolución de 3 de agosto de 2026, por
+la que se finaliza el procedimiento de Evaluación de Impacto Ambiental Simplificada
+de los proyectos acumulados “Sistema de Almacenamiento Paterna BESS I” y
+“Sistema de Almacenamiento Paterna BESS II”, promovidos ambos por Solar Joint
+Venture 7, S.L., en el término municipal de Las Palmas de Gran Canaria.- Expte.
+32/2025-0630120814, con archivo de actuaciones.
+ANTECEDENTES
+Primero.- Con fecha 17 de junio de 2025 (CTEE/6509) y 9 de julio de 2025 (CTEE/7704),
+la Dirección General de Energía (en adelante, DGE) remite a la entonces Dirección General
+de Transición Ecológica y Lucha contra el Cambio Climático, actual Dirección General
+de Calidad Ambiental (en adelante, DGCA), la solicitud de inicio del procedimiento de
+evaluación de impacto ambiental simplificada de los proyectos de referencia, adjuntando la
+siguiente documentación:
+• Proyecto técnico titulado “Planta para sistema de almacenamiento Paterna BESS I”,
+redactado por Elbrus Solar, S.L. e Ingenieros Emetres, S.L., y firmado electrónicamente
+por D. Nicolás Cuenca Pradillo, Ingeniero Industrial colegiado n.º 18.068 del COIIM, con
+fecha 4 de abril de 2025.
+• Proyecto técnico titulado “Planta para sistema de almacenamiento Paterna BESS II”,
+redactado por Elbrus Solar, S.L. e Ingenieros Emetres, S.L., y firmado electrónicamente
+por D. Nicolás Cuenca Pradillo, Ingeniero industrial colegiado n.º 18.068 del COIIM, con
+fecha 4 de abril de 2025.
+• Proyecto técnico titulado “Línea de conexión para sistema de almacenamiento
+Paterna BESS I”, redactado por Elbrus Solar, S.L. e Ingenieros Emetres, S.L., y firmado
+electrónicamente por D. Nicolás Cuenca Pradillo, Ingeniero industrial colegiado n.º 18.068
+del COIIM, con fecha 4 de abril de 2025.
+• Documento ambiental (en adelante, DA) titulado «Proyectos sistemas de
+almacenamiento y su estructura de conexión “Paterna BESS I” y “Paterna BESS II”»,
+redactado por Elbrus Solar, S.L., y firmado electrónicamente el 30 de abril de 2025 por
+Judit Borrego Pitarch, Graduada en Ciencias Ambientales colegiada n.º 1913 del COAMBA.
+Segundo.- Con fecha 24 de julio de 2025, la DGTELCC acuerda la acumulación de
+ambos expedientes, mediante Resolución n.º 431/2025 (Tomo 1, Libro 2611), atendiendo a
+la identidad sustancial de los proyectos y su proximidad espacial y funcional.
+CONSIDERACIONES TÉCNICAS
+Primera.- Objeto y descripción del Proyecto.
+El proyecto tiene por objeto la implantación de dos sistemas de almacenamiento
+energético en baterías electroquímicas independientes (stand-alone) (en adelante, SAEB),
+denominados “Paterna BESS I” y “Paterna BESS II”, cuya evacuación de energía se
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47379 Viernes 18 de diciembre de 2026
+realizará mediante una línea subterránea de media tensión (en adelante, LSMT) de 20 kV,
+conectada a la subestación transformadora (en adelante, SET) La Paterna, titularidad de
+E-Distribución Redes Digitales.
+Ambas instalaciones cuentan con una capacidad conjunta de acceso a red de 25 MW,
+configurándose como un sistema energético de almacenamiento de carácter integrado, pese
+a su tramitación individualizada.
+Las actuaciones previstas se localizan en la Urbanización Díaz Casanova n.º 33, en
+el término municipal de Las Palmas de Gran Canaria, sobre una parcela con referencia
+catastral 5301203DS5150S0001DB, con una superficie total de 3.357 m². El suelo está
+clasificado como Suelo Urbano Consolidado (SUCO), con uso global industrial (IN). No
+obstante, en el entorno inmediato de la parcela existen edificaciones de uso residencial,
+circunstancia que no se identifica ni caracteriza de forma expresa en la documentación
+ambiental aportada.
+La ocupación prevista por ambas instalaciones alcanza aproximadamente 3.252 m², lo
+que supone la práctica totalidad de la parcela, limitando significativamente la existencia de
+espacios libres y condicionando la implantación de medidas de integración ambiental o de
+seguridad adicionales.
+Desde el punto de vista técnico, las instalaciones “Paterna BESS I” y “Paterna BESS
+II” presentan una potencia instalada de 14,91 MW y 9,87 MW, respectivamente, con
+capacidades de almacenamiento de 59,342 MWh y 39,283 MWh, y una autonomía estimada
+de 4 horas en ambos casos, mediante la implantación de 12 y 8 contenedores de baterías,
+respectivamente.
+La evacuación de la energía almacenada se realizará mediante una LSMT con un
+trazado conjunto de aproximadamente 4,10 km hasta la SET La Paterna, discurriendo
+mayoritariamente por suelo urbanizado de dominio público en el término municipal de Las
+Palmas de Gran Canaria.
+En cuanto al estado actual del emplazamiento, la parcela alberga estructuras remanentes
+de una actividad industrial previa, consistentes en soportes metálicos y cubierta, sin
+cerramientos ni envolvente lateral, así como un vallado perimetral ejecutado mediante
+bloques de hormigón.
+No obstante, esta situación preexistente no se describe con el grado de detalle necesario
+en el proyecto técnico ni en el DA, ni se especifica el tratamiento o destino previsto para
+dichas estructuras, lo que introduce una incertidumbre relevante en la caracterización del
+estado inicial del ámbito y en la definición de las actuaciones necesarias para su adecuación.
+Las principales características técnicas de ambos sistemas se resumen a continuación:
+Características / Proyecto Paterna BESS I Paterna BESS II
+Capacidad de acceso a red 15 MW 10 MW
+Potencia instada - Inversores 14,91 MW 9,87 MW
+Capacidad de almacenamiento 59,342 MWh 39,283 MWh
+Autonomía 4 h
+Módulos de baterías 12 Ud. 8 Ud.
+Longitud de línea de evacuación 4,10 km 4,00 km
+Tensión nominal línea de evacuación 20 kV
+Conductor AL RH5Z1 (S) 2x400 mm² 18/30 kV
+Tabla 1: Resumen de las principales características de los proyectos.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47380 Viernes 18 de diciembre de 2026
+Segunda.- Modalidad de Evaluación de Impacto Ambiental aplicable al proyecto.
+El presente proyecto se encuentra incluido entre los supuestos contemplados en el
+Anexo II de la Ley 21/2013, en concreto en el Grupo 4. Industria Energética, que se refiere
+expresamente en su letra n) Almacenamiento energético stand-alone a través de baterías
+electroquímicas o con cualquier tecnología de carácter hibridado con instalaciones de
+energía eléctrica.
+Tercera.- Resultado del trámite de consultas a las Administraciones Públicas
+afectadas y a las personas interesadas.
+A los efectos de lo previsto en el artículo 46 de la Ley 21/2013, con fecha 30 de julio
+2025, se realizaron por parte de la DGCA, consultas a las siguientes Administraciones
+públicas afectadas y personas interesadas, recibiéndose los siguientes informes:
+Respuestas
+Organismos y entidades consultados
+recibidas
+Gobierno de Canarias
+Consejería de Economía, Industria, Comercio y Autónomos.
+Dirección General de Industria. -
+Consejería de Política Territorial, Cohesión Territorial y Aguas.
+Dirección General de Emergencias. 24/02/2026
+Consejería de Sanidad.
+Dirección General de Salud Pública. 11/08/2025
+Consejería de Transición Ecológica y Energía.
+Viceconsejería de Transición Ecológica, Lucha contra el Cambio Climático y Energía.
+Dirección General de Espacios Naturales y Biodiversidad.
+Servicio de Biodiversidad. -
+Servicio de Cambio Climático e Información Ambiental. -
+Dirección General de Transición Ecológica y Lucha contra el Cambio Climático.
+Servicio de Residuos. -
+Consejería de Universidades, Ciencia e Innovación y Cultura. -
+Viceconsejería de Cultura y Patrimonio Cultural. -
+Dirección General de Cultura y Patrimonio Cultural. 29/08/2025
+Cabildo Insular de Gran Canaria
+Consejería de Desarrollo Económico, Industria, Comercio y Artesanía. -
+Servicio de Industria y Comercio. 29/08/2025
+Consejería de Medio Ambiente, Clima, Energía y Conocimiento. -
+Vicepresidencia Primera y Consejería de Obras Públicas e Infraestructuras,
+-
+Arquitectura y Vivienda.
+Servicio de Obras Públicas e Infraestructuras. 13/08/2025
+Consejería de Política Territorial y Paisaje. -
+Servicio de Planeamiento y Paisaje. 14/04/2026
+Consejería de Presidencia y Movilidad Sostenible. -
+Consejo Insular de Aguas de Gran Canaria. -
+Organismo municipal
+Ayuntamiento de Las Palmas de Gran Canaria. 04/08/2025
+Organizaciones no gubernamentales
+Asociación para la Conservación de la Biodiversidad Canaria. -
+Ben Magec - Ecologistas en Acción – Canarias. -
+E-distribución Redes Digitales. 08/08/2025
+SEO Birdlife. -
+Se recibieron un total de ocho (8) informes por parte de distintas Administraciones
+públicas y personas interesadas.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47381 Viernes 18 de diciembre de 2026
+Con fecha 13 de noviembre de 2025, tras el análisis técnico de la documentación
+presentada, se realiza solicitud de informe a la Dirección General de Emergencias y a la
+Dirección General de Industria.
+Posteriormente, con fecha 24 de febrero de 2026, se recibió el informe emitido por el
+Servicio de Protección Civil y Atención de Emergencias.
+Con fecha 14 de abril de 2026, y fuera de plazo también, se recibe informe del Servicio
+de Planeamiento y Paisaje de la Consejería de Política Territorial y Paisaje del Cabildo de
+Gran Canaria.
+Con fecha 8 de junio de 2026 (CTEE/480944 y n.º de comunicación interna 201610),
+al amparo de lo previsto en el artículo 46.3 de la Ley 21/2013, se reiteró al Ayuntamiento
+de Las Palmas de Gran Canaria la solicitud de informe efectuada durante el trámite de
+consultas. Asimismo, se solicitó informe a la Viceconsejería de Industria, Comercio y
+Consumo, en su condición de órgano jerárquicamente superior a la Dirección General de
+Industria, ante la falta de respuesta de esta última.
+Este pronunciamiento se consideró necesario para valorar los aspectos relacionados con
+la seguridad industrial, la protección contra incendios y los riesgos tecnológicos asociados
+a las instalaciones proyectadas, especialmente por la proximidad de edificaciones de uso
+residencial y la posible interacción con otras actividades industriales del entorno.
+A la fecha de emisión de la presente resolución, no consta la recepción de respuesta a
+ninguna de estas solicitudes
+A continuación, se resumen los informes y observaciones recibidos en el trámite de
+consultas:
+a) Servicio de Protección Civil y Atención de Emergencias de la Dirección General de
+Emergencias (24.2.2026). N.º Comunicación interna: 60824.
+El informe analiza la vulnerabilidad del proyecto frente a riesgos naturales y
+tecnológicos, a partir de la información contenida en el DA y de fuentes oficiales como
+RIESGOMAP y los Planes Especiales de Protección Civil vigentes.
+En relación con los riesgos naturales, concluye que el ámbito presenta, con carácter
+general, niveles de riesgo bajos, tanto en términos volcánicos (PEVOLCA), sísmicos
+(PESICAN) como de inundación (PEINCA), sin afección a Áreas de Riesgo Potencial
+Significativo de Inundación.
+No obstante, el informe establece la necesidad de que el proyecto incorpore medidas
+adecuadas para prevenir y reducir riesgos, garantizando la seguridad de personas, bienes y
+del entorno.
+En lo relativo a la vulnerabilidad frente a accidentes graves, se señala la necesidad de
+analizar la posible afección derivada de instalaciones industriales colindantes, así como las
+interacciones de riesgo con el entorno.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47382 Viernes 18 de diciembre de 2026
+Asimismo, el Servicio pone de manifiesto una carencia relevante en el DA, al no incluir
+un análisis específico de los riesgos tecnológicos, indicando la necesidad de su evaluación
+conforme a los Planes Especiales de Protección Civil, así como la definición de medidas
+preventivas y de respuesta.
+Aunque el ámbito no presenta afecciones relevantes en relación con riesgos aeronáuticos,
+radiológicos, químicos o de transporte de mercancías peligrosas, el informe concluye que
+resulta necesario completar el análisis de vulnerabilidad del proyecto, especialmente en lo
+relativo a riesgos tecnológicos e interacciones con el entorno, garantizando la adecuada
+protección de la seguridad pública.
+b) Servicio de Sanidad Ambiental de la Dirección General de Salud Pública del Gobierno
+de Canarias (11.8.2025)-CTEE/86722.
+El informe del Servicio de Sanidad Ambiental analiza las exposiciones con potencial
+impacto sobre la salud y el bienestar de la población en el entorno de las instalaciones
+proyectadas.
+En relación con la emisión de gases y material particulado señala que, debido a la
+proximidad de viviendas aisladas y de la urbanización Díaz Casanova, situada a menos de
+100 m, no se puede descartar que existirá una exposición por parte de la población. Por lo
+que se considera necesario que el titular garantice en todo momento el cumplimiento de
+la normativa vigente en materia de calidad del aire en la zona de actuación con el fin de
+proteger la salud y preservar la calidad de vida de los residentes y trabajadores de las zonas
+circundantes. No se prevén emisiones significativas en fase operativa.
+Respecto a la emisión de ruido y las vibraciones, el promotor deberá verificar, si finalmente el
+proyecto se lleva a cabo, que no se superan los niveles normativos en relación con la emisión
+de ruidos, considerando la cercanía de viviendas a la planta de almacenamiento de energía.
+En cuanto a contaminación del agua y del suelo, y la gestión de residuos peligrosos,
+recuerda que las baterías de ion-litio están consideradas residuos peligrosos conforme al
+Real Decreto 27/2021, de 19 de enero, por lo que, una vez terminada su vida útil, deberán
+ser tratadas por gestor autorizado.
+Sobre el riesgo de accidentes, incendios y explosiones, se advierte que este tipo de
+elementos de almacenaje de energía puede ser origen también de explosiones, y, por lo
+tanto, tener consecuencias muy graves que producirían daños en la salud y bienestar de
+las personas, a lo que hay que añadir la cercanía de la instalación a zonas residenciales.
+Además, recuerda que la Ley de Prevención de Riesgos Laborales (31/1995), establece
+que es responsabilidad de los empresarios evaluar los riesgos teniendo en cuenta la
+naturaleza de las actividades y adoptar medidas de protección adecuada, por lo que se debe
+tener en cuenta en todo momento las instrucciones del fabricante en cuanto a calibración
+y otras medidas de mantenimiento, así como cualquier consideración con respecto a la
+seguridad en su almacenamiento: evitar entornos húmedos, almacenar con adecuada
+distancia de seguridad, evitar daños mecánicos, inspecciones continuas de las baterías para
+retirar aquella que puedan estar defectuosas, evitar almacenamiento con otros productos
+combustibles, etc.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47383 Viernes 18 de diciembre de 2026
+En cuanto a la exposición a campos electromagnéticos señala que, con el fin de
+proporcionar un alto nivel de protección de la salud, este centro directivo considera necesario
+que se realice una campaña indicativa de mediciones reales de niveles de exposición a
+los campos eléctrico y magnéticos si las instalaciones proyectadas finalmente se llevan a
+efecto, por lo que considera que la medida propuesta por el promotor debe ser de obligado
+cumplimiento.
+Finalmente, el informe concluye que se considera necesario que se tenga en cuenta las
+observaciones y recomendaciones que se han expuesto, así como cualquier otra medida
+que considere adecuada para la protección de la salud, el bienestar de las personas y la
+protección del medio ambiente.
+c) Dirección General de Cultura y Patrimonio Cultural del Gobierno de Canarias
+(29.8.2025)-CTEE/9918.
+En su informe, la Dirección General de Cultura y Patrimonio Cultural, señala que,
+según la Ley 11/2019, de 25 de abril, de Patrimonio Cultural de Canarias (en adelante,
+LPCC), corresponde a los cabildos insulares emitir informe preceptivo y vinculante en la
+tramitación de aquellos instrumentos de planeamiento territorial y urbanístico que afecten
+a bienes de interés cultural o bienes del catálogo insular.
+Asimismo, recoge las consideraciones relativas al patrimonio histórico y cultural
+expuestas en el «Documento Ambiental proyectos sistemas de almacenamiento y su
+estructura de conexión “Paterna BESS I” y “PATERNA BESS II”», destacando que en dicho
+documento no consta la participación de personal técnico especializado en Patrimonio
+Cultural que avale las conclusiones expuestas, ni se detalla cómo ni por quién se llevarán a
+cabo las medidas de control propuestas.
+En este sentido, concluye que el DA objeto de esta consulta no cumple con los requisitos
+mínimos imprescindibles para la valoración de las afecciones al patrimonio cultural de este
+proyecto.
+Finalmente, el informe determina que teniendo en cuenta que el Documento Ambiental
+concierne al planeamiento territorial y urbanístico y que puede afectar a bienes de interés
+patrimonial, es por lo que se propone dar traslado de este informe al Cabildo de Gran
+Canaria.
+d) Servicio de Industria y Comercio de la Consejería de Desarrollo Económico,
+Industria, Comercio y Artesanía del Cabildo de Gran Canaria (29.8.2025)-CTEE/93488.
+El informe del Servicio de Industria y Comercio señala que la actividad proyectada,
+sistemas de almacenamiento energético mediante baterías stand-alone, se puede asimilar a
+las instalaciones de producción de electricidad, por analogía con lo indicado en la normativa
+sectorial eléctrica, por lo que podría incluirse dentro de las actividades clasificadas
+encuadrables en el epígrafe 1.5 del Nomenclátor del Anexo del Decreto 52/2012, como
+instalaciones industriales para la producción, “de otros tipos”, de electricidad: “1.5.
+Instalaciones industriales, y de otros tipos, para la producción de electricidad, vapor y
+agua caliente con una potencia térmica superior a 0,2 MW y que no estén incluidas en el
+Anexo I de la Ley 16/2002 de prevención y control integrado de la contaminación”, por ser
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47384 Viernes 18 de diciembre de 2026
+susceptible de ocasionar molestias, alterar las condiciones de salubridad, causar daños al
+medio ambiente o producir riesgo para las personas o para las cosas, conforme dispone el
+artículo 2.1.a de la Ley 7/2011.
+En cuanto a las competencias administrativas, el informe precisa que, según la Ley
+7/2011, la tramitación y resolución de las actividades clasificadas corresponde al Cabildo
+Insular únicamente cuando afecten a más de un término municipal.
+Asimismo, indica que en función de lo establecido en el artículo 68.2 del Decreto
+86/2013, de 1 de agosto, por el que se aprueba el Reglamento de Actividades Clasificadas y
+Espectáculos Públicos (en adelante, Decreto 86/2013), “la instalación de establecimientos
+que sirven de soporte a las citadas actividades clasificadas sujetas a evaluación de impacto
+ambiental, cuando tal evaluación fuere preceptiva y no hubiere sido cumplimentada con
+ocasión de la tramitación de las autorizaciones o títulos habilitantes precedentes, afectantes
+a dicha actividad y emplazamiento, queda sujeta al régimen de licencia”, siendo el régimen
+procedimental aplicable el establecido en los artículos 94 y ss del citado Decreto.
+No obstante, según se indica en el artículo 75 del mismo Decreto, “La licencia de
+instalación de actividad clasificada se entenderá implícita (…) en las autorizaciones
+sectoriales que vengan precedidas de evaluación medioambiental. A tal efecto, la
+competencia resolutoria que, en materia de actividades clasificadas sujetas a autorización
+ambiental específica o a autorización sectorial precedida de evaluación medioambiental,
+corresponde a la Administración Local, se entenderá sustituida por la emisión del informe
+municipal previo y preceptivo”.
+Por último, señala que deberán introducirse en el proyecto el conjunto de medidas
+preventivas, correctoras y/o compensatorias propuestas en el DA.
+e) Servicio Técnico de Obras Públicas e Infraestructuras de la Vicepresidencia Primera
+y Consejería de Obras Públicas e Infraestructuras, Arquitectura y Vivienda del Cabildo de
+Gran Canaria (13.8.2025)-CTEE/87700.
+El Servicio de Técnico de Obras Públicas e Infraestructuras indica en su informe
+sectorial que, en materia de carreteras, se comprueba que la propuesta no tiene afección
+alguna sobre las vías de Titularidad Insular y de Interés Regional existentes en la zona, al
+encontrarse el ámbito de la actuación fuera de las franjas de protección de las carreteras que
+son competencia de esta Corporación.
+f) Servicio de Planeamiento y Paisaje de Consejería de Política Territorial y Paisaje del
+Cabildo de Gran Canaria (14.4.2026) N.º Comunicación interna: 770358.
+El informe del Servicio de Planeamiento y Paisaje analiza la compatibilidad del proyecto
+con las determinaciones del Plan Insular de Ordenación de Gran Canaria (PIOGC2022), en
+particular en cuanto a la zonificación, el régimen de usos, la restauración ambiental, el
+paisaje, los hábitats y la contaminación lumínica.
+En relación con la zonificación y régimen de usos, el informe señala que la mayor
+parte del ámbito se localiza en Zona C.1.1, destinada a los suelos urbanos. No obstante,
+identifica una afección parcial a una zona Ba2 (de Alto o moderado valor natural y
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47385 Viernes 18 de diciembre de 2026
+moderada aptitud agraria), donde este tipo de instalaciones no se considera, con carácter
+general, compatible con su finalidad de ordenación. Aun así, se indica que dicha afección es
+residual, no comporta implantación directa de instalaciones y se produce sobre un ámbito
+ya transformado e integrado en el polígono industrial, por lo que el informe entiende que
+el proyecto, localizado casi por completo en Zona C.1.1 y con una afección parcial a Zona
+Ba2, resulta compatible con la zonificación y el régimen de usos, siempre que el sector
+afectado por esta última permanezca inalterado y no albergue instalaciones accesorias.
+En cuanto a las Áreas de Restauración Prioritaria, el proyecto se integra dentro de la
+“ARP-005 Los Giles, Costa del Rincón y Barranco de Tamaraceite”. En este sentido, el
+informe advierte que parte del ámbito se sitúa dentro de un área destinada a la restauración
+y mejora ambiental, donde las actuaciones deben ser compatibles con dichos objetivos.
+A este respecto, señala que la ejecución del proyecto supondría un impacto paisajístico
+incompatible con la citada determinación. Sin embargo, la zona afectada del proyecto y ya
+transformada e integrada en la trama industrial del polígono de actividad secundaria, no
+va a ser objeto de la implantación de los diferentes containers donde irán concentradas las
+baterías de almacenamiento energético, por lo que se deberá evitar actuar en dicha parte
+integrante de la ARP-005, para evitar la afección a la misma.
+En relación con los hábitats de interés comunitario (en adelante, HIC), el informe
+considera que, dada la escasa superficie de la zona prevista y que no parece que en el
+ámbito de estudio existan comunidades vegetales bien estructuradas ni especies incluidas
+en catálogos de protección, a priori, no se intuye un impacto significativo respecto del
+citado HIC.
+En materia de geodiversidad, señala que la parcela de referencia no tiene ningún interés
+desde el punto de vista de su geodiversidad, más allá de la cercanía a la ladera del Barranco
+de Tamaraceite.
+Respecto al paisaje, señala que, pese a la proximidad del Barranco de Tamaraceite, el
+proyecto se inserta en un entorno de marcado carácter industrial consolidado [...] de baja
+o muy baja calidad visual, fruto de una transformación antrópica intensa desde hace varias
+décadas. Se trata, por tanto, de una actividad industrial consolidada en el tiempo, donde la
+actuación de referencia no va a producir un mayor impacto al preexistente.
+Sobre la contaminación lumínica, considera que en aplicación de las recomendaciones
+de la Fundación Starlight y del cumplimiento del PIOGC, el proyecto de referencia debe
+concretar las medidas de iluminación exterior, considerando que deben contemplar la
+orientación de los haces de luz hacia el suelo, evitando la iluminación directa sobre zonas
+naturales colindantes, el uso de luminarias cálidas de temperatura de color inferior a 2.700
+K, y la valoración de ajuste de la intensidad al mínimo necesario. En este sentido, determina
+que se deberán adecuar todas las luminarias, focos y lámparas de iluminación exterior para
+que las mismas minimicen su contaminación lumínica.
+En relación con el patrimonio cultural, indica que según el análisis efectuado y a la
+espera del informe del servicio competente en la materia, tal y como reconoce el propio
+DA del proyecto, en el ámbito de estudio no se registra ningún bien mueble o inmueble, ni
+manifestación inmaterial vinculada a las poblaciones aborígenes de Canarias o a la cultura
+popular y tradicional, que posea valor histórico, artístico, arquitectónico, arqueológico,
+etnográfico, bibliográfico, documental, lingüístico, paisajístico, industrial, científico, técnico
+o de cualquier otra naturaleza cultural.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47386 Viernes 18 de diciembre de 2026
+En materia de infraestructuras energéticas, señala que la implantación del proyecto
+debe realizarse atendiendo a la zonificación del PIO/GC’22 y a una distancia razonable
+de zonas residenciales, cuestiones ambas que se cumplirían. Añade, además, que las
+determinaciones específicas previstas para espacios de gran valor patrimonial, paisajístico
+o ecológico, […] no serían de aplicación a un proyecto de esta envergadura situado en un
+polígono industrial ya transformado.
+Asimismo, el informe considera que el proyecto resulta compatible con el modelo
+territorial previsto por el planeamiento insular para el polígono industrial de Díaz Casanova,
+al insertarse en un ámbito configurado como pieza económica relevante dentro del tejido
+productivo del área metropolitana. No obstante, reitera que no debe actuarse sobre la franja
+de contacto con la vertiente del Barranco de Tamaraceite, que coincide con la parte afectada a
+la zona Ba2 del PIO/GC o, en su caso, incorporar actuaciones de integración o corrección de
+impactos que coadyuven a la recuperación paisajística del borde de contacto con el citado
+barranco.
+El informe incorpora otras consideraciones adicionales, en las que expone que, si bien
+la zona ocupada por el polígono industrial carece de valores de naturaleza ambiental, el
+Barranco de Tamaraceite en su tramo medio y bajo, sí ofrece una serie de valores por los
+que el PGO de Las Palmas de Gran Canaria identifica esta zona dentro de su Catálogo
+general municipal de protección, aspecto no mencionado en el DA. En consecuencia, señala
+que convendría atender a cuantas observaciones se deriven de la respuesta que deba emitir
+el correspondiente órgano municipal al respecto de dicha afección.
+Finalmente, el informe determina que el proyecto resulta compatible con las
+determinaciones ambientales del PIOGC, siempre que se cumplan las observaciones
+incorporadas en el propio informe.
+g) Servicio de Urbanismo del Ayuntamiento de Las Palmas de Gran Canaria (4.8.2025)-
+CTEE/83339.
+Según el informe del Servicio de Urbanismo, el impacto ambiental derivado de
+la introducción del uso de sistema de almacenamiento energético es compatible con el
+régimen urbanístico, que deriva de una precedente evaluación ambiental estratégica,
+no considerándose necesaria su relocalización. Asimismo, considera que las medidas
+ambientales consideradas en el Documento Ambiental se concluyen con suficiente coherencia
+respecto la valoración de impacto ambiental expuesta, no añadiéndose consideraciones
+al respecto. Finalmente, concluye que no se observan riesgos de producción de otros
+efectos significativos con signo negativo sobre la configuración y rasgos medioambientales
+específicos que existen en sendos emplazamientos y sus respectivas áreas de influencia.
+h) E-distribución Redes Digitales, S.L.U (8.8.2025)-CTEE/9192.
+El informe emitido por E-distribución Redes Digitales indica que no tiene
+consideraciones ni observaciones que formular al respecto del contenido del DA.
+Cuarta.- Análisis técnico de los criterios mencionados en el artículo 47.2 de la Ley
+21/2013.
+De acuerdo a lo establecido en el artículo 47.2 de la Ley 21/2013, teniendo en cuenta la
+información facilitada por el promotor, el resultado de las consultas realizadas y de acuerdo
+a los criterios del Anexo III de la citada norma, a efectos de determinar si el proyecto puede
+tener efectos significativos sobre el medio ambiente, se realiza el siguiente análisis:
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47387 Viernes 18 de diciembre de 2026
+1. Análisis de alternativas planteadas.
+El DA analiza tres alternativas para el desarrollo del proyecto:
+• Alternativa 0 (no ejecución): consiste en no desarrollar el sistema de almacenamiento
+energético proyectado, manteniéndose la situación actual del emplazamiento. Esta alternativa
+es descartada por el promotor al considerar que no contribuye al cumplimiento de los
+objetivos de integración de energías renovables y almacenamiento energético previstos en
+el Plan Nacional Integrado de Energía y Clima (PNIEC) 2021-2030.
+• Alternativa 1: plantea la implantación de las instalaciones sobre terrenos urbanizables
+sin edificar localizados en las proximidades del ámbito finalmente seleccionado. Según la
+documentación aportada, esta opción presenta condicionantes territoriales y ambientales
+más acusados, derivados de la existencia de fuertes pendientes, presencia de vegetación,
+afección a la zona de policía del cauce del Barranco de La Palma y una mayor necesidad de
+adaptación topográfica del terreno.
+• Alternativa 2 (seleccionada): propone la implantación de las instalaciones en una
+parcela previamente transformada situada dentro de la Urbanización Industrial Díaz
+Casanova, caracterizada por su carácter industrial y por disponer de mejores condiciones
+de accesibilidad y adecuación física para albergar el proyecto.
+No obstante, el análisis de alternativas incorporado al DA presenta limitaciones
+relevantes para valorar adecuadamente la idoneidad ambiental de la solución adoptada. La
+comparación se centra principalmente en criterios de ocupación del suelo y características
+físicas del emplazamiento, sin desarrollar de forma suficiente otros aspectos especialmente
+relevantes para este tipo de instalaciones, tales como los riesgos tecnológicos asociados
+al almacenamiento electroquímico de energía, la vulnerabilidad de los usos colindantes,
+la proximidad a áreas residenciales o la potencial afección a la seguridad y salud de la
+población.
+Asimismo, la documentación no justifica de forma suficiente la ausencia de un
+análisis comparativo de otras posibles ubicaciones dentro del entorno industrial o de
+emplazamientos alternativos que pudieran presentar menores condicionantes ambientales
+o una menor exposición de la población a los riesgos inherentes a este tipo de instalaciones.
+En consecuencia, el análisis de alternativas aportado no permite verificar de forma
+suficientemente motivada que la alternativa seleccionada constituya la opción ambientalmente
+más adecuada, ni valorar con el grado de detalle necesario la existencia de otras soluciones
+potencialmente viables que pudieran reducir los riesgos y afecciones ambientales asociados al
+proyecto.
+2. Definición técnica y cartográfica del proyecto.
+El proyecto consiste en la implantación de dos sistemas de almacenamiento energético
+en baterías de ion-litio independientes (SAEB), denominados “Paterna BESS I” y “Paterna
+BESS II”. Ambas instalaciones se ubican en una única parcela, ocupando conjuntamente
+una superficie de aproximadamente 3.252 m², lo que configura un único ámbito funcional.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47388 Viernes 18 de diciembre de 2026
+No obstante, la documentación aportada presenta deficiencias relevantes en la definición
+material y constructiva del proyecto, apreciándose contradicciones e insuficiente desarrollo
+de determinadas actuaciones necesarias para la implantación efectiva de las instalaciones.
+En particular, la documentación técnica presenta divergencias relevantes en la
+definición de las soluciones de cimentación, describiendo simultáneamente distintas
+tipologías constructivas (soleras, dados, losas y pilares) sin precisar su configuración final
+ni su relación funcional. Asimismo, se incorporan en el DA elementos constructivos no
+desarrollados en los proyectos técnicos, lo que introduce incertidumbre en la definición
+estructural de la instalación.
+Por otra parte, la documentación no describe con suficiente detalle el estado actual del
+terreno ni las actuaciones necesarias para su adecuación, incluyendo los movimientos de
+tierra, la regularización superficial de la parcela mediante capa de grava y la resolución de
+condicionantes topográficos existentes en determinadas zonas con desniveles significativos.
+Este es el caso de los Centros de Recepción y Medida (CRM), que, según los planos del
+proyecto, se sitúan en el borde de la parcela, con apertura de puertas hacia la vía pública,
+existiendo en dicho punto un desnivel aproximado de 4 m entre la cota interior y la rasante
+exterior, sin que se definan las soluciones constructivas necesarias para resolver esta
+diferencia de cota. Esta falta de definición impide concretar el alcance real de las obras y
+valorar adecuadamente las actuaciones constructivas finalmente necesarias y sus efectos
+asociados.
+Asimismo, no se especifica el tratamiento previsto para las estructuras y cerramientos
+actualmente presentes en la parcela, ni su posible integración, sustitución o desmantelamiento,
+manteniéndose incertidumbres sobre las actuaciones previas necesarias y su incidencia
+sobre el ámbito de implantación.
+En relación con la evacuación de energía, la documentación no especifica si el tendido
+de ambas líneas de evacuación, cuyo trazado resulta coincidente según los planos aportados,
+se ejecutará mediante una única zanja compartida o mediante zanjas independientes, lo que
+impide definir con precisión el alcance real de las actuaciones asociadas a la obra civil y su
+ocupación efectiva.
+Por otra parte, aunque el proyecto contempla sistemas de protección contra incendios,
+el DA no desarrolla de forma integrada el análisis del riesgo asociado al funcionamiento
+de sistemas de almacenamiento electroquímico, aspecto especialmente relevante dada la
+naturaleza de las instalaciones y la proximidad de usos residenciales, tal y como también
+pone de manifiesto el informe del Servicio de Protección Civil y Atención de Emergencias.
+3. Acumulación con otros proyectos.
+El proyecto se ubica en la Urbanización Industrial Díaz Casanova, en un entorno
+caracterizado por la presencia de actividades e infraestructuras de carácter industrial, sobre
+una parcela previamente antropizada. No obstante, pese a este carácter industrial, el ámbito
+de actuación se localiza en proximidad inmediata a edificaciones de uso residencial, lo que
+introduce un elemento de sensibilidad adicional que debe ser considerado en la evaluación
+de los efectos del proyecto, circunstancia también advertida por el Servicio de Sanidad
+Ambiental.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47389 Viernes 18 de diciembre de 2026
+En este contexto, la implantación de dos sistemas de almacenamiento energético de
+forma conjunta (Paterna BESS I y Paterna BESS II) en una misma parcela configura un foco
+de actividad singular, distinto de las actividades industriales convencionales presentes en el
+entorno, especialmente por la naturaleza tecnológica de las instalaciones.
+En este sentido, tanto el Servicio de Protección Civil y Atención de Emergencias como
+la Dirección General de Salud Pública ponen de manifiesto la necesidad de profundizar
+en el análisis de los riesgos tecnológicos, sus posibles interacciones con el entorno y la
+exposición de la población próxima, aspectos que no se encuentran suficientemente
+desarrollados en la documentación aportada.
+Por ello, la evaluación de estos efectos requiere un análisis más detallado y específico,
+al no disponer, la documentación aportada, de elementos suficientes que permitan valorar
+adecuadamente el alcance de dichas interacciones y afecciones potenciales.
+4. La generación de residuos.
+El DA analiza la generación y gestión de residuos a través de dos estudios de gestión
+de residuos de construcción y demolición (en adelante, RCD), de contenido idéntico,
+incluidos tanto en los proyectos de SAEB como en el DA. Dichos estudios se circunscriben
+exclusivamente a la fase de construcción de las instalaciones de almacenamiento, sin incluir
+de forma expresa la generación y gestión de residuos durante las fases de funcionamiento
+y cese de los proyectos. Asimismo, no se precisa si las estimaciones realizadas incluyen
+los residuos asociados a las líneas de evacuación de cada sistema, ni los derivados de las
+estructuras actualmente existentes en la parcela, actuaciones para las que no se ha aportado
+documentación específica de gestión de residuos.
+Respecto al contenido de la documentación aportada, en la que se indica expresamente
+que la clasificación realizada se refiere a los residuos generados en fase de obra, se
+estima una producción de RCD por proyecto de 469,54 t, valor que resulta elevado y
+cuya metodología de cálculo no se encuentra suficientemente justificada. Dentro de dicha
+estimación se incluyen 11,73 t de residuos peligrosos correspondientes a baterías de litio
+(LER 16 06 07*), cuya generación no resulta coherente con la fase de obra, al tratarse de
+equipos que no han sido instalados ni han entrado en funcionamiento, sin que se identifique
+ni justifique el origen concreto de dichos residuos ni el elemento constructivo o instalación
+que daría lugar a su generación.
+Por otro lado, la estimación de los volúmenes de RCD se basa en el “Programa de Gestión
+de RCD de Andalucía 2007-2013”, sin que se justifique su aplicabilidad al emplazamiento
+ni a las características específicas del proyecto. Asimismo, se hace referencia a residuos de
+madera procedentes de la tala de árboles, pese a que los proyectos se ubican en una parcela
+ya urbanizada situada en el interior de un polígono industrial.
+Finalmente, ni el DA ni los proyectos técnicos especifican el destino de las estructuras
+actualmente presentes en la parcela, tales como cubiertas, soportes o cerramientos
+perimetrales, ni si se prevé su conservación o su desmantelamiento previo a las obras, por
+lo que no se define la integración de estas actuaciones en la planificación ni en la gestión
+global de residuos.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47390 Viernes 18 de diciembre de 2026
+En consecuencia, la información aportada en el expediente resulta insuficiente y
+presenta inconsistencias relevantes en relación con la generación y gestión de residuos,
+especialmente respecto de las estructuras existentes y las infraestructuras asociadas al
+proyecto, lo que limita la capacidad del órgano ambiental para valorar adecuadamente el
+alcance de las afecciones potenciales y la suficiencia de las medidas previstas.
+5. La contaminación y otras perturbaciones.
+El análisis de la documentación técnica revela deficiencias relevantes en la caracterización
+de las emisiones atmosféricas derivadas de la ejecución y funcionamiento de los proyectos.
+Durante la fase de construcción, las principales emisiones de material particulado,
+gases de combustión y ruido se generarían por los movimientos de tierra, tránsito de
+maquinaria y operaciones de montaje de equipos. Estas emisiones atmosféricas tendrían
+carácter temporal, aunque su duración y frecuencia no pueden determinarse a partir de la
+información contenida en el DA, que no establece una planificación temporal coherente
+de la fase constructiva. En efecto, los distintos documentos del expediente presentan
+estimaciones divergentes y el proyecto de la línea de conexión carece por completo de
+dicha planificación.
+El DA señala que las emisiones de polvo serán imperceptibles a 100 metros de la obra
+y que las emisiones de gases procedentes de la maquinaria y vehículos no superarán las
+concentraciones fijadas en la legislación vigente, dada la ventilación del área y el número
+limitado de vehículos movilizables. Sin embargo, el informe de la Dirección General de
+Salud Pública (11.8.2025) advierte expresamente que, dada la proximidad de edificaciones
+con uso residencial situadas a menos de 100 m, no puede descartarse la exposición de la
+población a emisiones de material particulado durante la fase de obras.
+Durante la fase operativa, el DA se limita a indicar que los niveles de ruido no
+superarán los 75 dB a nivel de suelo, según información del fabricante Sungrow Power,
+sin embargo, las fichas técnicas aportadas no permiten verificar dichos valores ni realizar
+una comprobación independiente. Tampoco incluye una estimación cuantitativa del ruido
+derivado del funcionamiento conjunto de todos los equipos que conforman las instalaciones,
+ni un modelo predictivo de propagación que permita evaluar los niveles de inmisión en el
+entorno.
+Del mismo modo, el expediente no contiene información sobre los niveles de emisión
+de campos electromagnéticos en fase de operación, ni identifica los equipos emisores, los valores
+previstos o los posibles efectos sinérgicos y acumulativos derivados del funcionamiento
+simultáneo de las distintas unidades. La ausencia de un estudio técnico específico impide
+verificar el cumplimiento de los límites de exposición pública y ocupacional establecidos
+por la normativa vigente en materia de protección frente a campos electromagnéticos.
+En conjunto, la documentación analizada no permite una evaluación adecuada de las
+emisiones atmosféricas generadas durante las distintas fases del proyecto, ni de sus posibles
+efectos sobre la población próxima y la calidad ambiental del entorno.
+En consecuencia, las carencias e incoherencias detectadas en la caracterización
+del entorno, las emisiones y en la planificación temporal, impiden garantizar que las
+perturbaciones derivadas del proyecto se mantengan dentro de los límites admisibles, no
+disponiéndose de elementos de juicio suficientes para descartar la posible existencia de
+efectos significativos sobre el medioambiente y la salud humana.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47391 Viernes 18 de diciembre de 2026
+6. Los riesgos de accidentes graves y/o catástrofes relevantes para el proyecto.
+El DA evalúa los riesgos relevantes asociados al proyecto en sus distintas fases,
+mediante la aplicación de una matriz de efectos sobre los factores contemplados en la
+normativa vigente en materia de evaluación ambiental. Dicho análisis aborda tanto la
+vulnerabilidad del proyecto frente a catástrofes naturales como los riesgos derivados de
+posibles accidentes graves asociados a su ejecución y funcionamiento.
+En relación con la vulnerabilidad frente a catástrofes, se analizan riesgos de origen
+meteorológico, geológico e hidrológico. Tras la aplicación de la matriz intensidad-
+probabilidad y la consulta de la cartografía oficial, el DA concluye que todos estos riesgos
+presentan un nivel bajo, señalando que el emplazamiento no se localiza en zonas inundables
+ni presenta riesgos geológicos o forestales relevantes, al tratarse de un entorno urbanizado.
+Respecto a los riesgos de accidentes graves, el DA indica que la actividad proyectada
+no se encuentra incluida en el Anexo I del Real Decreto 393/2007, por el que se aprueba
+la Norma Básica de Autoprotección, ni resulta de aplicación el Real Decreto 840/2015
+relativo a accidentes graves en los que intervengan sustancias peligrosas. No obstante,
+lleva a cabo un análisis específico de escenarios asociados a incendios, explosiones
+y vertidos o emisiones accidentales, valorándose la mayoría de los supuestos como de
+riesgo bajo. Únicamente se identifican riesgos de nivel medio en determinados escenarios,
+como incendio en la zona de gestión de residuos peligrosos, rotura del depósito de aguas
+residuales o explosión e incendio en el depósito de combustible. Este análisis se centra
+principalmente en las condiciones internas de la instalación y en la seguridad del personal
+vinculado a la actividad, sin incorporar de manera explícita la proximidad de población ni
+la existencia de usos sensibles en el entorno inmediato.
+En este sentido, el informe sectorial emitido por la Dirección General de Salud Pública
+(11.8.2025), pone de manifiesto que los SAEB presentan un riesgo inherente de incendios
+y explosiones, con consecuencias muy graves sobre la salud y el bienestar de las personas,
+especialmente en entornos próximos a población. Asimismo, el Servicio de Protección Civil
+y Atención de Emergencias (24.2.2026) señala expresamente la necesidad de completar el
+análisis de riesgos tecnológicos e interacciones con el entorno, indicando que el DA no
+incorpora una evaluación específica de dichos riesgos conforme a los Planes Especiales de
+Protección Civil.
+Debe tenerse en cuenta, además, que no consta informe de la Dirección General de
+Industria, pese a haber sido consultada expresamente en relación con las características de
+las instalaciones proyectadas, lo que limita la disponibilidad de elementos de juicio técnico
+especializados sobre aspectos vinculados a la seguridad industrial y los riesgos asociados
+al almacenamiento energético en el ámbito de actuación.
+En consecuencia, las carencias detectadas en el análisis de riesgos tecnológicos,
+la ausencia de evaluación específica de las interacciones con el entorno y la falta de
+pronunciamiento del órgano competente en materia de seguridad industrial impiden valorar
+adecuadamente la vulnerabilidad del proyecto frente a accidentes graves y sus posibles
+efectos sobre la población y el medio ambiente, no disponiéndose de elementos de juicio
+suficientes para descartar la existencia de afecciones significativas.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47392 Viernes 18 de diciembre de 2026
+7. Los riesgos para la salud humana.
+El emplazamiento previsto para los proyectos se localiza en la Urbanización Industrial
+Díaz Casanova, en un entorno en el que coexisten usos industriales y residenciales. En
+particular, se identifican edificaciones de uso residencial en las inmediaciones, incluidas
+viviendas colindantes y la propia Urbanización Díaz Casanova, situadas a menos de 100 m
+de la parcela. Asimismo, las LSMT atraviesan áreas urbanas siguiendo carreteras, vías de
+comunicación y otras zonas de dominio público en el término municipal de Las Palmas de
+Gran Canaria.
+No obstante, el DA no identifica ni delimita de forma precisa los receptores sensibles
+existentes en el entorno inmediato, ni evalúa adecuadamente la exposición de la población
+a las posibles emisiones derivadas del proyecto tanto de la fase de obras como del
+funcionamiento de las instalaciones.
+El informe emitido por la Dirección General de Salud Pública (11/08/2025) señala
+que, debido a la proximidad de dichas edificaciones, no puede descartarse una exposición
+de la población a emisiones de material particulado y gases durante la fase de obras.
+Esta exposición podría verse agravada por la falta de precisión en la duración de la fase
+constructiva, ya que el expediente presenta estimaciones divergentes sobre su plazo de
+ejecución, lo que impide valorar la magnitud temporal de la afección.
+Asimismo, la ausencia de una estimación verificable de las emisiones acústicas y
+electromagnéticas en fase operativa impide determinar el posible nivel de exposición de
+la población, ni si se garantizaría el cumplimiento de los valores límite establecidos en la
+normativa sobre calidad acústica y protección frente a campos electromagnéticos.
+En conjunto, el análisis realizado evidencia una falta de evaluación específica de los
+riesgos potenciales para la salud humana asociados tanto a la fase constructiva como
+operativa, especialmente considerando la existencia de receptores sensibles en el entorno
+inmediato.
+En este sentido, tanto la Dirección General de Salud Pública como el Servicio
+de Protección Civil y Atención de Emergencias ponen de manifiesto la existencia de
+incertidumbres relevantes respecto a la exposición de la población y a los riesgos asociados
+al funcionamiento de este tipo de instalaciones en proximidad a usos residenciales.
+Asimismo, el DA no contempla medidas preventivas, correctoras o de mitigación
+específicamente orientadas a la protección de la población frente a las perturbaciones
+derivadas de la actividad proyectada.
+En consecuencia, las carencias detectadas en la identificación de receptores sensibles,
+en la evaluación de las emisiones y perturbaciones asociadas al proyecto, así como en el
+análisis de la exposición de la población y de los riesgos vinculados al funcionamiento
+de este tipo de instalaciones en proximidad a usos residenciales, impiden valorar con la
+precisión exigible la incidencia del proyecto sobre la salud humana. Estas carencias limitan
+la capacidad del órgano ambiental para determinar adecuadamente los posibles efectos
+derivados tanto de la fase de obras como del funcionamiento de las instalaciones sobre la
+población del entorno.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47393 Viernes 18 de diciembre de 2026
+8. Programa de Vigilancia Ambiental.
+El Programa de Vigilancia Ambiental (PVA) incorporado en el DA no concreta
+adecuadamente las metodologías de seguimiento, parámetros de control, valores de
+referencia, umbrales de actuación ni periodicidades de seguimiento, limitando la capacidad
+para verificar la eficacia de las medidas previstas y el cumplimiento de los objetivos de
+seguimiento ambiental.
+Por otra parte, las deficiencias e incertidumbres identificadas en los proyectos y DA
+se trasladan necesariamente al propio PVA. En particular, la insuficiente caracterización
+del entorno y de aspectos relevantes de la ejecución y funcionamiento del proyecto, tales
+como las emisiones de material particulado y gases, las emisiones acústicas, los campos
+electromagnéticos, los riesgos tecnológicos asociados al funcionamiento de los SAEB
+o la gestión de residuos, impide verificar que las medidas ambientales propuestas y su
+correspondiente seguimiento resulten adecuados y suficientes para prevenir, corregir o
+reducir sus posibles efectos.
+En consecuencia, las carencias detectadas en la definición y desarrollo del PVA, así
+como las derivadas de las deficiencias identificadas en la documentación del expediente,
+limitan la capacidad del órgano ambiental para valorar adecuadamente la eficacia del PVA
+propuesto.
+Conclusiones:
+El proyecto se sitúa en un entorno industrial en el que existen edificaciones de uso
+residencial en proximidad inmediata, lo que introduce una especial sensibilidad en relación
+con la población y la salud humana. En este contexto, la población del entorno podría
+verse expuesta a emisiones de polvo, gases, ruido, campos electromagnéticos y riesgos
+tecnológicos asociados tanto a la ejecución de las obras como al funcionamiento de las
+instalaciones proyectadas.
+No obstante, la documentación presentada no incorpora un análisis de posibles
+alternativas dentro del propio Polígono Industrial Díaz Casanova, alejadas de los usos
+sensibles residenciales, ni incorpora estudios de modelización de emisiones, análisis
+de propagación acústica o electromagnética, ni una evaluación detallada de los riesgos
+tecnológicos asociados al funcionamiento de los sistemas de almacenamiento energético en
+proximidad a usos residenciales. Del mismo modo, tampoco se definen medidas específicas
+orientadas a la protección de la población frente a dichas perturbaciones y riesgos.
+Asimismo, el PVA no concreta adecuadamente los parámetros de control, umbrales,
+metodologías ni periodicidad de seguimiento necesarios para verificar la eficacia de las
+medidas previstas y el cumplimiento de los límites aplicables durante las distintas fases del
+proyecto.
+Estas carencias impiden garantizar la prevención, corrección o reducción eficaz de
+los impactos, así como verificar la eficacia y suficiencia de las medidas previstas, no
+disponiéndose de elementos de juicio suficientes que permitan descartar adecuadamente
+la posible existencia de efectos significativos sobre el medio ambiente y la salud humana.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47394 Viernes 18 de diciembre de 2026
+En estas condiciones, no resulta posible establecer, con el grado de fiabilidad exigible,
+la magnitud, el alcance y la significación de los impactos potenciales, ni llevar a cabo un
+análisis completo y riguroso que permita determinar si el proyecto podría tener o no efectos
+adversos significativos, conforme a la aplicación de los criterios del Anexo III.
+Por ello, de conformidad con el artículo 47.2.c) de la Ley 21/2013, este órgano ambiental
+no dispone de los elementos de juicio suficientes para dictar una resolución fundada sobre
+los posibles efectos adversos del proyecto sobre el medio ambiente.
+FUNDAMENTOS JURÍDICOS
+I. El artículo 9.1 de la Ley 21/2013, establece que [...] los proyectos incluidos en
+el ámbito de aplicación de esta ley que puedan tener efectos significativos en el medio
+ambiente, en virtud, entre otras cosas, de su naturaleza, dimensiones o localización,
+deberán someterse a una evaluación ambiental antes de su autorización, o bien, si procede,
+en el caso de proyectos, antes de la presentación de una declaración responsable o de una
+comunicación previa a las que se refiere artículo 69 de la Ley 39/2015, de 1 de octubre, del
+Procedimiento Administrativo Común de las Administraciones Públicas.
+En este sentido, señala el mismo precepto que Carecerán de validez los actos de adopción,
+aprobación o autorización de los planes, programas y proyectos que, estando incluidos
+en el ámbito de aplicación de esta ley no se hayan sometido a evaluación ambiental, sin
+perjuicio de las sanciones que, en su caso, puedan corresponder.
+Los proyectos denominados “Sistema de almacenamiento Paterna BESS I” y “Sistema
+de almacenamiento Paterna BESS II” les son de aplicación el artículo 7.2.a) de la Ley
+21/2013, por estar incluidos en el Anexo II, Grupo 4. Industria energética, en concreto:
+n) Almacenamiento energético stand-alone a través de baterías electroquímicas o con
+cualquier tecnología de carácter hibridado con instalaciones de energía eléctrica.
+Por lo que debe someterse al procedimiento de evaluación de impacto ambiental
+simplificado, regulado en la sección 2.ª del Capítulo II de su Título II.
+A estos efectos, el apartado 2 del artículo 47 establece lo siguiente:
+“2. El órgano ambiental, teniendo en cuenta la información facilitada por el promotor,
+el resultado de las consultas realizadas y, en su caso, los resultados de verificaciones
+preliminares o evaluaciones de los efectos medioambientales realizadas de acuerdo con
+otra legislación, resolverá mediante la emisión del informe de impacto ambiental, que
+podrá determinar de forma motivada de acuerdo con los criterios del Anexo III que:
+a) El proyecto debe someterse a una evaluación de impacto ambiental ordinaria porque
+podría tener efectos significativos sobre el medio ambiente. En este caso, el promotor
+elaborará el estudio de impacto ambiental conforme al artículo 35.
+Para ello, el promotor podrá solicitar al órgano ambiental el documento de alcance del
+estudio de impacto ambiental en los términos del artículo 34.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47395 Viernes 18 de diciembre de 2026
+b) El proyecto no tiene efectos adversos significativos sobre el medio ambiente, en
+los términos establecidos en el informe de impacto ambiental, que indicará al menos, las
+características del proyecto y las medidas previstas para prevenir lo que, de otro modo,
+podrían haber sido efectos adversos significativos para el medio ambiente”.
+c) No es posible dictar una resolución fundada sobre los posibles efectos adversos
+del proyecto sobre el medio ambiente, al no disponer el órgano ambiental de elementos
+de juicio suficientes, procediéndose a la terminación del procedimiento con archivo de
+actuaciones”.
+En el presente supuesto y de acuerdo a las conclusiones del apartado de consideraciones
+técnicas, procede resolver que no es posible dictar una resolución fundada sobre los posibles
+efectos adversos del proyecto sobre el medio ambiente, al no disponer el órgano ambiental
+de elementos de juicio de suficientes, procediendo por tanto resolver la finalización del
+procedimiento iniciado con archivo de todas las actuaciones realizadas en el marco del
+expediente tramitado.
+Por su parte, en el apartado 3 de este mismo precepto se recoge la obligación de
+publicación del informe de impacto ambiental en el diario oficial que corresponda, sin
+perjuicio de su publicación en la sede electrónica del órgano ambiental. Por tanto, procederá
+la publicación de la presente resolución en el Boletín Oficial de Canarias.
+En cuanto a su naturaleza jurídica, según el artículo 5.3.e) de la Ley 21/2013, el Informe
+de Impacto Ambiental es un informe preceptivo y determinante del órgano ambiental con
+el que finaliza la evaluación de impacto ambiental simplificada.
+II. En cuanto a la competencia, el apartado 4 de la disposición adicional primera de la
+Ley 4/2017, de 13 de julio, del Suelo y de los Espacios Naturales Protegidos de Canarias,
+en la redacción dada por el Decreto ley 3/2025, de 21 de abril, para la agilización de la
+tramitación de licencias urbanísticas y el impulso de la construcción de viviendas, establece
+lo siguiente:
+“A los efectos de la presente ley, el órgano ambiental será el que designe la Administración
+competente para autorizar o aprobar el proyecto, o en su caso para controlar la actividad
+de los proyectos sujetos a declaración responsable o comunicación previa, debiendo
+garantizarse la debida separación funcional y orgánica respecto del órgano sustantivo en
+los términos previstos en la legislación estatal básica.
+En el ámbito de la Administración autonómica, el órgano ambiental residirá en
+el Departamento con competencia en materia de medio ambiente y será la Dirección
+General de Transición Ecológica y Lucha Contra el Cambio Climático. No obstante, esta
+designación específica podrá ser objeto de modificación en el Reglamento Orgánico de
+dicho departamento [...]”.
+Por tanto, al tratarse de un proyecto cuya autorización compete a un órgano de
+la Administración Autonómica, como es la Dirección General de Energía, el órgano
+ambiental resulta ser la Dirección General de Transición Ecológica y Lucha contra el
+Cambio Climático. No obstante, debe tenerse en cuenta que esta referencia a la Dirección
+General de Transición Ecológica y Lucha contra el Cambio Climático debe entenderse
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47396 Viernes 18 de diciembre de 2026
+hecha a la Dirección General de Calidad Ambiental, por influencia de la disposición final
+séptima del Decreto 1/2026, de 26 de marzo, por el que se aprueba el Reglamento Orgánico
+de la Consejería de Transición Ecológica y Energía y se crea y regula el Consejo para
+la transición energética de Canarias, la cual ha venido a modificar la denominación de
+este centro directivo que estableció en su momento el artículo 9 del Decreto 123/2023, de
+17 de julio, por el que se determina la estructura orgánica y las sedes de las Consejerías
+del Gobierno de Canarias. En relación con este cambio de denominación, con fecha 12 de
+mayo de 2026 se publica en el Boletín Oficial de Canarias n.º 90 el Decreto 84/2026, de
+4 de mayo, de adaptación de denominaciones de determinadas Direcciones Generales y sus
+titulares.
+En cuanto a la propuesta, el artículo 27 del Decreto 212/1991, de 11 de septiembre,
+de organización de los departamentos de la Administración autonómica, se refiere en su
+apartado 1.a) a la función de los jefes de servicio de instruir y formular la propuesta de
+resolución en aquellos procedimientos en que deban resolver los órganos departamentales
+a que estén adscritos, estimándose que en el presente supuesto dicha actuación recae en
+el Jefe del Servicio de Impacto Ambiental, adscrito a la Dirección General de Calidad
+Ambiental.
+En virtud de los antecedentes, consideraciones técnicas y fundamentos jurídicos
+precedentes, y teniendo en cuenta la propuesta del Jefe de Servicio de Impacto Ambiental,
+RESUELVO:
+Primero.- Finalizar el procedimiento de evaluación de impacto ambiental simplificada
+de los proyectos denominados “Sistema de almacenamiento Paterna BESS I” y “Sistema
+de almacenamiento Paterna BESS II”, promovidos por Solar Joint Venture 7, S.L., en el
+término municipal de Las Palmas de Gran Canaria, isla de Gran Canaria, al no disponerse
+de los elementos de juicio suficientes para poder dictar una resolución fundada sobre los
+posibles efectos adversos del proyecto sobre el medio ambiente.
+Segundo.- Archivar todas las actuaciones realizadas en el marco del expediente
+tramitado con la referencia Platea 32/2025-0630120814.
+Tercero.- Notificar la presente Resolución a la Dirección General de Energía del
+Gobierno de Canarias, a la empresa promotora Solar Joint Venture 7, S.L., al Cabildo de
+Gran Canaria y al Ayuntamiento de Las Palmas de Gran Canaria.
+Cuarto.- Dar publicidad a la presente Resolución mediante anuncio en el Boletín
+Oficial de Canarias y en la sede electrónica de la Consejería de Transición Ecológica y
+Energía.
+Contra el presente acto, por ser de trámite, no cabe recurso en vía administrativa, sin
+perjuicio de los que legalmente procedan contra el acto de autorización del proyecto.
+Canarias, a 3 de agosto de 2026.- El Director General de Calidad Ambiental, Ángel
+Pablo Montañés Ríos.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460
+
+Boletín Oficial de Canarias núm. 254 47397 Viernes 18 de diciembre de 2026
+ANEXO
+DOCUMENTACIÓN GRÁFICA
+Figura 1: Localización del proyecto sobre ortofoto. Fuente: elaboración propia.
+Figura 2: Alternativas de implantación y población cercana. Fuente: elaboración propia.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-254-4460

@@ -1,0 +1,392 @@
+AÑO XLV Núm. 242 18 de diciembre de 2026 43395
+III.- OTRAS DISPOSICIONES Y ACTOS
+Consejería de Desarrollo Sostenible
+Resolución de 09/12/2026, de la Dirección General de Calidad Ambiental, por la que se formula el informe
+de impacto ambiental del proyecto: Centro de transferencia de residuos. (Expediente S478/2026/DG/00154),
+situado en el término municipal de Albacete (Albacete), cuya promotora es Técnicas de Conservación
+Ambiental, SL. [2026/8925]
+La Ley 2/2020, de 7 de febrero, de Evaluación Ambiental, en su artículo 6.2 concreta los proyectos que deben ser
+sometidos a Evaluación de Impacto Ambiental Simplificada por el órgano ambiental para determinar si tienen o no
+efectos significativos sobre el medio ambiente. En el caso de que no los tengan, no será necesario someterlos al
+procedimiento de Evaluación de Impacto Ambiental Ordinaria. Esta decisión debe ser motivada y pública, y se tiene
+que ajustar a los criterios establecidos en el anexo III de dicha Ley.
+En concreto, la actuación se encuentra contemplada en el anexo II de la Ley 21/2013, de 9 de diciembre, de evaluación
+ambiental actualizada por el Real Decreto 445/2023, de 13 de junio, por el que se modifican los anexos I, II y III,
+concretamente en el grupo 9. Otros proyectos, b) Instalaciones de eliminación o valorización de residuos no incluidos
+en el anexo I, excepto eliminación o valorización de residuos propios no peligrosos en el lugar de producción.
+Primero. Descripción del proyecto definido en la documentación aportada por el promotor.
+Según el documento ambiental, de fecha de abril de 2026, la actividad pretendida consiste en la implantación y
+puesta en funcionamiento de un centro de transferencia de residuos en el polígono industrial Romica del término
+municipal de Albacete, concretamente en la calle Atenas, 63, Nave 11. Las coordenadas UTM ETRS89 Huso 30 N
+son X: 600.193 e Y:4.323.068.
+La instalación se desarrolla sobre una parcela catastral de uso industrial con una superficie de 375 m². La nave
+presenta una planta rectangular con una superficie útil de 368,72 m². Dispone un patio en a fachada principal y
+acceso diferenciados para vehículos (puesta basculante de 5 m) y personal. Toda la superficie operativa cuenta con
+una solera de hormigón pulido e impermeable, lo que garantiza que las operaciones de descarga, almacenamiento
+y reenvasado se realicen sobre una superficie estanca.
+En cuanto a la distribución de la nave, esta queda organizada de la siguiente manera:
+- Residuos peligrosos (RP): 13 m².
+- Residuos no peligrosos (RNP): 137,93 m².
+- Residuos de aparatos eléctricos y electrónicos (RAEE): 32 m².
+- Pilas y acumuladores: 4,34 m².
+A continuación, se detalla el flujo operativo consolidado del proceso:
+1. Recepción y control de admisión. El proceso se inicia con la llegada de los residuos a la instalación, ya sea
+mediante transporte propio o de terceros autorizados. En esta fase se aplica un protocolo de entrada para asegurar
+la trazabilidad, verificando la adecuación del residuo con su contrato de tratamiento y la validez de los documentos
+de identificación. Tras la aceptación, se realiza el pesaje en báscula y el registro obligatorio en el archivo cronológico,
+detallando fechas, origen, códigos LER y cantidades.
+2. Descarga y clasificación. Los residuos se descargan en el interior de la nave sobre una solera de hormigón
+impermeable y estanca. En este punto, el operario realiza una clasificación y ubicación en áreas diferenciadas según
+la naturaleza físico- química del residuo (peligrosos, no peligrosos, RAEE, pilas y acumuladores), garantizando
+siempre la segregación de fracciones incompatibles para evitar riesgos de reactividad accidental.
+3. Almacenamiento temporal. Los residuos se depositan directamente sobre el suelo o en sistemas de estanterías
+industriales (con una altura máxima de 2 metros por seguridad). Durante esta estancia, se aplican medidas de
+contención específicas.
+- Residuos líquidos. Se disponen sobre cubetos de retención con capacidad para el 10% del volumen total o el
+envase de mayor capacidad.
+- Plazo legales. El almacenamiento no superará los 6 meses para residuos peligrosos, mientras que para los no
+peligrosos el límite es de uno o dos años según su destino final.
+
+AÑO XLV Núm. 242 18 de diciembre de 2026 43396
+- Identificación. Todos los envases deben mantener un etiquetado claro y visible que incluya el código LER,
+pictogramas de peligro, datos del productor (NIMA) y la fecha de inicio del depósito.
+4. Acondicionamiento y reenvasado. De forma puntual, se llevan a cabo operaciones de reenvasado manual
+cuando el estado de los envases originales o los requisitos del gestor de destino lo exijan. Este proceso consiste
+estrictamente en el trasvase o reagrupación de residuos en envases homologados para asegurar la estanqueidad
+y seguridad en el transporte. Es fundamental destacar que no se altera la composición ni las características físico-
+químicas del residuo; su finalidad es puramente logística.
+5. Expedición y traslado final. El ciclo concluye con la carga de los residuos en vehículos autorizados para su envío
+a plantas de tratamiento final, principalmente a la instalación de la empresa en La Luisiana (Sevilla). Cada salida
+se acompaña de la documentación de traslado correspondiente, cerrando así la cadena de trazabilidad desde el
+productor hasta el destino final.
+El acceso a las instalaciones se realiza desde la carretera N-322, tomando posteriormente la carretera AB-104 en
+dirección a Motilleja, desde la que se accede al Polígono Industrial Romica. Una vez en el polígono, se continúa por
+sus viales interiores hasta llegar a la nave objeto de estudio.
+Segundo. Tramitación y consultas.
+El 17 de abril de 2026, se recibe en la Dirección General de Economía Circular y Agenda 2030, la solicitud de inicio
+del procedimiento de Evaluación de Impacto Ambiental Simplificada del proyecto y el documento ambiental, dando
+cumplimiento al artículo 52 de la Ley 2/2020, de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha.
+El mismo 17 de abril de 2026, el promotor presentó copia del resguardo de la tasa correspondiente según la Ley
+9/2012 de 29 de noviembre, de tasas y precios públicos de Castilla-La Mancha y otras medidas tributarias.
+El 29 de mayo de 2026, la Dirección General de Economía Circular y Agenda 2030, en calidad de órgano sustantivo,
+da traslado de la documentación de inicio de evaluación ambiental del proyecto a la Dirección General de Calidad
+Ambiental, que actúa como órgano ambiental.
+El 30 de junio de 2026, el órgano ambiental notificó al promotor del proyecto que la documentación presentada junto
+con la solicitud de inicio era completa. Sobre la base de dicha documentación, y de acuerdo con el artículo 53 de
+la citada Ley 2/2020, se formularon consultas previas a las Administraciones públicas afectadas y a las personas
+interesadas, con el objeto de que informaran en el ámbito de sus competencias. Estos organismos e instituciones
+consultadas han sido los siguientes (se señalan con un asterisco aquellos que han emitido contestación a las
+consultas formuladas):
+1. Ayuntamiento de Albacete
+2. Confederación Hidrográfica del Júcar
+3. Asociación Ecología y Libertad
+4. Asociación para la Defensa de la Naturaleza WWF/Adena
+5. Delegación Provincial de Desarrollo Sostenible en Albacete – Unidad de Coordinación Provincial de Agentes
+Medioambientales de Albacete (*)
+6. Delegación Provincial de Desarrollo Sostenible en Albacete – Servicio de Medio Natural de Albacete (*)
+7. Delegación Provincial de Toledo de la Consejería de Educación, Cultura y Deportes – Servicio Cultura Albacete
+8. Delegación Provincial de Desarrollo Sostenible en Albacete – Servicio Calidad Ambiental Albacete
+9. Delegación Provincial Consejería Hacienda, Administraciones Públicas y Transformación Digital Albacete-Servicio
+Protección Ciudadana Albacete (*)
+10. Delegación Provincial de Sanidad en Albacete – Servicio Salud Pública Albacete
+11. Ecologistas en Acción Albacete
+12. Sociedad Albacetense de Ornitología
+13. Ecologistas en Acción de la Manchuela (Albacete y Cuenca)
+14. Delegación Provincial de Desarrollo Sostenible- Dirección General del Agua (*)
+Todos los informes recibidos se encuentran disponibles en la aplicación Nevia (https://nevia.castillalamancha.es/
+forms/nevif100.php), buscando por el expediente: S478/2026/DG/00154.
+
+AÑO XLV Núm. 242 18 de diciembre de 2026 43397
+Tercero. Análisis según los criterios del anexo III de la Ley 2/2020.
+Una vez analizada la documentación que obra en el expediente, y considerando las respuestas recibidas a las
+consultas practicadas, se realiza el siguiente análisis, según los criterios recogidos en el anexo III de la Ley 2/2020,
+de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha, para determinar si el proyecto tiene efectos
+significativos sobre el medio ambiente y, por tanto, si debe someterse a una Evaluación de Impacto Ambiental
+Ordinaria, según lo previsto en la Sección 1.ª del Capítulo II del Título II de dicha Ley.
+3.1. Características del proyecto.
+Como ya se ha indicado en apartados anteriores, el centro dispone de diferentes áreas de almacenamiento,
+debidamente sectorizadas y señalizadas, con el objeto de garantizar la correcta segregación de los residuos en
+función de su tipología y características.
+En cuanto a las capacidades de almacenamiento y tratamiento de la instalación, estas varían en función de la
+tipología de los residuos gestionados, estableciéndose los siguientes valores máximos:
+- Residuos de pilas y acumuladores: capacidad máxima de almacenamiento de 13,02 toneladas y capacidad máxima
+de tratamiento de 52,08 toneladas/año.
+- Residuos de aparatos eléctricos y electrónicos (RAEE): capacidad máxima de almacenamiento de 28,8 toneladas
+y capacidad máxima de tratamiento de 172,8 toneladas/año.
+- Residuos no peligrosos (RNP): capacidad máxima de almacenamiento de 413,79 toneladas y capacidad máxima
+de tratamiento de 1.448,265 toneladas/año.
+- Residuos peligrosos (RP): capacidad máxima de tratamiento inferior a 50 toneladas.
+En cuanto a las condiciones de almacenamiento, todos aquellos residuos que presenten estado líquido o que
+puedan generar lixiviados se almacenarán obligatoriamente sobre cubetos de retención, cuya capacidad será, como
+mínimo, del 10 % del volumen total almacenado o del volumen del recipiente de mayor capacidad, tomando como
+referencia el valor que resulte más exigente.
+Respecto al consumo de agua, el centro desarrolla su actividad mediante una metodología de proceso en seco,
+por lo que no se requiere agua para el desarrollo de los procesos productivos ni se genera ningún tipo de vertido
+asociado a estos.
+Los únicos vertidos generados en las instalaciones corresponden a aguas grises de origen doméstico, procedentes
+de los aseos y vestuarios del personal, sin que se produzcan vertidos de naturaleza industrial derivados de la
+actividad de tratamiento y almacenamiento de residuos. El suministro de agua para tal fin, está garantizado a través
+de la conexión da la red general de servicios comunes del edificio.
+La instalación eléctrica de la nave está formada por el contador, por la derivación individual, por el cuadro general de
+mando y protección y por los circuitos de distribución interior. A su vez, el cuadro general de mando y protección está
+formado por un interruptor de control de potencia (ICP), un interruptor diferencial (ID) y los pequeños interruptores
+automáticos (PIA).
+3.2. Ubicación del proyecto.
+La actividad se desarrolla sobre suelo urbano de uso industrial, según la clasificación catastral, en una parcela situada
+en el Polígono Industrial Romica del término municipal de Albacete. La instalación se localiza aproximadamente a 5
+km al noreste del núcleo urbano de Albacete y a unos 2.600 m al norte de la urbanización Campoalegre, asentada
+sobre suelo urbano de uso residencial.
+El ámbito del proyecto se encuentra fuera de espacios perteneciente a la Red de Áreas Protegidas de Castilla- La
+Mancha. A este respecto, el Espacio Natural Protegido se localiza a una distancia aproximada de 32 km al este de
+la instalación, siendo este la Reserva Natural Laguna Salada de Pétrola (Decreto 102/2005, de 13 de septiembre).
+En cuanto al Espacio Protegido Red Natura 2000, la figura más cercana al proyecto es el ZEC/ ZEPA (ES4210001)
+denominado “Hoces del río Júcar”, situado a 20 km al noreste del emplazamiento de la actividad.
+Asimismo, el proyecto se encuentra fuera de hábitat de interés comunitario, quedando el más cercano a 4.100
+metros al norte de la actividad. En dicha zona podrían aparecer Hábitats de Interés Comunitario, como 6220* Zonas
+subestépicas de gramíneas y anuales del Thero- Brachypodietea.
+
+AÑO XLV Núm. 242 18 de diciembre de 2026 43398
+El proyecto se encuentra incluido en una zona industrial antropizada, no obstante, en las inmediaciones hay
+contactos con algunas aves esteparias, especialmente de colonias de cernícalo primilla, asociados a edificaciones
+rurales cercanas y también aparecen alcaraván común.
+El proyecto se localiza dentro del ámbito de la Confederación Hidrográfica del Júcar, sin que se produzca ningún
+cruzamiento con cauces. El cauce más próximo a la instalación es el Canal de María Cristina, situado a una distancia
+aproximada de 4,5 km. Asimismo, el proyecto se ubica sobre la masa de agua subterránea denominada “Mancha
+Oriental”.
+La vía pecuaria más cercana es la denominada Cordel del Camino Ancho, situada a 350 metros al este del
+emplazamiento. En cuanto al Monte de Utilidad Pública más cercano es el denominado Parque del Mediterráneo, el
+cual se localiza a 10,8 km al sureste del ámbito del proyecto.
+La ubicación donde se pretende ejecutar el proyecto no es colindante a terrenos forestales según la Ley 3/2008, de
+Montes y Gestión Forestal Sostenible.
+El proyecto se encuentra ubicado dentro de la Unidad Paisajística “Llanos de Albacete” según el Atlas de los Paisajes
+de España, elaborado en base al Convenio Europeo del Paisaje, que tiene como objetivo promover la protección,
+gestión y ordenación de los paisajes, así como organizar la cooperación europea en ese campo.
+Según la Estrategia Regional de Infraestructura Verde y de la Conectividad y Restauración Ecológica de Castilla-La
+Mancha (Decreto 25/2026, de 21 de abril) el emplazamiento del proyecto se encuentra lindante a “Área Importante”
+según el Modelo de Conectividad Ecológica para las aves esteparias en CLM.
+3.3. Características del potencial impacto.
+Los potenciales impactos (producción de ruido, polvo, etc.) serán todos temporales y durarán mientras se desarrolle
+la actividad. Será fácilmente reversible a la situación previa, una vez esta finalice. La minimización de su efecto
+dependerá de la correcta aplicación de las medidas preventivas y correctoras derivadas de la evaluación de impacto
+ambiental del proyecto.
+El proyecto no parece contemplar afecciones negativas sobre el medio ambiente, al considerar que:
+a) No se prevé afección al Dominio Público Hidráulico ni a sus márgenes de protección, ya que la instalación se
+encuentra correctamente hormigonada y a una distancia suficiente de aguas superficiales.
+b) No se prevé afección a recursos naturales, en particular, no aparecen hábitats ni elementos geomorfológicos de
+protección especial.
+c) La actuación es compatible con la preservación de los montes de utilidad pública y vías pecuarias.
+d) La ubicación propuesta no se encuentra incluida dentro de las áreas protegidas previstas en la Ley 9/1999, de 26
+de mayo, de Conservación de la Naturaleza.
+e) La instalación se proyecta sobre suelo urbano de uso industrial, previamente transformado y antropizado, lo que
+minimiza la afección sobre el medio natural y evita la ocupación de suelo rústico o de valor ambiental.
+f) La totalidad de las operaciones de recepción, descarga, clasificación, almacenamiento temporal, acondicionamiento
+y reenvasado de residuos se desarrollarán en el interior de una nave industrial existente, sobre una solera de
+hormigón impermeable y estanca. La zona exterior, correspondiente al patio de la fachada principal, se destinará
+exclusivamente a las maniobras de acceso y circulación de vehículos, evitando el almacenamiento y tratamiento de
+residuos en el exterior y minimizando así las posibles afecciones sobre el entorno.
+g) La propia actividad a desarrollar se considera, desde un punto de vista global, beneficiosa, ya que la actividad
+principal consiste en la clasificación y valorización de residuos y su entrega a un gestor autorizado, y, por tanto,
+puede considerarse como una mejora en la gestión de los residuos.
+Por todo ello, y dada la tipología de la actuación, el diseño en cuanto a su funcionamiento, la ubicación seleccionada
+y las medidas preventivas y correctoras aplicadas, se considera que el proyecto es compatible con la preservación
+de los factores ambientales, como son los recursos naturales, las áreas protegidas, bienes de dominio público,
+población y salud humana, siempre que se realice según señala el Documento Ambiental y se incorporen los
+condicionantes marcados en la presente Resolución.
+Por otro lado, el análisis de vulnerabilidad del proyecto ante riesgos de accidentes graves o de catástrofes, da un
+bajo riesgo o casi inexistente en caso de ocurrencia de los mismos.
+
+AÑO XLV Núm. 242 18 de diciembre de 2026 43399
+Cuarto. Medidas preventivas, correctoras o compensatorias para la integración ambiental del proyecto.
+4.1.- Protección del sistema hidrológico y del suelo.
+A pesar de que las actuaciones no se localicen en las cercanías de las aguas superficiales, se indica que han
+de ser protegidas, en cualquier caso. Por lo tanto, se significa que en la puesta en prácticas de las actuaciones
+contempladas en el proyecto deberán tenerse en cuenta las consideraciones expuestas a continuación, para evitar
+cualquier actuación que de forma indirecta pudiera afectar negativamente a las aguas y al suelo, así como al resto
+del dominio público hidráulico de forma directa o indirecta.
+- Queda prohibido con carácter general el vertido directo o indirecto de aguas y productos residuales susceptibles
+de contaminar las aguas continentales o cualquier otro elemento del dominio público hidráulico, salvo que cuente
+con la previa autorización.
+- Todas aquellas zonas de la instalación en donde vayan a desarrollarse actividades susceptibles de contaminar
+las aguas superficiales o subterráneas o el suelo, deberán de estar debidamente impermeabilizadas, o en definitiva
+proceder de otras maneras tales que se evite la mencionada contaminación.
+De acuerdo con lo previsto en el artículo 3.1 del Real Decreto 9/2005, de 14 de enero, por el que se establece la
+relación de actividad potencialmente contaminantes del suelo y los criterios y estándares para la declaración de
+suelos contaminados, la recogida y tratamiento de otros residuos están incluidos como actividades contaminantes
+del suelo en el Anexo I, considerando la Orden para/1080/2017, de 2 de noviembre, por la que se modifica dicho
+anexo.
+Por este motivo, el titular está obligado a remitir a la Dirección General de Calidad Ambiental, en un plazo no superior
+de dos años desde el inicio de la actividad, un informe preliminar de situación para los suelos en los que se desarrolla
+dicha actividad, con el alcance y el contenido mínimo que se recoge en el anexo II del Real Decreto 9/2005.
+4.2.- Producción y gestión de residuos.
+La gestión y manejo de la totalidad de residuos que se reciban en la instalación deberá cumplir en todo momentos las
+prescripciones que vengan establecidas en la Resolución de la autorización de gestión de residuos, que actualmente
+el promotor tiene solicitada ante la Dirección General de Economía Circular y Agenda 2030, en virtud a lo dispuesto
+en la Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una economía circular, así como el Plan de
+Prevención y Gestión de Residuos de Castilla-La Mancha (2023-2030), aprobado mediante el Decreto 35/2004, 2
+de julio.
+Aquellos propios residuos generados por el propio funcionamiento de la planta deberán ser gestionados debidamente
+según lo establecido en el condicionado de la autorización, y en todo caso, estarán sujeto a lo dispuesto en la Ley
+7/2022.
+La gestión de Residuos de Aparatos Eléctricos y Electrónicos (RAEE) deberá cumplir con lo establecido en el Real
+Decreto 110/2015, de 20 de febrero, que regula la gestión de los RAEE, estableciendo la responsabilidad ampliada
+del producto y promueve la prevención y reducción de los impactos ambientales y de la salud humana.
+Se recuerda que el depósito de residuos peligrosos o generados en las instalaciones tendrá que cumplir con
+los condicionantes establecidos en la Orden de 21 de enero de 2003 de la Consejería de Agricultura y Medio
+ambiente, por la que se regulan las normas técnicas específicas que deben cumplir los almacenes e instalaciones
+de transferencia de residuos peligrosos, en lo relativo a las características de almacenamiento y entrega a gestor
+autorizado.
+4.3.- Protección a la atmósfera, calidad del aire y prevención del ruido.
+Para evitar la emisión de polvo en las distintas fases del proceso y reducir el impacto acústico de la actividad, además
+de las medidas contempladas en el documento ambiental presentado, se deberá tener en cuenta las siguientes:
+- Los accesos a las instalaciones deberán permanecer en perfecto estado, de forma que se reduzca las emisiones
+de polvo como consecuencia del tráfico de vehículos.
+-El transporte de los residuos en cajas de camiones se realizará cubierto por lonas para evitar la dispersión de polvo
+y de residuos.
+
+AÑO XLV Núm. 242 18 de diciembre de 2026 43400
+- En caso de almacenar residuos al aire libre que puedan presentar características pulverulentas, estos deberán
+estar adecuadamente confinados para evitar la emisión de partículas a la atmósfera. Es imprescindible asegurar
+que estos residuos se encuentran en recipientes o envases completamente cerrados, de modo que se minimice
+cualquier impacto ambiental negativo derivado de su almacenamiento.
+La actividad está incluida en el ámbito de aplicación de la Ley 34/2007, de 15 de noviembre, de calidad del aire y
+protección de la atmósfera, por incluirse en el Anexo I del Real Decreto 100/2011, de 28 de enero, por el que se
+actualiza las Actividades Potencialmente Contaminadoras de la Atmósfera y se establecen las disposiciones básicas
+para su aplicación.
+Puesto que la instalación está destinada a la valorización no energética de residuos no peligrosos con capacidad
+<= 50 t/ día, estaría recogida en el grupo C, código 09 10 09 03. Según el artículo 13 de la Ley 34/2007 y el artículo
+5 del Real Decreto, las actividades pertenecientes al grupo C deberán ser notificadas al órgano competente de la
+comunidad autónoma en las condiciones que determine su normativa.
+Con respecto a la contaminación acústica, y con carácter genérico, el promotor deberá adoptar las medidas y
+dispositivos en maquinaria y equipos utilizados en la actividad que disminuya al máximo los niveles de ruido y
+emisiones generados por estos. La máquina, a este respecto, estará al corriente de las revisiones que a tal efecto
+marque la normativa sectorial de aplicación.
+Las medidas y comprobaciones sobre los niveles de ruido generado en las instalaciones no deberán sobrepasar las
+condiciones que establece el Real Decreto 1367/2007, de 19 de octubre, por el que se desarrolla la Ley 37/2003, de
+17 de noviembre, del Ruido, en lo referente a zonificación acústica, objetivos de calidad y emisiones acústicas o, en
+caso de existir, a los límites que establezca la ordenación municipal.
+En cualquier caso, la actividad deberá ajustarse a la regulación o normativa que a tal efecto establezca la normativa
+municipal en sus ordenanzas.
+4.4.- Protección urbanística y patrimonial.
+En primer lugar, indicar que el proyecto y la actividad pretendidos deberán ser compatibles con los usos permitidos
+en la clase de suelo donde se quieran desarrollar, según la normativa urbanística vigente en el término municipal
+de Albacete. A este respecto, el Ayuntamiento podrá incorporar los condicionantes adicionales que consideren
+oportunos en el otorgamiento de la licencia de actividad correspondientes.
+En cuanto a la protección del Patrimonio Cultural, la Delegación Provincial de la Consejería de Educación, Cultura
+y Deportes de Albacete, desde su Servicio de Cultura informa que la actuación es compatible con la preservación
+del Patrimonio Cultural de la zona. No obstante, se recuerda que en caso de que aparecieran restos arqueológicos
+durante la ejecución del proyecto, se deberá actuar conforme a lo previsto en el artículo 44.1 de la Ley 19/1985, de
+Patrimonio Histórico Español y el artículo 52 de la Ley 4/2013, de 16 de mayo, de Patrimonio Cultural de Castilla-La
+Mancha, que establece el deber de comunicar a la Administración o a los Cuerpos de Seguridad del Estado cualquier
+hallazgo casual de elementos con valor cultural producido como consecuencia de los trabajos de ejecución.
+4.5 - Análisis de riesgos y vulnerabilidad.
+El Servicio de Protección Ciudadana de la Delegación Provincial de Hacienda y Administraciones Públicas de
+Albacete, mediante informe de fecha 21 de agosto de 2026, concluye que, una vez analizados los principales
+riesgos de emergencia de protección civil que pudieran afectar al proyecto, los más significativos corresponden al
+riesgo de incendio (parcelas colindantes con vegetación herbácea), riesgo sísmico y riesgo derivado de fenómenos
+meteorológicos adversos (precipitación in situ, granizo, nieblas, etc). No obstante, no se identifican condicionantes
+que supongan, por sí mismos, la incompatibilidad del proyecto, debiendo adoptarse las medidas preventivas
+necesarias para minimizar los posibles efectos de dichos riesgos sobre las instalaciones y las personas.
+Asimismo, deberá tenerse en cuenta lo dispuesto en la Norma Básica de Autoprotección, aprobada mediante el Real
+Decreto 393/2007, de 23 de marzo, debiendo comprobarse si la actividad se encuentra incluida entre los supuestos
+recogidos en su Anexo I y, en caso afirmativo, elaborar el correspondiente Plan de Autoprotección.
+4.6. - Cese de la actividad.
+Una vez cesada la actividad, las emisiones atmosféricas, las emisiones acústicas y la generación de vertidos
+asociados al funcionamiento de la instalación cesarán de forma inmediata, al desaparecer las fuentes que los
+
+AÑO XLV Núm. 242 18 de diciembre de 2026 43401
+originan. Asimismo, se procederá a la retirada de la totalidad de los residuos almacenados, así como de la maquinaria,
+equipos y medios auxiliares empleados en el desarrollo de la actividad, garantizando su adecuada gestión y destino.
+Dado que la actividad se desarrolla en el interior de una nave industrial existente, ubicada en un polígono industrial y
+dotada de solera de hormigón impermeable, no será necesario llevar a cabo actuaciones de restauración del medio
+natural ni de recuperación del suelo, más allá de las labores de limpieza y acondicionamiento de las instalaciones.
+Una vez finalizadas dichas actuaciones, la nave quedará libre de residuos y equipos asociados a la actividad,
+pudiendo destinarse a otros usos compatibles con su calificación urbanística.
+Antes del inicio de la fase de desmantelamiento, se presentará ante la Dirección General de Economía Circular
+y Agenda 2030 y esta Dirección General de Calidad Ambiental un plan de cierre, clausura y desmantelamiento
+debidamente presupuestado.
+El desmontaje y la restauración deberá realizarse en el plazo máximo de un año tras la finalización de la actividad y
+deberá ponerse en conocimiento de las dos direcciones generales, para dar por finalizado el expediente. Asimismo,
+en caso de que la actividad sea traspasada, también se deberá poner en conocimiento de ambas Direcciones
+Generales.
+Quinto. Especificaciones para el seguimiento ambiental del proyecto.
+De acuerdo con el artículo 64 de la Ley 2/2020, de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha,
+corresponde al órgano sustantivo el seguimiento del cumplimiento del Informe de Impacto Ambiental.
+El promotor remitirá al órgano sustantivo un informe de seguimiento sobre el cumplimiento de las condiciones, o
+de las medidas correctoras y compensatorias establecidas. Este informe incluirá un listado de comprobación de las
+medidas previstas en el programa de vigilancia. Cada informe deberá estar suscritos conjuntamente por el promotor
+y el responsable del seguimiento y vigilancia ambiental del proyecto, y se presentarán ante el órgano ambiental entre
+el 1 de enero y el 31 de marzo del año siguiente al de la campaña de seguimiento efectuada.
+El programa de vigilancia ambiental y el listado de comprobación se harán públicos en la sede electrónica del órgano
+sustantivo.
+El órgano ambiental podrá recabar información y realizar las comprobaciones que considere necesarias para
+verificar el cumplimiento del condicionado del informe de impacto ambiental. De las inspecciones llevadas a cabo,
+podrán derivarse modificaciones de las actuaciones previstas, con el fin de lograr la consecución de los objetivos de
+la presente Resolución.
+Para llevar a cabo el programa de seguimiento y vigilancia el promotor deberá designar un responsable del mismo,
+que podrá ser personal interno o externo de la empresa promotora, y notificar su nombramiento tanto al órgano
+sustantivo como ambiental.
+Todas las actuaciones y mediciones que se realicen en aplicación del programa de vigilancia ambiental, deberán
+tener constancia escrita y gráfica mediante actas, lecturas, estadillos, fotografías y planos, de forma que permitan
+comprobar la correcta ejecución y cumplimiento de las condiciones establecidas, y la normativa vigente que le sea
+de aplicación. Esta documentación recogerá todos los datos desde el inicio de los trabajos de construcción estando
+a disposición de los órganos de inspección y vigilancia.
+El seguimiento y la vigilancia incidirán especialmente en los siguientes puntos:
+- Control de la correcta gestión de todos los residuos que entran a la planta y que se generan a lo largo del proceso,
+incidiendo en el cumplimiento de los criterios de admisión de residuos en planta, en el control documental (contratos
+con gestores autorizados), y en que la gestión efectuada sobre los residuos se adecua a lo especificado en las
+autorizaciones otorgadas y en la presente Resolución, específicamente en lo referido a la gestión de residuos
+peligrosos.
+- Control de que los rechazos obtenidos en la planta se destinan a gestor autorizado.
+- Control de la adecuada impermeabilización, pendiente y correcto drenaje de todas las zonas en las que se realice
+tratamiento de residuos.
+- Control de que los niveles de ruido generados por la planta se mantienen dentro de los límites permitidos y no
+provocan afección significativa a la población.
+
+AÑO XLV Núm. 242 18 de diciembre de 2026 43402
+- Revisión periódica de los equipos y medios auxiliares utilizados en las operaciones de recepción, descarga,
+clasificación, almacenamiento temporal y acondicionamiento de residuos, así como comprobación del estado de
+conservación y estanqueidad de la solera de hormigón impermeable de la nave.
+- Vigilancia y explotación del proyecto para verificar que se están cumpliendo las condiciones en el Documento
+Ambiental presente y en la presente Resolución.
+Sexto. Documentación adicional.
+El promotor de este proyecto deberá presentar la siguiente documentación ante la Dirección General de Calidad
+Ambiental:
+a) Antes del inicio de la actividad:
+- Notificación de la fecha prevista para el inicio de la actividad con una antelación mínima de 10 días.
+- Se deberá realizar con suficiente tiempo de antelación la comunicación previa de la ejecución del proyecto a los
+agentes medioambientales de la zona.
+- Designación por parte del promotor de un responsable para el cumplimiento del plan de seguimiento y vigilancia
+ambiental del proyecto.
+b) En el primer trimestre de cada año, desde el inicio de la actividad y durante los tres primeros años de funcionamiento
+del proyecto: Informes sobre los controles y actuaciones en aplicación del plan de seguimiento y vigilancia ambiental.
+c) Dentro de los dos primeros años desde el inicio de la actividad: Informe Preliminar de la Situación de Suelos de
+instalación.
+Séptimo. Conclusión.
+Como consecuencia del análisis realizado, esta Dirección General de Calidad Ambiental, en virtud del Decreto
+112/2023, de 25 de julio, por el que se establece la estructura orgánica y las competencias de la Consejería de
+Desarrollo Sostenible, y conforme a la Ley 2/2020, de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha,
+resuelve que el proyecto “Centro de transferencia de residuos” (Expediente S478/2026/DG/00154), no necesita
+someterse a una Evaluación de Impacto Ambiental Ordinaria por estimarse que no tiene efectos significativos en el
+medio ambiente, siempre que se cumplan las medidas ambientales y de seguimiento que propone el promotor y los
+requisitos ambientales que se desprenden del presente informe de impacto ambiental.
+Esta Resolución se hará pública a través del Diario Oficial de Castilla-La Mancha y de la sede electrónica de la
+Consejería de Desarrollo Sostenible (https://nevia.castillalamancha.es/), tal y como establece el artículo 54.3 de la
+Ley 2/2020, de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha.
+El presente Informe de Impacto Ambiental perderá su vigencia y cesará en la producción de los efectos que le son
+propios en el plazo máximo de cuatro años desde su publicación en el Diario Oficial de Castilla-La Mancha, salvo
+que se hubiera autorizado el proyecto y comenzado su ejecución, de acuerdo con el artículo 54.4 de la Ley 2/2020.
+El promotor podrá solicitar prorroga de vigencia antes de que transcurra el plazo de la misma, la cual se podrá
+conceder, en su caso, por dos años adicionales, contados a partir de la finalización del plazo inicial de vigencia, para
+lo cual se estará a lo marcado en el artículo 55 de la Ley 2/2020. En el caso de producirse la caducidad, el promotor
+deberá iniciar nuevamente el procedimiento de evaluación de impacto ambiental simplificada del proyecto.
+De conformidad con el artículo 54.5 de la Ley 2/2020, el presente informe de impacto ambiental no será objeto de
+recurso alguno sin perjuicio de los que pudieran proceder en vía administrativa o judicial frente al acto futuro de
+autorización del proyecto, en su caso.
+Por último, y de conformidad con el artículo 56 de la Ley 2/2020, el órgano sustantivo, en el plazo de quince días
+hábiles desde que adopte la decisión de autorizar o denegar el proyecto, remitirá al Diario Oficial de Castilla-La
+Mancha, un extracto del contenido de dicha decisión para su publicación. Asimismo, publicará en su sede electrónica
+la decisión sobre la autorización o denegación del proyecto y una referencia al Diario Oficial de Castilla-La Mancha
+en el que se ha publicado este Informe de Impacto Ambiental.
+Toledo, 9 de diciembre de 2026
+El Director General de Calidad Ambiental
+TOMÁS VILLARRUBIA LÁZARO
