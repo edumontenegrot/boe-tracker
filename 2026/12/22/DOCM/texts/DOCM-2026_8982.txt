@@ -1,0 +1,730 @@
+AÑO XLV Núm. 244 22 de diciembre de 2026 43846
+III.- OTRAS DISPOSICIONES Y ACTOS
+Consejería de Desarrollo Sostenible
+Resolución de 09/12/2026, de la Delegación Provincial de Desarrollo Sostenible de Toledo, por la que
+se formula el informe de impacto ambiental del proyecto: Ampliación de almacenamiento de productos
+químicos (APQ) (expediente S478-2026-TO-00206), situado en el término municipal de Illescas (Toledo), cuya
+promotora es FM Logistic Ibérica SL. [2026/8982]
+La Ley 21/2013 de 9 de diciembre, de Evaluación Ambiental, en su artículo 7.2 concreta los proyectos que deben
+ser sometidos a Evaluación de Impacto Ambiental Simplificada por el órgano ambiental para determinar si tienen o
+no efectos significativos sobre el medio ambiente. En el caso de que no los tengan, no será necesario someterlos al
+procedimiento de Evaluación de Impacto Ambiental Ordinaria. Esta decisión debe ser motivada y pública, y se tiene
+que ajustar a los criterios establecidos en el anexo III de dicha Ley.
+La Ley 2/2020, de 7 de febrero, de Evaluación Ambiental, en su artículo 6.2 concreta los proyectos que deben ser
+sometidos a Evaluación de Impacto Ambiental Simplificada por el órgano ambiental para determinar si tienen o no
+efectos significativos sobre el medio ambiente. En el caso de que no los tengan, no será necesario someterlos al
+procedimiento de Evaluación de Impacto Ambiental Ordinaria. Esta decisión debe ser motivada y pública, y se tiene
+que ajustar a los criterios establecidos en el anexo III de dicha Ley.
+El proyecto objeto de este informe se encuentra recogido en el Anexo II, de la Ley 2/2020, Grupo 6 Industria química,
+petroquímica, textil y papelera, apartado c) Instalaciones industriales de almacenamiento de productos petrolíferos,
+petroquímicos y químicos con más de 100 m³ de capacidad (proyectos no incluidos en el anexo I).
+En este caso, el órgano sustantivo es el Ayuntamiento de Illescas.
+Primero. Descripción del proyecto definido en la documentación aportada por el promotor.
+1.1 Objeto y ubicación
+El objeto del proyecto consiste en la implantación de la actividad de almacenamiento de productos químicos en
+varios sectores independientes para mercancías que deben estar separadas. Además, se prevé la ejecución de un
+edificio independiente destinado al almacenamiento de peróxidos orgánicos, ambos concebidos conforme a criterios
+de seguridad industrial, sectorización funcional y prevención ambiental.
+La actuación tiene como finalidad garantizar el almacenamiento seguro de los productos gestionados, incorporando
+las medidas de sectorización, contención, protección contra incendios y prevención de vertidos exigidas por la
+normativa vigente, minimizando los riesgos potenciales sobre el medio ambiente y la seguridad de las personas.
+La actividad se encuadra en el ámbito de aplicación del Real Decreto 656/2017, de 23 de junio, por el que se
+aprueba el Reglamento de Almacenamiento de Productos Químicos y sus Instrucciones Técnicas Complementarias.
+La parcela se destina actualmente a uso industrial, albergando una nave logística existente destinada al desarrollo
+de la actividad objeto del proyecto, así como la construcción de un edificio independiente dentro de la misma
+parcela, destinado al almacenamiento específico de peróxidos orgánicos.
+La instalación se localiza en el término municipal de Illescas (Toledo), concretamente en la Avda. Valverde - 20, Pol.
+Ind. Veredilla III, SUB CO 10, dentro de un ámbito de carácter urbano con uso industrial consolidado. La actuación
+se desarrolla sobre una parcela clasificada como suelo urbano, industrial, integrada en un entorno logístico-industrial
+plenamente implantado, cuya referencia catastral es 9190714VK2399S y tiene una superficie de 158.512 m².
+El Ayuntamiento de Illescas emite informe sobre el Certificado de Compatibilidad Urbanística, en el que indica
+que, de acuerdo con la Modificación Puntual nº 12 del POM de Illescas, los usos compatibles, en este caso el uso
+industrial almacenaje que se pretende, aparece como uso mayoritario en planta primer sótano y semisótano, planta
+baja y planta primera. Sería, por tanto, uso compatible para la planta segundo sótano y semisótano.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43847
+1.2 Instalaciones y suministros
+La actuación contempla, en particular, la compartimentación de un edificio logístico existente, mediante la división
+de los módulos B9 y B5 en diversos sectores diferenciados. De este modo, en B9 se crea un sector para sustancias
+estándar denominado B9.3, y otros dos sectores APQ denominados B9. 1.a, destinado a mercancías corrosivas
+y otras sustancias compatibles, y otro sector denominado B9.1. b, destinada a tóxicos. Finalmente, conectado
+al sector de corrosivos por una puerta sectorizadora doble, se encontrará el edificio independiente de peróxidos
+orgánicos, diseñado según la ITC APQ-9. Dicho edificio se denominará B9.2. A su vez, en B5 se plantea construir
+un muro que divida el espacio en dos: el sector B5.1 para el almacenamiento de productos con clasificación de
+químicos compatibles entre sí según la APQ-10, y el B5.2 para almacenamiento de productos estándar.
+En los diferentes sectores se almacenarán productos terminados envasados individualmente, incluyendo sustancias
+con distintos tipos de riesgo, conforme a lo indicado en sus correspondientes fichas de datos de seguridad (SDS). La
+capacidad máxima total de almacenamiento prevista para entre todos los sectores será de 5.461 m³, realizándose
+el almacenamiento en estanterías industriales con una altura máxima de 12,20 m.
+Superficies construidas:
+La parcela de actuación cuenta con un edificio existente de 77.533,94 m² de superficie construida. Los módulos
+afectados por la ampliación solicitada cuentan con una superficie construida de 7.952,70 m² (B9) y 8.256,08 m² (B5).
+El nuevo sector destinado a peróxidos tendrá una superficie construida aproximada de 380 m².
+En cuanto a las superficies útiles actuales, el módulo de almacenamiento general B9 tiene una superficie 7.952,70 m²,
+el módulo de almacenamiento general (B5), tiene una superficie de 8.202,83 m², lo que hace un total de 7.952,70 m².
+La situación prevista consiste en las siguiente modificaciones y edificaciones nuevas:
+- Módulo de almacenamiento general (B9): 6.324,91 m²
+- APQ 9.1: 1.486,84 m²
+- Toxic área: 95,43 m²
+- Productos peróxidos (B9.2): 380 m²
+- APQ 5.1: 2453 m²
+Superficie total prevista: 10.740,18 m²
+Superficies de las áreas de almacenamiento:
+- Módulo B9:
+1. Superficie Peróxidos: 380 m²
+2. Superficie Tóxicos: 100 m²
+3. Superficie Corrosivos ácidos y varios: 1.284 m²
+4. Superficie Corrosivos básicos: 230 m²
+- Módulo B5:
+1. Superficie multiproducto (APQ B5.1): 2.453 m²
+La instalación contará con sistemas de protección contra incendios.
+Suministros:
+Electricidad: 21,7 kWh/m²/año de consumo de red, más 5,5 kWh/m²/años procedentes de la producción mediante
+paneles solares, lo que supone un consumo total de 27,2 kWh/m²/año.
+Abastecimiento de agua: Mediante la red municipal. Se estima un consumo previsto de 3,8 l/m²/año.
+Saneamiento: En cuanto a vertidos, no se producirán vertidos a la red de saneamiento municipal asociados al
+almacenamiento de productos químicos peligrosos. En este sentido, las aguas que pudieran generarse como
+consecuencia de posibles derrames accidentales de productos almacenados o de las labores de extinción de
+incendios quedarán contenidas en el interior de cada uno de los sectores de almacenamiento, mediante los sistemas
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43848
+de contención previstos, para ser posteriormente bombeadas y gestionadas como residuo por un gestor autorizado,
+conforme a la normativa vigente.
+Las instalaciones vierten los efluentes a la red de saneamiento municipal y disponen de licencia de apertura y
+funcionamiento de actividad industrial, expedida por el Ayuntamiento de Illescas. Los efluentes generados durante
+la operación normal de la instalación corresponden a las aguas sanitarias generadas en oficinas, aseos y vestuarios,
+aguas pluviales recogidas de la cubierta de la nave y aguas de limpieza del suelo interior de la nave. Estos efluentes
+son recogidos mediante la red de desagües y conducidos al alcantarillado municipal.
+Las aguas de limpieza del suelo son conducidas previamente a un depósito donde, por decantación, se separan
+los sólidos en suspensión, para posteriormente ser descargadas al alcantarillado municipal junto con las aguas
+sanitarias y pluviales. De forma periódica, el lodo generado es extraído mediante una bomba y entregado a un gestor
+autorizado para su correcta gestión.
+Electricidad: Procede de la red eléctrica y se estima un consumo de 21,7 kWh/m²/año de consumo de red. A ello
+se añade 5,5 kWh/m²/año, procedentes de paneles solares, lo que supone un consumo total de 27,2 kWh/m²/año.
+1.3 Descripción del proceso
+En la nave se llevarán a cabo trabajos de recepción y descarga del material que llega a las instalaciones, para su
+almacenamiento en las estanterías y posteriormente se llevará a cabo la carga de material para su distribución hacia
+su destino final.
+El almacenamiento se realizará mediante palets europeos y americanos de producto envasado, en el interior de una
+nave de uso logístico adaptada a cada tipo de producto. El sistema de almacenamiento será en altura, mediante
+estanterías metálicas.
+Los productos almacenados consistirán en productos terminados envasados individualmente, incluyendo sustancias
+con distintos tipos de riesgo tales como aerosoles, gases y líquidos inflamables, productos corrosivos y otro tipo de
+peligros no incluidos en las categorías anteriores, conforme a lo indicado en sus correspondientes Fichas de Datos
+de Seguridad (SDS).
+La altura de almacenamiento será de hasta 9 m para peróxidos, mediante estanterías de 4 niveles en altura más
+el nivel de suelo, y de hasta 10,20 m para productos corrosivos, tóxicos y misceláneos, mediante estanterías de
+6 niveles en altura más el nivel de suelo. En determinados sectores del almacenamiento, las estanterías podrán
+alcanzar una altura máxima aproximada de 12,20 m, de acuerdo con el diseño logístico previsto para la instalación.
+Determinadas sustancias químicas peligrosas que requieren condiciones específicas de seguridad, como el
+hidrosulfito sódico, se almacenarán en armarios dedicados resistentes al fuego, dotados de sistemas de refrigeración
+adecuados y ubicados dentro del sector correspondiente del recinto APQ implantado en el interior de la nave
+existente, con una resistencia mínima EI 120 (frenar el avance del fuego durante al menos 120 minutos), regulado
+por el Código Técnico de la Edificación (CTE DB-SI) para edificios en general, y por el Reglamento de Seguridad
+Contra Incendios en los Establecimientos Industriales (RSCIEI).
+En general, en la nave se llevarán a cabo trabajos de recepción y descarga del material que llega a las instalaciones,
+para su almacenamiento en las estanterías; y posteriormente se llevará a cabo la carga de material para su
+distribución hacia su destino final.
+La tipología y volumen de los productos almacenados y su capacidad de almacenamiento, es la siguiente:
+- Corrosivos, oxidantes y miscelaneo (sector B9.1.a): 2.044 pallets de hasta 1.000 kg o 1 m³.
+- Tóxicos (sector B9.1.b): 132 pallets de hasta 1.000 kg o 1 m³
+- Peróxidos (sector B9.2): 505 pallets de hasta 1.000 kg o 1 m³
+- Zona multiproducto (sector B5.1): 2.780 pallets de hasta 1.000 kg o 1 m³
+Como medida de prevención frente a posibles derrames accidentales de los productos químicos almacenados en
+los sectores B5.1 y B9.1, la solera y los paramentos del recinto APQ disponen de sistemas de impermeabilización
+continua que garantizan la estanqueidad del conjunto, incluyendo el sellado de juntas y el revestimiento impermeable
+de los primeros 200–300 mm de las paredes, configurándose tres cubetos dentro del recinto, para el almacenamiento
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43849
+de productos corrosivos de pH ácido, el almacenamiento de productos corrosivos de pH básico y el almacenamiento
+de productos tóxicos, de forma que se evita la dispersión de líquidos incluso a través de los accesos.
+En caso de clausura, la instalación se someterá a un proceso de retirada de los productos almacenados, así como al
+desmontaje de las estanterías metálicas, equipos y elementos auxiliares asociados a la actividad de almacenamiento
+en el recinto APQ y en el edificio destinado a peróxidos orgánicos, se procederá a la retirada de aquellos sistemas
+de protección, ventilación y control ambiental específicamente vinculados a dicha actividad y que no resulten
+necesarios para usos posteriores. Asimismo, en el sector APQ habilitado en el módulo B5 de la nave logística
+(B5.1), se procederá igualmente a la retirada de los productos químicos almacenados, incluyendo aerosoles, gases
+y líquidos inflamables, productos corrosivos y otras sustancias peligrosas, así como al desmontaje de las estanterías
+metálicas utilizadas para su almacenamiento.
+En el caso del edificio independiente destinado al almacenamiento de peróxidos orgánicos, el desmantelamiento
+podrá implicar, la retirada de los equipos e instalaciones específicas y, en su caso, la demolición del edificio,
+actuaciones que se llevarán a cabo conforme a la normativa vigente y a las autorizaciones que resulten exigibles en
+ese momento.
+Durante esta fase se generarán fundamentalmente residuos sólidos procedentes del desmontaje de estanterías,
+equipos e instalaciones, así como residuos derivados de la gestión de los productos remanentes, que serán
+gestionados por gestores autorizados.
+1.4 Gestión de residuos.
+La generación de residuos estará vinculada principalmente a residuos sólidos no peligrosos, como embalajes y
+palés deteriorados, que serán gestionados mediante su retirada periódica por gestores autorizados.
+Todos los sectores de incendios del establecimiento industrial dispondrán de uno o varios recipientes para la recogida
+de subproductos provenientes del propio proceso de trabajo, principalmente embalajes de cartón o plástico y palés
+rotos o estropeados, que serán retirados periódicamente por la correspondiente empresa de reciclaje.
+Para la recogida de los residuos derivados de las operaciones de limpieza, la nave contará con un cubeto provisto
+de tapa, que será trasladado diariamente a un lugar autorizado para que su contenido sea retirado por el servicio
+municipal de basuras.
+1.5 Alternativas planteadas.
+Alternativa cero: La alternativa 0 corresponde a la no ejecución del proyecto, lo que implica que no se llevaría a cabo
+la implantación del recinto APQ ni del sector de incendios independiente B9.1 en la nave logística existente, ni la
+construcción del edificio anexo destinado al almacenamiento de peróxidos orgánicos, manteniéndose la situación
+actual de la parcela y de las instalaciones de FM Logistic sin el desarrollo de la actuación prevista.
+En este escenario, tampoco se llevaría a cabo la compartimentación del módulo B5 para la creación de un sector APQ
+destinado al almacenamiento de productos químicos, manteniéndose el uso actual del edificio sin la implantación de
+dicho almacenamiento específico.
+En consecuencia, no se produciría el almacenamiento de productos corrosivos, tóxicos ni peróxidos orgánicos
+en condiciones específicas de sectorización, ni se implantarían los sistemas de contención, seguridad, protección
+contra incendios y gestión de derrames asociados al proyecto. Tampoco se generarían los consumos adicionales de
+recursos (electricidad y agua) ni los residuos derivados de la actividad proyectada.
+Desde el punto de vista ambiental, la alternativa 0 supondría la ausencia de nuevos impactos asociados al
+almacenamiento de productos químicos. No obstante, también implicaría no disponer de una infraestructura
+específicamente sectorizada y dotada de medidas técnicas adecuadas para el almacenamiento seguro de este tipo
+de mercancías peligrosas, conforme a la normativa vigente.
+Por tanto, la alternativa 0 permitiría mantener el estado actual del emplazamiento, pero no daría respuesta a las
+necesidades logísticas y de seguridad que motivan el proyecto, ni a la mejora en la gestión controlada de productos
+químicos mediante instalaciones diseñadas para garantizar elevados niveles de seguridad y control ambiental.
+Alternativa 1: Se localiza en la parcela identificada con referencia catastral 9190714VK2399S, situada dentro de
+un polígono industrial, en un entorno ya antropizado y destinado a usos productivos. El ámbito de actuación se
+encuentra sobre la masa de agua subterránea Talavera (ES030MSBT030015), perteneciente a la Demarcación
+Hidrográfica del Tajo, de carácter poroso y con una superficie aproximada de 2.330 Km², integrada en el conjunto de
+acuíferos detríticos terciarios y cuaternarios asociados a la cuenca media del río Tajo.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43850
+En relación con las infraestructuras territoriales, la parcela se sitúa a una distancia aproximada de 75 metros de la
+Vereda de Pantoja a Cedillo, la cual discurre en este tramo en que está siendo industrializado, rodeada por usos
+productivos, sin que exista ocupación directa ni alteración de su trazado como consecuencia de la actuación propuesta.
+Desde una perspectiva ambiental, la alternativa presenta una afección previsiblemente reducida al implantarse sobre
+suelo ya transformado, sin movimientos de tierras y en un entorno industrial consolidado. La localización sobre una
+masa de agua subterránea implica la necesidad de extremar las medidas preventivas frente a posibles derrames,
+si bien el diseño de la instalación y las medidas de impermeabilización y contención previstas permiten considerar
+el riesgo de afección como bajo y controlado. La proximidad a la vía pecuaria, que ya se encuentra integrada en un
+entorno antropizado, no supone una afección significativa, al no producirse ocupación ni modificación funcional de
+la misma.
+Desde el punto de vista técnico, la ubicación en un polígono industrial favorece la viabilidad operativa del proyecto al
+disponer de accesos y servicios existentes (incluida la conexión a redes), evitando nuevas infraestructuras exteriores
+y reduciendo las afecciones asociadas a su implantación.
+En términos socioeconómicos, la alternativa es compatible con la dinámica productiva del entorno y puede generar
+efectos positivos vinculados al mantenimiento de actividad logística e industrial, el aprovechamiento de suelo
+industrial ya disponible y la generación de empleo asociado, sin introducir presión sobre suelos naturales o agrícolas.
+Alternativa 2: Se localiza en una parcela distinta, identificada con referencia catastral 45120A504000080000RJ,
+con una superficie aproximada de 311.839 m². A diferencia de la Alternativa 1, esta ubicación no se sitúa en un
+entorno industrial consolidado, sino en un ámbito con mayores condicionantes territoriales y ambientales. La
+parcela se encuentra dentro de la zona de policía del arroyo de Guatén, lo que introduce restricciones adicionales
+derivadas de la normativa de protección del dominio público hidráulico y supone una mayor sensibilidad ambiental
+del emplazamiento. Asimismo, el límite este de la parcela colinda directamente con la Vereda de Magán, implicando
+una afección potencial directa sobre una vía pecuaria.
+Desde el punto de vista ambiental, esta alternativa presenta una mayor afección potencial, al requerir la construcción
+de nuevas instalaciones desde cero, incluyendo obras de urbanización y edificación, lo que conllevaría movimientos
+de tierras, ocupación de suelo no previamente transformado y un incremento del riesgo de afección tanto al suelo
+como a las aguas superficiales asociadas al arroyo. La localización en zona de policía incrementa la necesidad de
+medidas preventivas y correctoras, así como de autorizaciones sectoriales específicas, lo que supone un mayor
+nivel de complejidad ambiental frente a otras alternativas.
+Desde una perspectiva técnica, la necesidad de implantar una nueva construcción para la ampliación del laboratorio
+implica una mayor complejidad constructiva, al no disponer de infraestructuras industriales preexistentes plenamente
+adaptadas. Ello conlleva la ejecución de nuevas conexiones a servicios, accesos y sistemas de saneamiento, así
+como la adaptación del diseño a las limitaciones derivadas de la proximidad al cauce y a la vía pecuaria, reduciendo
+la flexibilidad técnica del proyecto.
+En términos socioeconómicos y económicos, la alternativa 2 supone un mayor coste global, derivado de la adquisición
+o acondicionamiento del terreno, la ejecución de obra nueva, la implantación completa de infraestructuras y el
+cumplimiento de condicionantes ambientales y sectoriales más restrictivos. Aunque podría generar actividad económica
+durante la fase de obras, esta alternativa resulta menos eficiente desde el punto de vista del aprovechamiento del
+suelo y de la optimización de recursos, al no reutilizar un emplazamiento industrial ya consolidado.
+Tras el análisis comparativo de las alternativas consideradas, la alternativa 1 se identifica como la opción más
+adecuada desde el punto de vista ambiental, técnico y económico.
+Segundo. Tramitación y consultas.
+El 25 de marzo de 2026, tiene entrada en la Delegación Provincial de Desarrollo Sostenible de Toledo, solicitud inicio
+de evaluación de impacto ambiental simplificada, junto con el documento ambiental y el justificante de pago de la
+tasa correspondiente conforme a la Ley 9/2012, de 29 de noviembre, de Tasas y Precios Públicos de Castilla-La
+Mancha y otras medidas tributarias.
+Al expediente administrativo de evaluación ambiental se le asignó el número S478-2026-TO-00206.
+El 8 de julio de 2026, sobre la base de dicha documentación, y de acuerdo con el artículo 46 de la citada Ley 21/2013,
+se formularon consultas previas a las Administraciones públicas afectadas y a las personas interesadas, con el
+objeto de que informaran en el ámbito de sus competencias. Estos organismos e instituciones consultadas han sido
+los siguientes (se señalan con un asterisco aquellos que han emitido contestación a las consultas formuladas):
+- Delegación Provincial de la Consejería de Desarrollo Sostenible. Servicio Medio Natural (*)
+- Unidad Coordinadora Prov. Agentes Medioambientales. Delegación Provincial de la Consejería de Desarrollo
+Sostenible en Toledo. Coordinador de la Comarca de Toledo (Illescas) (*)
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43851
+- Viceconsejería de Medio Ambiente, Servicio de Prevención e impacto ambiental
+- Ayuntamiento de Illescas (*)
+- Delegación Provincial de Educación, Cultura y Deportes, Servicio Provincial de Patrimonio Cultural (*)
+- Consejería de Fomento. Dirección General de Carreteras (*)
+- Delegación Provincial de Sanidad, Servicio de Salud Pública (*)
+- Confederación Hidrográfica del Tajo (*)
+- Ecologistas en Acción.
+- WWF España.
+- Sociedad Española de Ornitología (S.E.O.).
+- Agrupación Naturalista Esparvel.
+- Ardeidas
+- Aire Limpio Toledo
+- Asociación Ecologista Avutarda Dientes de Sable
+Tercero. Análisis según los criterios del anexo III de la Ley 2/2020.
+Una vez analizada la documentación que obra en el expediente, considerando las respuestas recibidas a las consultas
+practicadas y analizada y estudiada la modificación aportada por el promotor, se realiza el siguiente análisis, según
+los criterios recogidos en el anexo III de la Ley 21/2013 de 9 de diciembre, de Evaluación Ambiental, para determinar
+si el proyecto tiene efectos significativos sobre el medio ambiente y por tanto, si debe someterse a una Evaluación
+de Impacto Ambiental Ordinaria, según lo previsto en la Sección 1.ª del Capítulo II del Título II de dicha Ley.
+3.1 Ubicación del proyecto
+La nave donde se pretende desarrollar la actividad se encuentra ubicada en el término municipal de Illescas (Toledo),
+concretamente en la Avda. Valverde - 20, Pol. Ind. Veredilla III, SUB CO 10, dentro de un ámbito de carácter urbano
+con uso industrial consolidado.
+En lo referente a zonas protegidas recogidas oficialmente en el Plan hidrológico de la parte española de la
+Demarcación hidrográfica del Tajo (PHT) 2023-2027, el área en donde se desarrollan las actuaciones se encuentra
+dentro del área de captación de la zona sensible “Embalse de Castrejón – ES030ZSENESCM572” y de la zona
+vulnerable “Madrid-Talavera-Tiétares030_ZVULES42_5”.
+En cuanto a aguas superficiales, según la cartografía consultada del Geoportal: https://sig.mapama.gob.es/geoportal/,
+la zona de actuación se encuentra fuera de zona de policía de cauces.
+En relación a las aguas subterráneas, el área donde se desarrollan las actuaciones asienta sobre la masa de agua
+subterránea “Talavera- ES030MSBT030.015”.
+La actuación se localiza a una distancia superior a 150 m de las autovías CM-41 y autovía CM-43.
+En relación al acceso a la instalación, el documento ambiental no especifica el punto de acceso a dicha instalación.
+No obstante, se ha podido comprobar que la zona donde se sitúa la instalación logística, forma parte del polígono
+industrial Veredilla III del municipio de Illescas, por lo que previsiblemente el acceso al recinto del almacén, se realice
+por alguno de los viales interiores del polígono industrial.
+El uso asignado a la zona de actuación, es el industrial logístico, de acuerdo con la Modificación Puntual Nº 12 del
+POM de Illescas, aprobada definitivamente mediante pleno del Ayuntamiento el 25 de julio del 19, que entre otras
+cosas modifica la ordenanza 6ª Industria -Almacén, afectando entre otros al sector SUB CO 10 donde se encuentra
+situada la nave industrial.
+3.2 Características del proyecto
+La actuación consiste en el almacenamiento de productos químicos envasados dentro de los recintos APQ (sector
+de incendios B.5.1 y B9.1), así como en el almacenamiento específico de peróxidos orgánicos en el edificio
+independiente, el cual se pretende construir, contiguo a la nave principal y estará ubicado dentro de la misma
+parcela, destinado exclusivamente al almacenamiento de peróxidos orgánicos.
+El almacenamiento se realizará en palets de producto envasado, organizados en estanterías metálicas de gran altura,
+con una altura máxima de almacenamiento de hasta 10,20 m para productos corrosivos, tóxicos y misceláneos, y
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43852
+de hasta 9 m en el caso de los peróxidos orgánicos. En determinados sectores de almacenamiento, las estanterías
+podrán alcanzar alturas máximas de hasta 12,20 m, de acuerdo con la configuración logística prevista para la
+instalación. La operativa se desarrollará íntegramente en el interior de las instalaciones, sin generación de procesos
+productivos ni transformación de los productos almacenados.
+El edificio independiente destinado a peróxidos orgánicos funcionará como un recinto especializado, dotado
+de sistemas propios de ventilación, control de temperatura y evacuación de humos, así como de sistemas de
+contención estancos, que permiten retener posibles derrames o las aguas generadas en caso de incendio, evitando
+su incorporación al sistema de saneamiento municipal.
+Como medida de prevención frente a posibles derrames accidentales de los productos químicos almacenados en los
+sectores B5.1 y B9.1, la solera y los paramentos del recinto APQ disponen de sistemas de impermeabilización continua
+que garantizan la estanqueidad del conjunto, incluyendo el sellado de juntas y el revestimiento impermeable de los
+primeros 200–300 mm de las paredes, configurándose tres cubetos diferenciados dentro del recinto: almacenamiento
+de productos corrosivos de pH ácido, almacenamiento de productos corrosivos de pH básico y almacenamiento de
+productos tóxicos, de forma que se evita la dispersión de líquidos incluso a través de los accesos.
+Con respecto al sistema de ventilación de la instalación, dispone ventilación natural y permanente en los sectores de
+almacenamiento del recinto APQ integrado en la nave logística, mediante rejillas fijas dispuestas tanto a baja cota
+como a alta cota, que permiten la evacuación de posibles emisiones de productos con diferente densidad.
+El saneamiento de la instalación se realiza a través de la red municipal y se corresponde a las aguas sanitarias
+generadas en oficinas, aseos y vestuarios, a las aguas pluviales recogidas de la cubierta de la nave y a las aguas
+de limpieza del suelo interior de la nave. No se contempla el vertido a la red de saneamiento municipal, asociado al
+almacenamiento de productos químicos peligrosos. El abastecimiento de agua se realiza a través de la red municipal,
+al igual que el saneamiento. La instalación cuenta con suministro eléctrico, apoyado por un sistema de paneles solares.
+La gestión de los residuos se realiza adecuadamente, mediante gestor autorizado.
+3.3. Características del potencial impacto
+La actividad de almacenamiento logístico a la que se dedica la entidad, no se considera dentro de las especialmente
+nocivas para el medio ambiente al no realizar ninguna actividad de procesado o de producción, el lugar elegido forma
+parte de un territorio muy antropizado, que no contiene recursos naturales protegidos, por lo que, en principio, el
+proyecto puede ser compatible con la normativa de conservación de la naturaleza y protección del medio ambiente.
+No obstante, deberán tenerse en cuenta una serie de medidas adicionales para minimizar los potenciales impactos,
+sobre todo derivados de la posible contaminación del suelo, de las aguas subterráneas y de la atmósfera.
+La instalación logística se dedica al almacenamiento de productos químicos y de peróxidos orgánicos, por lo que dicha
+instalación, queda sujeta al cumplimiento de los requisitos establecidos en la Instrucción Técnica Complementaria
+MIE APQ-9, relativa al almacenamiento de peróxidos orgánicos y de materias autorreactivas, aprobada por el Real
+Decreto 656/2017, de 23 de junio, por el que se aprueba el Reglamento de Almacenamiento de Productos Químicos
+(RAPQ) y la instrucción técnica complementaria MIE APQ-9 «Almacenamiento de peróxidos orgánicos y de materias
+autorreactivas”.
+La parcela está dotada de energía eléctrica y de las infraestructuras mínimas para el funcionamiento de la actividad
+que viene desarrollando.
+La instalación no se encuentra incluida en espacios naturales protegidos ni zonas sensibles declaradas en aplicación
+de la Ley 9/1999, de 26 de mayo, de Conservación de la Naturaleza. Tampoco afecta a ninguno de los hábitats y
+elementos geomorfológicos de protección especial recogidos en el anexo I de la citada norma.
+Dado el carácter químico de los productos manejados, un derrame o vertido accidental podría provocar la afección
+al sistema hídrico y al medio ambiente. No obstante, la instalación cuenta con los sistemas de contención y medios
+preventivos necesarios para evitar dicha afección, garantizando la protección del medio.
+No existe afección a bienes patrimoniales y culturales, tampoco a montes públicos ni vías pecuarias.
+La actuación es compatible con la conservación de los recursos naturales y los bienes de dominio público, aunque
+será necesario garantizar el perfecto estado de los cubetos y sistemas de retención de derrames accidentales en el
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43853
+sector APQ, junto con un programa de mantenimiento de las mismas, de acuerdo a la normativa vigente y garantizar
+que las aguas pluviales no entran en contacto con posibles derrames.
+Con respecto al ruido, el funcionamiento de la maquinaria utilizada para el funcionamiento de empresa, debe
+adaptarse a las especificaciones de la Ley 37/2003 de Ruido. La maquinaria utilizada deberá haber pasado las
+correspondientes y obligatorias Inspecciones Técnicas, en especial las revisiones relativas a las emisiones de gases
+y ruidos.
+El almacenamiento se llevará a cabo íntegramente en el interior de la nave, controlando minuciosamente las
+condiciones de seguridad y los requisitos constructivos exigibles al edificio, de modo que se garantice el estricto
+cumplimiento de la normativa vigente en materia de almacenamiento de productos químicos.
+El documento ambiental justifica la solución propuesta (alternativa 1), como la opción más adecuada desde el punto
+de vista ambiental, técnico y socioeconómico.
+Respecto a la identificación, descripción, análisis y cuantificación de los efectos esperados derivados de la
+vulnerabilidad del proyecto ante riesgos de accidentes graves o de catástrofes, sobre el riesgo de que se produzcan
+dichos accidentes o catástrofes, y sobre los probables efectos adversos significativos sobre el medio ambiente, Los
+diferentes fenómenos que se van a estudiar son:
+Riesgo de inundación: El Miteco realizo cartografía que contiene las áreas definidas como Áreas con Riesgo Potencial
+Significativo de Inundación (Arpsi). Revisada dicha cartografía, se ha comprobado que el ámbito de actuación no se
+localiza en zonas con riesgo de inundación. Las áreas inundables más cercanas, se encuentran a más de 1,3 km de
+distancia, por lo que la probabilidad de riesgos por inundación se considera baja.
+Riesgo de terremoto: La intensidad asociada a terremotos en la zona de actuación es menor a VI, por lo que la
+probabilidad de sufrir daños por terremoto es baja.
+Riesgo de incendios forestales: La zona del proyecto no se encuentra en ninguna zona con riesgo de incendios, por
+tanto, la probabilidad de riesgo por incendios se considera bajo.
+Residuos o emisiones peligrosas: En base a la tipología de residuos y emisiones identificadas, y a las medidas
+preventivas y correctoras previstas, el riesgo de contaminación asociado a residuos o emisiones peligrosas se
+considera bajo.
+Cuarto. Medidas preventivas, correctoras o compensatorias para la integración ambiental del proyecto.
+Todas las medidas consideradas por el promotor en el documento ambiental para la protección de medio ambiente,
+se deberán cumplir en cada una de las fases del proyecto, complementadas con las que se expresan a continuación,
+teniendo en cuenta que en los casos en que pudieran existir discrepancias entre unas y otras, prevalecerán siempre
+las contenidas en la presente Resolución.
+4.1 Afección sobre áreas y recursos naturales protegidos, fauna y flora.
+La zona en la que se encuentra la explotación, no afecta a espacios naturales protegidos ni a zonas sensibles
+declaradas en aplicación de la Ley 9/1999, de 26 de mayo, de Conservación de la Naturaleza. Tampoco afecta a
+ninguno de los hábitats y elementos geomorfológicos de protección especial recogidos en el anexo I de la citada
+norma.
+Respecto al riesgo por incendios forestales, si el ámbito de actuación figura dentro de los polígonos clasificados como
+Zonas de Alto Riesgo de Incendio del Plan Especial de Emergencia por Incendios Forestales de Castilla-La Mancha
+(Infocam) (aprobado por Orden 187/2017, de 20 de octubre, de la Consejería de Hacienda y Administraciones
+Públicas), será necesario adoptar las actuaciones preventivas oportunas para garantizar la seguridad y prevenir
+incendios.
+El informe del agente medioambiental de fecha 25 de noviembre de 2026, indica que, se prevé la implantación
+de la actividad en una sección diferenciada de una nave industrial preexistente y actualmente en funcionamiento,
+destinada en la actualidad al almacenamiento logístico de mercancías no catalogadas como productos químicos.
+la superficie afectada por el proyecto dentro de esta instalación existente asciende aproximadamente a 1.500 m².
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43854
+Asimismo, se contempla la construcción de una nueva nave industrial anexa a la anterior y con una superficie
+es 400 m² aproximadamente y destinada a complementar las instalaciones vinculadas a la actividad proyectada.
+4.2 Protección del sistema hidrológico.
+El informe de fecha 9 de septiembre de 2026, de la Confederación Hidrográfica del Tajo (CHT), indica que existe el
+expediente EIA-0192/2023, con fecha 1 de junio de 2023, en el que se emitió informe sobre sugerencias relativas
+al impacto ambiental derivado del proyecto de “ampliación de actividad y reforma interior asociada para almacén de
+productos químicos en el módulo B3 Del establecimiento industrial” en el T.M. de Illescas (Toledo) promovido por FM
+Logistic Ibérica S.L.
+En el último informe emitido por la CHT, las indicaciones con respecto a los aprovechamientos de agua son las
+siguientes:
+Para realizar el abastecimiento de aguas directamente del dominio público hidráulico (aguas superficiales y/o
+subterráneas deberá disponer de un título concesional de aguas previo al empleo de las mismas, cuyo otorgamiento
+corresponde a esta Confederación y es a quién también deberá solicitarse.
+En caso de que se posea un título concesional en vigor y se pretendiese efectuar una variación de lo recogido en el,
+se indica que dicha variación requiere de autorización previa por parte de este Organismo.
+Queda prohibido con carácter general el vertido directo o indirecto de aguas y productos residuales susceptibles de
+contaminar las aguas continentales o cualquier otro elemento del dominio público hidráulico, salvo que se cuente
+con la previa autorización.
+En el supuesto que se empleen conducciones de redes de saneamiento, éstas deberán ser estancas, para evitar
+infiltración de las aguas residuales a las aguas subterráneas.
+La red de saneamiento se recomienda que sea separativa (red de saneamiento de aguas residuales separada de la
+red de drenaje de aguas pluviales).
+En relación al empleo de combustibles desde este Organismo se indica que todos los depósitos de combustibles
+y redes de distribución de los mismos, ya sean enterrados o aéreos, deberán ir debidamente sellados y estancos
+para evitar igualmente su infiltración a las aguas subterráneas. Estas instalaciones deben pasar periódicamente sus
+pruebas de estanqueidad. Lo mismo se ha de aplicar para todas las instalaciones de almacenamiento y distribución
+de otras sustancias susceptibles de contaminar el medio hídrico.
+En cuanto a la construcción de viales, se indica que en el paso de todos los cursos de agua y vaguadas por los
+caminos y viales que puedan verse afectados, se deberán respetar sus capacidades hidráulicas y no se llevará a
+cabo ninguna actuación que pueda afectar negativamente a la calidad de las aguas.
+Al respecto del movimiento de tierras y el drenaje, hay que tener en cuenta que un posible impacto sobre la hidrología
+puede proceder de la remoción de los materiales durante las fases de construcción y su posterior arrastre pluvial,
+provocando un incremento del aporte de sólidos a los cauces, por lo que se deben tomar medidas necesarias para
+evitarlo, por ejemplo, colocando barreras móviles para impedir dicho arrastre.
+Por otro lado, se indica que, con carácter general, todas aquellas zonas de la instalación en donde vayan a desarrollarse
+actividades susceptibles de contaminar las aguas superficiales o subterráneas, deberán de estar debidamente
+impermeabilizadas y además confinadas para evitar desbordamientos hacia zonas no impermeabilizadas, o en
+definitiva proceder de otras maneras tales que se evite dicha contaminación.
+Respecto al parque de maquinaria, a utilizar para la realización de las distintas unidades de obra, puede generar
+residuos líquidos peligrosos susceptibles de contaminación de aguas subterráneas y superficiales, como pueden
+ser aceites y otros compuestos. Se recomienda una gestión adecuada de estos residuos que evite la contaminación
+de las aguas.
+Se recomienda también que en la fase de construcción la ubicación del parque de maquinaria, instalaciones auxiliares
+y acopio de materiales se realice previa creación de solera impermeable en pendiente, con zanja de recogida para
+posibles vertidos de aceite de cambios, derrame de combustibles, grasas, etc. Estos derrames serán recogidos en
+bidones para s u posterior gestión correcta.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43855
+Por último, pudiera darse el caso de que, en su propiedad, observase la existencia de una captación de aguas
+(con infraestructura asociada o sin ella) que se encuentra carente de medidas de seguridad visibles o que esté
+abandonada. En consecuencia, deberá ejecutar inmediatamente medidas que garanticen la seguridad y eviten la
+ocurrencia de accidentes, así como ejecutar su clausura.
+4.3 Protección del suelo
+La entidad deberá solicitar a la Consejería de Desarrollo Sostenible, información sobre si la instalación y más
+concretamente la actividad que se desarrolla en el módulo B3 (almacenamiento de productos peligrosos) se
+encuentra recogida dentro del ámbito de la Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una
+economía circular, con respecto a la tramitación del Informe Preliminar de Situación de Suelos (IPSS).
+En caso de cualquier incidencia como derrame accidental de combustibles, lubricantes u otros productos químicos
+peligrosos, se actuará de forma que se limpie y restaure el suelo afectado, gestionando los restos a través de gestor
+autorizado.
+En cualquier caso, la instalación y otras infraestructuras anexas, deben estar impermeabilizadas con solera de
+hormigón, para evitar la contaminación de los suelos ante posibles derrames o vertidos.
+Las áreas de almacenamiento de productos químicos y peróxidos orgánicos y otras áreas por donde circulen
+dichos productos, o aquellas en las que se realice operaciones de mantenimiento de maquinaria y equipos deberán
+estar completamente aisladas de las redes de captación de aguas pluviales y suelo sin protección, garantizando la
+ausencia total de vertido o arrastre de contaminantes al medio.
+La zona de almacenamiento de productos químicos dispondrá de redes estancas e independientes de captación de
+derrames y fugas, realizadas en suelo hormigonado e impermeabilizado, quedando imposibilitada la conducción de
+dichos vertidos a la red de evacuación de aguas residuales, pluviales o sin protección. Deberán recogerse en uno o
+varios pozos estancos y en caso de accidente y el producto será entregado a un gestor autorizado.
+4.4 Gestión de residuos
+Los residuos generados, debidos a la actividad, independientemente de la clasificación de los mismos, estarán
+sujetos a lo dispuesto en la Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una economía circular.
+Dicha Ley 7/2022, en sus artículos 20 y 21, establece las obligaciones de los productores iniciales u otros poseedores
+de residuos, relativas a la gestión de sus residuos, así como las relativas al almacenamiento, mezcla, envasado
+y etiquetado de estos. En cuanto a la comunicación previa al inicio de las actividades de producción y gestión de
+residuos, el artículo 35 dispone los supuestos en que será necesario presentar una comunicación previa al inicio
+de sus actividades ante la autoridad competente de la comunidad autónoma donde estén ubicadas, las entidades
+o empresas. Asimismo, las personas físicas o jurídicas registradas y los productores iniciales que generen más de
+10 toneladas de residuos no peligrosos al año, dispondrán de un archivo electrónico donde se recojan, por orden
+cronológico, la cantidad, naturaleza y origen del residuo generado y demás condiciones que se establecen en el
+artículo 64, así como las obligaciones de información reguladas en los artículos 65 y 66, de dicha Ley.
+Los residuos peligrosos y no peligrosos generados en la actividad, se almacenarán en contenedores estancos
+debidamente etiquetados, hasta su recogida por un gestor autorizado y se dispondrán en un local ventilado y bien
+iluminado, tal y como se establece en la Orden 21/01/2003 de la Consejería de Agricultura y Medio Ambiente, por la
+que se regulan las normas técnicas específicas que deben cumplir los almacenes y las instalaciones de transferencia
+de residuos peligrosos y los artículos 13 y 14 del Real Decreto 833/1988, de 20 de julio, por el que se aprueba el
+Reglamento para la ejecución de la Ley 20/1986, Básica de Residuos Tóxicos y Peligrosos. Será necesario cumplir,
+el artículo 21 de la Ley 7/2022, relativo al almacenamiento, mezcla envasado y etiquetado de residuos en el lugar de
+producción, siendo la duración máxima de almacenamiento de residuos peligrosos de seis meses. Los recipientes o
+envases que contengan residuos peligrosos deberán estar etiquetados de forma clara y visible, legible e indeleble.
+Debe garantizarse una correcta gestión de estos residuos en la propia explotación mediante el manejo y
+almacenamiento en condiciones seguras y adecuadas a la normativa vigente.
+Los residuos de construcción y demolición generados durante el desarrollo de las reformas previstas, así como
+en las naves existentes se gestionarán conforme al Real Decreto 105/2008, de 1 de febrero, por el que se regula
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43856
+la producción y gestión de los residuos de construcción y demolición. Por lo tanto, serán entregados a un gestor
+autorizado.
+La zona de actuación deberá mantenerse limpia de residuos, el promotor deberá valorar la necesidad de instalar uno
+o varios puntos de recogida selectiva de los residuos generados como consecuencia del desarrollo de la actividad
+en contenedores, así como otro tipo de mobiliario urbano de recogida de residuos tipo papeleras separativas u otros
+similares.
+No se podrán realizar operaciones de mantenimiento de la maquinaria o vehículos sobre el terreno, sino que
+deberán llevarse a cabo en talleres autorizados. En su defecto, si fueran precisas operaciones de mantenimiento de
+maquinaria, se realizarán en zona habilitada para tal fin, los aceites usados, filtros, etc., generados se almacenarán
+en recipientes homologados y en condiciones controladas, sobre una superficie impermeabilizada, para su posterior
+entrega a un gestor autorizado. El promotor deberá estar inscrito en el Registro de Pequeños Productores de
+Residuos Peligrosos y presentar contrato con Gestor Autorizado.
+Todos aquellos residuos generados en la instalación y producidos como consecuencia de su actividad deberán ser
+gestionados siempre a través de gestor autorizado, mediante el establecimiento de un contrato de tratamiento con
+esté último.
+4.5 Protección de la salud humana
+Con el fin de garantizar unas condiciones adecuadas de seguridad, higiene y primeros auxilios para los trabajadores,
+la instalación dispondrá de duchas de emergencia y lavaojos en las zonas en las que se manipulen productos
+químicos peligrosos. Estos equipos se ubicarán en las inmediaciones de los puestos de trabajo, a una distancia
+adecuada, libres de obstáculos y debidamente señalizados, y cumplirán lo establecido en la normativa técnica
+aplicable.
+Se contemplan las medidas de prevención frente a posibles derrames accidentales de los productos químicos y
+además se dispone de un sistema de ventilación natural y permanente en dichos sectores de almacenamiento.
+El Servicio de Sanidad Ambiental, emite informe favorable, de fecha 10 de agosto de 2026, con las siguientes
+indicaciones:
+- Se cumplirán las condiciones de almacenamiento y requisitos específicos establecidos por el Reglamento de
+almacenamiento de productos químicos, así como en las fichas de datos de seguridad de cada producto.
+- En caso de que, entre los productos almacenados haya biocidas, deberá tenerse en cuenta lo dispuesto en la
+Orden de 23/3/2012, de la Consejería de Sanidad y Asuntos Sociales, del Registro Oficial de Establecimientos y
+Servicios Biocidas de Castilla-La Mancha.
+En general, se dispondrá de agua apta para el consumo humano para los trabajadores, según lo establecido en el
+Real Decreto 3/2023, de 10 de enero, por el que se establecen los criterios técnico-sanitarios de la calidad del agua
+de consumo, su control y suministro.
+El sistema de agua contra incendios deberá cumplir lo establecido en el Real Decreto 487/2022, de 21 de junio, por
+el que se establecen los requisitos sanitarios para la prevención y el control de la legionelosis.
+Deberán respetarse las condiciones de almacenamiento y manipulación requeridas para los productos químicos
+conforme a sus Fichas de Datos de Seguridad (FDS) y aquellas razonablemente previsibles para los productos
+cosméticos y de higiene personal.
+Al almacenar en estanterías metálicas, debe respetarse la capacidad de carga y altura máximas permitidas.
+Como condición general, el proyecto objeto del estudio deberá cumplir el Reglamento de Almacenamiento de
+productos químicos y sus instrucciones técnicas complementarias MIE APQ 0 a 10, aprobado por Real Decreto
+656/2017, de 23 de junio. En él se define las condiciones de seguridad de las instalaciones de almacenamiento,
+carga, descarga y trasiego de productos químicos peligrosos y la instrucción técnica complementaria MIE APQ-9
+«Almacenamiento de peróxidos orgánicos y de materias autorreactivas”.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43857
+Con respecto a las molestias debidas a los ruidos provocados por los motores y la maquinaria, se debe cumplir lo
+establecido en la Ley 37/2003, de 17 de noviembre, del Ruido.
+La maquinaria utilizada en el proceso productivo, deberá haber pasado las correspondientes y obligatorias
+Inspecciones Técnicas, en especial las revisiones referentes a las emisiones de gases y ruidos.
+4.6 Protección contra emisión de partículas a la atmósfera
+La actividad de almacenamiento de productos químicos se encuentra incluida en el catálogo de actividades
+potencialmente contaminadoras de la atmósfera, aprobado por el Real Decreto 100/2011, de 28 de enero, por el que se
+actualiza el catálogo de actividades potencialmente contaminadoras de la atmósfera y se establecen las disposiciones
+básicas para su aplicación. Concretamente, el almacenamiento de productos químicos inorgánicos líquidos o gaseosos
+con capacidad mayor o igual a 100 m³ y el almacenamiento de productos químicos orgánicos líquidos o gaseosos con
+capacidad mayor o igual a 100 m³, se encuentran en el grupo C (códigos 04 04 15 01 y 04 05 22 03), por lo que el
+promotor deberá realizar la notificación de la actividad a la Dirección General de Calidad Ambiental, según lo previsto
+en el artículo 13 de la Ley 34/2007, de 15 de noviembre, de calidad del aire y protección de la atmósfera.
+4.7 Protección del Patrimonio cultural, pecuario y forestal.
+El Servicio de Cultura de la Delegación Provincial de Educación, Cultura y Deportes de Toledo, con fecha 5 de
+agosto de 2026, informa favorablemente al proyecto, indicando que, en caso de aparición de restos materiales con
+valor cultural durante su ejecución, se deberá actuar conforme a la previsto en el artículo 52 de la Ley 4/2013, de 16
+de mayo, de Patrimonio Cultural de Castilla-La Mancha, debiendo comunicar el hallazgo en un plazo máximo de 48
+horas ante la Consejería competente en materia de Patrimonio Cultural. Este órgano determinará el carácter de los
+hallazgos y resolverá expresamente las medidas de protección de los mismos.
+Cualquier modificación del emplazamiento de las diversas infraestructuras ejecutadas deberá contar con el visado
+y la autorización previa de la Delegación Provincial de la Consejería de Educación, Cultura y Deportes de Toledo.
+A fin de facilitar los controles o inspecciones que puedan realizar tanto los técnicos de la Consejería de Educación,
+Cultura y Deportes, como los Cuerpos de Seguridad del Estado, deberá existir una copia del informe en la oficina
+de obra.
+No se prevé afección a montes públicos ni vías pecuarias.
+4.8 Adecuación urbanística y protección de infraestructuras.
+Al tratarse del almacenamiento de productos químicos, le será de aplicación el Real Decreto 656/2017, de 23 de
+junio, por el que se aprueba el Reglamento de Almacenamiento de Productos Químicos y sus Instrucciones Técnicas
+Complementarias MIE APQ 0 a 10.
+El Ayuntamiento de Illescas, emite certificado de compatibilidad urbanística de fecha 5 de febrero de 2026, donde
+se informa lo siguiente:
+La parcela con referencia catastral 9190714VK2399S0001MX, se encuentra situada en el Polígono Industrial
+Veredilla III, SUB CO 10. Esta parcela tiene asignado un uso Industrial Logístico según la cédula actual.
+De acuerdo con la Modificación Puntual Nº 12 del POM de Illescas, aprobada definitivamente mediante pleno del
+Ayuntamiento el 25 de julio del 19, que entre otras cosas modifica la ordenanza 6ª Industria -Almacén afectando
+entre otros al sector SUB CO 10 donde se encuentra situada la nave industrial objeto de este informe.
+De acuerdo con la Modificación Puntual Nº 12 del POM de Illescas, la ordenanza industrial para este sector dice lo
+siguiente:
+- SUB CO 10: Ordenanza industrial:
+- Definición de usos: Dentro del uso global industrial, se distinguen los siguientes usos pormenorizados:
+a) Uso Industrial Productivo (IP): comprende las actividades de producción de bienes propiamente dichas,
+destinadas a la obtención, reparación, elaboración, transformación o reutilización de productos industriales, así
+como el aprovechamiento, reparación o eliminación de residuos o subproductos.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43858
+b) Uso Industrial de Almacenaje (IA): comprende el depósito, guarda y distribución mayorista, tanto de los bienes
+producidos como de las materias primas necesarias para realizar el proceso productivo. Un uso específico es el de
+logística (IAL).
+- En función del tipo de implantación se distinguen dentro de estos usos pormenorizados los siguientes usos
+específicos: Industrial Logístico (IL): productivo logístico (IPL) e industrial de almacenaje logístico (IAL): orientado a
+la implantación de empresas en las que prime el suelo libre privado frente a la superficie edificable.
+De acuerdo con lo anteriormente expuesto, la parcela catastral 9190714VK2399S0001MX, el uso asignado a la
+parcela es el Industrial logístico que teniendo en cuenta la solicitud de compatibilidad de usos industrial de almacenaje
+(productos químicos en este caso) y la tabla de usos compatibles de este sector obtenida de la Modificación Puntual
+Nº 12, se concluye que el uso industrial almacenaje que se pretende, aparece como uso mayoritario en planta primer
+sótano y semisótano, planta baja y planta primera. Sería uso compatible para la planta segundo sótano y semisótano.
+El informe de la D.G. de Carreteras, de fecha 13 de julio de 2026, indica que, el ámbito del almacén de productos
+químicos se sitúa a una distancia superior a 150 m de las autovías CM-41 y CM-43, por lo que se sitúa fuera de las
+zonas de afección de la red de carreteras autonómica.
+En la documentación presentada, no se especifica el punto de acceso al proyecto. Pese a ello, se ha podido
+comprobar que la parcela donde se sitúa la instalación logística objeto de ampliación, forma parte del polígono
+industrial Veredilla III del municipio de Illescas, por lo que previsiblemente el acceso al recinto del almacén se realice
+por alguno de los viales interiores del polígono industrial.
+De acuerdo con lo anterior, cabe afirmar que no se produce ninguna afección por cambio de uso o nueva creación
+de los accesos existentes a la Red de Carreteras Autonómica.
+No obstante, si en un futuro se prevé realizar el acceso a través de la red de carretera autonómica, se debe solicitar
+autorización a esta Administración.
+Con respecto a la protección contra incendios, el almacén deberá contar con señalización y material de seguridad,
+además de otros estructurales y también deben de disponer de elementos tales como extintores, detectores de
+incendio, BIE, etc. cumpliendo con la normativa que señala el RD 314/2006, RD 656/2017 y RD 1254/1999.
+Instrucción técnica complementaria MIE APQ-9 «Almacenamiento de peróxidos orgánicos y de materias
+autorreactivas.
+En materia de protección civil y gestión de emergencias, y en el marco del Decreto 36/2013, de 4 de julio (por el que se
+regula la planificación de emergencias en Castilla-La Mancha y se aprueba la revisión del Platecam) y del Plan Especial
+de Protección Civil ante el Riesgo de Inundaciones en Castilla-La Mancha (Pricam) (aprobado por Orden 165/2020,
+de 14 de octubre), la identificación de dichas zonas inundables y del Arpsi, se requiere evaluar la vulnerabilidad de los
+elementos expuestos y asegurar la compatibilidad de los usos previstos con la prevención de riesgos naturales.
+En relación al Plan de Autoprotección, se hace referencia a la Norma Básica de Autoprotección (NBA) aprobada
+por Real Decreto 393/2007, de 23 de marzo, del Ministerio de Interior, por el que se aprueba la Norma Básica de
+Autoprotección de los centros, establecimientos y dependencias dedicados a actividades que puedan dar origen
+a situaciones de emergencia - Anexo I: Catálogo de Actividades. En dicho documento podrá determinarse, si se
+considera necesario, la elaboración de un Plan de Autoprotección, así como el resto de documentos necesarios para
+el otorgamiento de la licencia, permiso o autorización necesaria para el comienzo de la actividad. En la misma línea
+e intención, podrá consultarse la normativa sectorial que resulte de aplicación.
+Se menciona también, el Real Decreto 840/2015, de 21 de septiembre, por el que se aprueban medidas de control
+de los riesgos inherentes a los accidentes graves en los que intervengan sustancias peligrosas, por si fuese de
+aplicación.
+4.9 Plan de desmantelamiento.
+Una vez finalizada la actividad de forma permanente se retirarán todos los restos de material, residuos o líquidos
+sobrantes a gestores de residuos adecuados a la naturaleza de cada residuo, dejando el área de actuación en perfecto
+estado de limpieza. Será de obligado cumplimiento la Ley 7/2022 de 8 de abril, residuos y suelos contaminados, para
+una economía circular. El desmontaje deberá ponerse en conocimiento de la Delegación Provincial de Desarrollo
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43859
+Sostenible de Toledo, para lo que dispone de un año tras la finalización de la actividad. Asimismo, en caso de que
+la actividad sea traspasada o cambie de titular, también se deberá poner en conocimiento de esta Delegación
+Provincial.
+Quinto. Especificaciones para el seguimiento ambiental del proyecto.
+De acuerdo con el artículo 64 de la Ley 2/2020, de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha,
+corresponde al órgano sustantivo el seguimiento del cumplimiento del Informe de Impacto Ambiental.
+El promotor remitirá al órgano sustantivo un informe de seguimiento sobre el cumplimiento de las condiciones, o
+de las medidas correctoras y compensatorias establecidas, al menos uno anual. Este informe incluirá un listado
+de comprobación de las medidas previstas en el programa de vigilancia. Cada informe deberá estar suscritos
+conjuntamente por el promotor y el responsable del seguimiento y vigilancia ambiental del proyecto, y se presentarán
+ante el órgano ambiental entre el 1 de enero y el 31 de marzo del año siguiente al de la campaña de seguimiento
+efectuada.
+El programa de vigilancia ambiental y el listado de comprobación se harán públicos en la sede electrónica del órgano
+sustantivo.
+El órgano ambiental podrá recabar información y realizar las comprobaciones que considere necesarias para
+verificar el cumplimiento del condicionado del informe de impacto ambiental. De las inspecciones llevadas a cabo,
+podrán derivarse modificaciones de las actuaciones previstas, con el fin de lograr la consecución de los objetivos de
+la presente Resolución.
+Para llevar a cabo el programa de seguimiento y vigilancia el promotor deberá designar un responsable del mismo,
+que podrá ser personal interno o externo de la empresa promotora, y notificar su nombramiento tanto al órgano
+sustantivo como ambiental.
+Todas las actuaciones y mediciones que se realicen en aplicación del programa de vigilancia ambiental, deberán
+tener constancia escrita y gráfica mediante actas, lecturas, estadillos, fotografías y planos, de forma que permitan
+comprobar la correcta ejecución y cumplimiento de las condiciones establecidas, y la normativa vigente que le sea
+de aplicación. Esta documentación recogerá todos los datos desde el inicio de los trabajos de construcción estando
+a disposición de los órganos de inspección y vigilancia.
+El seguimiento y la vigilancia incidirán especialmente en los siguientes puntos:
+- Control de fugas por accidentes de productos químicos.
+- Control del correcto almacenamiento y gestión de residuos según normativa vigente.
+- Control del cumplimiento de las instrucciones técnicas de cada producto según lo establecido en el Reglamento de
+Almacenamiento de productos químicos y sus instrucciones técnicas complementarias MIE APQ 0 a 10, aprobado
+por Real Decreto 656/2017, de 23 de junio.
+- Control del cumplimiento de la instrucción técnica complementaria MIE APQ-9 «Almacenamiento de peróxidos
+orgánicos y de materias autorreactivas”.
+- Control de las anotaciones formuladas con respecto a los riesgos contemplados en el catálogo de riesgos de
+Protección Civil que afectan al término municipal donde se ubica la nave de almacenamiento y especialmente los
+aspectos relativos a medidas de autoprotección.
+- Control del cumplimiento del Plan de Autoprotección de la instalación, en su caso.
+- Control del cumplimiento de los parámetros de vertido a la red de saneamiento según las ordenanzas municipales.
+Sexto. Documentación adicional.
+El promotor de este proyecto deberá presentar la siguiente documentación ante el órgano sustantivo y la Delegación
+Provincial de Desarrollo Sostenible de Toledo:
+a) Antes del inicio de la actividad:
+- Comunicación de la ampliación al Servicio de industria de la Delegación de Desarrollo Sostenible de Toledo dando
+cumplimiento al Real Decreto 656/2017, de 23 de junio.
+- Plan de Autoprotección de la instalación, en su caso, en el que se recojan todos los posibles riesgos de la nave
+de almacenamiento, cumpliendo con lo que señala el RD 393/2007 sobre Planes de autoprotección y su redacción.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43860
+- Designación por parte del promotor de un responsable para el cumplimiento del plan de seguimiento y vigilancia
+ambiental del proyecto.
+b) En el primer trimestre de cada año, desde el inicio de la actividad y durante los cuatro primeros años de
+funcionamiento del proyecto: Informes sobre los controles y actuaciones en aplicación del plan de seguimiento y
+vigilancia ambiental.
+Séptimo. Conclusión.
+Como consecuencia del análisis realizado, esta Delegación Provincial de la Consejería de Desarrollo Sostenible
+de Toledo, en virtud del Decreto 6/2024, de 20 de febrero, por el que se modifica el Decreto 112/2023, en el que se
+establece la estructura orgánica y las competencias de la Consejería de Desarrollo Sostenible y en el ejercicio de
+las atribuciones conferidas por la Resolución de 24 de mayo de 2024, de la Dirección General de Calidad Ambiental,
+por la que se delegan competencias en materia de evaluación ambiental en las delegaciones provinciales de la
+Consejería de Desarrollo Sostenible, y conforme a la Ley 2/2020, de 7 de febrero, de Evaluación Ambiental de 7 de
+febrero, de Evaluación Ambiental de Castilla-La Mancha, resuelve que el proyecto ampliación de almacenamiento
+de productos químicos (APQ)” (Exp. S478-2026-TO-00206), no necesita someterse a una Evaluación de Impacto
+Ambiental Ordinaria por estimarse que no tiene efectos significativos en el medio ambiente, siempre que se cumplan
+las medidas ambientales y de seguimiento que propone el promotor y los requisitos ambientales que se desprenden
+del presente informe de impacto ambiental.
+Esta Resolución se hará pública a través del Diario Oficial de Castilla-La Mancha y de la sede electrónica de la
+Consejería de Desarrollo Sostenible (https://neva.jccm.es/nevia), tal y como establece el artículo 54.3 de la Ley
+2/2020, de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha.
+El presente Informe de Impacto Ambiental perderá su vigencia y cesará en la producción de los efectos que le son
+propios en el plazo máximo de cuatro años desde su publicación en el Diario Oficial de Castilla-La Mancha, salvo
+que se hubiera autorizado el proyecto y comenzado su ejecución, de acuerdo con el artículo 54.4 de la Ley 2/2020.
+El promotor podrá solicitar prorroga de vigencia antes de que transcurra el plazo de la misma, la cual se podrá
+conceder, en su caso, por dos años adicionales, contados a partir de la finalización del plazo inicial de vigencia, para
+lo cual se estará a lo marcado en el artículo 55 de la Ley 2/2020. En el caso de producirse la caducidad, el promotor
+deberá iniciar nuevamente el procedimiento de evaluación de impacto ambiental simplificada del proyecto.
+De conformidad con el artículo 55.5 de la Ley 2/2020, el presente informe de impacto ambiental no será objeto de
+recurso alguno sin perjuicio de los que pudieran proceder en vía administrativa o judicial frente al acto futuro de
+autorización del proyecto, en su caso.
+Por último, y de conformidad con el artículo 56 de la Ley 2/2020, el órgano sustantivo, en el plazo de quince días
+hábiles desde que adopte la decisión de autorizar o denegar el proyecto, remitirá al Diario Oficial de Castilla-La
+Mancha, un extracto del contenido de dicha decisión para su publicación. Asimismo, publicará en su sede electrónica
+la decisión sobre la autorización o denegación del proyecto y una referencia al Diario Oficial de Castilla-La Mancha
+en el que se ha publicado este Informe de Impacto Ambiental.
+Se adjunta anexo cartográfico.
+Toledo, 9 de diciembre de 2026
+El Director General de Calidad Ambiental
+P.D. (Resolución de 24/05/2024)
+El Delegado Provincial
+JOSÉ RUBÉN TORRES MORATALLA
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43861
+Anexo cartográfico
+1. Mapa nº 1: ortofoto ubicación proyecto.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43862
+2. Mapa nº 2: plano de superficie de la actuación inicial.
+3. Mapa nº 3: plano de la ampliación de la actuación.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43863
+4. Mapa nº 4: resultado actuaciones en la instalación

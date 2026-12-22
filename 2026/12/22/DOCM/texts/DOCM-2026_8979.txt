@@ -1,0 +1,560 @@
+AÑO XLV Núm. 244 22 de diciembre de 2026 43864
+III.- OTRAS DISPOSICIONES Y ACTOS
+Consejería de Desarrollo Sostenible
+Resolución de 10/12/2026, de la Delegación Provincial de Desarrollo Sostenible de Toledo, por la que se formula
+el informe de impacto ambiental del proyecto denominado: Proyecto de modificación de características de
+una concesión de aguas superficiales con destino a riego en el término municipal Villarejo de Montalbán
+(PRO-TO-23-3271), en el término municipal de Villarejo de Montalbán (Toledo), cuyos promotores son los
+herederos de Honorio de la Iglesia Campillo. [2026/8979]
+La Ley 2/2020, de 7 de febrero, de Evaluación Ambiental, en su artículo 6.2 concreta los proyectos que deben ser
+sometidos a Evaluación de Impacto Ambiental Simplificada por el órgano ambiental para determinar si tienen o no
+efectos significativos sobre el medio ambiente. En el caso de que no los tengan, no será necesario someterlos al
+procedimiento de Evaluación de Impacto Ambiental Ordinaria. Esta decisión debe ser motivada y pública, y se tiene
+que ajustar a los criterios establecidos en el anexo III de dicha Ley.
+La actuación pretendida se encuadra en el Anexo II de la Ley 2/2020, de 7 de febrero, de Evaluación Ambiental
+de Castilla-La Mancha, concretamente en el Grupo 1. Agricultura, silvicultura, acuicultura y ganadería, Apartado c)
+Proyectos de gestión de recursos hídricos para la agricultura, Punto 2.º Proyectos de transformación a regadío o de
+avenamiento de terrenos, cuando afecten a una superficie superior a 10 ha.
+1. Descripción del proyecto definido en la documentación aportada por los promotores.
+El proyecto tiene por objeto la modificación de características de la concesión preexistente de aguas superficiales
+(Ref. C-0288/1997) en regadío por goteo de 62,2486 ha de cultivo leñoso (olivar de las variedades Picual y Cornicabra
+dispuestas a marco de 8 m × 8 m) en el término municipal de Villarejo de Montalbán (Toledo).
+La actuación consiste esencialmente en la sustitución de la toma directa de aguas superficiales en el arroyo del
+Guijo por la captación de aguas subterráneas a través de dos sondeos ya existentes en la propia finca, alimentados
+mediante la instalación solar fotovoltaica preexistente. Con ello se reajusta el régimen de extracción, fijando un
+volumen máximo anual de 109.127,85 m³/año y un caudal máximo instantáneo continuo de 12 l/s, sin incrementar
+los aprovechamientos históricos de la explotación.
+La superficie objeto de riego se localiza en las siguientes parcelas:
+Polígono 5, Parcela 9: 29,8059 ha (Variedad Picual).
+Polígono 24, Parcela 5: 32,4427 ha (Variedad Cornicabra).
+Las características técnicas de las obras e instalaciones proyectadas son las siguientes:
+Captación y régimen concesional de aguas: La extracción hídrica se realiza a través de dos sondeos existentes
+ubicados en la Masa de Agua Subterránea Talavera (ES030MSBT030.015), entubados en PVC de 180 mm de
+diámetro interior y 230 mm de diámetro exterior y con una profundidad de 150 m cada uno, situados en las siguientes
+coordenadas UTM (ETRS89 Huso 30):
+Captación 1 (Sondeo 1): Polígono 5, Parcela 9 (X = 367.685, Y = 4.404.351), equipada con una electrobomba
+sumergida de 15 CV. Se trata de un sondeo de tubería de PVC de dimensiones 0,18 m de diámetro y 150 m de
+profundidad.
+Captación 2 (Sondeo 2): Polígono 24, Parcela 16 (X = 367.462, Y = 4.403.814), equipada con una electrobomba
+sumergida de 15 CV. Se trata de un sondeo de tubería de PVC de dimensiones 0,18 m. de diámetro y 150 m de
+profundidad.
+La actuación se ampara en la solicitud de modificación de características de la concesión preexistente expedida
+por la Confederación Hidrográfica del Tajo (Ref. concesional previa C-0288/1997, tramitándose la modificación y
+transferencia bajo la Ref. T-0119/2023), con un volumen total de 109.127,85 m³/año y caudal máximo instantáneo
+de 12 l/s.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43865
+Suministro eléctrico: el funcionamiento de las electrobombas de impulsión de los sondeos se realiza mediante una
+instalación solar fotovoltaica ya existente para autoconsumo agrícola con canalizaciones e infraestructuras eléctricas
+soterradas. El sistema opera de forma directa durante la campaña de riego sin requerir almacenamiento por baterías
+electroquímicas, tendidos aéreos adicionales ni conexión a la red general de distribución de energía eléctrica.
+Infraestructuras de almacenamiento (balsas) y equipos de reelevación: Para regular el almacenamiento del recurso
+extraído se dispone de una red distribuida de cuatro balsas de acumulación:
+Balsa nº 1.
+Se trata de una balsa hecha con materiales sueltos que almacena un volumen máximo de 6.319,10 m³, cuyas
+dimensiones del vaso son 54 m x 51 m x 3 m. Tiene un vallado perimetral con malla de simple torsión de 1,5 m de altura
+para evitar la entrada de personal ajeno a la explotación. Está ubicada en la Parcela 9 del Polígono 5 (X = 367.715, Y
+= 4.404.535).
+Balsa nº 2.
+Es una balsa hecha con materiales sueltos que almacena un volumen máximo de 2.600,93 m³, cuyas dimensiones
+del vaso son 47 m x 32 m x 3 m. Tiene un vallado perimetral con malla de simple torsión de 1,5 m de altura para
+evitar la entrada de personal ajeno a la explotación. Está ubicada en la Parcela 9 del Polígono 5 (X = 367.673, Y =
+4.404.489), conectada con la Balsa 1.
+Balsa nº 3.
+Se trata de una balsa hecha mediante excavación en roca madre de granito que almacena un volumen máximo de
+6.351,05 m³, cuyas dimensiones del vaso son 60 m x 53 m x 3 m. Carece de geomembrana de impermeabilización
+al ser impermeable la roca madre de granito. Está ubicada en la Parcela 5 del Polígono 24.
+Balsa nº 4.
+Se trata de una balsa ejecutada en una antigua cantera de mica, cuarzo y feldespato que almacena un volumen
+máximo de 65.951,20 m3. Las dimensiones del vaso aparecen en los planos adjuntos. Carece de geomembrana de
+impermeabilización al ser impermeable la roca madre de granito. Los promotores cuentan con instalación fotovoltaica
+para suministrar energía a las bombas de extracción de agua. Estas instalaciones ya se encuentran ejecutadas y
+están soterradas. Está ubicada en la Parcela 14 del Polígono 25 (X = 367.179, Y = 4.403.088), conectada con la
+balsa 3 mediante una bomba centrífuga horizontal de reelevación de 20 CV.
+Cabezal de riego y red de distribución: Las instalaciones de filtrado, fertirrigación y control se albergan en dos
+casetas/naves de bombeo independientes de dimensiones en planta de 10 m × 6 m, construidas en fábrica de
+ladrillo macizo, estructura IPE-100 y cubierta metálica (cabezal 1 en parcela 9 del polígono 5; cabezal 2 en parcela
+16 del polígono 24). Desde las casetas parte una red principal y secundaria de tuberías de PVC y polietileno (PE)
+enterradas en zanjas, con diámetros nominales entre 40 mm y 110 mm, que alimentan los portagoteros de gualdera
+con emisores integrados para el riego por goteo del olivar.
+Sistemas de control y medición de caudales: En las salidas de impulsión de las captaciones se dispone de contadores/
+caudalímetros totalizadores homologados con marcado de verificación primitiva, sin mecanismo de puesta a cero o
+cuenta regresiva, sujetos a la llevanza obligatoria del Libro de Control del Agua conforme a la Orden ARM/1312/2009,
+de 20 de mayo.
+La obra civil y los trabajos de montaje e instalación a ejecutar en el ámbito del proyecto comprenden las siguientes
+actuaciones:
+Actuaciones previas y acondicionamiento del terreno: Replanteo de las trazas de canalización sobre el terreno y
+balizamiento de las áreas de trabajo en las parcelas agrícolas. No se requiere la apertura de nuevos viales de acceso
+ni zonas de acopio exterior, realizándose el acopio temporal de materiales dentro de las parcelas de la finca agrícola.
+Acondicionamiento de cabezales de captación, casetas de bombeo y balsas: Aprovechamiento de la embocadura
+de los dos sondeos existentes (150 m de profundidad) sin necesidad de trabajos de perforación adicionales ni
+maquinaria pesada de sondeo. Construcción de dos casetas/naves de bombeo y filtrado de dimensiones en planta
+10 m × 6 m mediante fábrica de ladrillo macizo, estructura metálica IPE-100, cubierta de chapa y solera de hormigón
+HA-25/B/40/IIb (cabezal 1 en parcela 9 del polígono 5; cabezal 2 en parcela 16 del polígono 24). Acondicionamiento
+de las cuatro balsas de acumulación distribuidas en la finca e instalación de la bomba centrífuga de reelevación de
+20 CV entre las balsas 3 y 4. Interconexión de las electrobombas sumergidas de 15 CV con la instalación fotovoltaica
+preexistente en la finca, así como el montaje de los equipos de filtrado y fertirrigación en los cabezales.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43866
+Relleno de zanjas y restitución morfológica del suelo: Apertura y relleno inmediato de las zanjas para el soterramiento
+de la red de tuberías de PVC y polietileno (diámetros entre 40 mm y 110 mm) utilizando los propios materiales
+procedentes de la excavación previa, realizando la restitución del suelo de forma simultánea al avance de las
+obras para evitar procesos erosivos o alteración de la escorrentía. Las labores concluyen con la rápida nivelación y
+compactación del terreno para dejarlo en su estado agronómico original.
+Despliegue de la red de riego por goteo: Extendido manual de las mangueras portagoteros secundarias y terciarias
+sobre las alineaciones del cultivo de olivar (dispuesto a marco de 8 m × 8 m) y realización de pruebas de estanqueidad,
+presión y uniformidad de la red antes de su puesta en servicio.
+Alternativas:
+Alternativa Cero (no actuación): Descartada. Supondría no llevar a cabo la modificación de características de la
+concesión preexistente (Ref. C-0288/1997), manteniendo la toma superficial directa en el arroyo del Guijo o el
+régimen de secano/incertidumbre hídrica sobre las parcelas objeto de actuación (62,2486 ha). Si bien esta opción
+no generaría nuevas actuaciones, se descarta por cuanto mantendría la presión sobre el cauce estival del arroyo del
+Guijo, presentaría menor eficiencia hídrica e incidiría desfavorablemente desde el punto de vista socioeconómico
+al privar a la plantación de leñosos (olivar de las variedades Picual y Cornicabra) de un riego de apoyo localizado,
+comprometiendo la estabilidad de las producciones agrícolas y la viabilidad de la explotación.
+Alternativa Seleccionada (Sustitución de la toma superficial por dos sondeos subterráneos existentes e hidráulica
+por goteo): Consiste en modificar las características del aprovechamiento sustituyendo la captación en el arroyo
+del Guijo por dos sondeos subterráneos existentes (de 150 m de profundidad y entubados en PVC de 180 mm de
+diámetro interior), ubicados en la Parcela 9 del Polígono 5 (Sondeo 1) y en la Parcela 16 del Polígono 24 (Sondeo 2),
+apoyados en una red de cuatro balsas de regulación y en la instalación solar fotovoltaica preexistente en la finca para
+el abastecimiento energético de los bombeos. Esta alternativa permite el regadío por goteo de 62,2486 ha de olivar
+en Villarejo de Montalbán con un volumen máximo anual de 109.127,85 m³/año y un caudal máximo instantáneo de
+12 l/s. Los promotores justifican esta opción por cuanto optimiza infraestructuras previamente ejecutadas en la finca
+sin requerir nuevas perforaciones, elimina totalmente la extracción sobre el cauce superficial del arroyo del Guijo,
+adopta el sistema de riego por goteo de máxima eficiencia hídrica, discurre las canalizaciones soterradas por fincas
+de su propiedad y anula emisiones contaminantes al emplear energía solar fotovoltaica.
+Alternativa de otros sistemas de riego (Gravedad o Aspersión): Descartada. Se evalúa la posibilidad de aplicar el agua
+mediante riego por gravedad o por aspersión. Se descartan ambas opciones por su reducida eficiencia en el uso del
+recurso hídrico, mayor consumo energético, incompatibilidad con el marco de plantación del olivar (8 m × 8 m) y elevado
+riesgo de favorecer el desarrollo de enfermedades criptogámicas/fúngicas en el olivo al humedecer la cubierta foliar.
+Conclusión del análisis de alternativas: Se concluye que la alternativa seleccionada resulta la más favorable desde
+el punto de vista técnico, económico y ambiental, al aprovechar las captaciones subterráneas por sondeo y las
+balsas existentes dentro de la propia finca agrícola, eliminar la extracción del cauce del arroyo del Guijo, utilizar un
+sistema de riego por goteo de alta eficiencia accionado por energía solar limpia y garantizar la viabilidad agronómica
+del olivar de forma sostenible.
+2. Tramitación y consultas.
+El 21/09/2023, se recibe en el Servicio de Medio Ambiente de Toledo (actual Servicio de Calidad Ambiental), la
+solicitud de inicio del procedimiento de Evaluación de Impacto Ambiental Simplificada y el documento ambiental del
+proyecto, dando cumplimiento al artículo 52 de la Ley 2/2020, de 7 de febrero, de Evaluación Ambiental de Castilla-La
+Mancha, así como la copia del resguardo de la tasa correspondiente según la Ley 9/2012 de 29 de noviembre, de
+tasas y precios públicos de Castilla-La Mancha y otras medidas tributarias. El proyecto se denomina “Proyecto de
+modificación de características de una concesión de aguas superficiales con destino a riego en el T.M. Villarejo de
+Montalbán (Toledo)”, Exp. PRO-TO-23-3271, situado en el término municipal de Villarejo de Montalbán (Toledo) y
+cuyos promotores son los Herederos de Honorio de la Iglesia Campillo.
+El 26/12/2023 se envían consultas a las siguientes administraciones y personas interesadas (respuestas recibidas
+de los marcados con asterisco, *):
+Acmaden - Ecologistas en Acción de Toledo.
+Agrupación naturalista Esparvel de Toledo.
+Asociación ecologista Ardeidas.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43867
+Asociación nacional Micorriza.
+Asociación Toledo Aire Limpio.
+Ayuntamiento de Villarejo de Montalbán. *
+Confederación Hidrográfica del Tajo. *
+Consejería de Desarrollo Sostenible - Servicio de Prevención e Impacto Ambiental.
+Delegación provincial de Agricultura, Ganadería y Desarrollo Rural de Toledo - Servicio de Medio Rural.
+Delegación provincial de Desarrollo Sostenible de Toledo - Servicio de Medio Natural. *
+Delegación provincial de Desarrollo Sostenible de Toledo - Unidad coordinación prov. Agentes Medioambientales. *
+Delegación provincial de Educación, Cultura y Deportes de Toledo - Servicio de Cultura de Toledo. *
+Fundación 2001-Global Nature.
+Servicio provincial Agencia del Agua de CLM TO.
+Sociedad Española de Ornitología (SEO Birdlife).
+WWF/Adena - España (Madrid).
+Una vez realizadas las consultas, conforme al artículo 53 de la Ley 2/2020, de 7 de febrero, de Evaluación Ambiental
+de Castilla-La Mancha, y transcurrido el plazo sin haber recibido respuesta de los organismos no señalados con
+asterisco (“*”), este órgano ambiental cuenta con elementos de juicio suficientes para resolver, al tener este
+expediente los informes oportunos más relevantes, entre los que destacan:
+El Servicio de Cultura de la Delegación Provincial de Educación, Cultura y Deportes de Toledo emite informe sectorial
+favorable con fecha de firma 03/01/2024 (Exp. 233006), sujetando la actuación al cumplimiento del protocolo
+legalmente establecido para el caso de hallazgos casuales de restos arqueológicos o paleontológicos.
+La Confederación Hidrográfica del Tajo emite informe sectorial con fecha de firma 18/01/2024 (Ref. EIA-0019/2024).
+Informa la compatibilidad con la planificación hidrológica al tramitarse la modificación concesional (expedientes
+C-0288/1997 y T-0119/2023) sin incremento del volumen de agua ni del caudal autorizado, sujetando el desarrollo de
+la actuación al cumplimiento de los condicionantes exigidos en materia de concesión de aguas, control volumétrico
+del aprovechamiento y protección del Dominio Público Hidráulico y de las aguas subterráneas.
+El 15/03/2024 se firma el informe del Servicio de Medio Natural de Toledo, el cual indica que la modificación de la
+concesión de riego en Villarejo de Montalbán, ya ejecutada, podría ser compatible ambientalmente, pero detecta
+deficiencias en el estudio de impacto ambiental, especialmente por la falta de análisis de la vegetación, fauna y
+funcionamiento hidrogeológico del entorno. Además, advierte de posibles afecciones al arroyo del Guijo y a especies
+protegidas como el lince ibérico, por lo que solicita un estudio hidrogeológico y medidas para evitar el ahogamiento
+de fauna en las balsas antes de emitir un informe definitivo.
+El 09/04/2025 se notifica a los promotores una solicitud de información complementaria, a raíz de las demandas
+hechas por parte del Servicio de Medio Natural de Toledo.
+El 25/04/2025 los promotores comunican al Servicio de Calidad Ambiental de Toledo que la información solicitada se
+está elaborando. Los promotores solicitan al Servicio de Calidad Ambiental de Toledo una prórroga para comunicar
+la información solicitada.
+El 23/07/2025 los promotores adjuntan la información complementaria solicitada para el proyecto con expediente
+PRO-TO-23-3271 y solicitan que se tenga por presentada la información complementaria solicitada y se continúe
+con el expediente.
+A raíz de la información complementaria aportada por los promotores, el Servicio de Medio Natural de Toledo firma
+informe con fecha 14/04/2026 tras revisar la documentación adicional aportada. Emite informe favorable condicionado
+a la correcta implantación de medidas anti-ahogamiento para la fauna en las balsas artificiales, cuyo diseño deberá
+ser previamente validado por el Servicio de Medio Natural de Toledo.
+El 04/09/2026 se notifica al Ayuntamiento de Villarejo de Montalbán sobre la necesidad de un informe sobre la
+compatibilidad del proyecto con el planeamiento urbanístico, así como un informe de afección socioeconómica del
+proyecto y sus efectos sinérgicos con otros proyectos, con indicación de otras actividades relevantes del municipio
+que pudieran verse afectadas.
+El 16/09/2026 se recibe el certificado de compatibilidad urbanística del Ayuntamiento de Villarejo de Montalbán
+donde se concluye que el proyecto de legalización es compatible inicialmente con el planeamiento urbanístico
+municipal.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43868
+El 16/10/2026 se recibió informe de la Unidad Coordinadora Prov. Agentes medioambientales. Deleg. Prov. de la
+Consejería de Desarrollo Sostenible en Toledo en el que principalmente se indica que la situación actual del proyecto
+es que está ejecutado.
+De conformidad con el artículo 82 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las
+Administraciones Públicas, con fecha 24/11/2026 se procede a dar traslado de todos estos informes recibidos a los
+promotores para su conocimiento y para la presentación de las alegaciones o aclaraciones que estimen oportunas.
+Los promotores mediante registro con fecha 24/11/2026 comunican al Servicio de Calidad Ambiental de Toledo que
+habiendo recibido notificación acerca de presentar alegaciones sobre el expediente PRO-TO-23-3271 desestiman
+la opción de presentar alegaciones al estar de acuerdo con los informes emitidos por los organismos implicados.
+Las alegaciones de las administraciones consultadas están incorporadas en el apartado correspondiente a las
+medidas preventivas y correctoras de este informe.
+3. Análisis según los criterios del anexo III de la Ley 2/2020.
+Una vez analizada la documentación que obra en el expediente, y considerando las respuestas recibidas a las
+consultas practicadas, se realiza el siguiente análisis, según los criterios recogidos en el anexo III de la Ley 2/2020,
+de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha, para determinar si el proyecto tiene efectos
+significativos sobre el medio ambiente y, por tanto, si debe someterse a una Evaluación de Impacto Ambiental
+Ordinaria, según lo previsto en la Sección 1.ª del Capítulo II del Título II de dicha Ley.
+3.1. Características del proyecto.
+Las características básicas del proyecto se han descrito en el apartado 1 del presente Informe. Se trata de una
+modificación de características del aprovechamiento, ya que se modifica el número de captaciones (pasando de
+una captación en el arroyo a 2 sondeos de los cuales no se ejecutan nuevas perforaciones ni modificación de sus
+embocaduras), su ubicación, la potencia instalada, la superficie de riego y, por consiguiente, la dotación, el volumen
+y el caudal. Por estos motivos, se deberá cambiar la concesión existente, adaptándola a las condiciones actuales
+que se justifican en el presente proyecto.
+Las parcelas que componen la finca tienen una superficie de 154,8568 ha, afectando la modificación de la concesión
+solo a 62,2486 ha.
+Existe una captación en el arroyo El Guijo que ya no se utiliza. En la actualidad, se utilizan 2 sondeos, uno situado
+en la parcela 9 del polígono 5 del T. M. Villarejo de Montalbán (Toledo) y el de la parcela 16 del polígono 24 del T.
+M. Villarejo de Montalbán (Toledo).
+Desde estos sondeos se llenan 4 balsas situadas en las parcelas: 9 del polígono 5 del T. M. Villarejo de Montalbán
+(Toledo), 5 del polígono 24 del T. M. Villarejo de Montalbán (Toledo) y 14 del polígono 25 del T. M. Villarejo de
+Montalbán (Toledo). La balsa nº 1 almacena un volumen máximo de 6.319,10 m³, la balsa nº 2 almacena un volumen
+máximo de 2.600,93 m³, la balsa nº 3 almacena un volumen máximo de 6.351,05 m³ y la balsa nº 4 almacena un
+volumen máximo de 65.951,20 m³. Desde estas se abastece el sistema de riego que suministra agua a los olivos.
+Existe una casa de labor y 2 casetas de bombeo que se usan para albergar el cabezal de filtrado y el equipo de
+fertirrigación. Por otra parte, la finca tiene un vallado perimetral de malla ganadera permeable a la fauna de 1,5 m
+con postes metálicos cada 5 m.
+La Confederación Hidrográfica del Tajo indica en su informe de 18/01/2024 que se han detectado los siguientes
+expedientes relacionados con el asunto de referencia:
+C-0288/1997: relativo a la concesión de un aprovechamiento de aguas superficiales a derivar del arroyo El Guijo,
+con destino a riego en el TM de Villarejo de Montalbán (Toledo). Cuenta con resolución de 15 de febrero de 2000 de
+otorgamiento a nombre de D. Honorio de la Iglesia Campillo.
+T-0119/2023: relativo a la transferencia de un aprovechamiento de aguas solicitada por Teresa López Magán y otros
+(Herederos del Honorio de la Iglesia Campillo). Actualmente, el mencionado expediente se encuentra en tramitación
+en la Confederación.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43869
+Respecto a la concesión existente, con número de referencia C-0288/1997, se especifica que “se modifica el número
+de captaciones (pasando de una captación en el arroyo a dos sondeos), su ubicación, la potencia instalada, la
+superficie de riego y, por consiguiente, la dotación, el volumen y el caudal. Por estos motivos, se deberá cambiar la
+concesión existente”.
+Se mantiene el sistema de riego en las parcelas de goteo. La explotación anterior utilizaba 10.472,15 m³ más que
+ahora, quedando actualmente un volumen total anual de 109.127,85 m³/año y un caudal de 12 l/s.
+Sistema de bombeo, regulación y suministro eléctrico: Equipos de impulsión sumergidos en los sondeos, red de
+balsas de acumulación y bomba de reelevación interconectada, alimentados íntegramente mediante la instalación
+solar fotovoltaica preexistente en la finca (con canalizaciones soterradas, sin almacenamiento por baterías
+electroquímicas ni líneas eléctricas aéreas) y dotados de contadores volumétricos homologados.
+Casetas de riego y red de distribución por goteo: Casetas de obra de pequeña entidad para albergar los cabezales
+de filtrado y fertirrigación, conducciones generales y secundarias soterradas en zanja y ramales portagoteros para
+riego localizado por goteo en la plantación de olivar.
+Acumulación con otros proyectos y sinergias: hay otros proyectos de cultivos con riegos a distancias menores de
+4 km. No obstante, al tratarse de una actuación ejecutada sobre una finca agrícola ya, aprovechando la instalación
+solar preexistente, con trazados soterrados y sustituyendo la toma en el arroyo del Guijo por sondeos con reducción
+del volumen concesional anual y del caudal instantáneo, la actuación no generaría acumulación de impactos ni
+efectos sinérgicos negativos.
+3.2. Ubicación del proyecto.
+El proyecto se localiza en el término municipal de Villarejo de Montalbán (Toledo). Las parcelas objeto de estudio, se
+sitúan en el centro y este del T.M. de Villarejo de Montalbán, en los parajes “Las Malatas”, “Las Arenas”, “Los Cantos”
+y “Las Boquillas”. El entorno se caracteriza por una matriz agraria dominada por el cultivo de regadío de leñosos
+(olivar de las variedades Picual y Cornicabra) en mosaico con pastizales, monte bajo y matorral mediterráneo. Hay
+también cereal en régimen de secano.
+En lo referente a zonas protegidas recogidas oficialmente en el PHT 2023-2027, las parcelas se encuentran dentro
+de la zona vulnerable a la Contaminación por Nitratos “Madrid-Talavera-Tiétar- ES030_ZVULES42_5”.
+En cuanto a aguas superficiales, según la cartografía consultada (visor cartográfico de la Confederación Hidrográfica
+del Tajo: http://visor.chtajo.es/VisorCHT/), la zona de actuación intercepta el barranco del Soldado y, posiblemente,
+el arroyo del Mimbre, y se encuentra cerca del arroyo del Herrero. La red de escorrentía superficial más próxima
+corresponde al arroyo del Guijo (afluente del río Cedena).
+En relación con las aguas subterráneas, la parcela situada más al norte se asienta sobre la masa de agua subterránea
+“Talavera - ES030MSBT030.015”.
+Desde el punto de vista de la biodiversidad, la actuación se desarrolla sobre terrenos agrícolas consolidados de
+olivar, respetando las manchas colindantes de encinares (hábitat 9340) y matorral termomediterráneo (hábitat
+5330). En cuanto a la fauna, el ámbito se sitúa en área crítica de águila imperial ibérica (Aquila adalberti) y en zona
+de dispersión de águila imperial ibérica y águila perdicera (Aquila fasciata). El Servicio de Medio Natural de Toledo
+en su informe de 15/03/2024 indica que el proyecto se localiza en una zona dominada por berrocales mediterráneos.
+Existe constancia de lince ibérico, cigüeña negra y águila imperial ibérica. Las captaciones se encuentran a 1,3
+kilómetros del ZEC “Ríos de la margen izquierda del Tajo y berrocales del Tajo”.
+El Ayuntamiento de Villarejo de Montalbán indica en su informe de 04/09/2026 que las parcelas catastrales afectadas
+por el mismo están calificadas de suelo no urbanizable de reserva.
+3.3. Características del potencial impacto.
+El Servicio de Medio Natural de Toledo en su primer informe de 15/03/2024 indica la posibilidad de que las extracciones
+puedan afectar negativamente al agua que circula por el arroyo del Guijo, afluente del río Cedena (Red Natura).
+Se podría haber condicionado la alimentación del arroyo a partir del acuífero colgado desde el que se extrae el
+agua. Además, en este arroyo existen hábitats protegidos como el tamujar. Por ello, el Servicio de Medio Natural de
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43870
+Toledo solicitó a los promotores un análisis hidrogeológico que determine si el arroyo Guijo y la vegetación y hábitats
+asociados podrían verse afectados por las perforaciones. No obstante, el estudio de caracterización hidrogeológica
+registrado en 23/07/2025 indica que la sustitución del punto de captación superficial por extracciones subterráneas
+no altera los caudales ni la vegetación de ribera de dicho cauce. En concreto, desde el punto de vista hidrogeológico
+la formación que constituyen acuífero para los sondeos mencionados es la intrusión granítica presente en la zona
+de estudio. Una vez analizada la estratigrafía, geología y topografía de la zona, y considerando las características
+del horizonte superior del suelo, se concluye que el sistema de riego por goteo no genera procesos erosivos. Esto
+se debe a que el agua se aplica de forma localizada directamente en el bulbo húmedo mediante emisores o goteros,
+lo cual elimina la escorrentía superficial y reduce la posibilidad de erosión a niveles despreciables o nulos.
+En cuanto a la fertilización de la planta, según el estudio hidrogeológico presentado por los promotores esta
+fertilización se realizará mediante un sistema de fertirrigación, es decir, se inyectará el fertilizante en el agua de
+riego y se aplicará a la planta de forma localizada a través de los goteros. La aplicación del fertilizante se localiza
+en el bulbo húmedo del gotero, de esta forma, se evita una posible contaminación o eutrofización de las aguas
+subterráneas directamente o bien por contaminación difusa a acuíferos y cursos de agua, en particular el Arroyo
+Guijo. Según el estudio hidrogeológico, se añadirá el abono que dicte el fabricante y siguiendo el Código de Buenas
+Prácticas Agrarias (Resolución 24/09/98 de la Dirección General de Producción Agraria). En las operaciones de
+abonado se utilizarán los fertilizantes especificados en el Real Decreto 824/2005, de 8 de julio.
+Dada la geometría de los elementos hidráulicos, río y acuífero, el estudio extrae que la conexión de estos no es
+directa, con lo que la extracción de agua por los sondeos no afectaría de forma directa al cauce del arroyo Guijo.
+Por otra parte, el Servicio de Medio Natural de Toledo en su primer informe de 15/03/2024 indicaba que las balsas
+artificiales de agua podrían suponer un peligro de ahogamiento para la fauna, especialmente para lince ibérico o
+águila imperial. Por ello, demanda una propuesta de medidas que impidan el ahogamiento de fauna en las balsas
+artificiales.
+4. Medidas preventivas, correctoras o compensatorias para la integración ambiental del proyecto.
+Sin perjuicio de las medidas preventivas y correctoras contempladas por los promotores del proyecto en el documento
+ambiental, las cuales se consideran vinculantes con el contenido del presente Informe, y considerando las respuestas
+recibidas a las consultas realizadas, se formulan las siguientes medidas adicionales de protección, tratándose de
+condiciones que deberán incorporarse en la correspondiente autorización emitida por el órgano sustantivo.
+Los promotores deberán adoptar las medidas que se indican a continuación, además de los condicionantes
+ambientales incluidos en el Documento Ambiental presentado, siempre que no se opongan a lo establecido en el
+presente Informe de Impacto Ambiental.
+Se informará a todo el personal implicado en la realización de las obras, del contenido del presente Informe de
+Impacto Ambiental, de manera que se ponga en su conocimiento las medidas que deben adoptarse a la hora de
+realizar los trabajos.
+4.1. Protección de los recursos naturales de la zona.
+Teniendo en cuenta la información obrante en el expediente y considerando que el proyecto se localiza fuera de
+espacios integrados en la Red Natura 2000 y fuera del Dominio Público Hidráulico, en un entorno agrícola sobre
+parcelas dedicadas al cultivo de leñosos encuadrado dentro de área crítica de águila imperial ibérica y en zona
+de dispersión de águila imperial ibérica y águila perdicera, se establecen las siguientes medidas de obligado
+cumplimiento para la conservación de la flora, la fauna y el suelo.
+Respecto a las medidas anti-ahogamiento en las balsas, los promotores indican en la información complementaria
+registrada con fecha 23/07/2025 que la balsa contará con un vallado perimetral compuesto por una malla de simple
+torsión de 2 m de altura, diseñada para garantizar la seguridad y delimitación del área e impedir el acceso de la fauna
+y personal ajeno a la explotación. Además, en todo el perímetro, se instalará, además, una malla electrosoldada de
+0,5 m de altura introducida en el suelo con hormigón para evitar posibles “gateras”. Esta malla irá cementada al suelo
+para evitar la apertura de ésta por la zona inferior. La estructura del vallado estará constituida por postes de acero
+galvanizado fijados al suelo cada 5 m mediante cimentación adecuada, proporcionando estabilidad y resistencia a
+las condiciones ambientales. La malla será instalada con una tensión óptima para evitar deformaciones y garantizar
+su funcionalidad a lo largo del tiempo. Además, se establecerá un acceso controlado para permitir el mantenimiento
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43871
+y la inspección del recinto. Para evitar la muerte de fauna en caso de caer en el interior de la balsa y que no puedan
+salir ya sea volando o por el deslizamiento de la lámina de PVC, se instalarán, flotando en el agua, estructuras de
+madera, tipo “pallets” y ruedas de coche. Éstas últimas en el contorno de la orilla a nivel de agua. Con la instalación
+de estos objetos, se evitará la muerte por ahogamiento de fauna.
+El Servicio de Medio Natural en su informe de 15/04/2026 indica que la propuesta de las medidas si bien se
+consideran adecuadas no está lo suficientemente descritas, sobre todo a los sistemas de escape de las balsas
+artificiales. Por ello, los promotores deberán recibir el visto bueno del Servicio de Medio Natural de Toledo antes de
+la autorización del órgano sustantivo en cuanto al sistema seleccionado, sus características y el número por cada
+una de las balsas artificiales. Una vez instalados se deberá certificar su colocación en el PVA. Además, el vallado
+perimetral deberá contar con malla gallinera en los primeros 70 cm desde el suelo. Los promotores deberán avisar
+al agente medioambiental de la fecha de inicio de la instalación de los dispositivos, así como de su finalización.
+Desde el Servicio de Calidad Ambiental indicamos que de manera adicional los taludes de las balsas deberán
+revegetarse por hidrosiembra con especies de herbáceas propias de la zona como medida anti-erosión.
+4.2. Protección del sistema hidrológico e hidrogeológico y del suelo.
+Con el fin de garantizar la integridad del Dominio Público Hidráulico (DPH), la preservación de los cauces y la
+protección cuantitativa y cualitativa de las masas de agua subterráneas, se estará a lo dispuesto en el informe
+ambiental emitido por la Confederación Hidrográfica del Tajo con fecha 18/01/2024, observando estrictamente las
+siguientes prescripciones técnicas de obligado cumplimiento:
+Obtener previamente la modificación de características de la concesión de aguas, ya que se sustituyen las
+captaciones superficiales por dos sondeos y se modifican superficie, caudal y volumen de riego. No podrá utilizarse
+el agua bajo las nuevas condiciones sin la autorización correspondiente de la Confederación.
+Solicitar autorización para cualquier actuación en Dominio Público Hidráulico o Zona de Policía, respetando además
+la zona de servidumbre de 5 metros y las limitaciones establecidas por la normativa de aguas.
+Disponer de autorización previa para cualquier vertido al dominio público hidráulico. Cuando sea posible, las aguas
+residuales deberán conectarse a la red general de saneamiento. Si ello no es viable, deberán tratarse adecuadamente
+y obtener la correspondiente autorización de vertido.
+En materia de cultivos y protección de cauces, si no existe vegetación de ribera natural deberá implantarse y
+mantenerse una franja de al menos 5 metros con especies autóctonas junto al cauce. Además, no se permitirá el
+uso de estiércoles líquidos ni herbicidas en el dominio público hidráulico.
+Respecto al uso de fitosanitarios, deberán aplicarse las medidas del Real Decreto 1311/2012, destacando evitar
+la contaminación difusa de las masas de agua, mantener una banda de seguridad mínima de 5 metros respecto
+a aguas superficiales, evitar tratamientos con viento superior a 3 m/s y establecer una distancia mínima de 50
+metros respecto a captaciones de agua para consumo humano. Asimismo, se deberán cumplir las consideraciones
+incluidas en el Real Decreto 1311/2012, de 14 de septiembre, por el que se establece el marco de actuación para
+conseguir un uso sostenible de los productos fitosanitarios, entre las que se encuentran que cuando se apliquen
+productos fitosanitarios se tomarán las medidas necesarias para evitar la contaminación difusa de las masas de
+agua, recurriendo en la medida de lo posible a técnicas que permitan prevenir dicha contaminación y reduciendo,
+también en la medida de lo posible, las aplicaciones en superficies muy permeables.
+De acuerdo con el Real Decreto 1051/2022 sobre nutrición sostenible de los suelos agrarios, deberá elaborarse
+y aplicarse un plan de abonado, así como disponer de asesoramiento técnico en fertilización al encontrarse la
+explotación dentro de una zona vulnerable a la contaminación por nitratos. La gestión de la fertilización deberá
+ajustarse estrictamente a la normativa vigente. Los aportes de nutrientes deberán adecuarse a las necesidades
+reales del cultivo, evitando excesos que puedan producir lixiviación de nitratos hacia las aguas subterráneas.
+Deberán tenerse especialmente en cuenta las prescripciones establecidas en el Real Decreto 1051/2022, por el
+que se establecen normas para la nutrición sostenible en los suelos agrarios; y el Real Decreto 47/2022, de 18
+de enero, sobre protección de las aguas contra la contaminación difusa producida por los nitratos procedentes
+de fuentes agrarias. Se insiste en la necesidad de aplicar los criterios de cálculo de necesidades nutricionales del
+cultivo previstos en dicha normativa para contribuir al cumplimiento de los objetivos ambientales de las masas de
+agua (anexo III del RD 1051/2022).
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43872
+Los depósitos de combustible, instalaciones de almacenamiento y redes asociadas deberán ser estancos y sometidos
+a controles periódicos, evitando cualquier riesgo de contaminación de aguas superficiales o subterráneas.
+Los sondeos deberán ejecutarse con medidas específicas de protección de las aguas subterráneas, permaneciendo
+vallados y tapados durante toda su vida útil, y las balsas asociadas deberán impermeabilizarse y restaurarse una
+vez finalizados los trabajos.
+4.3. Patrimonio cultural.
+El Servicio de Cultura de Toledo indica en su informe de 03/01/2024 que en caso de que aparecieran restos materiales
+con valor cultural durante su ejecución, se deberá actuar conforme a lo previsto en el artículo 52 de la Ley 4/2013 de
+16 de mayo de Patrimonio Cultural de Castilla-La Mancha, debiendo comunicar el hallazgo en un plazo máximo de
+48 horas ante la Consejería competente en materia de Patrimonio Cultural. Este órgano determinará el carácter de
+los hallazgos y resolverá expresamente las medidas de protección de los mismos.
+Cualquier modificación del emplazamiento de las diversas infraestructuras del proyecto de obra autorizado en este
+momento deberá contar con el visado y la autorización de la Delegación Provincial. A fin de facilitar los controles o
+inspecciones que puedan realizar tanto los técnicos de la Consejería de Educación, Cultura y Deportes, como los
+Cuerpos de Seguridad del Estado, deberá existir una copia del documento informe de consultas previas en la oficina
+de obra.
+4.4. Protección urbanística.
+El ayuntamiento de Villarejo de Montalbán indica en su informe de 16/09/2026 que, una vez publicado el informe de
+impacto ambiental favorable, los promotores deberán justificar ante este Ayuntamiento la obtención de modificación
+de las condiciones de la concesión de aguas superficiales para el riego pretendido por parte de la Confederación
+Hidrográfica del Tajo. También deberán presentar una adenda al Proyecto de regadío donde se contemplen las
+obras necesarias con precios descompuestos para la construcción de instalación del proyecto, en especial, de las
+balsas, los sondeos y las plantas de bombeo a precios actualizados. Una vez justificado ello, junto con el resto de
+requisitos administrativos regulados en el artículo 17 del Decreto 242/2004, de 27 de julio, por el que se aprueba el
+Reglamento de Suelo Rústico se podrá conceder licencia urbanística municipal que será la que legitime finalmente
+y en última instancia las obras.
+4.5. Protección a la atmósfera, calidad del aire y prevención del ruido.
+A fin de cumplir con la normativa vigente respecto a los niveles de emisión de partículas a la atmósfera y con el fin
+de minimizar la producción y dispersión del polvo generado durante las obras, se estará a lo dispuesto por la Ley
+34/2007, de 15 de noviembre, de calidad del aire y protección de la atmósfera. No obstante, si la producción de polvo
+fuese evidente se deberá regar en aquellos puntos en que se produzca y la máquina deberá disponer de un captador
+de polvo en perfecto estado de funcionamiento.
+Los niveles de ruido generados durante las obras y la instalación del vallado, deben cumplir lo establecido en la Ley
+37/2003, de 17 de noviembre, del Ruido, reglamentos de desarrollo y ordenanzas municipales.
+4.6. Gestión de residuos.
+Todos los residuos generados en la fase de instalación de la actividad, bien sean residuos peligrosos o no, e
+independientemente del origen de los mismos, estarán sujetos a lo dispuesto en la Ley 7/2022, de 8 de abril, de
+residuos y suelos contaminados para una economía circular, a lo establecido en el Real Decreto 553/2020, de 2 de
+junio, por el que se regula el traslado de residuos en el interior del territorio del Estado, así como a lo señalado en el
+vigente Plan de Prevención y Gestión de Residuos de Castilla-La Mancha 2030.
+Las operaciones de mantenimiento y cambios de aceite de la maquinaria utilizada, se realizarán en taller autorizado,
+o en su defecto, los promotores comunicarán el inicio de actividad como productor de residuos peligrosos para su
+inscripción en el Registro de Producción y Gestión de Residuos de Castilla-La Mancha, debiendo en este último
+caso disponer de contrato con gestor autorizado.
+Cualquier vertido o derrame accidental que pudiera afectar al suelo, deberá ser descontaminado a la mayor brevedad
+posible, extrayendo la parte de suelo contaminado y entregando el residuo a gestor autorizado para su posterior
+tratamiento. El transportista también estará inscrito como transportista de residuos y el traslado se realizará con la
+documentación prevista en el Real Decreto 553/2020, antes citado.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43873
+Todos los residuos generados serán retirados por gestores autorizados y se dispondrá del correspondiente contrato
+de tratamiento con los mismos. Tanto dicho contrato, como los Documentos de Identificación empleados para el
+traslado de residuos, podrán ser requeridos por la autoridad ambiental o sustantiva, debiendo ser conservados
+durante un mínimo de 5 años.
+Los residuos de construcción y demolición generados durante el proceso de construcción (si existiesen) se
+gestionarán conforme al Real Decreto 105/2008, de 1 de febrero, por el que se regula la producción y gestión de
+los residuos de construcción y demolición, por lo tanto, serán entregados a gestor autorizado. En todos los informes
+de seguimiento que se presenten deberá adjuntarse toda la documentación de que se disponga sobre la correcta
+gestión de los residuos generados: contrato con gestor autorizado y documentos de identificación de traslado de
+residuos, en su caso. En el caso de basura generada por los operarios, tales como botes de bebida o restos de
+comida, serán recogidos y depositados en contenedores de basura del municipio más cercano, prohibiéndose su
+vertido sobre el medio natural.
+4.7. Protección del paisaje.
+Los materiales a emplear en la construcción de las infraestructuras necesarias deberán presentar texturas, colores
+y diseños tradicionales de la zona, con el fin de lograr una integración paisajística que atenúe su impacto visual. Se
+recomienda, igualmente, integrar paisajísticamente las infraestructuras necesarias para el bombeo e instalaciones
+auxiliares, mediante el completo acabado de sus caras vistas y el uso de materiales y tonos acordes con el entorno.
+4.8. Plan de restauración y desmantelamiento.
+Una vez finalizada la actividad de forma permanente, se eliminarán las instalaciones, se retirarán todos los restos de
+material y residuos a vertederos adecuados a la naturaleza de cada residuo y se restaurarán los terrenos ocupados
+por estas a su estado original, dejando el área de actuación en perfecto estado de limpieza. El desmontaje y la
+restauración deberán realizarse en el plazo máximo de 3 meses tras la finalización de la actividad y deberá ponerse
+en conocimiento del Servicio de Calidad Ambiental de esta Delegación Provincial de Desarrollo Sostenible de Toledo
+(Órgano Ambiental) para dar por finalizado el expediente. Asimismo, en caso de que la actividad sea traspasada,
+también se deberá poner en conocimiento de este organismo.
+5. Especificaciones para el seguimiento ambiental del proyecto.
+De acuerdo con el artículo 64 de la Ley 2/2020, corresponde al órgano sustantivo el seguimiento del cumplimiento
+del Informe de Impacto Ambiental, sin perjuicio de la potestad del órgano ambiental para recabar información y
+realizar las comprobaciones que considere necesarias para verificar el cumplimiento del condicionado del IIA. De
+las inspecciones llevadas a cabo podrán derivarse modificaciones de las actuaciones previstas, al objeto de lograr
+la consecución de los objetivos del presente IIA. Estas modificaciones tendrán que ser autorizadas conjuntamente
+por ambos órganos.
+Para llevar a cabo el programa de seguimiento y vigilancia, los promotores deberán designar un responsable
+del mismo y deberá notificar su nombramiento tanto al órgano sustantivo como al ambiental. El seguimiento y la
+vigilancia tendrán por objeto comprobar que el proyecto se desarrolla cumpliendo las condiciones establecidas en
+el estudio ambiental, en las adendas posteriores presentadas y en esta resolución. El seguimiento y la vigilancia
+incidirán especialmente en los siguientes puntos:
+Control de las medidas de protección de los recursos naturales de la zona.
+Control de las medidas de protección del sistema hidrológico e hidrogeológico y del suelo.
+Control de las medidas de protección del patrimonio cultural.
+Control de las medidas de protección urbanística.
+Control de las medidas de protección de la atmósfera, calidad del aire y prevención del ruido.
+Control de las medidas de gestión de residuos.
+Control de las medidas de protección del paisaje.
+Control de las medidas del plan de restauración y desmantelamiento.
+Todas las actuaciones y mediciones que se realicen en aplicación del programa de vigilancia ambiental, deberán
+tener constancia escrita y gráfica mediante actas, lecturas, estadillos, fotografías y planos, de forma que permitan
+comprobar la correcta ejecución y cumplimiento de las condiciones establecidas y de la normativa vigente que le sea
+de aplicación. Esta documentación estará a disposición de los órganos de inspección y vigilancia.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43874
+6. Documentación adicional.
+Los promotores de este proyecto deberán presentar la siguiente documentación ante el órgano sustantivo y el
+órgano ambiental:
+Antes del inicio de la actividad:
+- Visto bueno del Servicio de Medio Natural de Toledo respecto a las medidas anti-ahogamiento en las balsas.
+- Designación por parte de los promotores de un responsable para el cumplimiento del plan de seguimiento y
+vigilancia ambiental del proyecto.
+- Resolución de la concesión/modificación de las características de la concesión administrativa de la Confederación
+Hidrográfica del Tajo.
+7. Conclusión.
+Como consecuencia del análisis realizado, esta Delegación Provincial de la Consejería de Desarrollo Sostenible
+de Toledo, en virtud del Decreto 112/2023, de 25 de julio, por el que se establece la estructura orgánica y las
+competencias de la Consejería de Desarrollo Sostenible y en el ejercicio de las atribuciones conferidas por la
+Resolución de 24/05/2024, de la Dirección General de Calidad Ambiental, por la que se delegan competencias
+en materia de evaluación ambiental en las Delegaciones Provinciales de la Consejería de Desarrollo Sostenible,
+y de conformidad con el artículo 54 de la Ley 2/2020, de 7 de febrero, de Evaluación Ambiental de Castilla-La
+Mancha, resuelve que el proyecto denominado “Proyecto de modificación de características de una concesión de
+aguas superficiales con destino a riego en el T.M. de Villarejo de Montalbán” (PRO-TO-23-3271), ubicado en el
+término municipal de Villarejo de Montalbán (Toledo), cuyos promotores son los Herederos de Honorio de la Iglesia
+Campillo, no necesita someterse a una Evaluación de Impacto Ambiental Ordinaria por estimarse que no tiene
+efectos significativos en el medio ambiente, siempre que se cumplan las medidas ambientales y de seguimiento que
+proponen los promotores y los requisitos ambientales que se desprenden del presente informe de impacto ambiental.
+Esta Resolución se hará pública a través del Diario Oficial de Castilla-La Mancha y de la sede electrónica de la
+Consejería de Desarrollo Sostenible (https://neva.jccm.es/nevia), tal y como establece el artículo 54.3 de la Ley
+2/2020, de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha.
+El presente Informe de Impacto Ambiental perderá su vigencia y cesará en la producción de los efectos que le son
+propios en el plazo máximo de cuatro años desde su publicación en el Diario Oficial de Castilla-La Mancha, salvo
+que se hubiera autorizado el proyecto y comenzado su ejecución, de acuerdo con el artículo 54.4 de la Ley 2/2020.
+Los promotores podrán solicitar prórroga de vigencia antes de que transcurra el plazo de la misma, la cual se podrá
+conceder, en su caso, por dos años adicionales, contados a partir de la finalización del plazo inicial de vigencia, para lo
+cual se estará a lo marcado en el artículo 55 de la Ley 2/2020. En el caso de producirse la caducidad, los promotores
+deberán iniciar nuevamente el procedimiento de evaluación de impacto ambiental simplificada del proyecto.
+De conformidad con lo dispuesto en el artículo 54.5 de la Ley 2/2020, de 7 de febrero, de Evaluación Ambiental de
+Castilla-La Mancha, la presente resolución no es susceptible de recurso, salvo en los casos de proyectos sujetos a
+declaración responsable o comunicación previa de acuerdo con el artículo 69 de la Ley 39/2015, de 1 de octubre, del
+Procedimiento Administrativo Común de las Administraciones Públicas, sin perjuicio de los que proceda interponer
+en vía administrativa o judicial frente al acto definitivo por el que el órgano sustantivo resuelva sobre la autorización
+del proyecto.
+Por último, y de conformidad con el artículo 56 de la Ley 2/2020, el órgano sustantivo, en el plazo de quince días
+hábiles desde que adopte la decisión de autorizar o denegar el proyecto, remitirá al Diario Oficial de Castilla-La
+Mancha, un extracto del contenido de dicha decisión para su publicación. Asimismo, publicará en su sede electrónica
+la decisión sobre la autorización o denegación del proyecto y una referencia al Diario Oficial de Castilla-La Mancha
+en el que se ha publicado este Informe de Impacto Ambiental.
+Además, se incluye un anexo cartográfico con la situación del proyecto para su localización por parte del público y
+del personal responsable del seguimiento.
+Toledo, 10 de diciembre de 2026
+El Director General de Calidad Ambiental
+P.D. (Resolución de 24/05/2024)
+El Delegado Provincial
+JOSÉ RUBÉN TORRES MORATALLA
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43875
+Anexo cartográfico PRO-TO-23-3271
+Imagen nº 1. T.M. de Villarejo de Montalbán (verde) y zona objeto de estudio (rojo). Fuente:
+documento ambiental.
+Imagen nº 2. Proyecto de regadío e ubicación de sondeos y balsas. Fuente: documento ambiental.
+
+AÑO XLV Núm. 244 22 de diciembre de 2026 43876
+Imagen nº 3. Proyecto de regadío e ubicación de las parcelas, balsas y variedades de plantación de
+olivo. Fuente: documento ambiental.
