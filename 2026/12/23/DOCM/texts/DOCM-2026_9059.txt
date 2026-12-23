@@ -1,0 +1,184 @@
+AÑO XLV Núm. 245 23 de diciembre de 2026 43985
+III.- OTRAS DISPOSICIONES Y ACTOS
+Consejería de Desarrollo Sostenible
+Resolución de 15/12/2026, de la Dirección General de Transición Energética, de autorización administrativa
+previa y autorización administrativa de construcción de la instalación de almacenamiento BESS Portachuelo,
+para hibridación de la instalación solar fotovoltaica Hive Energy-Portachuelo. (Referencia: 2713/00018).
+[2026/9059]
+Visto el expediente incoado en la Delegación Provincial de Desarrollo Sostenible en Toledo y su informe, para la
+autorización administrativa previa y autorización administrativa de construcción de la siguiente instalación eléctrica:
+- Referencia: 2713/00018 - 2703/000969 (DP:PE-566-CV).
+- Peticionario: Portachuelo Hive, S.L. - NIF: B42526913.
+- Documentación técnica:
+Proyecto técnico administrativo para hibridación de planta solar fotovoltaica existente con la nueva planta de
+almacenamiento “BESS Portachuelo” de 35,00 MW y 140,00 MWH, e infraestructuras de evacuación asociadas en
+el t.m. El Carpio de Tajo (Toledo) – (Castilla-La Mancha).
+- Características técnicas: Hibridación de la instalación solar fotovoltaica “PSFV Portachuelo” de 40.010 kW de
+potencia instalada y capacidad de acceso de 35.000 kW mediante la incorporación de módulo de almacenamiento
+electroquímico (BESS) de 35.000 kW de potencia instalada y 140 MWh de capacidad de almacenamiento en 4
+horas, así como las instalaciones de evacuación, y podrá actuar como instalación de demanda con una potencia
+máxima de recarga de la planta de almacenamiento desde la red eléctrica de 15.000 kW (para lo cual se limitará la
+potencia máxima de carga del módulo a esta potencia) con las siguientes características básicas:
+Veintisiete (27) unidades de contenedores BESS BYD MC10C-B5365-U.
+Cuatro (4) unidades de Power Station Twin Skid Compact equipadas cada una con dos (2) inversores PCSK FP
+4390K, de 4.375 kW de potencia instalada cada uno a 40 º C , y un transformador 8.780 kVA 690 V/30 kV del
+fabricante Power Electronics.
+- Red subterránea de alta tensión (tres tramos) de conexión de las cuatro unidades Power Station con el nuevo
+centro de seccionamiento/servicios auxiliares hibridación de una longitud total aproximada de 123 m (incluyendo a
+adaptación de las líneas de evacuación existentes).
+- La evacuación de la energía generada en el complejo hibridado compuesto por la planta fotovoltaica “PSFV
+Portachuelo” y la planta de almacenamiento “BESS Portachuelo” se realizará a través del centro de seccionamiento
+“CS Hibridación / CT SSAA”, el cual actúa como punto de hibridación para ambas instalaciones. Este centro permitirá
+unir las dos medidas de las plantas que componen el complejo de hibridación y evacuar en la subestación “SET
+Portachuelo 132/30 kV”, con trasformador de potencia 41 MVA, dispone de transformador de servicios auxiliares de
+1.600 kVA e integrará las dos líneas de evacuación existentes de la PSFV, que actualmente conectan directamente
+con la subestación de evacuación, y que serán derivadas al nuevo CS para la ejecución de la hibridación.
+La Potencia instalada de la instalación híbrida, según artículo 5 del Real Decreto 997/2025, de 5 de noviembre: 41 MW.
+Nota: Las anteriores descripciones tienen carácter meramente indicativo. Para una descripción detallada de la
+misma se deberá acudir a la documentación técnica que se encuentra en el expediente.
+- Situación: El sistema de almacenamiento “BESS Portachuelo” se situará dentro de una de las parcelas donde se
+ubica la planta fotovoltaica “Hive Energy-Portachuelo” a hibridar, en particular en la Parcela 3 del Polígono 38 del
+término municipal de El Carpio de Tajo (Toledo).
+- Evacuación: Actualización por parte de UFD Distribución Electricidad, S.A. de los permisos de acceso y conexión,
+para la hibridación de F.V. Portachuelo, de fecha 11/03/2026. El almacenamiento actuará como instalación de
+producción y de demanda, disponiendo de una capacidad de acceso otorgada de 35 MW de producción y de 15 MW
+de demanda.
+- Finalidad: Hibridación, entre un sistema de almacenamiento de energía en baterías electroquímicas y la planta
+solar fotovoltaica “Hive Energy-Portachuelo” existente y en funcionamiento.
+Y en base a los siguientes:
+Antecedentes de hecho.
+Primero: Con fecha 11/06/2026, Portachuelo Hive, S.L. presenta solicitud de autorización administrativa previa y
+autorización administrativa de construcción del proyecto de hibridación con un sistema de almacenamiento mediante
+baterías de la planta solar fotovoltaica “Hive Energy-Portachuelo”.
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43986
+Segundo: La instalación solar fotovoltaica “Hive Energy-Portachuelo”, con 40,01 MW instalados y 35 MW de
+capacidad de acceso, cuenta con autorización de explotación mediante resolución de 02/06/2023, y posterior
+modificación mediante resolución de 11/12/2023.
+Tercero: Mediante anuncio de 13/08/2026, de la Delegación Provincial de Desarrollo Sostenible de Toledo, se
+somete a información pública la solicitud para autorización administrativa previa de proyecto de hibridación, con un
+sistema de almacenamiento mediante baterías denominado “BESS Portachuelo”, de la instalación solar fotovoltaica
+denominada “PSFV Portachuelo”, situada en el término municipal de El Carpio de Tajo, promovida por Portachuelo
+Hive, S.L. Referencia: PE-566-CV. Dicho anuncio se publicó en el DOCM núm. 175 de 11 de septiembre de 2026.
+Con fecha 07/10/2026 D. Rafael Ibáñez Villarrubia en representación de la Asociación Ecología y Libertad presenta
+alegaciones en las que solicita que se le reconozca la condición de persona interesada remitiéndosenos así copia de
+todos los documentos contenidos en el procedimiento. Con fecha de puesta a disposición 19/10/2026, y conformidad
+del promotor, se traslada copia del expediente al alegante. Sin que conste, durante el trámite de información pública,
+la presentación de alegaciones de oposición al proyecto.
+Cuarto: En cumplimiento de lo establecido en el Decreto 80/2007, de 19 de junio, por el que se regulan los
+procedimientos de autorización de instalaciones de energía eléctrica a tramitar por la Junta de Comunidades de
+Castilla-La Mancha y su régimen de revisión e inspección, se remitieron las correspondientes separatas a las
+Administraciones públicas, organismos y, en su caso, empresas de servicio público o de servicios de interés general
+que fueron identificadas con bienes o servicios a su cargo afectadas por la instalación; solicitando informe sobre su
+conformidad u oposición a la instalación así como el condicionado técnico a la misma que consideraran conveniente,
+con el siguiente resultado:
+- Ayuntamiento de El Carpio de Tajo. Con fecha de puesta a disposición 19/08/2026, y misma fecha de lectura,
+se solicita informe. Con fecha 20/08/2026 el Ayuntamiento emite informe en el que manifiesta su conformidad
+condicionada al cumplimiento de la vigente normativa urbanística. Con fecha de puesta a disposición 24/08/2026, y
+misma fecha de lectura, se traslada informe al promotor.
+- Confederación Hidrográfica del Tajo. Con fecha de puesta a disposición 19/08/2026, y misma fecha de lectura, se
+solicita informe. Dentro del plazo establecido no consta la emisión de informe, por lo que se entiende su conformidad.
+- Grupo Naturgy. Con fecha de puesta a disposición 19/08/2026, y fecha de lectura 24/08/2026, se solicita la emisión
+de informe. Con fecha 10/09/2026 Nedgia Castilla-La Mancha, S.A. emite informe en el que indica que no existen
+instalaciones de su propiedad afectadas. Con fecha de puesta a disposición 11/09/2026, y misma fecha de lectura,
+se traslada informe al promotor.
+- Educación, Cultura y Deportes. Con fecha de puesta a disposición 19/08/2026, se solicita la emisión de informe.
+Dentro del plazo establecido no consta la emisión de informe, por lo que se entiende su conformidad.
+- Servicio de Medio Natural. Vías Pecuarias. Con fecha de puesta a disposición 25/08/2026, se solicita la emisión
+de informe. Dentro del plazo establecido no consta la emisión de informe, por lo que se entiende su conformidad.
+- Naturgy Renovables. Con fecha de puesta a disposición 11/09/2026, y fecha de lectura 14/09/2026, se solicita
+la emisión de informe. Dentro del plazo establecido no consta la emisión de informe, por lo que se entiende su
+conformidad.
+- UFD Distribución Electricidad, S.A. Con fecha de puesta a disposición 11/09/2026, y fecha de lectura 14/09/2026,
+se solicita la emisión de informe. Dentro del plazo establecido no consta la emisión de informe, por lo que se
+entiende su conformidad.
+Quinto: Con fecha 13/08/2026 se realiza consulta al órgano ambiental sobre la necesidad de iniciar procedimiento
+reglado de evaluación de impacto ambiental de la hibridación de la planta solar fotovoltaica “Hive Energy-Portachuelo”,
+la cual fue objeto de evaluación de impacto ambiental (expediente PRO-TO-18-2324).
+Con fecha 25/08/2026 el órgano ambiental, mediante informe del Servicio de Calidad Ambiental, determina que el
+proyecto de hibridación cumple de manera estricta los requisitos para ser considerado una Modificación No Sustancial
+(MNS) de la instalación original y, consecuentemente, quedar exento de someterse a un nuevo procedimiento de
+Evaluación de Impacto Ambiental.
+Por tanto, el proyecto no supone ninguna ampliación o agravamiento de los efectos ambientales negativos derivados
+de la ejecución del proyecto ya evaluado, siempre y cuando se dé cumplimiento a los condicionantes referidos en
+la Resolución de 10 de julio de 2019, de la Dirección Provincial de Agricultura, Medio Ambiente y Desarrollo Rural
+de Toledo, por la que se formula informe de impacto ambiental del proyecto: Instalación de planta solar fotovoltaica
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43987
+Portachuelo-Hive y línea eléctrica de evacuación (PRO-TO-18-2324), así como en el informe de fecha 8 de agosto
+de 2023 sobre la Modificación No Sustancial realizada en el proyecto.
+Con fecha de puesta a disposición 02/09/2026, y misma fecha de lectura, se remite informe ambiental al promotor
+para su conocimiento.
+Sexto: La Delegación Provincial de Desarrollo Sostenible en Toledo cumplió con lo establecido en la resolución de
+3/9/2019, de la Dirección General de Transición Energética, sobre delegación de competencias en los/as delegados/
+as provinciales de la Consejería de Desarrollo Sostenible y ha elaborado con fecha 22/10/2026, informe favorable
+para la autorización administrativa previa y de construcción solicitadas.
+Séptimo: El Servicio de Instalaciones y Tecnologías Energéticas ha emitido informe favorable para la autorización
+administrativa previa y de construcción solicitadas.
+En relación con los anteriores antecedentes de hecho resultan de aplicación los siguientes:
+Fundamentos de derecho.
+Primero: Esta Dirección General de Transición Energética es el órgano competente para la emisión de la presente
+resolución según lo establecido en el Decreto 112/2023, de 25 de julio, por el que se establece la estructura orgánica
+y las competencias de la Consejería de Desarrollo Sostenible.
+Segundo: Justificación de la resolución.
+El expediente contiene la documentación necesaria para la autorización administrativa previa y autorización
+administrativa de construcción de la instalación y su tramitación se ha realizado según lo establecido en el Decreto
+80/2007 y demás normativa de aplicación.
+Respecto del conjunto de alegaciones, informes y condicionados presentados, a la vista de la documentación
+aportada, se entiende que no existe ninguna que impida otorgar la autorización administrativa previa y la autorización
+administrativa de construcción solicitadas.
+Cumplidos los trámites reglamentarios y analizada la documentación presentada.
+Vistos el Decreto 112/2023; la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico; la Ley 2/2020, de 7 de febrero,
+de Evaluación Ambiental de Castilla-La Mancha; el Real Decreto 1183/2020; el Decreto 80/2007; la ley 39/2015,
+de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas y demás legislación
+concordante de aplicación.
+En su virtud,
+Resuelve: Otorgar a Portachuelo Hive, S.L. la autorización administrativa previa y la autorización administrativa de
+construcción de las instalaciones eléctricas de referencia, de acuerdo a las características indicadas. La presente
+resolución se encuentra sujeta a las siguientes condiciones:
+Primera: La autorización otorgada se entiende sin perjuicio de otras concesiones y autorizaciones que sean
+necesarias en aplicación de la legislación que le afecte y, en especial, aquéllas relativas a la ordenación del territorio
+y al medio ambiente, no eximiendo del cumplimiento del resto de requisitos y obligaciones previstas en la legislación
+vigente.
+Segunda: El titular de la instalación tendrá en cuenta para su ejecución las condiciones impuestas por los Organismos
+que las han establecido, las cuales han sido puestas en su conocimiento y aceptadas expresamente por él.
+Tercera: Cualquier modificación que afecte a las características técnicas básicas de la instalación proyectada o
+modifique la afección a terceros requerirá la valoración por parte de la Delegación Provincial, sobre la necesidad de
+obtener o no una nueva Autorización Administrativa Previa y/o Autorización Administrativa de Construcción.
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43988
+Cuarta: Esta autorización producirá los efectos previstos en la normativa procedimental de aplicación a este tipo de
+instalaciones, y su vigencia se encuentra supeditada a la cumplimentación y obtención, por parte del solicitante, del
+resto de trámites y requisitos necesarios para la efectiva conexión de la instalación objeto de la misma.
+Quinta: Se cumplirá lo establecido en la resolución de 10 de julio de 2019, de la Dirección Provincial de Agricultura,
+Medio Ambiente y Desarrollo Rural de Toledo, por la que se formula informe de impacto ambiental del proyecto:
+Instalación de planta solar fotovoltaica Portachuelo-Hive y línea eléctrica de evacuación (PRO-TO-18-2324), así
+como en el informe de fecha 8 de agosto de 2023 sobre la Modificación No Sustancial realizada en el proyecto, y el
+informe de fecha 25/08/2026 del Servicio de Calidad Ambiental.
+Sexta: El plazo para la ejecución del proyecto viene determinado por la fecha máxima para obtener la autorización
+de explotación definitiva, de acuerdo con la vigencia de su permiso de acceso y conexión, sin perjuicio de los plazos
+otorgados, en su caso, en otras concesiones y autorizaciones que sean necesarias en aplicación de la legislación
+que le afecte y, en especial, aquéllas relativas a la ordenación del territorio y al medio ambiente, no eximiendo del
+cumplimiento del resto de requisitos y obligaciones previstas en la legislación vigente.
+Séptima: El incumplimiento de las condiciones y requisitos establecidos en las autorizaciones o la variación sustancial
+de los presupuestos que determinaron su otorgamiento podrán dar lugar a su revocación, previa audiencia del
+interesado o interesada.
+A efectos de lo establecido en el artículo 21.4 de la Ley 24/2013 en cuanto a la variación sustancial de los
+presupuestos determinantes del otorgamiento de la presente autorización, habrá de tenerse en cuenta, en particular,
+el mantenimiento de las condiciones que han permitido considerar acreditados los requisitos de capacidad legal,
+técnica y económico-financiera.
+Esta resolución no agota la vía administrativa y contra la misma cabe recurso de alzada ante la persona titular
+de la Consejería de Desarrollo Sostenible en el plazo máximo de un mes contado a partir del día siguiente al de
+su notificación, de conformidad con los artículos 121 y 122 de la Ley 39/2015, de 1 de octubre, de Procedimiento
+Administrativo Común de las Administraciones Públicas.
+De conformidad con lo establecido en el artículo 14 de la Ley 39/2015, de 1 de octubre, la interposición de cualquier
+recurso deberá realizarse a través de medios electrónicos cuando los sujetos (o sus representantes) tengan
+obligación de relacionarse con las Administraciones Públicas por medios electrónicos, a través del correspondiente
+trámite electrónico disponible en la sede electrónica de la Junta de Comunidades de Castilla-La Mancha:
+https://www.jccm.es, código RKGU (apartado “Tramitación Online”).
+Aquellas personas interesadas no obligadas a relacionarse por medios electrónicos con la Administración podrán
+utilizar esa misma vía, sin perjuicio de que pueda utilizar cualquier otra de las recogidas en el artículo 16.4 de la Ley
+39/2015, de 1 de octubre.
+Toledo, 15 de diciembre de 2026
+El Director General de Transición Energética
+ALIPIO GARCÍA RODRÍGUEZ

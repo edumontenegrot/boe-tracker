@@ -1,0 +1,554 @@
+AÑO XLV Núm. 245 23 de diciembre de 2026 43916
+III.- OTRAS DISPOSICIONES Y ACTOS
+Agencia de Transformación Digital de Castilla-La Mancha
+Resolución de 16/12/2026, de la Dirección General de Infraestructuras de las Telecomunicaciones y
+Ciberseguridad, por la que se hacen públicos los acuerdos de la Comisión de Redes de Radiocomunicación
+de aprobación de planes territoriales de despliegue de red durante el año 2026. [2026/9035]
+La Ley 8/2001, de 28 de junio, para la Ordenación de las Instalaciones de Radiocomunicación en Castilla-La
+Mancha establece en su artículo 12 que el acto de aprobación de los Planes Territoriales de Red de los operadores
+de radiocomunicación será publicado en el Diario Oficial de CastillaLa Mancha, sin perjuicio de su notificación al
+operador interesado.
+En base a ello, esta Dirección General ordena la publicidad de los siguientes acuerdos adoptados a lo largo del año
+2026 por la Comisión de Redes de Radiocomunicación, constituida al amparo del artículo 11 de la Ley 8/2001, de
+28 de junio:
+Anexo I. Plan de Despliegue de American Tower España, S.L.U.
+Anexo II. Plan de Despliegue de Orange Espagne, S.A.U.
+Anexo III. Plan de Despliegue de Totem TowerCo Spain, S.L.U.
+Anexo IV. Plan de Despliegue de Telecom Castilla-La Mancha, S.A.
+Anexo V. Plan de Despliegue de Telefónica Móviles España, S.A.U.
+Anexo VI. Plan de Despliegue de Vantage Towers, S.L.U.
+Anexo VII. Plan de Despliegue de Vodafone España, S.A.U.
+Toledo, 16 de diciembre de 2026
+La Directora General de Infraestructuras
+de las Telecomunicaciones y Ciberseguridad
+MARÍA ASUNCIÓN CAÑADA BELDA
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43917
+Anexo I. Plan de Despliegue de American Tower España, S.L.U.
+X UTM Y UTM
+Provincia Municipio Código antena Servicio Prestado
+(ETRS89) (ETRS89)
+Ciudad Real Tomelloso ES130217 Wimax / Infraestructura 497188 4334392
+Cuenca Landete ES160177 Wimax / Infraestructura 640351 4418741
+Cuenca Tarancón 30062190 Wimax / Infraestructura 499721 4427869
+Cuenca Tarancón ES160178 Wimax / Infraestructura 497983 4428939
+Guadalajara Guadalajara 30063157 Wimax / Infraestructura 486664 4498408
+Guadalajara Saúca ES190215 Wimax / Infraestructura 541717 4542058
+Guadalajara Trijueque ES190194 Wimax / Infraestructura 500817 4513726
+Toledo Chueca ES450318 Wimax / Infraestructura 418989 4398715
+Toledo Robledo del Mazo 30057644 Wimax / Infraestructura 338524 4384151
+Toledo Villacañas ES450271 Wimax / Infraestructura 471711 4386226
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43918
+Anexo II. Plan de Despliegue de Orange Espagne, S.A.U.
+X UTM Y UTM
+Provincia Municipio Código antena Servicio Prestado
+(ETRS89) (ETRS89)
+Toledo Orgaz CLM0920 GSM900 420209 4394817
+Toledo Orgaz CLM0920 LTE1800 420209 4394817
+Toledo Orgaz CLM0920 LTE800 420209 4394817
+Toledo Orgaz CLM0920 UMTS900 420209 4394817
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43919
+Anexo III. Plan de Despliegue de Totem TowerCo Spain, S.L.U.
+X UTM Y UTM
+Provincia Municipio Código antena Servicio Prestado
+(ETRS89) (ETRS89)
+Toledo Illescas TO09038 Wimax / Infraestructura 427543 4443076
+Toledo Illescas TO09040 Wimax / Infraestructura 428349 4442015
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43920
+Anexo IV. Plan de Despliegue de Telecom Castilla-La Mancha, S.A.
+X UTM Y UTM
+Provincia Municipio Código antena Servicio Prestado
+(ETRS89) (ETRS89)
+Guadalajara Cabanillas del Campo GU-636 Wimax / Infraestructura 481007 4497795
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43921
+Anexo V. Plan de Despliegue de Telefónica Móviles España, S.A.U.
+X UTM Y UTM
+Provincia Municipio Código antena Servicio Prestado
+(ETRS89) (ETRS89)
+Albacete Albacete 02000356 5G700 593535 4303127
+Albacete Albacete 02000356 GSM900 593535 4303127
+Albacete Albacete 02000356 LTE800 593535 4303127
+Albacete Albacete 02000356 LTE900 593535 4303127
+Albacete Albacete 02000620 5G2100 599901 4315822
+Albacete Albacete 02000620 5G3500 599901 4315822
+Albacete Albacete 02000620 5G700 599901 4315822
+Albacete Albacete 02000620 GSM900 599901 4315822
+Albacete Albacete 02000620 LTE1800 599901 4315822
+Albacete Albacete 02000620 LTE2600 599901 4315822
+Albacete Albacete 02000620 LTE800 599901 4315822
+Albacete Albacete 02000620 LTE900 599901 4315822
+Albacete Albacete 02000856 5G2100 597430 4318974
+Albacete Albacete 02000856 5G700 597430 4318974
+Albacete Albacete 02000856 GSM900 597430 4318974
+Albacete Albacete 02000856 LTE1800 597430 4318974
+Albacete Albacete 02000856 LTE2600 597430 4318974
+Albacete Albacete 02000856 LTE800 597430 4318974
+Albacete Albacete 02000856 LTE900 597430 4318974
+Albacete Chinchilla de Monte-Aragón 02000748 5G3500 612701 4322941
+Albacete Chinchilla de Monte-Aragón 02000748 5G700 612701 4322941
+Albacete Chinchilla de Monte-Aragón 02000748 GSM900 612701 4322941
+Albacete Chinchilla de Monte-Aragón 02000748 LTE800 612701 4322941
+Albacete Chinchilla de Monte-Aragón 02000748 LTE900 612701 4322941
+Albacete Fuentealbilla 02000832 5G3500 621080 4339082
+Albacete Fuentealbilla 02000832 5G700 621080 4339082
+Albacete Fuentealbilla 02000832 GSM900 621080 4339082
+Albacete Fuentealbilla 02000832 LTE1800 621080 4339082
+Albacete Fuentealbilla 02000832 LTE800 621080 4339082
+Albacete Fuentealbilla 02000832 LTE900 621080 4339082
+Albacete Hellín 02000891 5G2100 612176 4260412
+Albacete Hellín 02000891 5G700 612176 4260412
+Albacete Hellín 02000891 GSM900 612176 4260412
+Albacete Hellín 02000891 LTE1800 612176 4260412
+Albacete Hellín 02000891 LTE800 612176 4260412
+Albacete Hellín 02000891 LTE900 612176 4260412
+Albacete Hellín 02000907 5G2100 614059 4262504
+Albacete Hellín 02000907 5G700 614059 4262504
+Albacete Hellín 02000907 GSM900 614059 4262504
+Albacete Hellín 02000907 LTE1800 614059 4262504
+Albacete Hellín 02000907 LTE800 614059 4262504
+Albacete Hellín 02000907 LTE900 614059 4262504
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43922
+Albacete Ontur 02000895 5G3500 630748 4275071
+Albacete Ontur 02000895 5G700 630748 4275071
+Albacete Ontur 02000895 LTE800 630748 4275071
+Albacete Ontur 02000895 LTE900 630748 4275071
+Albacete Ontur 02000895 UMTS900 630748 4275071
+Albacete Tobarra 02000911 5G3500 617712 4269293
+Albacete Tobarra 02000911 5G700 617712 4269293
+Albacete Tobarra 02000911 GSM900 617712 4269293
+Albacete Tobarra 02000911 LTE1800 617712 4269293
+Albacete Tobarra 02000911 LTE800 617712 4269293
+Albacete Tobarra 02000911 LTE900 617712 4269293
+Albacete Villamalea 02000894 5G3500 620595 4357770
+Albacete Villamalea 02000894 5G700 620595 4357770
+Albacete Villamalea 02000894 GSM900 620595 4357770
+Albacete Villamalea 02000894 LTE1800 620595 4357770
+Albacete Villamalea 02000894 LTE800 620595 4357770
+Albacete Villamalea 02000894 LTE900 620595 4357770
+Albacete Villarrobledo 02000900 5G2100 538784 4350847
+Albacete Villarrobledo 02000900 5G700 538784 4350847
+Albacete Villarrobledo 02000900 GSM900 538784 4350847
+Albacete Villarrobledo 02000900 LTE1800 538784 4350847
+Albacete Villarrobledo 02000900 LTE800 538784 4350847
+Albacete Villarrobledo 02000900 LTE900 538784 4350847
+Ciudad Real Aldea del Rey 13000634 5G3500 425254 4288850
+Ciudad Real Aldea del Rey 13000634 5G700 425254 4288850
+Ciudad Real Aldea del Rey 13000634 GSM900 425254 4288850
+Ciudad Real Aldea del Rey 13000634 LTE1800 425254 4288850
+Ciudad Real Aldea del Rey 13000634 LTE800 425254 4288850
+Ciudad Real Aldea del Rey 13000634 LTE900 425254 4288850
+Ciudad Real Argamasilla de Calatrava 13000607 5G2100 406132 4286948
+Ciudad Real Argamasilla de Calatrava 13000607 5G700 406132 4286948
+Ciudad Real Argamasilla de Calatrava 13000607 GSM900 406132 4286948
+Ciudad Real Argamasilla de Calatrava 13000607 LTE1800 406132 4286948
+Ciudad Real Argamasilla de Calatrava 13000607 LTE800 406132 4286948
+Ciudad Real Argamasilla de Calatrava 13000607 LTE900 406132 4286948
+Ciudad Real Ciudad Real 13000232 5G2100 418952 4316260
+Ciudad Real Ciudad Real 13000232 5G700 418952 4316260
+Ciudad Real Ciudad Real 13000232 GSM900 418952 4316260
+Ciudad Real Ciudad Real 13000232 LTE1800 418952 4316260
+Ciudad Real Ciudad Real 13000232 LTE2600 418952 4316260
+Ciudad Real Ciudad Real 13000232 LTE800 418952 4316260
+Ciudad Real Ciudad Real 13000232 LTE900 418952 4316260
+Ciudad Real Daimiel 13000542 5G2100 447338 4324870
+Ciudad Real Daimiel 13000542 5G700 447338 4324870
+Ciudad Real Daimiel 13000542 GSM900 447338 4324870
+Ciudad Real Daimiel 13000542 LTE1800 447338 4324870
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43923
+Ciudad Real Daimiel 13000542 LTE800 447338 4324870
+Ciudad Real Daimiel 13000542 LTE900 447338 4324870
+Ciudad Real Manzanares 13000641 5G2100 467746 4319328
+Ciudad Real Manzanares 13000641 5G700 467746 4319328
+Ciudad Real Manzanares 13000641 GSM900 467746 4319328
+Ciudad Real Manzanares 13000641 LTE1800 467746 4319328
+Ciudad Real Manzanares 13000641 LTE800 467746 4319328
+Ciudad Real Manzanares 13000641 LTE900 467746 4319328
+Ciudad Real Manzanares 13000649 5G2100 466653 4317554
+Ciudad Real Manzanares 13000649 5G700 466653 4317554
+Ciudad Real Manzanares 13000649 GSM900 466653 4317554
+Ciudad Real Manzanares 13000649 LTE1800 466653 4317554
+Ciudad Real Manzanares 13000649 LTE800 466653 4317554
+Ciudad Real Manzanares 13000649 LTE900 466653 4317554
+Ciudad Real Membrilla 13000635 5G3500 470418 4313418
+Ciudad Real Membrilla 13000635 5G700 470418 4313418
+Ciudad Real Membrilla 13000635 GSM900 470418 4313418
+Ciudad Real Membrilla 13000635 LTE1800 470418 4313418
+Ciudad Real Membrilla 13000635 LTE800 470418 4313418
+Ciudad Real Membrilla 13000635 LTE900 470418 4313418
+Ciudad Real Miguelturra 13000644 5G2100 422965 4313180
+Ciudad Real Miguelturra 13000644 5G700 422965 4313180
+Ciudad Real Miguelturra 13000644 GSM900 422965 4313180
+Ciudad Real Miguelturra 13000644 LTE1800 422965 4313180
+Ciudad Real Miguelturra 13000644 LTE800 422965 4313180
+Ciudad Real Miguelturra 13000644 LTE900 422965 4313180
+Ciudad Real Piedrabuena 13000626 5G2100 397657 4321790
+Ciudad Real Piedrabuena 13000626 5G700 397657 4321790
+Ciudad Real Piedrabuena 13000626 GSM900 397657 4321790
+Ciudad Real Piedrabuena 13000626 LTE1800 397657 4321790
+Ciudad Real Piedrabuena 13000626 LTE800 397657 4321790
+Ciudad Real Piedrabuena 13000626 LTE900 397657 4321790
+Ciudad Real Pozuelos de Calatrava (Los) 13000588 5G3500 399397 4307028
+Ciudad Real Pozuelos de Calatrava (Los) 13000588 5G700 399397 4307028
+Ciudad Real Pozuelos de Calatrava (Los) 13000588 GSM900 399397 4307028
+Ciudad Real Pozuelos de Calatrava (Los) 13000588 LTE800 399397 4307028
+Ciudad Real Pozuelos de Calatrava (Los) 13000588 LTE900 399397 4307028
+Ciudad Real Puertollano 13000629 5G2100 403189 4282273
+Ciudad Real Puertollano 13000629 5G700 403189 4282273
+Ciudad Real Puertollano 13000629 GSM900 403189 4282273
+Ciudad Real Puertollano 13000629 LTE1800 403189 4282273
+Ciudad Real Puertollano 13000629 LTE800 403189 4282273
+Ciudad Real Puertollano 13000629 LTE900 403189 4282273
+Ciudad Real Puertollano 13000657 5G2100 408572 4280871
+Ciudad Real Puertollano 13000657 5G700 408572 4280871
+Ciudad Real Puertollano 13000657 GSM900 408572 4280871
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43924
+Ciudad Real Puertollano 13000657 LTE1800 408572 4280871
+Ciudad Real Puertollano 13000657 LTE800 408572 4280871
+Ciudad Real Puertollano 13000657 LTE900 408572 4280871
+Ciudad Real Puertollano 13000658 5G2100 407971 4280145
+Ciudad Real Puertollano 13000658 5G700 407971 4280145
+Ciudad Real Puertollano 13000658 GSM900 407971 4280145
+Ciudad Real Puertollano 13000658 LTE1800 407971 4280145
+Ciudad Real Puertollano 13000658 LTE800 407971 4280145
+Ciudad Real Puertollano 13000658 LTE900 407971 4280145
+Ciudad Real Puertollano 13000660 5G2100 409155 4281520
+Ciudad Real Puertollano 13000660 5G700 409155 4281520
+Ciudad Real Puertollano 13000660 GSM900 409155 4281520
+Ciudad Real Puertollano 13000660 LTE1800 409155 4281520
+Ciudad Real Puertollano 13000660 LTE800 409155 4281520
+Ciudad Real Puertollano 13000660 LTE900 409155 4281520
+Ciudad Real Valdepeñas 13000424 5G2100 465961 4291428
+Ciudad Real Valdepeñas 13000424 5G700 465961 4291428
+Ciudad Real Valdepeñas 13000424 GSM900 465961 4291428
+Ciudad Real Valdepeñas 13000424 LTE1800 465961 4291428
+Ciudad Real Valdepeñas 13000424 LTE800 465961 4291428
+Ciudad Real Valdepeñas 13000424 LTE900 465961 4291428
+Ciudad Real Valdepeñas 13000640 5G2100 464055 4284740
+Ciudad Real Valdepeñas 13000640 5G700 464055 4284740
+Ciudad Real Valdepeñas 13000640 GSM900 464055 4284740
+Ciudad Real Valdepeñas 13000640 LTE1800 464055 4284740
+Ciudad Real Valdepeñas 13000640 LTE800 464055 4284740
+Ciudad Real Valdepeñas 13000640 LTE900 464055 4284740
+Ciudad Real Villanueva de los Infantes 13000577 5G2100 497905 4287523
+Ciudad Real Villanueva de los Infantes 13000577 5G700 497905 4287523
+Ciudad Real Villanueva de los Infantes 13000577 GSM900 497905 4287523
+Ciudad Real Villanueva de los Infantes 13000577 LTE1800 497905 4287523
+Ciudad Real Villanueva de los Infantes 13000577 LTE800 497905 4287523
+Ciudad Real Villanueva de los Infantes 13000577 LTE900 497905 4287523
+Ciudad Real Villarrubia de los Ojos 13000539 5G2100 447377 4341281
+Ciudad Real Villarrubia de los Ojos 13000539 5G700 447377 4341281
+Ciudad Real Villarrubia de los Ojos 13000539 GSM900 447377 4341281
+Ciudad Real Villarrubia de los Ojos 13000539 LTE1800 447377 4341281
+Ciudad Real Villarrubia de los Ojos 13000539 LTE2600 447377 4341281
+Ciudad Real Villarrubia de los Ojos 13000539 LTE800 447377 4341281
+Ciudad Real Villarrubia de los Ojos 13000539 LTE900 447377 4341281
+Cuenca Albalate de las Nogueras 16000560 5G700 561821 4467675
+Cuenca Albalate de las Nogueras 16000560 GSM900 561821 4467675
+Cuenca Albalate de las Nogueras 16000560 LTE900 561821 4467675
+Cuenca Cuenca 16000741 5G2100 571269 4434856
+Cuenca Cuenca 16000741 5G3500 571269 4434856
+Cuenca Cuenca 16000741 5G700 571269 4434856
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43925
+Cuenca Cuenca 16000741 DCS1800 571269 4434856
+Cuenca Cuenca 16000741 GSM900 571269 4434856
+Cuenca Cuenca 16000741 LTE1800 571269 4434856
+Cuenca Cuenca 16000741 LTE2600 571269 4434856
+Cuenca Cuenca 16000741 LTE800 571269 4434856
+Cuenca Cuenca 16000741 LTE900 571269 4434856
+Cuenca Quintanar del Rey 16000745 5G3500 592953 4355336
+Cuenca Quintanar del Rey 16000745 5G700 592953 4355336
+Cuenca Quintanar del Rey 16000745 GSM900 592953 4355336
+Cuenca Quintanar del Rey 16000745 LTE1800 592953 4355336
+Cuenca Quintanar del Rey 16000745 LTE800 592953 4355336
+Cuenca Quintanar del Rey 16000745 LTE900 592953 4355336
+Guadalajara Alovera 19000875 5G2100 478899 4493826
+Guadalajara Alovera 19000875 5G3500 478899 4493826
+Guadalajara Alovera 19000875 5G700 478899 4493826
+Guadalajara Alovera 19000875 GSM900 478899 4493826
+Guadalajara Alovera 19000875 LTE1800 478899 4493826
+Guadalajara Alovera 19000875 LTE2600 478899 4493826
+Guadalajara Alovera 19000875 LTE800 478899 4493826
+Guadalajara Alovera 19000875 LTE900 478899 4493826
+Guadalajara Azuqueca de Henares 19000874 5G2100 477546 4490924
+Guadalajara Azuqueca de Henares 19000874 5G3500 477546 4490924
+Guadalajara Azuqueca de Henares 19000874 5G700 477546 4490924
+Guadalajara Azuqueca de Henares 19000874 GSM900 477546 4490924
+Guadalajara Azuqueca de Henares 19000874 LTE1800 477546 4490924
+Guadalajara Azuqueca de Henares 19000874 LTE2600 477546 4490924
+Guadalajara Azuqueca de Henares 19000874 LTE800 477546 4490924
+Guadalajara Azuqueca de Henares 19000874 LTE900 477546 4490924
+Guadalajara Espinosa de Henares 19000850 5G700 498814 4529051
+Guadalajara Espinosa de Henares 19000850 GSM900 498814 4529051
+Guadalajara Espinosa de Henares 19000850 LTE1800 498814 4529051
+Guadalajara Espinosa de Henares 19000850 LTE800 498814 4529051
+Guadalajara Espinosa de Henares 19000850 LTE900 498814 4529051
+Guadalajara Guadalajara 19000395 DCS1800 487218 4496613
+Guadalajara Guadalajara 19000395 GSM900 487218 4496613
+Guadalajara Guadalajara 19000395 LTE1800 487218 4496613
+Guadalajara Guadalajara 19000395 LTE800 487218 4496613
+Guadalajara Guadalajara 19000737 5G2100 483175 4496557
+Guadalajara Guadalajara 19000737 5G700 483175 4496557
+Guadalajara Guadalajara 19000737 LTE1800 483175 4496557
+Guadalajara Guadalajara 19000737 LTE2600 483175 4496557
+Guadalajara Guadalajara 19000737 LTE800 483175 4496557
+Guadalajara Guadalajara 19000737 LTE900 483175 4496557
+Guadalajara Guadalajara 19000737 UMTS900 483175 4496557
+Guadalajara Guadalajara 19000754 5G2100 487056 4499638
+Guadalajara Guadalajara 19000754 5G3500 487056 4499638
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43926
+Guadalajara Guadalajara 19000754 5G700 487056 4499638
+Guadalajara Guadalajara 19000754 GSM900 487056 4499638
+Guadalajara Guadalajara 19000754 LTE1800 487056 4499638
+Guadalajara Guadalajara 19000754 LTE2600 487056 4499638
+Guadalajara Guadalajara 19000754 LTE800 487056 4499638
+Guadalajara Guadalajara 19000754 LTE900 487056 4499638
+Guadalajara Humanes 19000773 5G3500 489253 4524697
+Guadalajara Humanes 19000773 5G700 489253 4524697
+Guadalajara Humanes 19000773 GSM900 489253 4524697
+Guadalajara Humanes 19000773 LTE800 489253 4524697
+Guadalajara Humanes 19000773 LTE900 489253 4524697
+Guadalajara Marchamalo 19000759 5G2100 482467 4502049
+Guadalajara Marchamalo 19000759 5G700 482467 4502049
+Guadalajara Marchamalo 19000759 LTE1800 482467 4502049
+Guadalajara Marchamalo 19000759 LTE2600 482467 4502049
+Guadalajara Marchamalo 19000759 LTE800 482467 4502049
+Guadalajara Marchamalo 19000759 LTE900 482467 4502049
+Guadalajara Marchamalo 19000759 UMTS900 482467 4502049
+Guadalajara Marchamalo 19000782 5G2100 485493 4503007
+Guadalajara Marchamalo 19000782 5G700 485493 4503007
+Guadalajara Marchamalo 19000782 GSM900 485493 4503007
+Guadalajara Marchamalo 19000782 LTE1800 485493 4503007
+Guadalajara Marchamalo 19000782 LTE800 485493 4503007
+Guadalajara Marchamalo 19000782 LTE900 485493 4503007
+Guadalajara Mochales 19000233 5G700 582229 4549900
+Guadalajara Mochales 19000233 LTE800 582229 4549900
+Guadalajara Mochales 19000233 LTE900 582229 4549900
+Guadalajara Mochales 19000233 UMTS900 582229 4549900
+Guadalajara Pinilla de Jadraque 19000749 5G700 505001 4541233
+Guadalajara Pinilla de Jadraque 19000749 GSM900 505001 4541233
+Guadalajara Pinilla de Jadraque 19000749 LTE800 505001 4541233
+Guadalajara Pinilla de Jadraque 19000749 LTE900 505001 4541233
+Toledo Almendral de la Cañada 45000330 5G2100 352081 4448745
+Toledo Almendral de la Cañada 45000330 5G700 352081 4448745
+Toledo Almendral de la Cañada 45000330 GSM900 352081 4448745
+Toledo Almendral de la Cañada 45000330 LTE1800 352081 4448745
+Toledo Almendral de la Cañada 45000330 LTE800 352081 4448745
+Toledo Almendral de la Cañada 45000330 LTE900 352081 4448745
+Toledo Camuñas 45001044 5G3500 461210 4364190
+Toledo Camuñas 45001044 5G700 461210 4364190
+Toledo Camuñas 45001044 LTE1800 461210 4364190
+Toledo Camuñas 45001044 LTE800 461210 4364190
+Toledo Camuñas 45001044 LTE900 461210 4364190
+Toledo Camuñas 45001044 UMTS900 461210 4364190
+Toledo Carranque 45000546 GSM900 420878 4449786
+Toledo Casarrubios del Monte 45000969 5G2100 409993 4451867
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43927
+Toledo Casarrubios del Monte 45000969 5G3500 409993 4451867
+Toledo Casarrubios del Monte 45000969 5G700 409993 4451867
+Toledo Casarrubios del Monte 45000969 GSM900 409993 4451867
+Toledo Casarrubios del Monte 45000969 LTE1800 409993 4451867
+Toledo Casarrubios del Monte 45000969 LTE2600 409993 4451867
+Toledo Casarrubios del Monte 45000969 LTE800 409993 4451867
+Toledo Casarrubios del Monte 45000969 LTE900 409993 4451867
+Toledo Cedillo del Condado 45000964 5G2100 421565 4436285
+Toledo Cedillo del Condado 45000964 5G700 421565 4436285
+Toledo Cedillo del Condado 45000964 GSM900 421565 4436285
+Toledo Cedillo del Condado 45000964 LTE1800 421565 4436285
+Toledo Cedillo del Condado 45000964 LTE800 421565 4436285
+Toledo Cedillo del Condado 45000964 LTE900 421565 4436285
+Toledo Cobisa 45000463 5G2100 412473 4407576
+Toledo Cobisa 45000463 5G3500 412473 4407576
+Toledo Cobisa 45000463 5G700 412473 4407576
+Toledo Cobisa 45000463 GSM900 412473 4407576
+Toledo Cobisa 45000463 LTE1800 412473 4407576
+Toledo Cobisa 45000463 LTE800 412473 4407576
+Toledo Cobisa 45000463 LTE900 412473 4407576
+Toledo Consuegra 45000517 5G3500 448536 4367086
+Toledo Consuegra 45000829 5G2100 446523 4368980
+Toledo Consuegra 45000829 5G700 446523 4368980
+Toledo Consuegra 45000829 GSM900 446523 4368980
+Toledo Consuegra 45000829 LTE1800 446523 4368980
+Toledo Consuegra 45000829 LTE800 446523 4368980
+Toledo Consuegra 45000829 LTE900 446523 4368980
+Toledo Corral de Almaguer 45000631 5G3500 490098 4393324
+Toledo Corral de Almaguer 45000631 5G700 490098 4393324
+Toledo Corral de Almaguer 45000631 GSM900 490098 4393324
+Toledo Corral de Almaguer 45000631 LTE1800 490098 4393324
+Toledo Corral de Almaguer 45000631 LTE800 490098 4393324
+Toledo Corral de Almaguer 45000631 LTE900 490098 4393324
+Toledo Escalona 45000634 5G2100 382586 4446795
+Toledo Escalona 45000634 5G700 382586 4446795
+Toledo Escalona 45000634 GSM900 382586 4446795
+Toledo Escalona 45000634 LTE1800 382586 4446795
+Toledo Escalona 45000634 LTE800 382586 4446795
+Toledo Escalona 45000634 LTE900 382586 4446795
+Toledo Escalona 45000782 5G2100 382676 4448505
+Toledo Escalona 45000782 5G700 382676 4448505
+Toledo Escalona 45000782 GSM900 382676 4448505
+Toledo Escalona 45000782 LTE1800 382676 4448505
+Toledo Escalona 45000782 LTE800 382676 4448505
+Toledo Escalona 45000782 LTE900 382676 4448505
+Toledo Gálvez 45001041 5G3500 390976 4395422
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43928
+Toledo Gálvez 45001041 5G700 390976 4395422
+Toledo Gálvez 45001041 GSM900 390976 4395422
+Toledo Gálvez 45001041 LTE1800 390976 4395422
+Toledo Gálvez 45001041 LTE800 390976 4395422
+Toledo Gálvez 45001041 LTE900 390976 4395422
+Toledo Mora 45000923 5G2100 433397 4392029
+Toledo Mora 45000923 5G700 433397 4392029
+Toledo Mora 45000923 GSM900 433397 4392029
+Toledo Mora 45000923 LTE1800 433397 4392029
+Toledo Mora 45000923 LTE800 433397 4392029
+Toledo Mora 45000923 LTE900 433397 4392029
+Toledo Nambroca 45000744 5G2100 417167 4409284
+Toledo Nambroca 45000744 5G700 417167 4409284
+Toledo Nambroca 45000744 GSM900 417167 4409284
+Toledo Nambroca 45000744 LTE1800 417167 4409284
+Toledo Nambroca 45000744 LTE800 417167 4409284
+Toledo Nambroca 45000744 LTE900 417167 4409284
+Toledo Olías del Rey 45000384 5G2100 415865 4422042
+Toledo Olías del Rey 45000384 5G700 415865 4422042
+Toledo Olías del Rey 45000384 GSM900 415865 4422042
+Toledo Olías del Rey 45000384 LTE1800 415865 4422042
+Toledo Olías del Rey 45000384 LTE800 415865 4422042
+Toledo Olías del Rey 45000384 LTE900 415865 4422042
+Toledo Paredes de Escalona 45000914 5G700 378117 4451259
+Toledo Paredes de Escalona 45000914 GSM900 378117 4451259
+Toledo Paredes de Escalona 45000914 LTE1800 378117 4451259
+Toledo Paredes de Escalona 45000914 LTE800 378117 4451259
+Toledo Paredes de Escalona 45000914 LTE900 378117 4451259
+Toledo Santa Cruz del Retamar 45000496 5G2100 394381 4457325
+Toledo Santa Cruz del Retamar 45000496 5G700 394381 4457325
+Toledo Santa Cruz del Retamar 45000496 GSM900 394381 4457325
+Toledo Santa Cruz del Retamar 45000496 LTE1800 394381 4457325
+Toledo Santa Cruz del Retamar 45000496 LTE800 394381 4457325
+Toledo Santa Cruz del Retamar 45000496 LTE900 394381 4457325
+Toledo Talavera de la Reina 45000826 5G2100 341750 4424950
+Toledo Talavera de la Reina 45000826 5G700 341750 4424950
+Toledo Talavera de la Reina 45000826 GSM900 341750 4424950
+Toledo Talavera de la Reina 45000826 LTE1800 341750 4424950
+Toledo Talavera de la Reina 45000826 LTE800 341750 4424950
+Toledo Talavera de la Reina 45000826 LTE900 341750 4424950
+Toledo Toledo 45000677 5G2100 412598 4410886
+Toledo Toledo 45000677 5G700 412598 4410886
+Toledo Toledo 45000677 GSM900 412598 4410886
+Toledo Toledo 45000677 LTE1800 412598 4410886
+Toledo Toledo 45000677 LTE800 412598 4410886
+Toledo Toledo 45000677 LTE900 412598 4410886
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43929
+Toledo Toledo 45000758 5G2100 419387 4413554
+Toledo Toledo 45000758 5G700 419387 4413554
+Toledo Toledo 45000758 GSM900 419387 4413554
+Toledo Toledo 45000758 LTE1800 419387 4413554
+Toledo Toledo 45000758 LTE2600 419387 4413554
+Toledo Toledo 45000758 LTE800 419387 4413554
+Toledo Toledo 45000758 LTE900 419387 4413554
+Toledo Toledo 45000953 5G2100 411603 4413889
+Toledo Toledo 45000953 5G700 411603 4413889
+Toledo Toledo 45000953 GSM900 411603 4413889
+Toledo Toledo 45000953 LTE1800 411603 4413889
+Toledo Toledo 45000953 LTE800 411603 4413889
+Toledo Toledo 45000953 LTE900 411603 4413889
+Toledo Toledo 45001038 5G2100 406205 4410338
+Toledo Toledo 45001038 5G700 406205 4410338
+Toledo Toledo 45001038 GSM900 406205 4410338
+Toledo Toledo 45001038 LTE1800 406205 4410338
+Toledo Toledo 45001038 LTE800 406205 4410338
+Toledo Toledo 45001038 LTE900 406205 4410338
+Toledo Torrijos 45000768 5G2100 389460 4426970
+Toledo Torrijos 45000768 5G700 389460 4426970
+Toledo Torrijos 45000768 GSM900 389460 4426970
+Toledo Torrijos 45000768 LTE1800 389460 4426970
+Toledo Torrijos 45000768 LTE800 389460 4426970
+Toledo Torrijos 45000768 LTE900 389460 4426970
+Toledo Villafranca de los Caballeros 45001042 5G3500 469048 4363873
+Toledo Villafranca de los Caballeros 45001042 5G700 469048 4363873
+Toledo Villafranca de los Caballeros 45001042 GSM900 469048 4363873
+Toledo Villafranca de los Caballeros 45001042 LTE1800 469048 4363873
+Toledo Villafranca de los Caballeros 45001042 LTE800 469048 4363873
+Toledo Villafranca de los Caballeros 45001042 LTE900 469048 4363873
+Toledo Villarrubia de Santiago 45001040 5G2100 468092 4425743
+Toledo Villarrubia de Santiago 45001040 5G3500 468092 4425743
+Toledo Villarrubia de Santiago 45001040 5G700 468092 4425743
+Toledo Villarrubia de Santiago 45001040 GSM900 468092 4425743
+Toledo Villarrubia de Santiago 45001040 LTE1800 468092 4425743
+Toledo Villarrubia de Santiago 45001040 LTE800 468092 4425743
+Toledo Villarrubia de Santiago 45001040 LTE900 468092 4425743
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43930
+Anexo VI. Plan de Despliegue de Vantage Towers, S.L.U.
+X UTM Y UTM
+Provincia Municipio Código antena Servicio Prestado
+(ETRS89) (ETRS89)
+Toledo Alameda de la Sagra 211833 Wimax / Infraestructura 432086 4428947
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43931
+Anexo VII. Plan de Despliegue de Vodafone España, S.A.U.
+X UTM Y UTM
+Provincia Municipio Código antena Servicio Prestado
+(ETRS89) (ETRS89)
+Albacete Hellín AB10GQ LTE700 613210 4263241
+Albacete Hellín AB10GS 5G700 613210 4263241
+Albacete Herrera (La) AB08TG GSM900 575282 4313132
+Albacete Herrera (La) AB08TJ LTE800 575282 4313132
+Albacete Herrera (La) AB08TQ LTE700 575282 4313132
+Albacete Herrera (La) AB08TS 5G700 575282 4313132
+Ciudad Real Aldea del Rey CR07CG GSM900 420379 4278421
+Ciudad Real Aldea del Rey CR07CJ LTE800 420379 4278421
+Ciudad Real Aldea del Rey CR89TG GSM900 425254 4288850
+Ciudad Real Aldea del Rey CR89TJ LTE800 425254 4288850
+Ciudad Real Aldea del Rey CR89TQ LTE700 425254 4288850
+Ciudad Real Aldea del Rey CR89TS 5G700 425254 4288850
+Guadalajara Alcolea del Pinar GU73UG GSM900 542429 4541122
+Guadalajara Alcolea del Pinar GU73UJ LTE800 542429 4541122
+Guadalajara Alcolea del Pinar GU73UQ LTE700 542429 4541122
+Guadalajara Alcolea del Pinar GU73US 5G700 542429 4541122
+Guadalajara Mirabueno GU11TG GSM900 522829 4532549
+Guadalajara Mirabueno GU11TJ LTE800 522829 4532549
+Guadalajara Mirabueno GU11TQ LTE700 522829 4532549
+Guadalajara Mirabueno GU11TS 5G700 522829 4532549
+Guadalajara Saúca GU73TG GSM900 537417 4540516
+Guadalajara Saúca GU73TJ LTE800 537417 4540516
+Guadalajara Saúca GU73TQ LTE700 537417 4540516
+Guadalajara Saúca GU73TS 5G700 537417 4540516
+Guadalajara Torremocha del Campo GU72TG GSM900 531815 4535919
+Guadalajara Torremocha del Campo GU72TJ LTE800 531815 4535919
+Guadalajara Torremocha del Campo GU72TQ LTE700 531815 4535919
+Guadalajara Torremocha del Campo GU72TS 5G700 531815 4535919
+Toledo Argés TO08NQ LTE700 410435 4406560
+Toledo Argés TO08NS 5G700 410435 4406560
+Toledo Mazarambroz TO22BQ LTE700 412516 4393807
+Toledo Mazarambroz TO22QS 5G700 412516 4393807
+Toledo Olías del Rey TO04RQ LTE700 414890 4421917
+Toledo Olías del Rey TO04RS 5G700 414890 4421917
+Toledo Olías del Rey TO14CG GSM900 415890 4422251
+Toledo Olías del Rey TO14CJ LTE800 415890 4422251
+Toledo Seseña TO40RF LTE3700 444830 4439531
+Toledo Seseña TO40RQ LTE700 444830 4439531
+Toledo Seseña TO40RS 5G700 444830 4439531
+Toledo Talavera de la Reina TO05QS 5G700 345765 4426652
+Toledo Talavera de la Reina TO05TQ LTE700 345765 4426652
+Toledo Toboso (El) TO43RQ LTE700 501070 4373867
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43932
+Toledo Toboso (El) TO43RS 5G700 501070 4373867
+Toledo Toledo TO24NF 5G3700 416523 4412462
+Toledo Toledo TO72VQ LTE700 414517 4413002
+Toledo Toledo TO72VS 5G700 414517 4413002
+Toledo Villaminaya TO24AQ LTE700 425562 4394766
+Toledo Villaminaya TO24AS 5G700 425562 4394766
+Toledo Yébenes (Los) TO34VQ LTE700 428615 4369310
+Toledo Yébenes (Los) TO34VS 5G700 428615 4369310

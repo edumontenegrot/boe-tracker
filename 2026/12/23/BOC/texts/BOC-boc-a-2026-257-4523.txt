@@ -1,0 +1,1815 @@
+Boletín Oficial de Canarias núm. 257 48239 Miércoles 23 de diciembre de 2026
+III. Otras Resoluciones
+Consejería de Transición Ecológica y Energía
+4523 Dirección General de Calidad Ambiental.- Resolución de 9 de noviembre de 2026,
+por la que se formula el Informe de Impacto Ambiental de los proyectos “BESS BAT
+Cañada 1” de 12,07 MW (4 horas) y “BESS BAT Cañada 2” de 13,16 MW (4 horas),
+junto con la infraestructura común “ST BAT Cañada 1 y 2 132/30 kV y LSAT 132 kV
+BAT Cañada 1 y 2”, en el término municipal de Pájara, Fuerteventura, promovidos
+por Iberdrola Renovables Canarias, S.A.U.- Expte. 35/2026-0511081913.
+ANTECEDENTES
+1.º) Con fecha 8 de mayo de 2026, la Dirección General de Energía (en adelante, DGE),
+en calidad de órgano sustantivo, remitió a la Dirección General de Calidad Ambiental (en
+adelante, DGCA), mediante las comunicaciones internas n.º 157577/2026, correspondiente a
+“BAT Cañada 1”, y n.º 157687/2026, correspondiente a “BAT Cañada 2”, la documentación
+necesaria para iniciar los procedimientos de evaluación de impacto ambiental simplificada
+de ambos proyectos, que incluía lo siguiente:
+• Solicitud de inicio de 22 de abril de 2026 (Registro General n.º 850229).
+• Proyectos técnicos titulados “Sistema de almacenamiento de energía con baterías
+Cañada 1”, “Sistema de almacenamiento de energía con baterías Cañada 2” y “ST sistema
+de almacenamiento de energía BAT Cañada 1 y 2 132/30 kV y LSAT 132 kV BAT Cañada 1
+y 2”, elaborados por Sisener Ingeniería y firmados por técnicos cualificados.
+• Documentos Ambientales titulados “Documento Ambiental para Evaluación de
+Impacto Ambiental Simplificada del proyecto “BAT Cañada 1” y “ST BAT Cañada 1 y 2” y
+“Documento Ambiental para Evaluación de Impacto Ambiental Simplificada del Proyecto
+“BAT Cañada 2” y “ST BAT Cañada 1 y 2”, elaborados por la consultora DC Servicios
+Ambientales y firmados digitalmente por técnico cualificado el 30 de marzo de 2026.
+2.º) Con fecha 26 de mayo de 2026, la DGCA dictó la Resolución n.º 375/2026 por la que
+se acuerda la acumulación de los expedientes correspondientes a los proyectos de referencia,
+de conformidad con lo dispuesto en la disposición adicional undécima de la Ley 21/2013, de
+9 de diciembre, de evaluación ambiental, en relación con el artículo 57 de la Ley 39/2015,
+de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas,
+pasando ambos a tramitarse bajo el expediente n.º 35/2026-0511081913.
+Dicha Resolución fue puesta a disposición del promotor ese mismo día mediante
+comparecencia electrónica y comunicada a la DGE mediante la comunicación interna n.º
+183286/2026.
+3.º) Con fecha 6 de julio de 2026 (Registro General n.º 1457683), el promotor, Iberdrola
+Renovables Canarias, S.A.U., solicitó a la DGCA la remisión de los informes sectoriales
+recibidos hasta ese momento durante el trámite de consultas. En respuesta a dicha solicitud,
+con fecha 9 de julio de 2026, la DGCA dio traslado al promotor de los informes incorporados
+hasta ese momento al expediente acumulado.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48240 Miércoles 23 de diciembre de 2026
+4.º) Con fecha 14 de octubre de 2026 (N.º Comunicación interna: 368709), la DGE
+remitió a la DGCA documentación complementaria y unificada correspondiente a las
+actuaciones objeto del expediente acumulado, que comprende los siguientes documentos:
+• “Adenda al Documento Ambiental para evaluación de impacto ambiental simplificada
+del Proyecto “BAT Cañada 1”, “BAT Cañada 2” y “ST BAT Cañada 1 y 2” en Pájara,
+provincia de Las Palmas”, elaborada por DC Servicios Ambientales y firmada por técnico
+cualificado el 11 de agosto de 2026.
+• “Proyecto Técnico Administrativo ST Sistema de Almacenamiento de Energía
+BAT Cañada 1 y 2 132/30 kV y LSAT 132 kV BAT Cañada 1 y 2”, de julio de 2026, y
+documentación urbanística de fecha 8 de julio de 2026.
+Asimismo, el órgano sustantivo señala que la documentación aportada no introduce
+cambios sustanciales en el ámbito de sus competencias, manifestando expresamente lo
+siguiente:
+“(…) no han producido cambios sustanciales en lo que respecta a este órgano sustantivo,
+por lo que se remite la nueva documentación aportada al expediente a efecto de que por
+parte del Órgano Ambiental se formule el informe de impacto ambiental”.
+CONSIDERACIONES TÉCNICAS
+Primera.- Objeto, descripción y localización del proyecto.
+Según la información contenida en los proyectos técnicos, en los correspondientes
+Documentos Ambientales (en adelante, DAs) y en la Adenda unificada, los proyectos
+acumulados denominados “BESS BAT Cañada 1” y “BESS BAT Cañada 2” (en adelante,
+conjuntamente, “BESS Cañada 1 y 2”) tienen por objeto la implantación de dos sistemas de
+almacenamiento de energía mediante baterías de ion-litio de tecnología LiFePO₄ (Battery
+Energy Storage Systems, BESS), en configuración stand-alone y sin hibridación con
+instalaciones específicas de generación.
+Ambas instalaciones comparten una subestación transformadora (en adelante, ST)
+común, denominada “ST BAT Cañada 1 y 2 132/30 kV”, dotada de un transformador de
+potencia de 55 MVA, desde la que la energía será evacuada mediante una línea subterránea
+de alta tensión (en adelante, LSAT) de 132 kV hasta la ST “Cañada de la Barca”, de Red
+Eléctrica de España (en adelante, REE).
+Las actuaciones se localizan en el paraje de Cañada de la Barca, en el término
+municipal de Pájara, sobre la parcela catastral n.º 61 del polígono 10, con referencia
+catastral 35016A010000610000XO y una superficie total de 531.366 m². El acceso a las
+instalaciones se realizará desde la salida 62 de la FV-2, utilizando el corredor previamente
+tramitado para la ST “Cañada de la Barca” y acondicionando el vial existente para su
+utilización durante las fases de construcción, funcionamiento y mantenimiento. La Adenda
+identifica una longitud total del acceso común de aproximadamente 1.571 m.
+La potencia conjunta de acceso y conexión asciende a 20 MW, correspondiendo 10
+MW a cada uno de los sistemas de almacenamiento. “BESS BAT Cañada 1” dispone de una
+potencia nominal instalada en inversores de 12,07 MW y una capacidad de almacenamiento
+de 51,544 MWh, mientras que “BESS BAT Cañada 2” cuenta con una potencia nominal
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48241 Miércoles 23 de diciembre de 2026
+instalada en inversores de 13,16 MW y una capacidad de almacenamiento de 56,229 MWh.
+Ambos sistemas presentan una autonomía de cuatro horas.
+La actuación comprende un total de 23 contenedores de almacenamiento o DC Blocks,
+de los cuales 11 corresponden a “BESS BAT Cañada 1” y 12 a “BESS BAT Cañada 2”,
+además de los correspondientes equipos de conversión y transformación, dos centros de
+seccionamiento de 30 kV y la ST común. La conexión de cada BESS con esta última se
+realizará mediante líneas subterráneas de media tensión (LMTS) a 30 kV, con longitudes de
+69 m para “BESS BAT Cañada 1” y 137 m para “BESS BAT Cañada 2”.
+En cuanto a la ocupación del suelo, el recinto vallado de “BESS BAT Cañada 1” presenta
+una superficie de 4.034 m², que asciende a 4.799 m² considerando la explanación y los
+movimientos de tierra asociados. En “BESS BAT Cañada 2”, estas superficies son de 4.468
+m² y 5.993 m², respectivamente. Por su parte, la ST común ocupa un recinto de 3.000 m²,
+alcanzando 3.337 m² al incluir su explanación. En conjunto, la superficie afectada por las
+explanaciones de los dos sistemas BESS y la ST asciende a 14.129 m².
+Desde la ST común partirá asimismo la LSAT de 132 kV, que discurrirá íntegramente
+soterrada hasta la ST “Cañada de la Barca 132 kV” de REE.
+Características técnicas de las instalaciones. Fuente: proyectos técnicos y DAs.
+SEGUNDA. Modalidad de evaluación de impacto ambiental aplicable al proyecto.
+Segunda.- Modalidad de evaluación de impacto ambiental aplicable al proyecto.
+De acuerdo con lo dispuesto en el artículo 7.2.a) de la Ley 21/2013, de 9 de diciembre, de
+De acuerdo con lo dispuesto en el artículo 7.2.a) de la Ley 21/2013, de 9 de diciembre,
+evaluación ambiental, serán objeto de evaluación de impacto ambiental simplificada los
+de epvraolyueacctoiós nco ammpbreinednitdaols, seenr sáun a onbexjeot IoI .de evaluación de impacto ambiental simplificada los
+proyectos comprendidos en su Anexo II.
+En particular, el anexo II incluye, dentro del:
+En particular, el Anexo II incluye, dentro del:
+Grupo 4. Industria energética.
+Grupo 4. Industria energética.
+n) Almacenamiento energético stand-alone a través de baterías electroquímicas o con
+n) cAulamlqaucieern taemcnioelnogtoía ednee cragréátcitceor hsitbarnidda-daolo cnoen ain strtaalvaécsio dnees bdaet eenríeargs íae leelcéctrtoriqcau.ímicas o con
+cualquier tecnología de carácter hibridado con instalaciones de energía eléctrica.
+Los proyectos «BESS BAT Cañada 1» y «BESS BAT Cañada 2» consisten en la implantación de
+dLooss s isptreomyaesc itnodse p“enBdEieSnSte sB dAeT a lmCaacñeandama ie1n”to yd e “eBneErgSíSa mBeAdTia nCte abñaatedraía s2 e”le cctroonqsuiísmteicna se, enn la
+configuración stand-alone, por lo que se encuentran sometidos al procedimiento de evaluación
+implantación de dos sistemas independientes de almacenamiento de energía mediante
+de impacto ambiental simplificada.
+TERCERA. Resultado del trámite de consultas a las Administraciones públicas afectadas y
+a las personas interesadas.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+De conformidad con lo previsto en el artículo 46 de la Ley 21/2013, con fecha 29 de mayo de
+2026 se inició el trámite de consultas a las Administraciones públicas afectadas y a las personas
+interesadas, concediéndose un plazo de veinte días hábiles para la emisión de los
+correspondientes informes y consideraciones en relación con los proyectos acumulados.
+4
+En la dirección https://sede.gobiernodecanarias.org/sede/verifica_doc?codigo_nde=
+puede ser comprobada la autenticidad de esta copia, mediante el número de
+documento electrónico siguiente:
+RP001-000da4dmXT4xixi9u0zLWtFPg==
+
+Boletín Oficial de Canarias núm. 257 48242 Miércoles 23 de diciembre de 2026
+baterías electroquímicas, en configuración stand-alone, por lo que se encuentran sometidos
+al procedimiento de evaluación de impacto ambiental simplificada.
+Tercera.- Resultado del trámite de consultas a las Administraciones públicas
+afectadas y a las personas interesadas.
+De conformidad con lo previsto en el artículo 46 de la Ley 21/2013, con fecha 29 de
+mayo de 2026 se inició el trámite de consultas a las Administraciones públicas afectadas y
+a las personas interesadas, concediéndose un plazo de veinte días hábiles para la emisión de
+los correspondientes informes y consideraciones en relación con los proyectos acumulados.
+A continuación, se relacionan los organismos y entidades consultados, así como las
+respuestas recibidas y sus respectivas fechas:
+Organismos y entidades consultados Respuestas
+Gobierno de Canarias
+Consejería de Política Territorial, Cohesión Territorial y Aguas
+Dirección General de Ordenación del Territorio y Cohesión Territorial 11/06/2026
+Dirección General de Emergencias -
+Dirección General de Aguas 17/07/2026
+Consejería de Sanidad
+Dirección General de Salud Pública 12/06/2026
+Consejería de Transición Ecológica y Energía
+Viceconsejería de Transición Ecológica, Lucha contra el Cambio Climático y Energía
+Servicio de Cambio Climático e Información Ambiental 09/07/2026
+Dirección General de Espacios Naturales y Biodiversidad
+Servicio de Biodiversidad -
+Dirección General de Calidad Ambiental
+Servicio de Residuos 09/06/2026
+Servicio de Prevención y Control de la Contaminación 09/06/2026
+Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria
+Dirección General de Agricultura
+Servicio de Planificación de Obras y Ordenación Rural 01/07/2026
+Dirección General de Ganadería -
+Consejería de Turismo, Industria y Comercio
+Dirección General de Industria -
+Consejería de Obras Públicas, Vivienda y Movilidad
+Dirección General de Infraestructura Viaria 23/06/2026
+Consejería de Universidades, Ciencia e Innovación y Cultura
+Viceconsejería de Cultura y Patrimonio Cultural
+Dirección General de Cultura y Patrimonio Cultural 02/06/2026
+Cabildo Insular de Fuerteventura
+Servicio de Ordenación del Territorio 29/06/2026
+Área Seguridad, Emergencias y Gestión de la Prevención y Extinción de Incendios -
+Servicio de Medio Ambiente y Caza 29/06/2026
+Área de Infraestructuras y Obras Públicas -
+Área de Industria -
+Área de Agricultura, Ganadería y Pesca -
+Servicio de Patrimonio Cultural 09/06/2026
+Consejo Insular de Aguas de Fuerteventura 22/06/2026
+Consorcio de Emergencias de Fuerteventura -
+Organismo municipal
+Ayuntamiento de Pájara 25/06/2026
+Organizaciones no gubernamentales
+Asociación para la Conservación de la Biodiversidad Canaria -
+Federación Ecologista BEN MAGEC-Ecologistas en Acción -
+Sociedad Española de Ornitología SEO/BirdLife -
+Otras entidades interesadas consultadas
+Red Eléctrica de España S.A.U. 22/06/2026
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48243 Miércoles 23 de diciembre de 2026
+Como resultado del trámite de consultas se recibieron quince informes de los organismos
+y entidades consultados, sin que consten alegaciones u observaciones formuladas por
+particulares.
+A continuación, se relacionan los organismos y entidades consultados, así como las
+fechas de recepción de los informes sectoriales emitidos.
+a) Dirección General de Ordenación del Territorio y Cohesión Territorial. Servicio
+Técnico de Ordenación del Suelo Rústico y Espacios Naturales Protegidos (11.6.2026,
+comunicación interna n.º 209066).
+En relación con los espacios naturales protegidos, el informe señala que las instalaciones
+no afectan directamente a ningún espacio incluido en la Red Canaria de Espacios
+Naturales Protegidos ni en la Red Natura 2000, situándose el Parque Natural de Jandía a
+aproximadamente 1.012 m en línea recta.
+Respecto a la ordenación territorial y urbanística, se advierte que los DAs no incorporan
+un análisis suficientemente desarrollado de los instrumentos vigentes que permita
+determinar la viabilidad territorial de la actuación. En este sentido, se señala que, según el
+PIOF, el ámbito se localiza en Zona C-Suelo Rústico Común, mientras que el PGO de Pájara
+lo clasifica como Suelo Rústico Potencialmente Productivo, equiparable a Suelo Rústico de
+Protección Económica en la subcategoría de Protección Agraria.
+Atendiendo a esta última clasificación, el Servicio considera que, al tratarse de
+instalaciones de almacenamiento stand-alone no vinculadas a una instalación concreta de
+generación renovable, no pueden encuadrarse entre los usos ordinarios o complementarios
+previstos en los artículos 59.2 y 61 de la Ley 4/2017, ni como instalaciones de energías
+renovables del artículo 72, debiendo analizarse como actuaciones de interés público o
+social conforme a su artículo 62. No obstante, concluye que en dicha subcategoría de suelo
+no resulta posible autorizar usos integrados en actuaciones de interés público o social, por
+lo que considera necesario resolver previamente la viabilidad territorial del emplazamiento.
+Asimismo, recuerda la aplicación de las determinaciones de ordenación directa
+previstas en el artículo 58 de la Ley 4/2017 para los actos y aprovechamientos en suelo
+rústico, especialmente en relación con la protección de los paisajes abiertos y naturales y la
+preservación de las perspectivas del entorno.
+En materia paisajística, considera insuficiente la evaluación cualitativa incorporada a
+los DAs, al no valorar con suficiente detalle la transformación derivada de la implantación
+conjunta de las instalaciones en un espacio abierto. Por ello, señala la necesidad de completar
+el análisis de integración paisajística, incluyendo la relación del proyecto con su contexto
+próximo y lejano, su visibilidad e intervisibilidad, la adecuación de materiales y colores,
+la situación previa y posterior a la actuación y, en su caso, las medidas de integración,
+atenuación o compensación necesarias.
+b) Dirección General de Aguas del Gobierno de Canarias (17.7.2026, comunicación
+interna n.º 260393).
+La Dirección General de Aguas no identifica afecciones sobre proyectos u obras
+actualmente desarrollados por dicho centro directivo en materia de aguas, concluyendo que
+no consta, a día de la fecha, afectación alguna.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48244 Miércoles 23 de diciembre de 2026
+Por otra parte, remite al Consejo Insular de Aguas de Fuerteventura (en adelante, CIAF)
+la valoración de las posibles presiones e impactos sobre las masas de agua identificadas en
+la planificación hidrológica insular, así como las cuestiones relativas al dominio público
+hidráulico (en adelante, DPH), sus zonas de protección y el riesgo de inundación, señalando
+que habrá que estar a lo que determine el citado organismo de cuenca.
+c) Dirección General de Salud Pública del Gobierno de Canarias. Servicio de Sanidad
+Ambiental (12.6.2026, comunicación interna n.º 209879).
+En relación con la calidad del aire, la Dirección General de Salud Pública (en adelante,
+DGSP) señala que durante las obras se producirán emisiones de polvo y gases asociadas
+principalmente a los movimientos de tierra, excavaciones y tránsito de maquinaria.
+Atendiendo al predominio de vientos de componente N-NE y a la posible dispersión
+del material particulado hacia la Urbanización Cañada del Río, considera insuficiente
+el control basado exclusivamente en inspecciones visuales y establece la necesidad de
+realizar riegos en las zonas de acopio y en los accesos y salidas de vehículos, al menos tres
+veces al día. Asimismo, recomienda paralizar las actividades susceptibles de incrementar
+significativamente la emisión de partículas durante episodios de intrusión de polvo
+sahariano o fuertes vientos, especialmente cuando puedan favorecer su dispersión hacia las
+carreteras próximas.
+Respecto al ruido, el informe recoge que el promotor considera no significativo el
+impacto acústico por la ausencia de núcleos poblacionales a menos de 1,5 km, situándose la
+Urbanización Cañada del Río a aproximadamente 1,6 km. No obstante, señala que deberá
+verificarse en todo momento el cumplimiento de los valores límite de inmisión establecidos
+en la normativa acústica aplicable y en la ordenanza municipal correspondiente.
+Asimismo, se advierte del riesgo de vertidos accidentales y de contaminación del suelo y
+las aguas durante las fases de construcción y funcionamiento, así como de la necesidad
+de garantizar la adecuada gestión de las baterías y demás residuos al final de su vida
+útil. En relación con el paisaje, señala la conveniencia de favorecer la integración de las
+instalaciones en el entorno por su posible incidencia sobre el bienestar y la calidad de vida.
+En materia de accidentes asociados a los sistemas de almacenamiento mediante baterías,
+la DGSP identifica posibles escenarios de incendio o explosión y señala la necesidad de
+mantener adecuadamente los sistemas de seguridad y observar las especificaciones del
+fabricante durante su funcionamiento y mantenimiento.
+En relación con los campos electromagnéticos (en adelante, CEM), señala que las
+instalaciones deberán cumplir los niveles de referencia aplicables a la exposición del público
+y establece que, una vez puestas en funcionamiento, se deberán realizar mediciones reales
+de niveles de exposición a los campos eléctrico y magnético, con el fin de proporcionar un
+alto nivel de protección de la salud.
+Finalmente, la DGSP considera necesario valorar los posibles efectos acumulativos
+y sinérgicos derivados de la ejecución y funcionamiento simultáneo de los proyectos previstos en
+el ámbito, especialmente respecto a las emisiones de polvo y ruido durante las obras y al
+ruido y los CEM durante la fase de funcionamiento. Asimismo, señala la conveniencia
+de considerar la percepción del riesgo por parte de la población próxima por su posible
+incidencia sobre el bienestar y la calidad de vida.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48245 Miércoles 23 de diciembre de 2026
+d) Viceconsejería de Transición Ecológica, Lucha contra el Cambio Climático y
+Energía. Servicio de Cambio Climático e Información Ambiental (9.7.2026, comunicación
+interna n.º 187733).
+El Servicio emite informe favorable condicionado, considerando que la documentación
+incorpora la variable cambio climático y desarrolla una evaluación estructurada, si bien
+concluye que el cumplimiento del artículo 55 de la Ley 6/2022, de 27 de diciembre, de
+Cambio Climático y Transición Energética de Canarias, es parcial y que determinados
+aspectos requieren mayor desarrollo y concreción.
+En relación con la vulnerabilidad frente al cambio climático, se valora la utilización
+de proyecciones regionalizadas y la identificación de distintos riesgos naturales, aunque se
+señala que el análisis presenta un carácter fundamentalmente cualitativo. A este respecto,
+se recomienda reforzarlo mediante una evaluación más sistemática de la peligrosidad,
+vulnerabilidad y riesgo para las distintas amenazas consideradas, pudiendo emplearse como
+referencia una matriz específica como la prevista en el PLATECA, así como complementar las
+proyecciones utilizadas con la información disponible en AdapteCCa. Asimismo, se considera
+conveniente particularizar la vulnerabilidad de los principales equipos e instalaciones, entre
+ellos las baterías, sistemas de refrigeración, transformadores y celdas con SF₆.
+Respecto a las emisiones de gases de efecto invernadero y la huella de carbono, los
+DAs estiman unas emisiones brutas de ciclo de vida de aproximadamente 2.891 t CO₂eq,
+procedentes mayoritariamente de la fabricación de los equipos. No obstante, el informe
+identifica incoherencias internas en las cifras relativas al ahorro o mitigación de emisiones
+y al balance climático neto, por lo que recomienda revisar y homogeneizar los resultados.
+Asimismo, señala que no se cuantifican específicamente las posibles emisiones derivadas de
+fugas de SF₆ ni el stock de carbono del suelo, la biomasa afectada o la pérdida de capacidad
+de absorción asociada a la ocupación y los movimientos de tierra, si bien, atendiendo a las
+características de los suelos y de la vegetación descritas en los DAs, considera previsible
+que la incidencia sobre el carbono almacenado sea reducida.
+Finalmente, el Servicio considera que los sistemas BESS resultan coherentes con los
+objetivos de integración de energías renovables, flexibilidad y estabilidad del sistema
+eléctrico, emitiendo informe favorable condicionado a la incorporación de las mejoras
+y precisiones técnicas señaladas en materia de vulnerabilidad climática, cuantificación
+y coherencia del balance de emisiones, posibles emisiones de SF₆ y consideración del
+carbono del suelo y de la biomasa afectada.
+e) Dirección General de Calidad Ambiental. Servicio de Residuos (9.6.2026,
+comunicación interna n.º 204288).
+El Servicio señala que, al no tratarse de una instalación destinada al tratamiento de
+residuos, no se encuentra sujeta a ningún tipo de autorización por parte de este Servicio.
+No obstante, recuerda la aplicación de la normativa relativa a la producción y gestión de
+residuos de construcción y demolición y a la valorización de materiales naturales excavados,
+así como las obligaciones que correspondan al promotor en su condición de productor de
+residuos peligrosos y no peligrosos. En particular, señala que deberá presentarse, cuando
+proceda, la correspondiente comunicación previa de la actividad de producción de residuos
+y mantenerse durante las fases de obras y funcionamiento un registro cronológico de los
+residuos generados, con justificación de su entrega a gestor autorizado.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48246 Miércoles 23 de diciembre de 2026
+Asimismo, indica que deberá determinarse si la actividad se encuentra incluida en el
+Anexo I del Real Decreto 9/2005, de 14 de enero, relativo a las actividades potencialmente
+contaminantes del suelo y, en caso afirmativo, remitirse a la Dirección General competente
+un informe preliminar de situación para cada uno de los suelos en los que se desarrolle la
+actividad.
+f) Dirección General de Calidad Ambiental. Servicio de Prevención y Control de la
+Contaminación (9.6.2026, comunicación interna n.º 203647).
+El informe señala que una vez analizada la documentación que la acompaña, se comunica
+que, atendiendo a las funciones asignadas a este Servicio, no se aprecian elementos sobre
+los que informar en los términos solicitados.
+g) Dirección General de Agricultura. Servicio de Planificación de Obras y Ordenación
+Rural (1.7.2026, comunicación interna n.º 234691).
+El informe señala que el ámbito de actuación se localiza sobre Suelo Rústico
+Potencialmente Productivo e identifica, de acuerdo con el Mapa de Cultivos de Fuerteventura,
+aproximadamente 39.360 m² de superficie agrícola actualmente no utilizada. Asimismo,
+pone de manifiesto la presencia de elementos asociados a antiguos aprovechamientos
+agrarios, entre ellos muros de parcelas y una represa, subrayando que la existencia de
+terrenos actualmente sin cultivo no supone por sí misma la pérdida de su vocación agraria
+ni de su potencial productivo futuro.
+En relación con el análisis de alternativas, se considera que el estudio de alternativas
+presentado no resulta suficientemente riguroso ni permite justificar adecuadamente
+la selección de la solución finalmente adoptada, al limitarse las opciones analizadas
+esencialmente a pequeños desplazamientos dentro de un mismo ámbito territorial y no
+incorporar suficientemente criterios relativos al valor agrario, el potencial productivo de los
+terrenos, las explotaciones agrícolas o ganaderas y las infraestructuras agrarias existentes.
+En este sentido, considera necesario valorar emplazamientos realmente diferenciados que
+permitan evitar o minimizar la ocupación de suelos con potencial agrícola.
+Asimismo, se advierte de una falta de coherencia entre la descripción del medio y la
+valoración de impactos, dado que los DAs reconocen la existencia de antiguos terrenos
+de cultivo, muros de parcelas y una represa, mientras que estos elementos no se integran
+posteriormente de forma suficiente en el análisis de afecciones. En este sentido, se considera
+que la valoración realizada carece de la debida justificación técnica y resulta contradictoria
+con la información recogida en el propio Documento Ambiental.
+En cuanto a las infraestructuras y usos agrarios del entorno, se señala que el ámbito no se
+encuentra abastecido por redes públicas de riego, sin perjuicio de la necesidad de reponer o
+reparar cualquier infraestructura de riego, pública o privada, que pudiera resultar afectada.
+La explotación ganadera inscrita en el REGAC más próxima se localiza a aproximadamente
+3,6 km, indicándose que deberán adoptarse las medidas necesarias para evitar molestias
+sobre el ganado.
+Por último, se señala que las medidas preventivas, correctoras y de seguimiento
+presentan un carácter excesivamente genérico y no incorporan actuaciones específicas
+destinadas a la conservación de los elementos agrarios identificados ni a evitar o compensar
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48247 Miércoles 23 de diciembre de 2026
+la pérdida de suelo con potencial agrícola. En consecuencia, se considera necesario que la
+documentación ambiental incorpore estos aspectos con el fin de proteger el suelo agrario y
+la actividad agrícola y ganadera presente en el municipio.
+h) Dirección General de Infraestructura Viaria (23.6.2026, comunicación interna n.º
+223613).
+El informe analiza la posible afección de las instalaciones a la carretera de interés
+regional FV-2. Señala que los recintos de implantación y los nuevos viales interiores se
+sitúan a una distancia superior a 700 m de dicha carretera, por lo que no se encuentran
+sujetos a autorización en relación con sus franjas de protección.
+Respecto al acceso, indica que el único elemento situado dentro de dichas franjas
+corresponde al camino que conecta las instalaciones con la FV-2. Al tratarse de un camino
+ya existente -tal y como se indica en el documento ambiental-, considera que su utilización
+no requeriría autorización en los términos analizados por dicho centro directivo.
+Asimismo, señala que la Consejería competente actualmente no tiene planificadas
+nuevas carreteras en la zona que pudieran verse afectadas por la instalación, por lo que
+emite informe favorable respecto a la afección de las actuaciones sobre las carreteras de
+interés regional.
+Finalmente, precisa que el pronunciamiento se refiere exclusivamente al análisis de la
+documentación ambiental en el marco del trámite de consulta interadministrativa y que, en
+caso de preverse alguna actuación que afecte a la FV-2 o a sus franjas de protección, deberá
+obtenerse previamente la autorización sectorial que resulte procedente.
+i) Dirección General de Cultura y Patrimonio Cultural (2.6.2026, comunicación interna
+n.º 191296).
+El órgano autonómico competente en materia de patrimonio cultural confirma que
+las prospecciones arqueológicas superficiales realizadas contaron con la correspondiente
+autorización administrativa, mediante la Resolución n.º 642/2025, y considera adecuada la
+evaluación de impacto patrimonial incorporada a los DAs, considerando que la actuación
+presenta una posible afección patrimonial compatible con las medidas condicionantes
+propuestas.
+Como principal medida preventiva, se considera adecuada la realización de un
+seguimiento patrimonial por técnico cualificado durante los trabajos de remoción de tierras,
+con objeto de detectar posibles restos arqueológicos soterrados y garantizar la vigilancia y
+control de los bienes identificados en el entorno del proyecto.
+Asimismo, se recuerda la aplicación del régimen previsto en la Ley 11/2019, de 25 de
+abril, de Patrimonio Cultural de Canarias, en caso de producirse hallazgos casuales durante
+la ejecución de las obras.
+Finalmente, se aclara que este pronunciamiento se emite en el marco del trámite
+ambiental y no sustituye la intervención del Cabildo de Fuerteventura en el ejercicio de las
+competencias que le atribuye la normativa de patrimonio cultural.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48248 Miércoles 23 de diciembre de 2026
+j) Área de Ordenación del Territorio del Cabildo de Fuerteventura (29.6.2026,
+comunicación interna n.º 1394459).
+El informe circunscribe su análisis a las determinaciones del Plan Insular de Ordenación
+de Fuerteventura/Plan de Ordenación de los Recursos Naturales (PIOF/PORN) y de la Ley
+4/2017, de 13 de julio, del Suelo y de los Espacios Naturales Protegidos de Canarias.
+En relación con el acceso, se detecta una contradicción en los DAs, dado que en unos
+apartados se plantea la conexión desde la FV-2 y en otros se mantiene la referencia a la
+FV-605. Asimismo, se señala que la documentación contemplaba un trazado que combinaba
+caminos existentes con tramos de nueva ejecución, por lo que se considera necesario aclarar
+de forma expresa la solución de acceso finalmente prevista.
+Desde el punto de vista territorial, se determina que las instalaciones se localizan
+principalmente en Zona C-Suelo Rústico Común, mientras que una pequeña parte del
+acceso entonces analizado discurre por Zona Bb-Suelo Rústico Productivo. A este respecto,
+se recuerda que el artículo 97 del PIOF establece que no se permitirá la apertura de nuevas
+carreteras, pistas o caminos con carácter general, potenciándose los existentes en la red
+actual, salvo las excepciones previstas en dicho instrumento.
+Sobre esta base, y atendiendo a la solución de acceso recogida en la documentación
+sometida a consulta en ese momento, que incluía tramos de nueva ejecución, el Área
+de Ordenación del Territorio emite informe desfavorable respecto de las actuaciones
+analizadas.
+El citado pronunciamiento se emitió sobre la solución recogida en la documentación
+disponible en el momento de la consulta. Posteriormente, la Adenda unificada de agosto
+de 2026 define como solución definitiva el acceso desde la FV-2, mediante el corredor
+previamente tramitado para la ST “Cañada de la Barca”, siendo esta la solución considerada
+en la presente evaluación ambiental.
+Por otra parte, se advierte de la falta de coincidencia entre la documentación sometida
+a autorización administrativa y los DAs, señalándose que las actuaciones descritas para la
+Autorización Administrativa difieren de las presentadas en ambos documentos ambientales.
+En consecuencia, se requiere la actualización y unificación de la documentación técnica,
+así como la remisión de la documentación corregida para su nueva valoración.
+k) Servicio de Medio Ambiente y Caza del Cabildo de Fuerteventura (29.6.2026,
+Registro General n.º 1392928).
+El informe analiza las posibles afecciones de los proyectos sobre los espacios naturales,
+los hábitats y las especies protegidas presentes en el entorno. En relación con el acceso,
+señala que la solución vinculada a la FV-605 afectaría parcialmente al Parque Natural de
+Jandía (F-3), a los espacios de la Red Natura 2000 ZEC “Jandía” y ZEPA “Jandía”, al HIC
+prioritario 2130 “Dunas costeras fijas con vegetación herbácea (dunas grises)” y al área
+prioritaria n.º 57 “Jable del Istmo de Jandía”, por lo que considera necesario adoptar un
+itinerario que evite dichas afecciones. Asimismo, indica que la modificación del acceso
+contemplada en la documentación reduce la afección potencial sobre la hubara canaria,
+al quedar fuera del ámbito de actuación el Área Crítica AC-FV8 “Jable de Jandía”, si
+bien advierte de las contradicciones existentes en los DAs respecto del acceso finalmente
+previsto.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48249 Miércoles 23 de diciembre de 2026
+En relación con la fauna, se constata la presencia en el entorno del guirre canario
+(Neophron percnopterus majorensis), la hubara canaria (Chlamydotis undulata
+fuertaventurae) y el cuervo canario (Corvus corax canariensis), sin que consten áreas de
+nidificación de estas especies dentro del ámbito de actuación ni de los accesos considerados.
+Respecto al guirre, se señala que el apoyo eléctrico de 132 kV existente en la parcela podría
+ser utilizado como dormidero durante las últimas horas del día y las primeras de la mañana.
+Como medidas preventivas, se establece la realización, con carácter previo a las
+obras, de una inspección de la parcela por personal con conocimientos de avifauna local,
+prestando especial atención a las especies esteparias que nidifican en el suelo, de forma que
+las actuaciones se desarrollen en ausencia de nidificación. Asimismo, se recomienda que
+las obras se ejecuten exclusivamente en horario diurno, con objeto de reducir las molestias
+sobre dormideros y áreas de descanso.
+Respecto al vallado perimetral, se identifica un riesgo potencial de colisión para la
+avifauna de vuelo bajo, por lo que se considera necesario instalar placas anticolisión
+de 25 × 25 cm, de color blanco y acabado mate, dispuestas cada dos vanos en la parte
+superior del cerramiento y fijadas en sus cuatro puntos. Durante la fase de funcionamiento
+deberán realizarse inspecciones periódicas para comprobar su eficacia y detectar posibles
+incidencias con fauna, comunicándose inmediatamente al Servicio de Medio Ambiente del
+Cabildo de Fuerteventura la localización de ejemplares muertos en sus inmediaciones.
+En cuanto al control de polvo, se establece que el agua empleada en los riegos durante
+los movimientos de tierra y demás obras deberá presentar una baja concentración de sales,
+con el fin de evitar la salinización de los suelos.
+Finalmente, el informe considera necesario que la documentación técnica y ambiental
+refleje de manera coherente la solución de acceso finalmente adoptada, de modo que se
+eviten las afecciones identificadas sobre los espacios protegidos, la Red Natura 2000, el
+HIC prioritario 2130 y las áreas de interés para la avifauna.
+l) Servicio de Patrimonio Cultural del Cabildo de Fuerteventura (9.6.2026, Registro
+General n.º 1245927).
+El informe hace constar que el DA incorpora un Estudio de Patrimonio Cultural de
+septiembre de 2024, en el que se identifican tres elementos etnográficos próximos al ámbito
+de actuación -dos corrales y un estanque- y el Bien de Interés Cultural “La Pared de Jandía”.
+Asimismo, señala que en el ámbito de implantación no se localiza ningún bien cultural
+registrado en los distintos inventarios de bienes culturales existentes en este Servicio de
+Patrimonio Cultural.
+No obstante, se advierte que el Inventario de Bienes Arqueológicos de Fuerteventura
+fue elaborado mediante prospección superficial del territorio, sin sondeos arqueológicos,
+por lo que no puede descartarse la existencia de restos arqueológicos en el subsuelo.
+Como medidas preventivas y correctoras, el Estudio de Patrimonio Cultural propone la
+vigilancia y control de los bienes identificados en el entorno y el seguimiento patrimonial
+de los trabajos de remoción de tierras mediante la presencia de personal técnico cualificado,
+medidas que el Servicio considera correctas y adecuadas.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48250 Miércoles 23 de diciembre de 2026
+Asimismo, se recuerda la aplicación del artículo 94 de la Ley 11/2019, de 25 de abril,
+de Patrimonio Cultural de Canarias, de manera que, en caso de producirse un hallazgo
+casual durante las obras o movimientos de tierra, deberán suspenderse los trabajos en el
+área afectada y comunicarse el hallazgo al Servicio de Patrimonio Cultural del Cabildo de
+Fuerteventura en el plazo legalmente establecido.
+m) Consejo Insular de Aguas de Fuerteventura (22.6.2026, Registro General n.º
+1336968).
+El CIAF señala que la implantación de los sistemas de almacenamiento y sus elementos
+auxiliares afecta a terrenos de DPH y a zonas de servidumbre del barranco de los Garañones,
+indicando expresamente que existe afección a la red de drenaje natural de la zona y que
+dicha actuación implica una modificación del curso natural de las aguas. Por el contrario,
+precisa que el trazado de la línea de evacuación hasta los puntos de conexión no afecta a
+terrenos de DPH ni a sus zonas de servidumbre.
+Como consecuencia de dicha afección, requiere la elaboración de un estudio hidrológico
+(con precipitaciones máximas) de dicho ámbito para estimar la escorrentía superficial, que
+permita dimensionar las canalizaciones hidráulicas necesarias para la evacuación de las
+aguas de escorrentía y garantizar el cumplimiento de la normativa sectorial aplicable.
+Asimismo, señala que las actuaciones sobre terrenos de DPH, zonas de servidumbre o
+la red de drenaje natural requerirán la correspondiente autorización administrativa previa
+del CIAF. A este respecto, considera que la actuación podría resultar autorizable bajo el
+condicionado técnico que se establezca, debiendo garantizarse, entre otros aspectos, que
+las zanjas ejecutadas en cauces naturales dispongan de profundidad suficiente para evitar
+afecciones durante avenidas extraordinarias y que los movimientos de tierra respeten las
+secciones de paso, pendientes y cursos naturales, sin incrementar las zonas anegables.
+Por otra parte, se establece la necesidad de respetar los sistemas tradicionales de captación,
+derivación y aprovechamiento de aguas superficiales de escorrentía existentes en el ámbito
+-caños, gavias, nateros, presas secas, charcas y otros-, así como los aprovechamientos de
+aguas subterráneas, con el fin de evitar reducciones de la capacidad de infiltración y recarga
+de los acuíferos o una degradación permanente del medio físico.
+Asimismo, el informe advierte de la presencia de ámbitos afectados por Áreas de
+Riesgo Potencial Significativo de Inundación (ARPSI), cuestión que deberá ser considerada
+en el diseño y ejecución de las actuaciones.
+Finalmente, recuerda que cualquier actividad susceptible de provocar contaminación
+o degradación del DPH, así como los vertidos o manipulaciones de sustancias capaces
+de afectar a las aguas superficiales o subterráneas, deberá someterse a la autorización
+administrativa que resulte procedente conforme a la normativa sectorial aplicable.
+n) Ayuntamiento de Pájara (25.6.2026, Registro General n.º 1367257).
+El informe municipal señala que, conforme al PGO de Pájara, la mayor parte de la
+parcela se encuentra clasificada como Suelo Rústico Potencialmente Productivo, mientras
+que el sector norte presenta categorías de Suelo Rústico Residual Común y Suelo Rústico
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48251 Miércoles 23 de diciembre de 2026
+de Protección de Cauces. Las instalaciones y construcciones proyectadas se localizan sobre
+la zona clasificada como Suelo Rústico Potencialmente Productivo. Asimismo, se recuerda
+la necesidad de obtener los títulos habilitantes y autorizaciones sectoriales que resulten
+procedentes.
+En relación con la biodiversidad, el Ayuntamiento considera insuficiente la información
+incorporada a los DAs, señalando que se echa en falta en los documentos la información del
+mapa de especies protegidas de Canarias, así como una referencia específica a la posible
+presencia del guirre y a la interacción de las instalaciones con esta especie. No obstante,
+indica que las medidas previstas podrían resultar adecuadas en función de la valoración del
+órgano ambiental.
+La principal observación municipal se refiere al impacto paisajístico y a la integración
+de las edificaciones e instalaciones asociadas a la subestación. Se considera insuficiente
+su representación conjunta, su relación con la topografía y la definición del estado final
+del paisaje, señalándose que la tipología planteada en nada se adapta a las edificaciones
+tradicionales de Fuerteventura. A este respecto, se propone estudiar soluciones de mayor
+adaptación topográfica y paisajística, entre ellas la disposición en varias bancadas, el
+empleo de muretes de piedra seca, la incorporación de vegetación autóctona y la limpieza,
+rehabilitación o integración de las construcciones agrarias existentes.
+En sus conclusiones, el Ayuntamiento considera que la implantación conjunta de
+los proyectos y de las infraestructuras eléctricas próximas genera un impacto ambiental
+significativo sobre el paisaje y señala que los impactos podrían ser paliados, pero no
+evitados completamente mediante la aplicación de medidas complementarias de integración
+paisajística, cuya adecuación deberá ser valorada por el órgano ambiental.
+ñ) Red Eléctrica de España, S.A.U. (22.6.2026, Registro General n.º 1344732).
+REE no formula oposición a la ubicación de “BAT Cañada 1” y “BAT Cañada 2” ni a la
+ST común, al considerar que se mantienen las distancias reglamentarias respecto de la línea
+aérea a 132 kV Gran Tarajal-Matas Blancas 1/Jares-Matas Blancas. Asimismo, indica que
+la línea subterránea de 30 kV no genera afecciones sobre instalaciones de su titularidad.
+No obstante, respecto de la línea subterránea de 132 kV y del acceso, señala la necesidad
+de coordinar las actuaciones con la futura ST “Cañada de la Barca” y con la futura línea
+subterránea a 132 kV de REE, indicándose que serán necesarias comunicaciones posteriores
+para coordinar ambos servicios.
+Por otra parte, REE advierte de una modificación de la ubicación de las instalaciones
+de generación y almacenamiento respecto de lo declarado durante la tramitación de los
+permisos de acceso y conexión, señalando que la solución tramitada no coincide con los
+permisos otorgados. En consecuencia, deberá cursarse la correspondiente solicitud de
+actualización de dichos permisos, con el fin de garantizar la coherencia entre la solución
+administrativa y la contemplada en los mismos.
+Cuarta.- Análisis de alternativas.
+Los DAs correspondientes a los proyectos acumulados analizan, para cada instalación,
+una Alternativa 0, de no actuación, y tres alternativas de ubicación para los sistemas de
+almacenamiento y sus líneas subterráneas de media tensión a 30 kV, manteniéndose fija la
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48252 Miércoles 23 de diciembre de 2026
+ubicación de la ST común y de la LSAT de 132 kV. Todas las alternativas se localizan en la
+parcela 61 del polígono 10 del término municipal de Pájara.
+Las alternativas para el proyecto “BESS BAT Cañada 1” son las siguientes:
+• La Alternativa 0, de no actuación, es descartada en el DA al impedir la implantación
+del sistema de almacenamiento previsto y, con ello, su contribución a la integración de
+energía renovable y a la flexibilidad del sistema eléctrico insular.
+• La Alternativa 1 se sitúa en el sector central de la parcela 61, inmediatamente al oeste
+de la ST común. Esta disposición permite reducir la longitud de la conexión interna, que se
+resuelve mediante una LMTS de 69 m, así como las necesidades de movimientos de tierra
+respecto de las restantes opciones.
+• La Alternativa 2 se desplaza hacia el sector oriental de la parcela, alejándose de la ST
+común. Requiere una LMTS de 142 m y mayores actuaciones de excavación y nivelación
+del terreno, por lo que presenta una mayor afección física del terreno que la alternativa
+seleccionada.
+• La Alternativa 3 se localiza en el sector occidental de la parcela, contempla una LMTS
+de 275 m y ocupa un terreno de morfología y pendientes más irregulares, que requiere
+mayores movimientos de tierra. Además, es la alternativa situada más próxima al BIC “La
+Pared de Jandía”.
+Las alternativas para el proyecto “BESS BAT Cañada 2” son las siguientes:
+• La Alternativa 0 es descartada en el DA al impedir la implantación de la infraestructura
+de almacenamiento y su contribución a la estabilidad y flexibilidad del sistema eléctrico.
+La Alternativa 1 se sitúa inmediatamente al sur-suroeste de la ST común, en una
+posición próxima y alineada con dicha infraestructura. Dispone de una LMTS de 137 m
+hasta la ST común y presenta, de acuerdo con el DA, la menor longitud de evacuación
+interna y menores necesidades de excavación y movimientos de tierra respecto de las
+restantes opciones.
+• La Alternativa 2 se desplaza hacia el sector noroeste de la parcela, en una posición
+más alejada y elevada respecto de la ST común. Contempla una LMTS de 195 m y requiere
+mayores actuaciones de explanación y movimientos de tierra.
+• La Alternativa 3 se localiza en el sector occidental de la parcela, sobre un ámbito de
+relieve topográfico más complejo. Presenta una LMTS de 212 m y mayores condicionantes
+por su proximidad a la red de drenaje superficial, al ámbito del BIC “La Pared de Jandía” y
+por sus mayores necesidades de adaptación topográfica y movimientos de tierra.
+Finalmente, los DAs seleccionan la Alternativa 1 para ambos proyectos al presentar
+las menores necesidades de movimientos de tierra y las menores longitudes de las líneas
+de evacuación interna -69 m para BAT Cañada 1 y 137 m para BAT Cañada 2-. Asimismo,
+se señala que estas soluciones no prevén afecciones sobre hábitats de interés comunitario
+ni sobre el patrimonio cultural y etnográfico y permiten una mayor optimización de las
+infraestructuras compartidas entre ambos proyectos.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48253 Miércoles 23 de diciembre de 2026
+Posteriormente, la Adenda mantiene las ubicaciones seleccionadas para ambos
+sistemas de almacenamiento y actualiza la solución correspondiente al acceso común a las
+instalaciones.
+El Servicio de Planificación de Obras y Ordenación Rural de la Dirección General
+de Agricultura considera que el análisis de alternativas inicialmente presentado resulta
+insuficiente desde la perspectiva agraria, al circunscribirse las opciones de implantación a
+desplazamientos dentro de un mismo ámbito y no comparar emplazamientos territorialmente
+diferenciados en función de su potencial agrícola.
+A efectos de la presente evaluación, la información disponible permite caracterizar
+la afección sobre el recurso suelo y valorar comparativamente las soluciones analizadas.
+Las alternativas seleccionadas concentran las instalaciones junto a la ST común, presentan
+las menores longitudes de conexión interna y menores necesidades de movimientos de
+tierra, permiten compartir las infraestructuras de transformación, evacuación y acceso y,
+tras la modificación de este último, evitan las afecciones inicialmente identificadas sobre
+el Parque Natural de Jandía, la Red Natura 2000 y el HIC prioritario 2130. Asimismo, su
+implantación se produce sobre terrenos que, aún conservando potencial agrícola, carecen
+actualmente de aprovechamiento agropecuario y se encuentran en situación de abandono
+prolongado.
+Quinta.- Criterios mencionados en el artículo 47.2 de la Ley 21/2013, de 9 de
+diciembre, de evaluación ambiental, para determinar si un proyecto del Anexo II debe
+someterse a evaluación de impacto ambiental ordinaria.
+En virtud del artículo 47.2 de la Ley 21/2013, se desarrollan a continuación los criterios
+del Anexo III de dicha norma legal para determinar si un proyecto del Anexo II debe
+someterse, o no, a evaluación de impacto ambiental ordinaria:
+1. Características del proyecto.
+a) Las dimensiones y el diseño del conjunto del proyecto.
+Las actuaciones objeto del expediente comprenden la implantación conjunta de los
+sistemas de almacenamiento de energía “BESS BAT Cañada 1” y “BESS BAT Cañada 2”,
+junto con las infraestructuras comunes necesarias para su transformación, conexión y
+evacuación: la “ST BAT Cañada 1 y 2 132/30 kV”, dos líneas subterráneas de media tensión
+a 30 kV, la LSAT de 132 kV de conexión con la ST “Cañada de la Barca” de REE y los
+accesos asociados.
+Los sistemas de almacenamiento presentan una potencia nominal conjunta de
+25,23 MW y una capacidad aproximada de 107,77 MWh, distribuidas entre BAT Cañada 1,
+con 12,07 MW y 51,544 MWh, y BAT Cañada 2, con 13,16 MW y 56,23 MWh. En
+conjunto, las instalaciones incorporan 23 DC Blocks, cuatro Power Stations, dos centros de
+seccionamiento de 30 kV y una subestación común dotada de un transformador principal de
+55 MVA.
+Los recintos correspondientes a BAT Cañada 1, BAT Cañada 2 y la ST común presentan
+una superficie conjunta de 11.502 m². Considerando además los desmontes, terraplenes
+y taludes asociados a su implantación, la superficie afectada por estas tres instalaciones
+asciende a 14.129 m², correspondiendo 4.799 m² a BAT Cañada 1, 5.993 m² a BAT Cañada
+2 y 3.337 m² a la ST.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48254 Miércoles 23 de diciembre de 2026
+Atendiendo al conjunto de las actuaciones, incluida la ejecución y acondicionamiento
+del acceso común, el acceso específico a la ST, las líneas eléctricas y las zonas auxiliares,
+la Adenda estima una ocupación permanente de 35.971 m² y una ocupación temporal de
+25.200 m², resultando una superficie total afectada de 61.171 m². Dentro de estas magnitudes,
+el vial de acceso común constituye la actuación de mayor extensión superficial, con una
+ocupación permanente de 21.010 m² y temporal de 10.952 m².
+La configuración conjunta de ambos sistemas permite compartir la subestación, las
+infraestructuras de evacuación y el acceso, evitando la duplicación de estos elementos.
+BAT Cañada 1 y BAT Cañada 2 se conectan con la ST común mediante líneas subterráneas
+de media tensión de 69 m y 137 m, respectivamente, mientras que la evacuación desde la
+ST se resuelve mediante una línea de alta tensión íntegramente subterránea y de reducida
+longitud hasta la futura ST “Cañada de la Barca” de REE.
+En relación con el acceso, la solución finalmente incorporada en la Adenda parte de
+la FV-2, en el p.k. 62, y aprovecha el corredor previamente tramitado para la ST “Cañada
+de la Barca”. El vial presenta una longitud aproximada de 1.571 m y una anchura nominal
+de 5 m, contemplándose su acondicionamiento para permitir el tránsito asociado a la
+construcción, funcionamiento y mantenimiento de las instalaciones. Esta solución evita
+el trazado inicialmente referido desde la FV-605 y, con ello, las afecciones que habían
+sido identificadas sobre el Parque Natural de Jandía, los espacios de la Red Natura 2000
+asociados y el HIC prioritario 2130.
+A efectos de valorar la magnitud de la transformación física del territorio debe tenerse
+en cuenta, además, que la superficie total de ocupación permanente estimada por la Adenda
+incluye 21.010 m² correspondientes al vial de acceso común, que aprovecha el corredor
+asociado a la ST “Cañada de la Barca” de REE, cuyo vial se encuentra ya ejecutado y en
+uso. Por tanto, no toda la superficie contabilizada como ocupación permanente supone una
+nueva transformación del suelo atribuible a los proyectos evaluados. Las actuaciones de
+mayor transformación física asociadas directamente a los nuevos recintos se concentran
+en las explanaciones de BAT Cañada 1, BAT Cañada 2 y la ST común, que ocupan
+conjuntamente 14.129 m².
+Desde el punto de vista del diseño, la concentración de las instalaciones y el empleo
+de conexiones eléctricas soterradas reducen la dispersión de infraestructuras y evitan la
+incorporación de nuevos tendidos aéreos. No obstante, la implantación requiere la ejecución
+de plataformas, movimientos de tierra, cimentaciones, zanjas, cerramientos y actuaciones
+de acondicionamiento del acceso, por lo que sus principales implicaciones ambientales en
+relación con este criterio se vinculan a la ocupación y transformación física del suelo, la
+adaptación topográfica, la alteración del drenaje superficial y la integración paisajística del
+conjunto.
+En particular, atendiendo a la afección identificada por el CIAF sobre terrenos de DPH
+y sobre la red de drenaje natural del barranco de los Garañones, el diseño definitivo deberá
+garantizar la continuidad de la escorrentía y dimensionar adecuadamente las soluciones de
+drenaje a partir del estudio hidrológico requerido por dicho organismo.
+Las obras correspondientes a cada uno de los sistemas BESS presentan una duración
+estimada de seis meses, mientras que para la ejecución de la ST común y de la LSAT de
+132 kV se prevé un plazo aproximado de doce meses.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48255 Miércoles 23 de diciembre de 2026
+b) La acumulación con otros proyectos, existentes y/o aprobados.
+Los proyectos “BESS Cañada 1 y 2” se implantan de forma contigua en un entorno rural
+abierto en el que existen infraestructuras energéticas tanto preexistentes como actualmente
+en ejecución, entre ellas la línea aérea de alta tensión a 132 kV de doble circuito Gran
+Tarajal-Matas Blancas, la ST “Cañada de la Barca” de REE, actualmente en construcción,
+y la LSAT a 132 kV ES Cañada-Barca de REE, también en ejecución. Ambos sistemas
+de almacenamiento comparten, además, la ST “ST BAT Cañada 1 y 2 132/30 kV”, las
+infraestructuras de evacuación y el acceso desde la FV-2 mediante el vial ya ejecutado y
+en uso asociado a la citada ST de REE. En el ámbito existen igualmente líneas de media
+tensión a 20 kV de e-distribución e infraestructuras viarias como la FV-2, la FV-603 y
+diversos viales rurales.
+En este contexto, los posibles efectos acumulativos y, en su caso, sinérgicos se
+relacionan principalmente con la coincidencia espacial y temporal de los dos sistemas BESS
+y sus infraestructuras comunes con las restantes infraestructuras energéticas existentes y en
+ejecución.
+Durante la fase de construcción, la ejecución coincidente o próxima en el tiempo de
+los movimientos de tierra, explanaciones, apertura de zanjas y tránsito de maquinaria y
+vehículos pesados puede producir una acumulación temporal de emisiones de polvo y ruido,
+incremento del tráfico, generación de residuos, ocupación y alteración del suelo y molestias
+sobre la fauna presente en el entorno. La coincidencia temporal de estas actuaciones puede
+incrementar dichas presiones respecto de las que generaría cada proyecto considerado de
+forma aislada.
+En la fase de funcionamiento, el principal efecto acumulativo se producirá sobre el
+paisaje como consecuencia de la incorporación de los dos sistemas BESS y de la ST común
+a un ámbito en el que ya existe una línea aérea de 132 kV y en el que se encuentran en
+ejecución la ST “Cañada de la Barca” y su infraestructura de evacuación. La actuación
+incrementará, por tanto, el grado de artificialización del entorno; sin embargo, las nuevas
+instalaciones se ubican junto a infraestructuras energéticas existentes y actualmente en
+ejecución.
+La configuración del proyecto contribuye asimismo a limitar este efecto acumulativo
+al compartir la ST, el acceso y la evacuación y al disponer las líneas de 30 kV y 132 kV
+de forma soterrada, evitando la incorporación de nuevos tendidos aéreos y de elementos
+lineales visibles de mayor alcance territorial.
+En relación con la fauna, la acumulación se vincula principalmente a la concentración
+de cerramientos y otros obstáculos dentro de un mismo ámbito. Esta circunstancia resulta
+de especial interés para la avifauna de vuelo bajo, al poder incrementarse localmente la
+densidad de elementos susceptibles de generar riesgo de colisión. No obstante, la LSAT
+proyectada será íntegramente subterránea, por lo que no supondrá la incorporación de
+nuevos conductores aéreos ni un incremento del riesgo de colisión asociado a este tipo de
+líneas. Asimismo, el Servicio de Medio Ambiente y Caza del Cabildo de Fuerteventura
+señala que no constan áreas de nidificación de las especies protegidas identificadas dentro
+del ámbito de actuación y advierte de que el apoyo eléctrico de 132 kV existente en la
+parcela podría ser utilizado por ejemplares de guirre canario como dormidero durante las
+últimas horas del día y las primeras horas de la mañana.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48256 Miércoles 23 de diciembre de 2026
+Respecto al ruido y a los CEM, actualmente constituye una fuente existente la línea de
+132 kV Gran Tarajal-Matas Blancas, a la que se añadirán, una vez entren en funcionamiento,
+la ST “Cañada de la Barca” y su LSAT, actualmente en ejecución, así como los dos sistemas
+BESS y la ST común. La valoración debe considerar, por tanto, la exposición acumulada
+previsible en el escenario de funcionamiento conjunto de dichas instalaciones, tal como
+señala la DGSP.
+En cuanto a los riesgos tecnológicos, la proximidad de los dos sistemas BESS y la ST
+común a las infraestructuras existentes o en ejecución implica que un eventual incendio,
+explosión o episodio de escape térmico (thermal runaway) en una de las instalaciones
+podría propagarse o afectar a la otra y a factores ambientales comunes del entorno.
+Por tanto, la implantación conjunta de los dos sistemas BESS y sus infraestructuras
+comunes producirá un incremento de las presiones existentes, especialmente sobre el paisaje
+y, en caso de coincidencia temporal de las obras, sobre la calidad del aire, el ruido y el
+tráfico. No obstante, su concentración junto a un ámbito en el que concurren infraestructuras
+energéticas existentes y actualmente en ejecución, el aprovechamiento de un acceso común
+ya ejecutado, la utilización conjunta de las infraestructuras de transformación y evacuación
+y el carácter soterrado de las nuevas líneas eléctricas limitan la extensión territorial y la
+dispersión de estos efectos. Atendiendo a estas circunstancias y a las medidas preventivas,
+correctoras y de seguimiento previstas, no se aprecia que los efectos acumulativos o
+sinérgicos alcancen una magnitud significativa.
+c) La utilización de recursos naturales, en particular la tierra, el suelo, el agua y la
+biodiversidad.
+La ejecución de los proyectos requiere la utilización de diversos recursos naturales,
+principalmente suelo, agua y materiales de construcción. En relación con el recurso edáfico,
+las actuaciones se desarrollan sobre terrenos de carácter rural, antiguamente destinados
+al aprovechamiento agrícola y abandonados desde hace varias décadas, actualmente sin
+cultivo y parcialmente recolonizados por comunidades de matorral de sustitución. La
+Adenda estima para el conjunto de las actuaciones una ocupación permanente de 35.971 m²
+y una ocupación temporal de 25.200 m². Dentro de dicha superficie, los recintos de BAT
+Cañada 1, BAT Cañada 2 y la ST común afectan a 14.129 m² considerando las superficies
+asociadas a desmontes, terraplenes y taludes.
+La Dirección General de Agricultura identifica aproximadamente 39.360 m² de superficie
+agrícola actualmente no utilizada y advierte expresamente de que la ausencia de cultivo no
+implica por sí sola la pérdida de la vocación agraria ni del potencial productivo futuro de
+los terrenos. Esta consideración se asume en la presente evaluación, diferenciándose, no
+obstante, entre el potencial agrario del suelo y su funcionalidad agraria actual. Sin embargo,
+en la situación actual no existe una reactivación agraria del entorno evaluado, tal como se
+manifiesta en el prolongado periodo sin cultivos, la ausencia de red de riego, y el marco
+territorial y económico del ámbito afectado.
+La transformación permanente del suelo se concentra, por tanto, en las plataformas
+de los sistemas de almacenamiento y de la subestación, los accesos y las canalizaciones
+eléctricas, si bien una parte relevante de la superficie afectada corresponde al vial común.
+Debe considerarse, además, que 21.010 m² de la ocupación permanente corresponden al
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48257 Miércoles 23 de diciembre de 2026
+acceso común asociado a la ST “Cañada de la Barca”, cuyo vial se encuentra ya ejecutado
+y en uso. La concentración de las instalaciones y el aprovechamiento de infraestructuras
+compartidas permiten evitar una mayor dispersión territorial y la duplicación de accesos y
+corredores independientes.
+La afección sobre el suelo presenta, por tanto, carácter cierto durante la vida útil de las
+instalaciones y supone una reducción de la disponibilidad de terrenos con potencial agrario.
+No obstante, atendiendo a la situación actual de abandono prolongado y a la vocación más
+reciente del Plan Insular para la zona, como subzona C: uso común y no como Subzona
+Bb. Zona de aptitud productiva, se considera que esta afección es de moderada magnitud.
+En cuanto al uso de recursos hídricos, los DAs estiman un consumo de aproximadamente
+50 m³ de agua durante la construcción de cada uno de los sistemas BESS, resultando un
+consumo conjunto aproximado de 100 m³, destinado fundamentalmente a las necesidades
+de obra y al control de las emisiones de polvo. Durante la fase de funcionamiento no se
+prevé un consumo significativo de agua asociado al proceso de almacenamiento energético.
+A este respecto, el Servicio de Medio Ambiente y Caza del Cabildo de Fuerteventura
+establece que el agua empleada en los riegos deberá presentar una baja concentración de
+sales, con el fin de evitar procesos de salinización del suelo.
+En relación con la biodiversidad, las superficies de implantación presentan una
+cobertura vegetal relativamente reducida y un grado apreciable de transformación previa,
+aunque el entorno conserva funcionalidad como zona de tránsito, campeo y alimentación
+para distintas especies de fauna.
+La definición del acceso común desde la FV-2 permite mantener las actuaciones fuera
+de los espacios naturales protegidos, de los espacios pertenecientes a la Red Natura 2000 y
+de los HIC identificados en el entorno, quedando igualmente fuera del ámbito de actuación
+el Área Crítica de la hubara AC-FV8 “Jable de Jandía”.
+No obstante, atendiendo a la presencia de especies protegidas en el entorno, deberán
+mantenerse las medidas preventivas y de seguimiento previstas para evitar afecciones sobre
+la fauna durante las fases de construcción y funcionamiento.
+En conjunto, la utilización de recursos naturales se concentra principalmente en la
+ocupación y transformación del suelo. La afección a terrenos con potencial agrario presenta
+relevancia ambiental; no obstante, la situación actual de abandono prolongado, la vocación
+más reciente del Plan Insular para la zona, como subzona C: uso común y no como Subzona
+Bb. Zona de aptitud productiva, y la adopción de medidas preventivas puede reducir la
+magnitud del impacto.
+d) La generación de residuos.
+La generación de residuos se concentrará principalmente durante las fases de
+construcción y desmantelamiento. Durante las obras de las instalaciones “BESS Cañada 1
+y 2” y de la ST común se producirán fundamentalmente tierras y materiales de excavación,
+residuos de construcción y demolición (en adelante, RCD), restos de hormigón y otros
+materiales inertes, envases, plásticos, maderas, restos de cableado y residuos asimilables
+a urbanos. En menor proporción, se generarán residuos peligrosos asociados al uso y
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48258 Miércoles 23 de diciembre de 2026
+mantenimiento de maquinaria, tales como aceites usados, materiales absorbentes o envases
+contaminados. Conforme se recoge en la Adenda unificada, los materiales naturales
+excavados no contaminados se reutilizarán preferentemente en las propias obras para
+rellenos, acondicionamiento de viales y perfilado del terreno, siempre que resulte técnica y
+ambientalmente viable.
+Los DAs y los estudios de gestión de residuos contemplan la segregación en origen, el
+almacenamiento temporal diferenciado y la entrega de los residuos a gestores autorizados,
+así como la habilitación de zonas específicas para su almacenamiento durante las obras. De
+acuerdo con el informe del Servicio de Residuos, la gestión de los RCD deberá ajustarse
+al Real Decreto 105/2008, de 1 de febrero, y deberán cumplirse las obligaciones que
+correspondan al productor de residuos conforme a la Ley 7/2022, de 8 de abril, incluida,
+cuando resulte exigible, la correspondiente comunicación previa de la actividad de
+producción de residuos, así como las restantes determinaciones sectoriales que resulten
+aplicables.
+Durante la fase de funcionamiento, la generación de residuos será reducida y de carácter
+discontinuo, vinculada principalmente a las operaciones de mantenimiento preventivo y
+correctivo de los sistemas BESS y de la ST. Podrán generarse aceites y lubricantes, materiales
+contaminados, residuos de aparatos eléctricos y electrónicos y, de forma puntual, celdas,
+módulos o baterías defectuosas o degradadas. Según establece la documentación ambiental,
+estos residuos se mantendrán en condiciones adecuadas de almacenamiento temporal y se
+entregarán a gestores autorizados. Además, las instalaciones dispondrán de los sistemas
+de contención previstos para evitar que eventuales derrames de aceites u otras sustancias
+alcancen el suelo o la red de drenaje.
+En la fase de desmantelamiento se generará un volumen mayor de residuos como
+consecuencia de la retirada de los 23 contenedores de baterías (DC Blocks), equipos
+eléctricos, transformadores, cableados, cerramientos y demás elementos auxiliares.
+Las baterías y sus componentes que adquieran la condición de residuo, según establece
+la documentación ambiental, se gestionarán de forma diferenciada y mediante gestores
+autorizados especializados, manteniendo su adecuada trazabilidad y aplicando la jerarquía
+de residuos establecida en la normativa vigente, priorizando las operaciones de preparación
+para la reutilización, reciclado y otras formas de valorización frente a la eliminación.
+En conjunto, atendiendo a la naturaleza de los residuos previstos, a su concentración
+principalmente en las fases de construcción y desmantelamiento y a las medidas de
+segregación, almacenamiento y gestión previstas, no se considera que su generación
+pueda producir efectos ambientales significativos, siempre que se apliquen las medidas
+contempladas en la documentación ambiental y las determinaciones sectoriales que resulten
+de aplicación.
+e) La contaminación y otras perturbaciones.
+Durante la fase de construcción, las principales perturbaciones ambientales estarán
+asociadas a las emisiones atmosféricas, el ruido generado por la maquinaria y el riesgo
+de contaminación accidental del suelo y de las aguas. Durante la fase de funcionamiento,
+adquieren mayor relevancia el ruido, los CEM y los posibles episodios accidentales de
+contaminación.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48259 Miércoles 23 de diciembre de 2026
+Fase de construcción.
+Las principales afecciones atmosféricas derivarán de los movimientos de tierra,
+la excavación de zanjas, el perfilado de plataformas, los hormigonados y el tránsito
+de vehículos pesados y maquinaria de obra, con la consiguiente emisión de gases de
+combustión y partículas de polvo en suspensión. No obstante, según indica la documentación
+ambiental, considerando la distancia de más de 1,5 km hasta la zona habitada más cercana
+-urbanización Cañada del Río- y la aplicación de riegos y buenas prácticas, se estima que
+estas actuaciones no generarán impactos atmosféricos significativos.
+En los DAs se contemplan medidas para el control de estas emisiones, entre las que se
+incluyen la inspección visual de las zonas de obra y el riego de las zonas sensibles y durante
+los movimientos de tierra. De forma complementaria, la DGSP, atendiendo a la aridez del
+terreno, a los vientos predominantes de componente N-NE y a la posible dispersión de
+material particulado hacia la urbanización Cañada del Río, situada aproximadamente a
+1,5 km al sureste, establece medidas adicionales de control, consistentes en la realización
+de riegos sistemáticos, al menos tres veces al día, en las zonas de acopio, viales de obra y
+puntos de entrada y salida de vehículos.
+En cuanto al ruido, en los DAs se identifica el funcionamiento de la maquinaria como una
+de las principales fuentes de perturbación. Según la Adenda, el impacto no será significativo
+debido a la inexistencia de receptores sensibles en un radio de 400 m y a la distancia
+existente hasta la urbanización Cañada del Río. No obstante, la documentación contempla
+medidas preventivas, como la utilización de maquinaria conforme a la normativa aplicable,
+la ejecución de los trabajos en horario diurno y la adopción de medidas para reducir las
+emisiones sonoras. Asimismo, se plantea la realización de mediciones sonométricas in situ
+durante las obras y la puesta en marcha de las instalaciones, con objeto de comprobar los
+niveles reales de ruido.
+En cuanto a los posibles vertidos accidentales de aceites, combustibles u otras sustancias
+peligrosas, estos se relacionan principalmente con el uso y mantenimiento de maquinaria,
+el almacenamiento temporal de residuos y las operaciones de obra. La Adenda contempla
+medidas preventivas y de actuación frente a derrames, entre ellas sistemas de contención,
+materiales absorbentes y protocolos específicos de actuación.
+Fase de funcionamiento.
+En relación con las emisiones acústicas, los principales focos sonoros estarán
+constituidos por los sistemas de refrigeración y climatización de los 23 contenedores de
+baterías, los inversores, los convertidores de potencia (PCS) y los transformadores, incluido
+el transformador de 55 MVA de la “ST BAT Cañada 1 y 2 132/30 kV”. Según se recoge
+en la Adenda, considerando la distancia al núcleo residencial más cercano, se estima que
+el impacto acústico no será significativo. Asimismo, el promotor plantea la realización
+de mediciones sonométricas in situ tras la puesta en servicio de las instalaciones, en
+condiciones representativas de funcionamiento, con objeto de verificar el cumplimiento
+de los límites acústicos aplicables y determinar, en caso necesario, la adopción de medidas
+correctoras adicionales.
+Respecto a los CEM, los principales focos de emisión comprenden los bloques de
+baterías, los inversores, las estaciones de potencia, la ST común 132/30 kV y las líneas
+subterráneas de conexión y evacuación -30 kV y LSAT de 132 kV- hasta la ST “Cañada
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48260 Miércoles 23 de diciembre de 2026
+de la Barca” de REE. Los estudios técnicos incorporados a la documentación ambiental
+señalan que los niveles previstos se mantienen muy por debajo de los valores de referencia
+para la protección de la salud humana. Para la frecuencia de 50 Hz, la Recomendación
+1999/519/CE establece como niveles de referencia para la exposición del público 5 kV/m
+para el campo eléctrico y 100 µT para la inducción magnética, disminuyendo la intensidad
+de los campos a medida que aumenta la distancia a las fuentes emisoras.
+Por su parte, la DGSP establece la necesidad de realizar mediciones tras la puesta en
+funcionamiento de las instalaciones, señalando que se deberán realizar mediciones reales
+de niveles de exposición a los campos eléctrico y magnético, con el fin de proporcionar un
+alto nivel de protección de la salud.
+En cuanto a los posibles vertidos accidentales durante el funcionamiento, estos podrían
+producirse principalmente durante las operaciones de mantenimiento. La documentación
+ambiental prevé sistemas de recogida y contención destinados a evitar que eventuales
+derrames de aceites u otras sustancias alcancen el suelo o la red de drenaje.
+En conjunto, las principales perturbaciones se producirán durante la fase de construcción
+y tendrán carácter temporal, mientras que durante el funcionamiento se concentran
+fundamentalmente en el ruido y los CEM. Atendiendo a la distancia existente respecto de
+los receptores sensibles, a los niveles estimados en la documentación ambiental y a las
+medidas de control y seguimiento previstas, no se considera que estas afecciones puedan
+alcanzar una magnitud significativa, sin perjuicio de las comprobaciones acústicas y de
+CEM que deberán realizarse tras la puesta en servicio de las instalaciones.
+f) Los riesgos de accidentes graves y/o catástrofes relevantes para el proyecto en
+cuestión, incluidos los provocados por el cambio climático, de conformidad con los
+conocimientos científicos.
+En relación con los riesgos de accidentes graves y/o catástrofes, el promotor concluye
+en la documentación ambiental que la actividad proyectada no conlleva riesgos graves
+asociados al uso de sustancias peligrosas, señalando que no resulta de aplicación la
+normativa sobre control de riesgos inherentes a accidentes graves recogida en el Real
+Decreto 840/2015.
+Durante la fase de construcción, los principales riesgos accidentales con repercusión
+ambiental se relacionan con el uso de maquinaria, los movimientos de tierra y la
+manipulación de combustibles, aceites y residuos. Asimismo, dada la proximidad de
+infraestructuras eléctricas existentes y proyectadas, REE señala la necesidad de mantener
+las distancias reglamentarias respecto de sus instalaciones y coordinar las actuaciones con
+las infraestructuras futuras de su titularidad. Los proyectos técnicos incorporan, además, un
+Plan de Emergencia y Evacuación para la fase de obra.
+Durante la fase de funcionamiento, los 23 contenedores de almacenamiento energético
+(DC Blocks), con baterías de ion-litio LiFePO₄, una capacidad conjunta de 107,77 MWh
+y una potencia instalada de 25,23 MW, presentan riesgos asociados a posibles fallos
+eléctricos, sobrecargas o defectos internos que pueden desencadenar episodios de escape
+térmico (thermal runaway), con riesgo de incendio y emisión de gases y humos. Asimismo,
+el transformador de 55 MVA de la ST común presenta riesgo de fugas accidentales de aceite
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48261 Miércoles 23 de diciembre de 2026
+dieléctrico. Para prevenir y reducir las consecuencias de estos accidentes, los proyectos
+contemplan sistemas de gestión y monitorización de las baterías, refrigeración, detección y
+extinción de incendios, ventilación de emergencia y medidas de separación entre equipos,
+mientras que la ST común dispone de sistemas de protección contra incendios y contención
+de posibles fugas de aceite dieléctrico. La DGSP incide, además, en el mantenimiento
+conforme a las instrucciones del fabricante, la realización de inspecciones periódicas y la
+retirada de baterías defectuosas.
+En cuanto a los riesgos de origen natural, la documentación ambiental considera reducida
+la peligrosidad sísmica y no identifica riesgos relevantes asociados a movimientos de ladera,
+desprendimientos o subsidencias. Asimismo, el riesgo de incendio de vegetación se estima
+limitado por las características de la cobertura vegetal existente. En relación con el riesgo
+hidrológico, el CIAF señala que las instalaciones afectan a terrenos de DPH y zonas de
+servidumbre del barranco de los Garañones, así como a la red de drenaje natural, por lo que
+requiere la realización de un estudio hidrológico que permita estimar la escorrentía superficial
+y dimensionar las soluciones de drenaje. La Adenda incorpora medidas destinadas a mantener
+la continuidad de la escorrentía natural y evitar concentraciones erosivas.
+En relación con los riesgos derivados del cambio climático, los DAs incorporan un
+análisis de vulnerabilidad basado en proyecciones regionalizadas que contemplan un
+incremento de las temperaturas y una disminución de las precipitaciones, identificándose
+como principales efectos potenciales la reducción de la eficiencia de las líneas de transporte
+y la disminución del rendimiento de los sistemas de almacenamiento por aumento de la
+temperatura ambiente. La configuración técnica de las instalaciones incorpora sistemas
+de refrigeración líquida de las baterías y soluciones de drenaje y acondicionamiento de
+plataformas y viales que contribuyen a reducir su vulnerabilidad frente a temperaturas
+elevadas y episodios de precipitación intensa.
+En conjunto, los principales riesgos con posible repercusión ambiental se relacionan con
+episodios accidentales de incendio o escape térmico, vertidos de aceites u otras sustancias y
+fenómenos asociados a la escorrentía y a las condiciones climáticas extremas. Atendiendo a
+las características de las instalaciones y a las medidas preventivas y de contención previstas,
+no se considera que estos riesgos puedan dar lugar a efectos ambientales significativos, sin
+perjuicio de las determinaciones que resulten aplicables en materia de seguridad, industria,
+emergencias y aguas.
+g) Los riesgos para la salud humana.
+La localización de los proyectos se sitúa en un entorno rural, sobre terrenos antiguamente
+destinados al aprovechamiento agrícola y abandonados desde hace varias décadas,
+actualmente sin cultivo y parcialmente recolonizados por comunidades de matorral de
+sustitución. El núcleo residencial más próximo identificado es la urbanización Cañada del
+Río, situada aproximadamente a 1,5 km al sureste del ámbito de actuación.
+La distancia al núcleo residencial más cercano reduce previsiblemente la exposición
+directa de la población a las molestias y emisiones asociadas a las instalaciones. No
+obstante, no pueden descartarse posibles afecciones durante las fases de construcción y
+funcionamiento.
+Durante la fase de construcción, los principales efectos potenciales sobre la salud
+humana se relacionan con la generación de polvo y ruido. En este sentido, la DGSP advierte
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48262 Miércoles 23 de diciembre de 2026
+de la posible dispersión de material particulado hacia la urbanización Cañada del Río
+debido al régimen predominante de vientos de componente N-NE y establece el refuerzo
+de las medidas de control mediante riegos, al menos tres veces al día, en las zonas de
+acopio y en los accesos y salidas de vehículos. El seguimiento acústico previsto permitirá
+igualmente comprobar los niveles reales durante los periodos de mayor actividad.
+Durante la fase de funcionamiento, la distancia respecto de los principales receptores
+residenciales y los resultados de los estudios técnicos permiten prever una incidencia
+limitada del ruido y de los CEM sobre la población, sin perjuicio de las mediciones acústicas y
+electromagnéticas in situ previstas tras la puesta en servicio, en condiciones representativas
+de funcionamiento, para comprobar los niveles reales y verificar su adecuación a los límites
+y valores de referencia aplicables. La DGSP señala igualmente, en el marco de la consulta
+realizada conforme al artículo 46 de la Ley 21/2013, la conveniencia de considerar la
+percepción del riesgo por parte de la población próxima por su posible incidencia sobre la
+calidad de vida.
+Por otra parte, los posibles episodios accidentales de incendio, explosión o escape
+térmico (thermal runaway) podrían generar emisiones de humos y gases con repercusiones
+sobre la salud humana. La documentación técnica incorpora sistemas de prevención,
+detección y actuación frente a este tipo de emergencias, cuyo análisis se ha abordado en el
+apartado anterior.
+En conjunto, atendiendo a la distancia existente respecto de los núcleos residenciales,
+al carácter temporal de las principales molestias durante las obras y a las medidas de
+prevención, control y seguimiento previstas, no se considera que el proyecto pueda producir
+efectos significativos sobre la salud humana.
+2. Ubicación del proyecto.
+a) El uso presente y aprobado del suelo.
+De acuerdo con el Plan Insular de Ordenación de Fuerteventura/Plan de Ordenación de
+los Recursos Naturales (PIOF/PORN), la mayor parte del ámbito de implantación se sitúa en
+“Zona C-Suelo Rústico Común”, mientras que una pequeña parte del acceso discurre por
+“Zona Bb-Suelo Rústico Productivo”.
+Por su parte, el Plan General de Ordenación (PGO) de Pájara clasifica la mayor parte de
+los terrenos afectados por los proyectos como “Suelo Rústico Potencialmente Productivo”,
+mientras que su borde norte se encuentra incluido en las categorías de “Suelo Rústico
+Residual Común” y “Protección de Cauces”.
+En cuanto a su uso actual, los terrenos de implantación estuvieron destinados
+históricamente a la actividad agrícola, abandonada desde hace varias décadas, conservándose
+algunos elementos asociados a dicho aprovechamiento, como muros de antiguas divisiones
+de cultivo y una represa. Actualmente no se desarrolla actividad agropecuaria en el ámbito,
+y las superficies anteriormente cultivadas presentan una recolonización natural, constituida
+principalmente por comunidades de matorral de sustitución de bajo porte y escasa cobertura.
+La clasificación urbanística y la aptitud potencial de estos suelos deben diferenciarse
+de su utilización efectiva. La ausencia prolongada de cultivo no supone la pérdida de su
+potencial agrario, tal como señala la Dirección General de Agricultura, pero sí evidencia
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48263 Miércoles 23 de diciembre de 2026
+que no se encuentra actualmente materializado en un uso productivo. La recuperación de la
+actividad agrícola, tras varias décadas de abandono, se produce fundamentalmente sobre la
+disponibilidad potencial futura del recurso.
+Esta consideración se formula exclusivamente a efectos de valorar la incidencia
+ambiental del proyecto sobre el uso y el recurso suelo, sin prejuzgar la compatibilidad
+territorial o urbanística de las actuaciones, cuya determinación corresponde a los órganos
+competentes.
+b) La abundancia relativa, la disponibilidad, la calidad, la capacidad regenerativa de
+los recursos naturales de la zona y su subsuelo (incluidos el suelo, la tierra, el agua y la
+biodiversidad).
+El ámbito de implantación se localiza en un entorno rural de carácter semiárido, con
+recursos hídricos superficiales escasos y una elevada dependencia de los procesos naturales de
+escorrentía e infiltración. Los terrenos presentan características propias de ambientes áridos,
+y fueron destinados históricamente al aprovechamiento agrícola, actividad abandonada desde
+hace varias décadas. Actualmente se encuentran sin cultivar y parcialmente recolonizados por
+comunidades de matorral de sustitución. La implantación de los sistemas de almacenamiento
+de energía supondrá una ocupación permanente de parte de estos suelos.
+La información aportada por la Dirección General de Agricultura confirma que parte
+del ámbito mantiene potencial productivo agrario, aun encontrándose actualmente sin
+utilización. No se considera, por tanto, que el abandono haya supuesto por sí mismo la
+pérdida de dicho potencial. Sin embargo, el prolongado periodo sin cultivo, así como las
+actividades territoriales existentes el ámbito afectado, evidencian que en la situación actual
+no existe una reactivación agraria del entorno evaluado. La implantación producirá una
+ocupación efectiva del recurso durante la vida útil del proyecto, pero la limitación de la
+ocupación a las superficie estrictamente necesaria evitaría una mayor degradación del suelo.
+Por lo que respecta al subsuelo, las actuaciones proyectadas presentan una afección
+limitada, al circunscribirse principalmente a excavaciones de escasa profundidad para
+la ejecución de zanjas de las líneas eléctricas y a cimentaciones superficiales de las
+instalaciones.
+En cuanto al recurso hídrico, el consumo de agua tendrá lugar durante la fase de
+ejecución, se considera moderado y estará asociado principalmente a la preparación de
+hormigones, al lavado de canaletas y a los riegos para el control de partículas en suspensión,
+por lo que, atendiendo exclusivamente al volumen previsto, no se identifica una presión
+significativa sobre la disponibilidad del recurso.
+En cuanto a la biodiversidad, el ámbito presenta una cobertura vegetal relativamente
+escasa y de bajo porte, dominada por comunidades de sustitución propias de ambientes
+áridos, sobre antiguas superficies agrícolas actualmente recolonizadas. La documentación
+ambiental no identifica especies de flora protegida en las superficies directamente ocupadas,
+si bien el entorno mantiene funcionalidad como área de tránsito, campeo y alimentación
+para distintas especies de fauna. Atendiendo a las características del medio y a la limitada
+capacidad de regeneración natural asociada a las condiciones de aridez, las superficies
+alteradas requerirán medidas de restauración y seguimiento, sin que se prevea una pérdida
+significativa de la disponibilidad o capacidad regenerativa de los recursos biológicos del
+ámbito.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48264 Miércoles 23 de diciembre de 2026
+En conjunto, la ocupación de suelos con potencial agrario constituye una afección
+ambiental que requiere medidas específicas de protección y restauración. No obstante,
+considerando la inexistencia de actividad agrícola efectiva, la concentración espacial
+de las nuevas ocupaciones y la posibilidad de recuperación de las superficies tras el
+desmantelamiento, no se considera que el proyecto comprometa de manera significativa la
+disponibilidad futura del recurso suelo.
+c) La capacidad de absorción del medio natural, con especial atención a las áreas
+siguientes:
+• Áreas clasificadas o protegidas por la legislación del Estado o de las Comunidades
+Autónomas; lugares Red Natura 2000.
+El ámbito de implantación de los proyectos se localiza fuera de los límites de los Espacios
+Naturales Protegidos de Canarias y de los espacios integrantes de la Red Natura 2000. El
+espacio protegido más próximo es el “Parque Natural de Jandía”, situado aproximadamente
+a 1 km al oeste, coincidente en parte con la ZEC “Jandía” y la ZEPA “Jandía”. Asimismo,
+la ZEC “Playas de Sotavento de Jandía” se localiza a aproximadamente 1,18 km al este.
+El ámbito de actuación se encuentra igualmente fuera de las áreas prioritarias de
+reproducción, alimentación, dispersión y concentración de las especies amenazadas de la
+avifauna de Canarias.
+En relación con los hábitats de interés comunitario, las superficies de implantación y el
+acceso se sitúan fuera de sus límites.
+• Áreas de gran densidad demográfica.
+El ámbito de implantación se localiza en un entorno rural de baja densidad de población,
+sin núcleos residenciales en su proximidad inmediata. La urbanización Cañada del Río,
+situada aproximadamente a 1,5 km al sureste, constituye el principal núcleo residencial del
+entorno. Por tanto, los terrenos afectados no presentan características propias de áreas de
+gran densidad demográfica, sin que este factor suponga una limitación significativa para la
+capacidad de absorción del medio.
+• Paisajes y lugares con significación histórica, cultural y/o arqueológica.
+El ámbito de implantación se localiza en un paisaje abierto de carácter rural, con
+antecedentes de aprovechamiento agrícola y actualmente sin cultivo, en el que se conservan
+algunas estructuras tradicionales asociadas a dichos usos. Su configuración abierta y la
+escasez de elementos de apantallamiento determinan una sensibilidad visual apreciable y
+permiten que la introducción de nuevas instalaciones sea perceptible desde distintos puntos
+del entorno.
+No obstante, el paisaje receptor no puede considerarse actualmente un ámbito carente de
+transformación antrópica. En él se encuentran la línea aérea de alta tensión de 132 kV Gran
+Tarajal-Matas Blancas, líneas eléctricas de 20 kV, la FV-2, la FV-603 y diversos caminos, a
+lo que se añade la ST “Cañada de la Barca” de REE, actualmente en construcción, su vial de
+acceso ya ejecutado y la LSAT de 132 kV asociada, también en ejecución. En consecuencia,
+tanto la situación actual como el escenario territorial previsible a corto plazo presentan ya
+una componente energética y viaria relevante.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48265 Miércoles 23 de diciembre de 2026
+La implantación conjunta de los dos sistemas BESS y de la ST común introducirá nuevos
+elementos de carácter industrial y tecnológico y producirá una transformación paisajística
+cierta, asociada principalmente a las plataformas, los contenedores, los cerramientos y,
+especialmente, a los elementos de la subestación. Este efecto será negativo y se mantendrá
+durante la vida útil de las instalaciones, por lo que no procede considerarlo inexistente ni
+completamente corregible.
+Sin embargo, su significatividad debe valorarse atendiendo al cambio incremental que
+produce el proyecto sobre el paisaje receptor y no únicamente a la presencia de nuevos
+elementos visibles. En este sentido, las instalaciones se concentran junto a un ámbito en el
+que concurren infraestructuras energéticas existentes y actualmente en ejecución, utilizan
+conjuntamente la ST, la evacuación y el acceso, y las conexiones eléctricas de 30 kV y
+132 kV se proyectan íntegramente soterradas. Esta configuración evita la dispersión de las
+actuaciones hacia otros sectores del territorio y la incorporación de nuevos tendidos aéreos,
+que generarían una afección lineal y una exposición visual territorialmente más extensa.
+Asimismo, las actuaciones de mayor transformación física correspondientes a los
+recintos y explanaciones de BAT Cañada 1, BAT Cañada 2 y la ST común se concentran
+en una superficie conjunta de 14.129 m², mientras que una parte relevante de la ocupación
+permanente contabilizada para el conjunto del proyecto corresponde al acceso común ya
+ejecutado y en uso. Por tanto, aunque la cuenca visual sea abierta, la nueva ocupación de
+mayor incidencia paisajística mantiene un carácter espacialmente concentrado.
+Se ha tenido en consideración la valoración formulada por el Ayuntamiento de Pájara,
+que considera significativo el impacto paisajístico derivado de la implantación conjunta de
+las instalaciones y de las infraestructuras eléctricas próximas. La magnitud y extensión de
+la nueva ocupación, su concentración junto a infraestructuras energéticas existentes y en
+ejecución, la ausencia de nuevos tendidos aéreos, el aprovechamiento de infraestructuras
+comunes y la posibilidad de reducir el contraste de las instalaciones mediante medidas
+específicas permiten moderar la intensidad de la afección paisajística.
+Las medidas de integración deberán concretar el tratamiento cromático mediante
+acabados mates y tonalidades tierra u ocre, la adaptación de taludes y bordes a la
+morfología del terreno, la restauración de las superficies alteradas y la revegetación puntual
+y discontinua con especies autóctonas.
+En consecuencia, se reconoce la existencia de un impacto paisajístico residual durante
+la fase de funcionamiento, pero, atendiendo a su magnitud, concentración espacial, contexto
+territorial, carácter acumulativo y medidas de integración previstas, no se considera que
+alcance carácter significativo a los efectos del artículo 47.2 de la Ley 21/2013.
+• Áreas con potencial afección al patrimonio cultural.
+Los DAs incluyen un estudio del patrimonio cultural, arqueológico y etnográfico del
+entorno de los proyectos, de septiembre de 2024, elaborado por técnico cualificado, en el
+que se identifican tres bienes patrimoniales de carácter etnográfico, correspondientes a dos
+corrales de cabras y un estanque, que no resultan directamente afectados por la implantación
+de las instalaciones.
+En relación con el patrimonio arqueológico, el estudio no identifica bienes inventariados
+ni evidencias arqueológicas en las superficies directamente ocupadas por los proyectos,
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48266 Miércoles 23 de diciembre de 2026
+mientras que el yacimiento arqueológico de “La Pared de Jandía” se localiza a suficiente
+distancia para descartar una afección directa.
+La prospección arqueológica superficial realizada para los proyectos contó con la
+correspondiente autorización administrativa. La Dirección General de Cultura y Patrimonio
+Cultural considera adecuada la evaluación de impacto patrimonial realizada, mientras que
+el Servicio de Patrimonio Cultural del Cabildo de Fuerteventura considera correctas y
+adecuadas las medidas preventivas y correctoras propuestas. Entre ellas, se contempla el
+seguimiento arqueológico de los movimientos de tierra por personal técnico competente, la
+preservación de los elementos patrimoniales identificados y la paralización de los trabajos
+en caso de hallazgos fortuitos, con comunicación a la Administración competente conforme
+al artículo 94 de la Ley 11/2019, de 25 de abril, de Patrimonio Cultural de Canarias.
+En conjunto, no se prevé una afección significativa sobre el patrimonio cultural, siempre
+que se apliquen las medidas de seguimiento y protección previstas.
+• Masas de agua superficiales y subterráneas contempladas en la planificación
+hidrológica y sus respectivos objetivos ambientales.
+El ámbito de implantación se sitúa en un entorno árido en el que la red de drenaje
+superficial y las estructuras tradicionales de aprovechamiento de escorrentías contribuyen
+a los procesos de infiltración y recarga. Los terrenos pertenecen a la Demarcación
+Hidrográfica de Fuerteventura y se encuentran sujetos a las determinaciones del Plan
+Hidrológico Insular de Fuerteventura correspondiente al tercer ciclo de planificación 2021-
+2027, aprobado mediante Decreto 139/2024, de 16 de septiembre.
+En cuanto a las aguas superficiales, las actuaciones se localizan en la cuenca
+del barranco de los Cuchillos, con afecciones a la red de drenaje del barranco de los
+Garañones y sus cauces secundarios, de régimen fundamentalmente efímero. Respecto a
+las aguas subterráneas, los terrenos se sitúan sobre la masa de agua subterránea “ES122-
+Fuerteventura”, cuya recarga está vinculada, entre otros procesos, a la infiltración de las
+precipitaciones y las escorrentías superficiales.
+El CIAF señala que el contorno ocupado por los sistemas de almacenamiento de energía
+y otros elementos auxiliares afecta a terrenos de DPH, sus zonas de servidumbre y la red de
+drenaje natural del barranco de los Garañones, por lo que requiere un estudio hidrológico
+específico que permita estimar las escorrentías y dimensionar las soluciones de drenaje,
+considerando las precipitaciones máximas. Por el contrario, dicho organismo señala que el
+trazado de la línea de evacuación hasta los puntos de conexión no afecta a terrenos de DPH ni a
+sus zonas de servidumbre. Asimismo, indica que las actuaciones que afecten a estos espacios
+deberán contar con las autorizaciones sectoriales correspondientes antes de su ejecución.
+Dicho organismo también establece la necesidad de preservar los sistemas tradicionales
+de aprovechamiento de escorrentías, como gavias, caños, nateros y presas secas, evitando
+alteraciones permanentes de la capacidad de infiltración y de la dinámica natural de las
+aguas, así como reducciones de la capacidad de recarga de los acuíferos.
+La Adenda incorpora medidas destinadas a mantener la continuidad de la escorrentía
+natural y evitar concentraciones erosivas mediante cunetas, vados o badenes y, cuando
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48267 Miércoles 23 de diciembre de 2026
+resulte necesario, tubos o marcos, además de prever el seguimiento de la erosión y del
+funcionamiento del drenaje. La concreción y dimensionamiento de estas soluciones
+deberá realizarse de acuerdo con el estudio hidrológico requerido por el CIAF y con las
+determinaciones que resulten de la correspondiente autorización sectorial.
+Respecto al riesgo de contaminación de las aguas superficiales y subterráneas, este
+se relaciona principalmente con posibles vertidos accidentales de combustibles y aceites
+durante las obras, así como de aceites dieléctricos durante el funcionamiento. Para su
+prevención y control, la documentación ambiental contempla medidas de contención,
+absorción, retirada y gestión de derrames, incluidos los sistemas de retención asociados al
+transformador de la ST común.
+En conjunto, la sensibilidad hidrológica del ámbito viene determinada principalmente
+por la afección a la red de drenaje natural y a terrenos de DPH y sus zonas de servidumbre.
+No obstante, atendiendo al carácter potencialmente autorizable de las actuaciones señalado
+por el CIAF, se considera que estas afecciones pueden ser compatibles con la capacidad de
+absorción del medio siempre que el estudio hidrológico requerido permita definir soluciones
+de drenaje adecuadas y se preserven la continuidad de las escorrentías, la capacidad de
+infiltración y los sistemas tradicionales de aprovechamiento hídrico existentes.
+3. Características del potencial impacto.
+a) La magnitud y el alcance espacial del impacto.
+Durante la fase de construcción, los impactos se concentrarán principalmente en
+las superficies directamente afectadas por las obras y su entorno inmediato, como
+consecuencia de los movimientos de tierra, la apertura de zanjas, el tránsito de maquinaria
+y el acondicionamiento del terreno. Con carácter general, se prevé que estas afecciones
+sean de magnitud baja o moderada y alcance localizado, si bien la dispersión de polvo
+puede extenderse a un ámbito algo mayor debido a las condiciones de aridez y al régimen
+de vientos.
+Durante la fase de funcionamiento, la principal afección directa y permanente se
+concentra en las superficies ocupadas por los recintos e infraestructuras. La Adenda
+contabiliza 35.971 m² de ocupación permanente para el conjunto de las actuaciones, si bien
+21.010 m² corresponden al vial de acceso común asociado a la ST “Cañada de la Barca”,
+ya ejecutado y en uso, mientras que las explanaciones correspondientes a los dos sistemas
+BESS y la ST común alcanzan conjuntamente 14.129 m².
+La transformación paisajística presenta un alcance espacial mayor que la ocupación
+física debido al carácter abierto de la cuenca visual. No obstante, su magnitud incremental
+queda condicionada por la presencia de infraestructuras energéticas y viarias existentes y
+en ejecución, por la concentración de las nuevas instalaciones en el mismo ámbito y por el
+soterramiento de las líneas de evacuación.
+En conjunto, los impactos presentan predominantemente un alcance local y una magnitud
+baja o moderada. La ocupación del suelo y la modificación paisajística constituyen los
+efectos permanentes de mayor entidad durante el funcionamiento, sin que, por las razones
+expuestas, se considere que su magnitud alcance carácter significativo.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48268 Miércoles 23 de diciembre de 2026
+b) La naturaleza del impacto.
+Durante la fase de construcción predominan los impactos directos, negativos y
+temporales, asociados principalmente a los movimientos de tierra, la ocupación de
+superficies, la generación de polvo y ruido y el tránsito de maquinaria.
+Durante la fase de funcionamiento adquieren mayor relevancia los efectos permanentes
+derivados de la ocupación del suelo y de la transformación paisajística, junto con los efectos
+asociados al funcionamiento ordinario de los equipos, como las emisiones acústicas y los
+CEM, y la posible interacción de los cerramientos con la avifauna.
+De forma diferenciada, los posibles episodios de escape térmico (thermal runaway),
+incendio o explosión presentan carácter accidental y discontinuo, pudiendo generar efectos
+indirectos sobre la calidad del aire, el suelo o la red de drenaje.
+En conjunto, los impactos previstos son mayoritariamente directos y temporales
+durante la fase de obras, mientras que durante el funcionamiento destacan los efectos
+permanentes asociados a la ocupación del suelo y al paisaje, además de los eventuales
+efectos de naturaleza accidental.
+c) El carácter transfronterizo del impacto.
+Atendiendo a la naturaleza, localización y alcance territorial de las actuaciones, no se
+prevén impactos de carácter transfronterizo.
+d) La intensidad y complejidad del impacto.
+Con carácter general, los impactos previstos presentan una intensidad baja o moderada.
+Durante la fase de construcción, las afecciones de mayor intensidad se relacionan con los
+movimientos de tierra, la generación de polvo y la alteración temporal del paisaje, mientras
+que durante el funcionamiento adquieren mayor relevancia la ocupación permanente del
+suelo y la transformación paisajística.
+En relación con el suelo, la afección recae parcialmente sobre terrenos con potencial
+productivo agrario, circunstancia que incrementa su sensibilidad. No obstante, dichos
+terrenos se encuentran en situación de abandono prolongado sin que se detecte que, en el
+ámbito afectado, exista una recuperación de las actividades agrarias tradicionales.
+Respecto al paisaje, la transformación será perceptible y permanente mientras las
+instalaciones permanezcan en servicio. Sin embargo, su intensidad se modera por la
+concentración de las actuaciones en un ámbito en el que concurren infraestructuras
+energéticas existentes y actualmente en ejecución, el aprovechamiento de infraestructuras
+comunes y la ausencia de nuevas líneas aéreas.
+La complejidad del impacto viene determinada principalmente por la implantación
+conjunta de los dos sistemas BESS y de la ST común, la afección al DPH y a la red de
+drenaje del barranco de los Garañones y la presencia en el entorno de avifauna protegida,
+que requiere medidas específicas de prevención y seguimiento.
+En conjunto, los impactos presentan una intensidad baja o moderada y una complejidad
+que puede ser abordada mediante medidas preventivas, correctoras, de restauración y
+seguimiento.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48269 Miércoles 23 de diciembre de 2026
+e) La probabilidad del impacto.
+Los efectos asociados a la ocupación y transformación del suelo, los movimientos
+de tierra, la generación de polvo y ruido durante las obras y la modificación paisajística
+presentan una probabilidad alta de ocurrencia, al derivarse directamente de la ejecución y
+funcionamiento de los proyectos.
+Durante la fase de funcionamiento, las emisiones acústicas y los CEM se producirán
+vinculadas al funcionamiento de los equipos, si bien su incidencia efectiva sobre los
+receptores dependerá de los niveles reales alcanzados. Del mismo modo, la interacción de
+la avifauna con los cerramientos constituye un efecto potencial cuya ocurrencia dependerá
+del uso efectivo del ámbito por las distintas especies.
+Por el contrario, los vertidos accidentales y los escenarios de incendio, explosión o
+escape térmico (thermal runaway) presentan una probabilidad menor y carácter eventual,
+aunque sus posibles consecuencias justifican el mantenimiento de las medidas específicas
+de prevención y respuesta previstas.
+En conjunto, los impactos ordinarios directamente asociados a la ejecución y
+funcionamiento de las instalaciones presentan una probabilidad elevada de ocurrencia,
+mientras que los efectos de carácter accidental presentan una probabilidad menor.
+f) El inicio previsto y duración, frecuencia y reversibilidad del impacto.
+Los impactos asociados a la fase de construcción se iniciarán con los primeros
+movimientos de tierra, apertura de zanjas y acondicionamiento de los accesos, manteniéndose
+durante el periodo de ejecución de las obras. Tendrán carácter principalmente temporal y,
+en buena medida, reversible una vez finalizados los trabajos y restituidas las superficies de
+ocupación temporal.
+Durante la fase de funcionamiento, los efectos asociados a la ocupación del suelo, la
+presencia física de las instalaciones y la transformación paisajística se mantendrán de forma
+continuada durante la vida útil de los proyectos, estimada en veinte años. Las emisiones
+acústicas y los CEM permanecerán vinculados al funcionamiento de los equipos y cesarán
+con el fin de la actividad, mientras que la interacción potencial de los cerramientos con la
+avifauna se mantendrá durante esta fase.
+La ocupación de los suelos con potencial agrario será de larga duración durante la vida
+útil de los proyectos, pero podría ser potencialmente reversible tras su desmantelamiento y
+tras procesos de restauración.
+Los escenarios accidentales de incendio, explosión o escape térmico (thermal runaway)
+presentan carácter eventual y discontinuo. Por su parte, durante el desmantelamiento
+volverán a producirse afecciones temporales asociadas al desmontaje de equipos, la
+demolición de cimentaciones y la gestión de residuos, previéndose posteriormente la
+restitución morfológica y ambiental de las superficies ocupadas.
+La afección paisajística asociada a la presencia de los contenedores, instalaciones
+eléctricas y cerramientos se mantendrá igualmente durante la fase de funcionamiento, pero
+cesará en gran medida con su retirada, sin perjuicio de las alteraciones morfológicas que
+deban ser restauradas.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48270 Miércoles 23 de diciembre de 2026
+En conjunto, los impactos de las fases de construcción y desmantelamiento serán
+mayoritariamente temporales, mientras que durante el funcionamiento las afecciones sobre
+el suelo y el paisaje se mantendrán durante la vida útil de las instalaciones.
+g) La acumulación del impacto con los impactos de otros proyectos existentes y/o
+aprobados.
+Los proyectos “BESS Cañada 1” y “BESS Cañada 2” se implantan de forma contigua
+y comparten la ST común, la infraestructura de evacuación y el acceso desde la FV-2.
+Asimismo, concurren en el entorno con las infraestructuras energéticas existentes y en
+ejecución descritas en el apartado 1.b).
+La principal acumulación de impactos se producirá sobre el paisaje, como consecuencia
+del incremento de elementos artificiales e infraestructuras energéticas en un mismo ámbito.
+Durante la fase de construcción, en caso de coincidencia temporal de las distintas obras,
+podrán acumularse igualmente las emisiones de polvo y ruido, el tránsito de maquinaria y
+las perturbaciones sobre el suelo y la fauna.
+Durante el funcionamiento deberán considerarse también los efectos acumulativos
+asociados al ruido y a los CEM, así como a la concentración de cerramientos y otras
+estructuras susceptibles de constituir obstáculos para la avifauna. No obstante, las nuevas
+líneas eléctricas serán soterradas, por lo que no incorporarán nuevos conductores aéreos ni
+aumentarán el riesgo de colisión asociado a este tipo de infraestructuras.
+En conjunto, existe un efecto acumulativo cierto, principalmente paisajístico. Sin
+embargo, la concentración de las actuaciones junto a infraestructuras energéticas existentes
+y en ejecución, el aprovechamiento del acceso común ya ejecutado, la utilización conjunta
+de las infraestructuras de transformación y evacuación y el soterramiento de las nuevas
+líneas limitan su extensión territorial y evitan una mayor dispersión de las actuaciones.
+h) La posibilidad de reducir el impacto de manera eficaz.
+Los impactos asociados a las fases de construcción y desmantelamiento pueden
+prevenirse o reducirse mediante la delimitación de las superficies de actuación, el control
+de las emisiones de polvo y ruido, la protección del suelo, la prevención de vertidos y la
+adecuada gestión de los residuos.
+En relación con el suelo con potencial agrario, la retirada selectiva del horizonte
+superficial en las superficies de ocupación temporal y su reutilización durante la propia fase
+de obras permitiría favorecer la restauración de dichas zonas. Respecto de las superficies
+ocupadas durante el funcionamiento, la retirada de los elementos implantados, la restitución
+morfológica, la descompactación y la recuperación de las condiciones edáficas tras el
+desmantelamiento permitiría reducir el riesgo de pérdida permanente de su aptitud para
+usos futuros. No obstante, cabe indicar que la revisión del Plan Insular de Ordenación de
+Fuerteventura (aprobado en 2018 y posteriormente al PGOU de Pájara), incluye el suelo de
+la zona como Suelo Rústico Común, lo que abre su vocación a usos de distinta naturaleza.
+Respecto a la red de drenaje natural y a los terrenos de DPH y sus zonas de servidumbre, la
+documentación incorpora medidas dirigidas a mantener la continuidad de las escorrentías,
+evitar concentraciones erosivas y preservar la capacidad de infiltración, sin perjuicio de la
+concreción y dimensionamiento de las soluciones de drenaje conforme a las determinaciones
+del CIAF.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48271 Miércoles 23 de diciembre de 2026
+En relación con el medio biótico, las prospecciones previas, los protocolos de
+paralización ante la detección de ejemplares o enclaves sensibles y las medidas anticolisión
+previstas en los cerramientos permiten reducir las afecciones sobre la fauna.
+Respecto al paisaje, aunque la presencia física de las instalaciones no puede ocultarse
+completamente, su contraste puede reducirse mediante la concentración de elementos, el
+tratamiento cromático y no reflectante de las superficies visibles, sin perjuicio de la señalización
+anticolisión necesaria para la avifauna, la adaptación de bordes y taludes a la topografía, la
+restauración de las áreas alteradas y la revegetación puntual con especies autóctonas.
+En conjunto, los impactos identificados pueden ser minimizados teniendo en cuenta las
+medidas preventivas propuestas.
+Sexta.- Conclusión.
+A la vista del análisis realizado conforme a los criterios del Anexo III de la Ley 21/2013,
+de 9 de diciembre, de evaluación ambiental, se considera que los impactos derivados de los
+proyectos presentan, con carácter general, una magnitud e intensidad bajas o moderadas y
+un alcance predominantemente local. Las afecciones asociadas a las fases de construcción y
+desmantelamiento serán mayoritariamente temporales y reversibles, mientras que durante el
+funcionamiento determinados efectos se mantendrán durante la vida útil de las instalaciones.
+Los aspectos de mayor relevancia ambiental se relacionan con la ocupación y
+transformación del suelo, la incidencia paisajística, la interacción potencial con la avifauna,
+la afección a la red de drenaje natural y al DPH y los riesgos tecnológicos asociados a
+los sistemas de almacenamiento mediante baterías de ion-litio. En relación con los dos
+primeros, la afección sobre terrenos con potencial agrario se produce sobre superficies sin
+aprovechamiento agropecuario actual y abandonadas desde hace varias décadas, mientras
+que la transformación paisajística se concentra en un ámbito en el que ya existen o se
+encuentran en ejecución diversas infraestructuras energéticas y viarias.
+Atendiendo a las características del ámbito, a las medidas preventivas, correctoras y
+de seguimiento previstas, a las determinaciones formuladas por los órganos sectoriales
+competentes y a las condiciones establecidas en el informe de impacto ambiental, se
+considera que dichas afecciones pueden ser prevenidas, reducidas o controladas de forma
+eficaz, sin alcanzar una magnitud significativa.
+La presente valoración se refiere exclusivamente a los efectos ambientales de los
+proyectos, sin prejuzgar su compatibilidad urbanística o territorial, cuya determinación
+corresponde a las administraciones competentes en el marco de los procedimientos que
+resulten de aplicación.
+En consecuencia, de conformidad con lo previsto en el artículo 47.2.b) de la Ley 21/2013, de
+9 de diciembre, de evaluación ambiental, y atendiendo a los criterios establecidos en su
+Anexo III, se considera que los proyectos acumulados “BESS BAT Cañada 1” y “BESS
+BAT Cañada 2”, junto con sus infraestructuras comunes de transformación y evacuación,
+no tienen efectos adversos significativos sobre el medio ambiente, por lo que no resulta
+necesario su sometimiento al procedimiento de evaluación de impacto ambiental ordinario,
+siempre que se dé cumplimiento a las medidas ambientales contenidas en la documentación
+ambiental evaluada y a las medidas adicionales establecidas en el Anexo I de la presente
+Resolución.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48272 Miércoles 23 de diciembre de 2026
+FUNDAMENTOS JURÍDICOS
+Primero.- El artículo 9.1 de la Ley 21/2013, establece que [...] los proyectos incluidos
+en el ámbito de aplicación de esta ley que puedan tener efectos significativos en el medio
+ambiente, en virtud, entre otras cosas, de su naturaleza, dimensiones o localización,
+deberán someterse a una evaluación ambiental antes de su autorización, o bien, si procede,
+en el caso de proyectos, antes de la presentación de una declaración responsable o de una
+comunicación previa a las que se refiere artículo 69 de la Ley 39/2015, de 1 de octubre, del
+Procedimiento Administrativo Común de las Administraciones Públicas.
+En este sentido, señala el mismo precepto que carecerán de validez los actos de adopción,
+aprobación o autorización de los planes, programas y proyectos que, estando incluidos
+en el ámbito de aplicación de esta ley no se hayan sometido a evaluación ambiental, sin
+perjuicio de las sanciones que, en su caso, puedan corresponder.
+De acuerdo con la consideración técnica segunda, los proyectos denominados “BESS BAT
+Cañada 1” de 12,07 MW (4 horas) y “BESS BAT Cañada 2” de 13,16 MW (4 horas), junto
+con la “Subestación Sistema de Almacenamiento de Energía BAT Cañada 1 y 2 132/30 kV”
+y la “Línea Subterránea de Alta Tensión 132 kV BAT Cañada 1 y 2”, deben someterse al
+procedimiento de evaluación de impacto ambiental simplificado, regulado en la Sección 2.ª
+del Capítulo II de su Título II, conforme a lo previsto en el artículo 7.2.a) de la LEA, por
+estar incluidos en su Anexo II, en concreto en el grupo 4, “Industria energética”, letra n),
+que se refiere expresamente al Almacenamiento energético stand-alone a través de baterías
+electroquímicas o con cualquier tecnología de carácter hibridado con instalaciones de
+energía eléctrica.
+El apartado 2 del artículo 47 de la Ley 21/2013 establece lo siguiente:
+“2. El órgano ambiental, teniendo en cuenta la información facilitada por el promotor,
+el resultado de las consultas realizadas y, en su caso, los resultados de verificaciones
+preliminares o evaluaciones de los efectos medioambientales realizadas de acuerdo con
+otra legislación, resolverá mediante la emisión del informe de impacto ambiental, que
+podrá determinar de forma motivada de acuerdo con los criterios del Anexo III que:
+a) El proyecto debe someterse a una evaluación de impacto ambiental ordinaria porque
+podría tener efectos significativos sobre el medio ambiente. En este caso, el promotor
+elaborará el estudio de impacto ambiental conforme al artículo 35.
+Para ello, el promotor podrá solicitar al órgano ambiental el documento de alcance del
+estudio de impacto ambiental en los términos del artículo 34.
+b) El proyecto no tiene efectos adversos significativos sobre el medio ambiente, en
+los términos establecidos en el informe de impacto ambiental, que indicará al menos, las
+características del proyecto y las medidas previstas para prevenir lo que, de otro modo,
+podrían haber sido efectos adversos significativos para el medio ambiente.
+c) No es posible dictar una resolución fundada sobre los posibles efectos adversos
+del proyecto sobre el medio ambiente, al no disponer el órgano ambiental de elementos
+de juicio suficientes, procediéndose a la terminación del procedimiento con archivo de
+actuaciones”.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48273 Miércoles 23 de diciembre de 2026
+En el presente supuesto y de acuerdo con las conclusiones del apartado de
+consideraciones técnicas, procede resolver que los proyectos no deben someterse a una
+evaluación de impacto ambiental ordinaria porque no tienen efectos adversos significativos
+sobre el medio ambiente.
+Por su parte, en el apartado 3 de este mismo precepto se recoge la obligación de
+publicación del informe de impacto ambiental en el diario oficial que corresponda, sin
+perjuicio de su publicación en la sede electrónica del órgano ambiental. Por tanto, procederá
+la publicación del informe de impacto ambiental en el Boletín Oficial de Canarias.
+Debe tenerse en cuenta asimismo que el apartado 4 determina que En el supuesto
+previsto en el apartado 2.b) el informe de impacto ambiental perderá su vigencia y cesará
+en la producción de los efectos que le son propios si, una vez publicado en el Boletín Oficial
+del Estado o diario oficial correspondiente, no se hubiera procedido a la autorización del
+proyecto en el plazo máximo de cuatro años desde su publicación, salvo que se acuerde la
+prórroga de la vigencia del informe de impacto ambiental en los términos previstos en los
+siguientes apartados. A la vista de esta previsión, en el presente supuesto procede establecer
+para el Informe de Impacto Ambiental una vigencia de cuatro años, a contar desde la fecha
+de su publicación.
+Y sobre su naturaleza jurídica, según el artículo 5.3.e) de la Ley 21/2013, el Informe de
+Impacto Ambiental es un informe preceptivo y determinante del órgano ambiental con el
+que finaliza la evaluación de impacto ambiental simplificada.
+Segundo.- En cuanto a la competencia, el apartado 4 de la disposición adicional primera
+de la Ley 4/2017, de 13 de julio, del Suelo y de los Espacios Naturales Protegidos de
+Canarias, en la redacción dada por el Decreto ley 3/2025, de 21 de abril, para la agilización
+de la tramitación de licencias urbanísticas y el impulso de la construcción de viviendas,
+establece lo siguiente:
+“A los efectos de la presente ley, el órgano ambiental será el que designe la Administración
+competente para autorizar o aprobar el proyecto, o en su caso para controlar la actividad
+de los proyectos sujetos a declaración responsable o comunicación previa, debiendo
+garantizarse la debida separación funcional y orgánica respecto del órgano sustantivo en
+los términos previstos en la legislación estatal básica.
+En el ámbito de la Administración autonómica, el órgano ambiental residirá en
+el Departamento con competencia en materia de medio ambiente y será la Dirección
+General de Transición Ecológica y Lucha Contra el Cambio Climático. No obstante, esta
+designación específica podrá ser objeto de modificación en el Reglamento Orgánico de
+dicho Departamento [...]”.
+Por tanto, al tratarse de proyectos cuya autorización compete a un órgano de la
+Administración Autonómica, como es la Dirección General de Energía, el órgano ambiental
+resulta ser la Dirección General de Transición Ecológica y Lucha contra el Cambio
+Climático. No obstante, debe tenerse en cuenta que esta referencia a la Dirección General
+de Transición Ecológica y Lucha contra el Cambio Climático debe entenderse hecha a la
+Dirección General de Calidad Ambiental, por influencia de la disposición final séptima
+del Decreto 1/2026, de 26 de marzo, por el que se aprueba el Reglamento Orgánico de
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48274 Miércoles 23 de diciembre de 2026
+la Consejería de Transición Ecológica y Energía y se crea y regula el Consejo para la
+transición energética de Canarias, la cual ha venido a modificar la denominación de este
+centro directivo que estableció en su momento el artículo 9 del Decreto 123/2023, de 17
+de julio, por el que se determina la estructura orgánica y las sedes de las Consejerías del
+Gobierno de Canarias.
+En este sentido, el artículo 15 del citado Reglamento Orgánico departamental, se refiere
+expresamente, en su letra a), a la competencia de este centro directivo para formular el
+informe de impacto ambiental en relación con los proyectos de competencia autonómica.
+En cuanto a la propuesta, el artículo 27 del Decreto 212/1991, de 11 de septiembre, de
+organización de los Departamentos de la Administración Autonómica de Canarias, se refiere
+en su apartado 1.a) a la función de los jefes de servicio de instruir y formular la propuesta de
+resolución en aquellos procedimientos en que deban resolver los órganos departamentales a
+que estén adscritos, estimándose que en el presente supuesto dicha actuación recae en el Jefe
+del Servicio de Impacto Ambiental, adscrito a la Dirección General de Calidad Ambiental.
+En virtud de los antecedentes, consideraciones técnicas y fundamentos jurídicos
+precedentes, y teniendo en cuenta la propuesta del Jefe de Servicio de Impacto Ambiental,
+En su virtud,
+RESUELVO:
+Primero.- Formular, a los efectos ambientales, el Informe de Impacto Ambiental de los
+proyectos denominados “BESS BAT Cañada 1” de 12,07 MW (4 horas) y “BESS BAT Cañada
+2” de 13,16 MW (4 horas), junto con la “Subestación Sistema de Almacenamiento de Energía
+BAT Cañada 1 y 2 132/30 kV” y la “Línea Subterránea de Alta Tensión 132 kV BAT Cañada
+1 y 2”, promovidos por Iberdrola Renovables Canarias, S.A.U., en el término municipal de
+Pájara, isla de Fuerteventura, determinando que, a los solos efectos ambientales, los proyectos
+no deben someterse a una evaluación de impacto ambiental ordinaria porque no tienen
+efectos adversos significativos sobre el medio ambiente, siempre que se dé cumplimiento a
+las medidas ambientales contenidas en la documentación ambiental evaluada, así como a las
+medidas adicionales que se establecen en el Anexo I de la presente Resolución.
+Segundo.- Establecer una vigencia de cuatro años para el presente Informe de Impacto
+Ambiental, a contar desde la fecha de su publicación en el Boletín Oficial de Canarias.
+Tercero.- Notificar la presente Resolución a la Dirección General de Energía del
+Gobierno de Canarias, a la empresa promotora Iberdrola Renovables Canarias, S.A.U., al
+Cabildo de Fuerteventura y al Ayuntamiento de Pájara.
+Cuarto.- Dar publicidad a la presente Resolución mediante anuncio en el Boletín Oficial
+de Canarias y en la sede electrónica de la Consejería de Transición Ecológica y Energía.
+Esta Resolución no será objeto de recurso administrativo alguno, sin perjuicio de los
+que, en su caso, procedan en vía administrativa o judicial frente al acto de autorización del
+proyecto.
+Santa Cruz de Tenerife, a 9 de noviembre de 2026.- El Director General de Calidad
+Ambiental, Ángel Pablo Montañés Ríos.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48275 Miércoles 23 de diciembre de 2026
+ANEXO I
+MEDIDAS AMBIENTALES ADICIONALES
+1. Cumplimiento general de la documentación ambiental.
+El promotor deberá cumplir las determinaciones, especificaciones técnicas y medidas
+preventivas, correctoras y de vigilancia ambiental establecidas en los proyectos técnicos
+y en los DAs en todo aquello que no haya sido modificado o sustituido por la Adenda unificada
+de agosto de 2026, que prevalecerá respecto de los aspectos objeto de actualización, así
+como las condiciones específicas recogidas en el presente Informe de Impacto Ambiental.
+Asimismo, deberán observarse las prescripciones de carácter ambiental que resulten de
+aplicación contenidas en los informes emitidos por las Administraciones públicas afectadas
+y entidades consultadas durante el trámite previsto en el artículo 46 de la Ley 21/2013,
+de 9 de diciembre, de evaluación ambiental, sin perjuicio del cumplimiento de la restante
+normativa sectorial aplicable.
+Estas medidas deberán aplicarse, según corresponda, durante las fases de construcción,
+funcionamiento y desmantelamiento de los proyectos. Ante cualquier incidencia con
+potencial afección ambiental deberán adoptarse las medidas necesarias para prevenir,
+contener y, en su caso, reparar los daños que pudieran producirse.
+2. Protección del DPH y de la red de drenaje natural.
+Con carácter previo a la ejecución de las actuaciones que puedan afectar al DPH, a sus
+zonas de servidumbre o a la red de drenaje natural, deberá disponerse del estudio hidrológico
+requerido por el CIAF, que permita estimar la escorrentía superficial y dimensionar
+adecuadamente las soluciones de drenaje necesarias. Dichas soluciones deberán definirse
+y ejecutarse de acuerdo con las determinaciones establecidas por el citado organismo y de
+forma compatible con la conservación del DPH, sus zonas de servidumbre y la dinámica
+natural de las aguas.
+Las actuaciones deberán mantener la funcionalidad de la red de drenaje natural
+existente, evitando alteraciones significativas de los procesos de escorrentía, reducciones
+de la capacidad de infiltración y afecciones a los sistemas tradicionales de captación,
+derivación y aprovechamiento de aguas presentes en el ámbito.
+Durante la fase de funcionamiento deberá garantizarse el adecuado mantenimiento de
+los elementos de drenaje, especialmente tras episodios de precipitación intensa, de forma
+que se eviten obstrucciones, procesos erosivos o acumulaciones de agua que puedan
+incrementar las afecciones sobre el suelo o la red de drenaje natural.
+3. Protección del suelo y conservación de su potencial agrario.
+Con carácter previo a los movimientos de tierra, se delimitarán estrictamente las
+superficies necesarias para la ejecución de las instalaciones, accesos y zonas auxiliares,
+evitando ocupaciones fuera de las áreas contempladas en la documentación ambiental
+evaluada.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48276 Miércoles 23 de diciembre de 2026
+En las superficies de ocupación temporal en las que resulte afectado el horizonte edáfico
+superficial, este deberá retirarse de forma selectiva antes de las excavaciones y explanaciones y
+conservarse separado de los materiales estériles, evitando su contaminación, mezcla o
+compactación. El material conservado se reutilizará durante la propia fase de obras en
+la restauración de dichas superficies, taludes y restantes zonas alteradas que no resulten
+necesarias para el funcionamiento de las instalaciones.
+Tras el desmantelamiento de las instalaciones deberán retirarse las cimentaciones y
+demás elementos que carezcan de utilidad y restituirse la morfología de las superficies
+ocupadas y descompactarse los terrenos, cuando resulte necesario según las determinaciones
+de la normativa vigente.
+4. Integración paisajística.
+El diseño final de las instalaciones deberá mantener criterios homogéneos de
+integración visual para los dos sistemas BESS y la ST común. Las superficies exteriores
+visibles, cerramientos y elementos auxiliares utilizarán acabados mates y tonalidades tierra,
+ocre u otras cromáticamente compatibles con el entorno, evitando materiales altamente
+reflectantes o contrastes innecesarios, sin perjuicio de la señalización anticolisión para la
+avifauna establecida en el presente Informe de Impacto Ambiental.
+La ejecución de plataformas, desmontes, terraplenes y taludes deberá minimizar las
+geometrías artificiales y adaptarse, en la medida técnicamente viable, a la topografía del
+terreno. Los taludes y superficies alteradas que no resulten necesarios para el funcionamiento
+de las instalaciones serán objeto de restauración e integración mediante materiales del
+propio terreno y, cuando proceda, revegetación con especies autóctonas del ámbito.
+En la definición final del tratamiento paisajístico se procurará conservar e integrar los
+elementos tradicionales vinculados a los antiguos aprovechamientos agrarios que resulten
+compatibles con las condiciones de seguridad y funcionamiento de las instalaciones.
+El PVA incorporará un seguimiento de la integración paisajística de las instalaciones
+desde puntos representativos del entorno, que permita comprobar la correcta ejecución y
+eficacia de las medidas adoptadas.
+5. Control de emisiones de polvo, ruido y campos electromagnéticos y limitación
+de ocupaciones.
+Las actuaciones deberán limitarse a las superficies contempladas en la documentación
+ambiental evaluada, incluido el acceso definitivo desde el p.k. 62 de la FV-2, evitando
+nuevas ocupaciones de suelo o trazados alternativos que puedan generar afecciones
+ambientales adicionales.
+Durante la fase de construcción deberán aplicarse las medidas previstas en la
+documentación ambiental para reducir la generación y dispersión de polvo. En particular,
+se realizarán riegos en las zonas de acopio y en los accesos y salidas de vehículos, con
+una frecuencia mínima de tres veces al día, conforme a lo señalado por la DGSP. El agua
+empleada deberá presentar baja concentración de sales, con objeto de evitar procesos de
+salinización del suelo.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48277 Miércoles 23 de diciembre de 2026
+Una vez puestas en servicio las instalaciones, deberán realizarse mediciones
+sonométricas in situ, en condiciones representativas de funcionamiento, con objeto de
+comprobar los niveles acústicos reales y verificar el cumplimiento de los límites y objetivos
+de calidad que resulten de aplicación.
+Asimismo, deberán realizarse mediciones reales de los niveles de exposición a los
+campos eléctrico y magnético, considerando conjuntamente los equipos e infraestructuras
+susceptibles de generarlos, con objeto de comprobar el cumplimiento de los valores de
+referencia aplicables.
+Cuando las comprobaciones realizadas pongan de manifiesto niveles incompatibles con
+los límites o valores de referencia aplicables, deberán adoptarse las medidas correctoras
+necesarias y verificarse posteriormente su eficacia mediante nuevas mediciones.
+6. Protección de la biodiversidad y avifauna.
+Las medidas de protección de la flora y la fauna incorporadas en la Adenda unificada,
+incluidas las prospecciones previas, los protocolos de paralización preventiva y el
+seguimiento de la avifauna, deberán aplicarse conforme a las condiciones y procedimientos
+definidos en dicha documentación.
+Los cerramientos deberán incorporar y mantener la señalización anticolisión establecida
+por el Servicio de Medio Ambiente y Caza del Cabildo de Fuerteventura, mediante placas
+salvapájaros de 25 × 25 cm, de color blanco mate, dispuestas cada dos vanos en la parte
+superior del cerramiento y fijadas por sus cuatro puntos. Asimismo, deberán ser objeto de las
+inspecciones periódicas previstas durante la fase de funcionamiento. Cualquier hallazgo de
+ejemplares de fauna muertos o heridos en el entorno de las instalaciones deberá comunicarse
+de forma inmediata al Servicio de Medio Ambiente y Caza del Cabildo de Fuerteventura y,
+cuando los resultados del seguimiento pongan de manifiesto una interacción significativa
+con las instalaciones, deberán adoptarse medidas correctoras adicionales.
+En relación con el guirre (Neophron percnopterus majorensis), deberá mantenerse el
+seguimiento previsto en el PVA sobre la posible utilización de apoyos eléctricos existentes
+como dormideros. En caso de confirmarse dicho uso y detectarse molestias o alteraciones
+asociadas a las actuaciones del proyecto, deberán adoptarse las medidas adicionales
+necesarias para reducirlas.
+7. Prevención y control de las afecciones ambientales derivadas de situaciones
+accidentales.
+En caso de incendio, escape térmico, derrame u otra situación accidental, deberán
+adoptarse las medidas necesarias para evitar o minimizar la dispersión de sustancias o
+materiales potencialmente contaminantes hacia el suelo, el DPH y la red de drenaje natural.
+Las instalaciones deberán disponer de medios que permitan interceptar, contener y
+recoger las aguas de extinción y demás escorrentías potencialmente contaminadas que
+pudieran generarse durante una situación accidental, evitando su incorporación directa
+al terreno o a la red de drenaje natural. La capacidad y configuración de dichos medios
+deberán adecuarse a las características de las instalaciones y a los escenarios contemplados
+en la planificación de respuesta ante emergencias. Las aguas recogidas deberán mantenerse
+confinadas hasta determinar, en función de sus características, su adecuado tratamiento,
+gestión o destino.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48278 Miércoles 23 de diciembre de 2026
+Cuando se produzca un incendio o episodio de emisión de humos de entidad suficiente
+para generar una posible afección fuera del recinto de las instalaciones, deberá evaluarse
+su repercusión ambiental atendiendo a las características y duración del episodio, las
+condiciones meteorológicas y los receptores potencialmente afectados. Cuando dicha
+evaluación lo justifique, deberán realizarse las comprobaciones necesarias sobre la calidad
+del aire, la deposición de contaminantes o los restantes factores ambientales que pudieran
+resultar afectados.
+Tras cualquier incidente con repercusión ambiental deberán retirarse y gestionarse
+adecuadamente las baterías, residuos, materiales y suelos que hayan resultado contaminados
+y comprobarse el estado de las superficies y sistemas de drenaje afectados. En función de
+la naturaleza y alcance del episodio, se adoptarán las medidas adicionales de restauración
+y seguimiento que resulten necesarias.
+8. Patrimonio cultural.
+Durante los trabajos que impliquen remoción de terrenos o movimientos de tierra
+deberá disponerse de seguimiento patrimonial por personal técnico competente, conforme
+a lo previsto en la documentación ambiental y a las determinaciones formuladas por la
+Dirección General de Cultura y Patrimonio Cultural.
+En caso de producirse un hallazgo casual de restos o bienes con posible valor
+patrimonial, deberán suspenderse los trabajos en el área afectada y comunicarse el hallazgo
+a la Administración competente, de conformidad con lo previsto en el artículo 94 de la
+Ley 11/2019, de 25 de abril, de Patrimonio Cultural de Canarias.
+9. Seguimiento ambiental.
+Con carácter previo al inicio de las obras, el promotor deberá disponer de una versión
+actualizada del Programa de Vigilancia Ambiental (PVA) que integre las medidas previstas
+en los DAs y en la Adenda unificada, las condiciones establecidas en el presente informe
+de impacto ambiental y, cuando proceda, los controles ambientales derivados de las
+correspondientes autorizaciones sectoriales.
+El PVA deberá aplicarse de forma coordinada a ambos proyectos y a sus infraestructuras
+comunes durante las fases de construcción, funcionamiento y desmantelamiento, e incluir
+los controles necesarios para comprobar la correcta ejecución y eficacia de las medidas
+ambientales.
+Para cada actuación objeto de seguimiento deberán definirse, cuando proceda, los
+aspectos a controlar, la metodología de comprobación, la periodicidad, los criterios
+o umbrales de actuación y las medidas a adoptar en caso de detectarse desviaciones,
+incumplimientos o afecciones no previstas.
+Los resultados del seguimiento deberán quedar debidamente documentados mediante
+los correspondientes registros e informes. Cuando se constate una eficacia insuficiente de
+las medidas aplicadas o la aparición de efectos ambientales no previstos, deberán adoptarse
+las medidas correctoras adicionales que resulten necesarias y verificarse posteriormente su
+eficacia.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523
+
+Boletín Oficial de Canarias núm. 257 48279 Miércoles 23 de diciembre de 2026
+ANEXO II
+ANEXO II. Documentación gráfica.
+DOCUMENTACIÓN GRÁFICA
+Figura 1: Localización del proyecto. Fuente: elaboración propia.
+Figura 2: Núcleos poblacionales más cercanos al proyecto. Fuente: Elaboración propia.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-257-4523

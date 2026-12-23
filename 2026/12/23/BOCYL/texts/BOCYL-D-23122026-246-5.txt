@@ -1,0 +1,955 @@
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 37
+I. COMUNIDAD DE CASTILLA Y LEÓN
+D. OTRAS DISPOSICIONES
+CONSEJERÍA DE AGRICULTURA, GANADERÍA,
+MEDIO RURAL Y POLÍTICA AMBIENTAL
+Servicio Territorial de Medio Ambiente de Salamanca
+RESOLUCIÓN de 17 de diciembre de 2026, de la Delegación Territorial de
+Salamanca, por la que se dicta el informe de impacto ambiental del proyecto de ocho
+plantas de almacenamiento energético, mediante baterías (BESS) integradas en el
+denominado «Clúster SET Stvlrino» con conexión a la SET «Villarino» por una línea
+subterránea de 45 kV, en el término municipal de Villarino de los Aires (Salamanca),
+promovido por «Grupo Savanna Power Solar, S.U.L.». Expte.: EIAS/2026/SA/007.
+El titular de la Delegación Territorial de la Junta de Castilla y León en Salamanca,
+en relación con lo establecido en el artículo 11.2 de la Ley 21/2013, de 9 de diciembre,
+de evaluación ambiental y en virtud de las atribuciones conferidas por el artículo 52.2
+del texto refundido de la Ley de Prevención Ambiental de Castilla y León, aprobado por
+Decreto Legislativo 1/2015, de 12 de noviembre, es el órgano competente para dictar
+informe de impacto ambiental.
+La citada Ley de evaluación ambiental recoge en su anexo II los proyectos sometidos
+a evaluación de impacto ambiental simplificada. El presente proyecto está incluido en
+el Grupo 4, apartado n) Almacenamiento energético stand-alone a través de baterías
+electroquímicas o con cualquier tecnología de carácter hibridado con instalaciones de
+energía eléctrica.
+Conforme establece el artículo 47 de la Ley 21/2013, de 9 de diciembre, de
+evaluación ambiental el órgano ambiental formulará el informe de impacto ambiental,
+que podrá determinar de forma motivada, de acuerdo con los criterios del anexo III, si
+dicho proyecto debe someterse a una evaluación de impacto ambiental ordinaria o, por
+el contrario, no tiene efectos adversos significativos sobre el medio ambiente, en los
+términos establecidos en el correspondiente informe de impacto ambiental.
+Considerando adecuadamente tramitado el expediente, vista la propuesta de la
+Comisión Territorial de Medio Ambiente y Urbanismo de Salamanca en su reunión de
+fecha 17 de diciembre de 2026, las observaciones y la documentación presentada,
+RESUELVO
+Dictar el Informe de Impacto Ambiental del Proyecto de ocho plantas de
+almacenamiento energético mediante baterías integradas en el denominado «Clúster
+SET Stvlrino», con conexión a la SET Villarino mediante línea subterránea de 45 kV,
+ubicado en el T.M. de Villarino de los Aires (Salamanca)», Promovido por grupo Savanna
+Power Solar S.U.L. Expediente N.º: EIAS/2026/SA/007.
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 38
+En cumplimiento de lo dispuesto en el artículo 47.3 de la Ley 21/2013, de 9 de
+diciembre, de evaluación ambiental, y en el artículo 59 del texto refundido de la Ley
+de Prevención Ambiental de Castilla y León, aprobado por Decreto Legislativo 1/2015,
+de 12 de noviembre, este Informe de Impacto Ambiental se notificará al promotor y al
+órgano sustantivo y se publicará en el Boletín Oficial de Castilla y León para general
+conocimiento, comunicándoselo a los interesados y al Ayuntamiento en cuyo término
+municipal se ubique el proyecto.
+Salamanca, 17 de diciembre de 2026.
+El Delegado Territorial,
+Fdo.: Eloy Ruiz Marcos
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 39
+ANEXO
+INFORME DE IMPACTO AMBIENTAL DEL PROYECTO DE OCHO PLANTAS DE
+ALMACENAMIENTO ENERGÉTICO MEDIANTE BATERÍAS (BESS) INTEGRADAS
+EN EL DENOMINADO «CLÚSTER SET STVLRINO», CON CONEXIÓN A LA SET
+VILLARINO POR UNA LÍNEA SUBTERRÁNEA DE 45 KV, EN EL TÉRMINO MUNICIPAL
+DE VILLARINO DE LOS AIRES (SALAMANCA)», PROMOVIDO POR EL GRUPO
+SAVANNA POWER SOLAR S.U.L. EXPEDIENTE N.º: EIAS/2026/SA/007.
+1. OBJETO Y DESCRIPCIÓN DEL PROYECTO.
+1.1. DATOS DEL PROYECTO
+Proyecto de Planta BESS Clúster SET STVLRINO, compuesto por 8
+proyectos:
+• PB Babor 43 (4,99 MW)
+• PB Barlovento 43 (4,99 MW)
+• PB Bitácora 43 (4,99 MW)
+• PB Bocina 43 (4,99 MW)
+Proyectos que se evalúan. • PB Botavara 43 (4,99 MW)
+• PB Calado 43 (4,99 MW)
+• PB Compás 43 (4,99 MW)
+• PB Corredera 43 (4,99 MW)
+• La Subestación elevadora (SET) San Román
+• Línea subterránea de la conexión de 45kV desde la a SET San Román
+hasta la SET de Villarino de los Aires 45kV,
+Construcción y explotación de instalaciones de almacenamiento eléctrico
+autónomas o stand-alone, destinadas a tomar energía de la red, almacenarla
+Objeto del proyecto
+en baterías electroquímicas y devolverla posteriormente cuando sea requerida
+por el sistema eléctrico.
+Grupo Savanna Power Solar, correspondiendo una sociedad distinta a cada
+Promotor:
+una de las plantas BESS que integran el clúster.
+El proyecto consiste en la construcción y explotación de ocho instalaciones independientes
+Tipo de de almacenamiento de energía mediante baterías electroquímicas, con una potencia unitaria
+actuación: de 4,99 MW y una capacidad de almacenamiento de 23,04 MWh, alcanzando una potencia
+conjunta de 39,92 MW y una capacidad total de 184,32 MWh.
+Provincia SALAMANCA Término Municipal: VILLARINO DE LOS AIRES
+Polígono Parcela Instalaciones Superficie parcela Superficie de
+ubicadas (m²) afección (m²)
+y % de ocupación
+2 58 SET San Román 3.206 1.081 m² (817 m² de
+45/30 kV plantas + 264 m² de
+PB Botavara (parte) la SET) 33,7 %
+Parcelas PB Babor (parte)
+afectadas y 2 59 PB Barlovento 8.471 2.189 (25,8%)
+superficies: PB Bitácora
+PB Bocina
+2 62 PB Compas 3.260 1.504 m² (46,1 %)
+PB Bitácora
+PB Corredera
+Total 14.937 4.774 m² vallado
+(32%)
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 40
+1.1. DATOS DEL PROYECTO
+Referencia Catastral X Y
+37367A002000580000WE 712295,30 4569697,73
+(parcela 58)
+Ubicación de las instalaciones
+37367A002000620000WS 712375,24 4569611,21
+(parcela 62)
+37367A002000590000WS 712312,68 4569770,19
+(parcela 59)
+Clasificación urbanística Suelo Rústico común
+Núcleos de población más próximos 2,4 Km. Villarino de los Aires y 3,28 Pereña de la Ribera
+Baterías de ion-litio con química LFP, litio-ferrofosfato, modelo de
+Tecnología de almacenamiento referencia Sungrow ST5015UX o equivalente. La documentación indica
+una eficiencia de carga y descarga del 96,37 %.
+Potencia y capacidad de cada planta Cada planta dispone de una potencia de 4,99 MW y una capacidad de
+almacenamiento de 23,04 MWh
+El conjunto alcanza una potencia de 39,92 MW y una capacidad
+Potencia y capacidad conjunta
+energética total de 184,32 MWh, resultado de sumar las ocho
+instalaciones proyectadas.
+Configuración Cada instalación dispone de 5 contenedores de baterías, dos de ellos con 12 racks y tres
+de cada planta con 10 racks, conectados a los correspondientes sistemas de conversión de potencia. En el
+conjunto del clúster se prevén, por tanto, 40 contenedores.
+Contenedores de baterías con sistemas de conversión de potencia, transformadores,
+Equipos
+cuadros eléctricos, sistemas de gestión de baterías BMS, sistema de gestión energética
+principales
+EMS, control y comunicaciones, protección contra incendios, centros de seccionamiento y
+restantes equipos auxiliares.
+Evacuación en
+Cada planta se conecta mediante una línea subterránea de media tensión de 30 kV con la
+media tensión
+subestación elevadora común «San Román»
+Nueva subestación «San Román» 45/30 kV, situada en la parcela 58 del polígono
+2 de Villarino de los Aires. La parcela catastral tiene una superficie de 3.206 m² y la
+documentación asigna a la subestación una ocupación de 264 m².
+Subestación
+Contará con un transformador de potencia en baño de aceite, con relación 45/30 kV y
+elevadora
+potencia 44/55 MVA, refrigeración ONAN/ONAF. La bancada estará conectada a un depósito
+impermeable de recogida de aceite.
+Edificio de control de una planta, viales interiores, canalizaciones, drenaje y cerramiento
+metálico perimetral de 2,30 m de altura, con puerta peatonal y acceso para vehículos.
+Línea común de Línea subterránea de alta tensión de 45 kV, de circuito simple y 2.544,93 m de longitud,
+evacuación entre la subestación «San Román» y la SET Villarino 45 kV, propiedad de i-DE Redes
+Eléctricas Inteligentes, S.A.U.
+Tipo de Se prevén desbroces y retirada de tierra vegetal, explanaciones, excavaciones y rellenos,
+actuaciones de cimentaciones, plataformas, zanjas de cables, caminos y accesos, drenajes, extendido de
+la obra civil grava y montaje de los equipos eléctricos.
+Contará con un cerramiento perimetral de valla cinegética de 2 m. altura.
+En la subestación se contempla un depósito enterrado para el abastecimiento de agua de
+Abastecimiento
+aseo y otro depósito estanco para las aguas residuales, que será vaciado periódicamente.
+y saneamiento
+Las necesidades de agua para la fase de obra serán suministradas mediante camiones
+cisterna de 10.000 litros para el control del polvo y otras necesidades auxiliares.
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 41
+2. DOCUMENTO AMBIENTAL.
+El Documento Ambiental (DA) de mayo de 2026, elaborado por Arena, tiene por objeto
+un análisis conjunto de los posibles efectos ambientales derivados de la implantación
+del proyecto denominado «Clúster SET Stvlrino», integrado por ocho instalaciones de
+almacenamiento de energía eléctrica mediante baterías, sus líneas subterráneas de
+media tensión, la subestación elevadora San Román 45/30 kV y la línea subterránea de
+evacuación hasta la SET Villarino 45 kV, en el término municipal de Villarino de los Aires,
+Salamanca.
+Se señala la justificación de la tramitación ambiental, para continuar con el análisis
+de alternativas en el que se estudia la alternativa 0 o de no ejecución y tres alternativas
+completas de implantación en las que se han estudiado principalmente estos tres
+aspectos: La ubicación y disposición del clúster de baterías; El acceso a las instalaciones;
+El trazado de la línea eléctrica de conexión con la SET Villarino 45 kV. La selección se
+realiza mediante un análisis multicriterio que considera factores ambientales, sociales y
+técnico-económicos.
+Longitud
+Emplazamiento o
+Alternativa aproximada Principales condicionantes Valoración
+rasgo principal
+de la línea
+Evita efectos locales, pero
+no aporta capacidad de
+Alternativa 0 No ejecución No procede Descartada
+almacenamiento ni flexibilidad
+al sistema eléctrico
+Mayor proximidad al Regato
+Polígono 1, Muñino, mayor longitud de línea
+Alternativa 1 3,48 km 7,75
+parcela 153 y mayor afección a vegetación
+y hábitats
+Línea más corta, pero mayor
+Polígono 2,
+Alternativa 2 2,07 km afección a vegetación y hábitats 8,20
+parcela 60
+que la alternativa seleccionada
+Menor afección relativa sobre
+Polígono 2,
+Alternativa 3 2,38 km hidrología, vegetación, hábitats 8,90
+parcelas 59 y 62
+y fauna
+Se pasa a la descripción del proyecto y a continuación al inventario ambiental del
+ámbito afectado por el proyecto, analizando los principales elementos del medio físico,
+biótico, paisajístico y territorial, entre los que se encuentran la geología, hidrología,
+vegetación, hábitats de interés comunitario, fauna, espacios protegidos, paisaje, usos del
+suelo, patrimonio cultural e infraestructuras existentes, con el fin de identificar los posibles
+condicionantes ambientales para la implantación de las instalaciones proyectadas.
+Cuenta con un análisis de la vulnerabilidad del proyecto frente a riesgos de
+accidentes graves o catástrofes, considerando, entre otros, fenómenos meteorológicos
+adversos, riesgos geológicos, incendios, inundaciones y posibles accidentes asociados
+al funcionamiento de las instalaciones de almacenamiento.
+En el apartado de caracterización y valoración de impactos: se identifica y evalúa los
+potenciales impactos ambientales derivados de las fases de construcción, explotación
+y desmantelamiento del proyecto sobre los distintos factores ambientales. Entre los
+efectos analizados destacan la ocupación y transformación del suelo, las afecciones a
+la vegetación y la fauna, la alteración del paisaje, la generación de residuos, el ruido, las
+emisiones de polvo y el riesgo de contaminación accidental.
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 42
+Se establece un conjunto de medidas destinadas a prevenir, corregir o minimizar
+los efectos ambientales del proyecto durante las fases de construcción, explotación y
+desmantelamiento. Entre ellas se incluyen medidas de protección de la vegetación y la
+fauna, control de emisiones de polvo y ruido, gestión adecuada de residuos, prevención
+de vertidos, restauración de las superficies afectadas, protección del patrimonio cultural y
+control de los riesgos de incendio asociados a los sistemas de almacenamiento mediante
+baterías, todo ello con el objetivo de reducir la magnitud de los impactos identificados
+Finalmente incorpora un Programa de Vigilancia Ambiental destinado a verificar el
+cumplimiento de las medidas preventivas y correctoras previstas, así como a realizar el
+seguimiento de los posibles efectos ambientales derivados del proyecto. El programa
+contempla controles durante las fases de construcción, explotación y desmantelamiento
+sobre aspectos como la ocupación del terreno, la gestión de residuos, la protección de
+la vegetación y la fauna, la restauración de las zonas afectadas y la prevención de la
+contaminación, permitiendo la adopción de medidas adicionales en caso de detectarse
+incidencias o impactos no previstos.
+El DA concluye que la alternativa 3 es la más favorable desde los puntos de vista
+ambiental, territorial y técnico-económico. Considera que los impactos asociados al
+proyecto son mayoritariamente compatibles o moderados y que pueden reducirse
+mediante las medidas preventivas y correctoras propuestas. En consecuencia, el
+documento estima que el proyecto no producirá efectos adversos significativos sobre
+el medio ambiente, siempre que se ejecuten las medidas previstas y se desarrolle el
+correspondiente programa de vigilancia ambiental.
+3. TRAMITACIÓN Y CONSULTAS REALIZADAS.
+3.1. Inicio del procedimiento.
+Con fecha de 24 de junio de 2026, el Servicio Territorial de Industria, Comercio y
+Economía de Salamanca, por comunicación interna (HERMES) remitió al Servicio
+Territorial de Medio Ambiente de Salamanca la documentación presentada por el Grupo
+Savanna Power Solar. para el inicio del procedimiento de evaluación de impacto ambiental
+simplificada de las 8 plantas de baterías y sus infraestructuras de evacuación. La solicitud
+se acompañaba de los proyectos el documento ambiental y la cartografía de cada del
+proyecto.
+3.2. Consultas a las Administraciones públicas afectadas y a las personas interesadas.
+De acuerdo con lo establecido en el artículo 46 de la Ley 21/2013, de 9 de diciembre,
+de evaluación ambiental, se procedió por parte del Servicio Territorial de Medio Ambiente
+de Salamanca a la apertura del trámite de consultas a las administraciones públicas
+afectadas y a las personas interesadas, con fecha de 6 de julio 2026.
+La relación de los organismos consultados, así como los informes recibidos de forma
+previa a la redacción del presente informe se refleja en la siguiente tabla:
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 43
+ADMINISTRACIONES Y/O PERSONAS INTERESADAS CONTESTACIÓN
+Servicio Territorial de Agricultura, Ganadería y Desarrollo Rural
+14/07/2026
+Servicio Territorial de Cultura, Turismo y Deporte.
+28/08/2026
+Servicio Territorial de Industria, Comercio y Economía (Sección de
+Industria)
+Servicio Territorial de Sanidad 30/07/2026
+Servicio Territorial de Movilidad y Transformación Digital.
+Secretaría Territorial de Salamanca (Sección de Protección Ciudadana) 21/07/2026
+Servicio Territorial de Medio Ambiente de Salamanca (Sección de
+29/7/2026
+Protección Ambiental)
+Dirección General de Patrimonio Natural y Política Forestal (Informe de
+27/11/2026
+afección al medio natural)
+Subdelegación del Gobierno en Salamanca (Demarcación del Área de
+7/07/2026
+Industria y Energía)
+31/08/2026
+Confederación Hidrográfica del Duero 23/10/2026
+04/12/2026
+Ayuntamiento de Villarino de los Aires
+Diputación Provincial de Salamanca
+Asociación de Ecologistas en Acción de Salamanca
+Resumidamente se pasa a describir brevemente el contenido de los informes
+emitidos:
+El Servicio Territorial de Cultura, Turismo y Deporte. (Arqueólogo Territorial y
+Delegado Territorial). En un primer informe, el Servicio Territorial de Cultura y Turismo de
+Salamanca comunicó que la Comisión Territorial de Patrimonio Cultural de Salamanca
+había autorizado la prospección arqueológica. Posteriormente, a la vista de los resultados
+de la prospección arqueológica realizada, el Delegado Territorial de Salamanca emitió
+informe favorable, condicionado a la adopción de diversas medidas de protección
+del patrimonio cultural. Entre ellas se establece el control arqueológico de todos los
+movimientos de tierras, el balizamiento de los elementos patrimoniales identificados en
+el ámbito de actuación (chozos, conjunto de lagares rupestres y fuente), la modificación
+del trazado de la línea eléctrica para evitar la afección al chozo BAT-12 y la conservación
+o reconstrucción mediante técnicas tradicionales de los muros de mampostería en seco
+existentes. Asimismo, se recuerda la obligación de paralizar las obras y comunicar
+cualquier hallazgo arqueológico fortuito que pudiera producirse durante la ejecución de
+los trabajos.
+El Servicio Territorial de Sanidad (Servicios Oficiales Farmacéuticos: Demarcación
+de Vitigudino): informa que, examinada la documentación presentada, no se prevén
+afecciones significativas sobre la salud pública, analizando específicamente aspectos
+relacionados con el abastecimiento de agua de consumo, la hidrología y la gestión de
+residuos. El informe señala que el abastecimiento municipal de Villarino de los Aires
+cumple los criterios sanitarios establecidos en la normativa vigente y recuerda la necesidad
+de respetar las zonas de servidumbre y policía de los cauces, así como de disponer, en
+su caso, de sistemas adecuados de drenaje de aguas pluviales. Finalmente, considera
+viable el proyecto desde el punto de vista sanitario, condicionado al cumplimiento de las
+medidas preventivas y correctoras incluidas en el Documento Ambiental.
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 44
+Secretaría Territorial de la Delegación Territorial de Salamanca (Sección de
+Protección Ciudadana): El informe señala que la zona de actuación no se encuentra
+afectada por áreas inundables ni por riesgos asociados al transporte de mercancías
+peligrosas o a establecimientos sometidos a la normativa SEVESO. No obstante, indica
+que el municipio está incluido entre los de máximo riesgo de interfaz urbano-forestal y
+en una zona de alto riesgo de incendio forestal, por lo que considera necesario adoptar
+las medidas preventivas previstas en la normativa sectorial. Por ello informa de que la
+actividad está incluida entre aquellas que deben disponer de Plan de Autoprotección,
+el cual deberá elaborarse e inscribirse en el correspondiente registro autonómico antes
+del inicio de la actividad. Concluye que ninguna actuación derivada del proyecto debe
+incrementar los riesgos para las personas, sus bienes o el medio ambiente y que, en caso
+de producirse tal circunstancia, deberá realizarse un análisis específico y adoptarse las
+medidas necesarias para su prevención.
+Servicio Territorial de Medio Ambiente de Salamanca (La Sección de Protección
+Ambiental): El informe considera adecuadamente justificada la selección de la alternativa
+3, al presentar una menor afección sobre el medio hídrico, la vegetación y la fauna
+respecto al resto de alternativas analizadas. Asimismo, señala que el documento incorpora
+una valoración de los valores ambientales presentes, un análisis de vulnerabilidad, la
+identificación de impactos, medidas preventivas y correctoras y un programa de vigilancia
+ambiental. A la vista de la documentación presentada, concluye que no resulta necesario
+someter el proyecto al procedimiento de evaluación de impacto ambiental ordinaria y
+propone como condiciones la correcta gestión de los residuos mediante gestores
+autorizados, la utilización de áridos reciclados cuando sea técnicamente viable, el
+balizamiento de las zonas de obra para minimizar la superficie afectada y la restauración
+de los terrenos una vez finalizada la vida útil de las instalaciones.
+La Dirección General de Patrimonio Natural y Política Forestal (informe de afección al
+medio natural): informa que el proyecto no presenta coincidencia territorial con espacios
+naturales protegidos, aunque se sitúa próximo a la ZEC y ZEPA Arribes del Duero y
+dentro de la Reserva de la Biosfera Meseta Ibérica. El informe identifica la presencia del
+hábitat de interés comunitario 4090 (Brezales oromediterráneos endémicos con aliaga),
+terrenos con condición jurídica de monte y una posible afección paisajística derivada de
+la implantación de los sistemas BESS y de la subestación. No obstante, concluye que
+las actuaciones proyectadas, individualmente o en combinación con otros proyectos, no
+causarán perjuicio a la integridad de la Red Natura 2000 ni afecciones significativas a los
+hábitats de interés comunitario, a los terrenos de monte ni a la Reserva de la Biosfera,
+siempre que se cumplan las medidas ambientales establecidas, entre las que destacan el
+aprovechamiento de caminos existentes para el soterramiento de la línea de evacuación,
+la minimización de ocupaciones auxiliares en zonas ambientalmente sensibles, la
+protección del arbolado y la integración paisajística de las instalaciones. Asimismo,
+considera que el proyecto presenta repercusión paisajística, si bien esta puede reducirse
+significativamente mediante la aplicación de las medidas propuestas.
+Subdelegación del Gobierno en Salamanca (Demarcación de Industria y Energía):
+informa que el proyecto se localiza en las proximidades de diversas infraestructuras
+energéticas de competencia estatal, entre ellas la instalación fotovoltaica Armadura
+Solar y sus infraestructuras de evacuación, la subestación eléctrica Villarino y varias
+líneas eléctricas de alta tensión de 400 kV propiedad de Red Eléctrica de España. En
+consecuencia, señala la necesidad de respetar las servidumbres y distancias de seguridad
+establecidas en la legislación sectorial aplicable a las infraestructuras energéticas
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 45
+existentes, recordando igualmente la obligación de tener en cuenta la planificación y
+protección de dichas instalaciones de transporte y distribución de energía eléctrica. El
+informe no aprecia impedimentos para el desarrollo del proyecto, condicionando su
+ejecución al cumplimiento de la normativa y servidumbres vigentes de las actuaciones
+próximas a infraestructuras de energía eléctrica de competencia estatal. Informe que fue
+remitido al promotor para que lo tenga en cuenta.
+La Confederación Hidrográfica del Duero: En un primer informe de 21/8/2026 informó
+inicialmente que el proyecto no afecta de forma directa a cauces públicos ni a su zona
+de policía, si bien consideró insuficiente el análisis realizado en el Documento Ambiental
+respecto a las masas de agua superficiales y subterráneas, los efectos acumulativos
+y sinérgicos sobre el medio hídrico, la gestión de los residuos de baterías, los riesgos
+derivados de incendios o fugas asociados a los sistemas de almacenamiento energético
+y las posibles afecciones sobre las zonas de influencia ligadas al embalse de Aldeadávila.
+El organismo requirió completar el inventario hidrológico, el análisis de impactos, las
+medidas de protección y el programa de vigilancia ambiental, incorporando además un
+condicionado específico dirigido a la protección del dominio público hidráulico y de las
+masas de agua afectadas. Asimismo, recuerda la obligación de cumplir la normativa del
+Plan Hidrológico del Duero, establecer medidas para evitar arrastres de sólidos, vertidos
+accidentales y afecciones a las masas de agua, y prestar especial atención a los riesgos
+derivados de un eventual incendio de las baterías y a la gestión de las aguas de extinción.
+Finalmente, propone diversas condiciones de protección del medio hídrico que deberán
+incorporarse al proyecto y a su ejecución.
+Este primer informe fue remitido al promotor para su subsanación y como respuesta
+a dicho informe, el promotor presentó una adenda al Documento Ambiental en la que
+amplía el análisis hidrológico e hidrogeológico, identifica las masas de agua y zonas
+protegidas afectadas, evalúa de forma específica los efectos sobre el medio hídrico
+durante todas las fases del proyecto, incorpora medidas adicionales para la contención
+de derrames, gestión de residuos de baterías, control de aguas de extinción de incendios,
+protección de las aguas superficiales y subterráneas y seguimiento ambiental, y asume
+expresamente el cumplimiento íntegro del condicionado establecido por la CHD.
+A la vista de la documentación complementaria presentada, la Confederación
+Hidrográfica del Duero emitió otros dos informe, en el 3º en concreto se analiza la
+Adenda presentada y considera que esta da respuesta a las observaciones formuladas
+en sus informes anteriores e incorpora los condicionantes y medidas requeridos para la
+protección del medio hídrico, sin perjuicio de la necesidad de incorporar al proyecto y al
+condicionado ambiental todas las consideraciones formuladas en su informe inicial, así
+como de obtener las autorizaciones o concesiones que resulten necesarias en materia de
+dominio público hidráulico. Si bien señala la conveniencia de concretar la gestión de los
+residuos peligrosos procedentes del desmantelamiento de las baterías.
+4. ANÁLISIS DEL PROYECTO SEGÚN LOS CRITERIOS DEL ANEXO III.
+4.1. CARACTERÍSTICAS DEL PROYECTO.
+a) Dimensiones y diseño del conjunto del proyecto. El proyecto consiste en la
+construcción y explotación de un sistema de almacenamiento energético
+integrado por ocho instalaciones independientes de baterías electroquímicas,
+con una potencia unitaria de 4,99 MW y una capacidad de almacenamiento
+de 23,04 MWh, alcanzando conjuntamente una potencia de 39,92 MW y una
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 46
+capacidad total de almacenamiento de 184,32 MWh. El proyecto incluye además
+las correspondientes líneas subterráneas de 30 kV, la subestación elevadora
+San Román 45/30 kV y una línea subterránea de evacuación hasta la SET
+Villarino 45 kV de 2,30 km.
+Por sus características, la actuación supone una ocupación permanente de suelo
+rústico de un parte de las tres parcelas afectadas cuya superficie total es 14.937 m2
+y se estima un 32% de ocupación delimitado por la zona vallada, dentro de la cual
+irán los contenedores de baterías, transformadores, centros de transformación,
+viales internos. A esto habrá que añadir las canalizaciones de las líneas eléctricas
+subterráneas asociadas, tanto la de 30 kW que van a la Subestación de San
+Román, como la de 2,5 km que discurrirá, en la medida de lo posible, por caminos
+existentes o coincidiendo con el trazado de la línea de evacuación de la PSFV de
+Armadura Solar, lo que limita las afecciones ambientales y paisajísticas respecto
+a otras tipologías de infraestructuras energéticas existentes en el entorno
+más cercano.
+b) Acumulación con otros proyectos existentes y/o aprobados. El proyecto se localiza
+en un entorno con una importante presencia de infraestructuras energéticas, entre
+las que destacan la SET Villarino 45 kV, diversas líneas eléctricas de transporte y
+distribución y varios proyectos de generación energética promovidos en la zona.
+Asimismo, la actuación está constituida por ocho plantas de almacenamiento que
+comparten infraestructuras comunes de evacuación. Esta circunstancia obliga
+a considerar posibles efectos acumulativos sobre la ocupación del territorio, la
+alteración del paisaje, la fauna, los hábitats y el riesgo asociado a instalaciones
+energéticas, especialmente teniendo en cuenta la creciente implantación de
+proyectos energéticos en el entorno de Villarino de los Aires y de los Arribes
+del Duero.
+El Documento Ambiental incluye un estudio específico de sinergias y efectos
+acumulativos en radios de 5 y 10 km, considerando las instalaciones energéticas
+existentes o proyectadas en el entorno, y concluye que los efectos conjuntos
+serán de escasa magnitud.
+c) Utilización de recursos naturales. La ejecución del proyecto requiere la ocupación
+permanente de suelo rústico para la instalación de los contenedores de baterías,
+transformadores, centros de seccionamiento, vallados, viales y subestación
+eléctrica, así como la ocupación temporal derivada de las obras y de la apertura
+de zanjas para las líneas eléctricas, que en todo caso sigue siendo relativamente
+pequeña (aproximadamente de 0,5 ha). Durante la construcción se utilizarán
+materiales de obra civil y recursos habituales en este tipo de actuaciones,
+incluyendo áridos, hormigón, acero, cableado y consumos puntuales de agua
+destinados principalmente al control de polvo y a las necesidades de obra.
+d) Generación de residuos. Durante la fase de construcción se generarán residuos
+de construcción y demolición, excedentes de excavación, restos vegetales,
+embalajes y residuos procedentes del mantenimiento de maquinaria. Durante
+la explotación podrán generarse residuos asociados al mantenimiento de los
+equipos, incluyendo residuos peligrosos derivados de componentes eléctricos,
+aceites, absorbentes contaminados y, al final de la vida útil de la instalación,
+baterías fuera de uso. La documentación prevé la gestión de los residuos
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 47
+mediante gestores autorizados, si bien la Confederación Hidrográfica del Duero
+consideró necesario completar el análisis relativo a la gestión de residuos y a los
+posibles riesgos asociados a los sistemas de almacenamiento energético, con
+una gestión independiente de las aguas que se usen en posibles incendios, por
+considerarse agua contaminadas.
+e) Contaminación y otras perturbaciones. Durante la construcción podrán producirse
+emisiones de polvo, gases de combustión, ruido y vibraciones derivadas del
+movimiento de tierras y del tránsito de maquinaria. Durante la explotación
+los principales focos de perturbación están asociados al funcionamiento
+de transformadores, equipos auxiliares de refrigeración y operaciones de
+mantenimiento. Asimismo, existe riesgo de contaminación accidental del suelo
+o de las aguas por vertidos de combustibles, aceites o sustancias empleadas
+en las instalaciones. El proyecto incorpora medidas preventivas destinadas a
+minimizar estas afecciones y la evacuación subterránea reduce significativamente
+determinados impactos asociados a infraestructuras eléctricas aéreas.
+f) Riesgos de accidentes graves y/o catástrofes. Este constituye uno de los aspectos
+más relevantes del proyecto debido a la utilización de sistemas de almacenamiento
+mediante baterías de ion-litio. Aunque la tecnología LFP presenta menores
+riesgos que otras tecnologías de almacenamiento electroquímico, persiste la
+posibilidad de incendios, sobrecalentamientos o fenómenos de fuga térmica que
+podrían generar afecciones sobre el entorno y requerir actuaciones específicas
+de extinción. La documentación incorpora sistemas de monitorización, detección
+y protección contra incendios y la Sección de Protección Ciudadana señala
+además que la actuación se ubica en una zona con elevado riesgo de incendios
+forestales, es necesario que cuente con un Plan de Autoprotección.
+g) Riesgos para la salud humana. No se prevén riesgos significativos para la
+salud humana derivados del funcionamiento ordinario de la instalación, dada la
+ubicación de las plantas en suelo rústico y la ausencia de núcleos residenciales
+inmediatos afectados por las infraestructuras proyectadas. El Servicio Territorial
+de Sanidad no ha identificado afecciones significativas sobre la salud pública
+y considera viable la actuación desde el punto de vista sanitario. No obstante,
+deberán extremarse las medidas de prevención frente a incendios, gestión de
+residuos y control de posibles vertidos accidentales durante todas las fases
+del proyecto.
+4.2. UBICACIÓN DEL PROYECTO.
+a) Uso presente y aprobado del suelo. El proyecto se ubica en el término municipal
+de Villarino de los Aires, en las parcelas 58, 59 y 62 del polígono 2, sobre
+terrenos clasificados catastralmente como rústicos y dedicados principalmente
+a aprovechamientos agroganaderos, algunas de ellas con plantación de olivos
+y superficies de vegetación natural dispersa, principalmente matorral con algún
+roble disperso. El Documento Ambiental señala que el municipio carece de
+planeamiento urbanístico general vigente, por lo que las parcelas afectadas
+tienen la consideración de suelo rústico. No se identifican usos residenciales ni
+industriales significativos en el ámbito inmediato de implantación.
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 48
+b) Abundancia relativa, la disponibilidad, la calidad y la capacidad regenerativa de
+los recursos naturales de la zona y su subsuelo. La actuación se localiza en
+un entorno rural característico de la comarca de los Arribes, donde predominan
+terrenos agrícolas, pastizales, matorrales y formaciones arbustivas mediterráneas.
+Aunque el ámbito concreto presenta sectores previamente transformados por
+actividades agrarias (olivares), el entorno conserva recursos naturales de interés,
+particularmente asociados a la vegetación natural formada mayoritariamente
+por hábitats de interés comunitario como el 4090 Brezales oromediterráneos
+endémico con aliaga y la fauna ligada a medios agroforestales. La capacidad
+regenerativa del medio estará vinculada a la vida útil de las infraestructuras, que
+en la fase de desmantelamiento deberán contar con un presentar un proyecto de
+restauración que devuelva el suelo a su estado original.
+c) Capacidad de absorción del medio natural. El informe de la Dirección General
+de Patrimonio Natural y Política Forestal concluye que no existe coincidencia
+territorial ni afección indirecta sobre espacios naturales protegidos, espacios
+Red Natura 2000, zonas húmedas de interés especial, montes de utilidad
+pública, montes protectores, vías pecuarias, flora protegida, hábitats de interés
+comunitario ni otras figuras de protección del medio natural. Aunque se localiza
+en las proximidades de la ZEC Arribes del Duero (ES4150096) y de la ZEPA
+Arribes del Duero (ES0000118), situándose ambos espacios aproximadamente
+a 25 m del trazado de la línea de evacuación subterránea y a unos 1.000 m del
+clúster de sistemas BESS. Si informe señala que la distancia existente, junto
+con el carácter íntegramente subterráneo de la evacuación, evita afecciones
+directas sobre dichos espacios y reduce significativamente los riesgos asociados
+a colisión y electrocución de avifauna.
+• Afección a Red Natura 2000: Una vez analizadas y valoradas las actuaciones,
+se considera realizada la evaluación requerida por el artículo 2 del Decreto
+6/2011, de 10 de febrero, por el que se establece el procedimiento de
+evaluación de las repercusiones sobre la Red Natura 2000 de aquellos planes,
+programas o proyectos desarrollados en el ámbito territorial de la Comunidad
+de Castilla y León, concluyéndose que las actuaciones proyectadas, ya sea
+individualmente o en combinación con otros proyectos, no causarán perjuicio
+a la integridad de ningún espacio protegido Red Natura2000.
+• Afección a valores Natura 2000: Hábitats de interés comunitario. En el ámbito
+del proyecto se identifica la presencia del hábitat de interés comunitario
+4090 Brezales oromediterráneos endémicos con aliaga. El informe señala
+que la principal afección potencial se concentra en la ejecución de la línea
+subterránea de evacuación, debido a la apertura de zanjas, ocupaciones
+temporales y tránsito de maquinaria. No obstante, considera que dicha
+afección resulta evitable siempre que el trazado aproveche las plataformas de
+caminos existentes y concluye que no se producirán afecciones significativas
+a estos hábitats con la aplicación de las medidas ambientales previstas.
+• Afección áreas forestales y terrenos con condición jurídica de monte: Parte
+de las actuaciones afectan a terrenos con la condición jurídica de monte,
+principalmente superficies desarboladas de escobas y retamas, así como
+sectores próximos a formaciones de Quercus pyrenaica. La Dirección General
+considera que las principales afecciones derivarán de la ejecución de la línea
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 49
+de evacuación en los tramos que discurren fuera de caminos existentes,
+asociándose a la eliminación temporal de vegetación y apertura de zanjas.
+No obstante, destaca que en los tramos con presencia de robledal el trazado
+aprovecha caminos ya existentes, evitando afecciones directas al arbolado, y
+concluye que no se producirán impactos significativos siempre que se priorice
+el aprovechamiento de caminos y pistas existentes.
+• Otras figuras de protección: El proyecto presenta coincidencia territorial con
+la Reserva de la Biosfera Meseta Ibérica, aunque las instalaciones se sitúan
+en la zona de transición de esta figura de protección. La Dirección General
+considera que la actuación no afecta a las zonas núcleo ni a los valores más
+sensibles que motivaron su declaración, concluyendo que el proyecto resulta
+compatible con los objetivos de conservación de la Reserva.
+• Afección al paisaje. La actuación se localiza en la unidad paisajística 49.05
+Penillanura de Vitigudino, dentro del paisaje de penillanuras salmantino-
+zamoranas. El informe considera que las principales afecciones derivan de
+la intrusión visual asociada a los contenedores de baterías, la subestación y
+los vallados perimetrales, especialmente por su visibilidad desde la carretera
+próxima. No obstante, estima que dichas afecciones pueden reducirse
+significativamente mediante medidas de integración paisajística y plantaciones
+perimetrales, concluyendo que la repercusión paisajística no alcanzará una
+magnitud significativa con la aplicación de las medidas previstas en su informe
+y que han sido incorporadas en el punto 5 del presente informe.
+• En relación con la densidad demográfica: el proyecto se ubica en un entorno
+rural de baja densidad de población, alejado de núcleos urbanos la población
+siendo la más cercana es Villarino de los Aries, con 727 habitantes y una
+superficie de 102,65 km², lo que representa una densidad de población
+aproximada de 7 habitantes/km².
+• En cuanto a la posible superación de los objetivos de calidad medioambiental
+pertinentes para el proyecto: no se prevé que la actuación genere emisiones,
+vertidos o afecciones de entidad suficiente para comprometer el cumplimiento
+de los objetivos ambientales aplicables al ámbito de actuación que es
+eminentemente rural.
+• En cuanto Masas de agua superficial o subterránea contempladas en la
+planificación hidrológica y sus respectivos objetivos medioambientales.
+El proyecto no afecta directamente al dominio público hidráulico ni a la
+zona de policía de cauces, circunstancia confirmada por la Confederación
+Hidrográfica del Duero, que indica la inexistencia de afecciones directas
+sobre cauces públicos. El cauce más próximo es el arroyo del Corzo, situado
+aproximadamente a 800 m de las plantas proyectadas. Asimismo, el ámbito de
+actuación no coincide con zonas inundables ni con Áreas de Riesgo Potencial
+Significativo de Inundación.
+En relación con las masas de agua superficial, las plantas BESS se localizan en
+la cuenca vertiente de la masa de agua 30400412 Río Tormes, catalogada en
+estado bueno, mientras que la línea subterránea de evacuación se desarrolla
+parcialmente en el ámbito de la masa 30800678 Embalse de Aldeadávila,
+clasificada en estado «peor que bueno» debido a la presencia de cipermetrina
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 50
+y otras presiones antrópicas existentes. Asimismo, todo el ámbito del proyecto
+se sitúa dentro del área de captación de la zona sensible del embalse de
+Aldeadávila y la línea de evacuación se encuentra incluida parcialmente en la
+zona de influencia de una captación destinada al abastecimiento asociada a
+dicho embalse.
+Respecto a las aguas subterráneas, las plantas de almacenamiento se
+ubican sobre la masa de agua subterránea 400040 Sayago y la línea de
+evacuación atraviesa parcialmente la masa 400053 Vitigudino, ambas en
+buen estado cuantitativo y químico. La documentación ambiental señala que
+la vulnerabilidad a la contaminación de los acuíferos es baja y que no existen
+captaciones, manantiales o perímetros de protección afectados directamente
+por las actuaciones proyectadas.
+• En relación con los lugares con significación histórica, cultural o arqueológica,
+Los resultados de la prospección arqueológica realizada en el ámbito
+del proyecto han permitido identificar diversos elementos integrantes del
+patrimonio cultural y etnográfico tradicional de la zona. Entre ellos destacan
+doce chozos tradicionales inventariados (BAT-1 a BAT-12), un conjunto
+de lagares rupestres, una fuente y diversos linderos y construcciones de
+mampostería en seco vinculados a la técnica constructiva tradicional de la
+piedra seca, declarada Patrimonio Cultural Inmaterial de la Humanidad por la
+UNESCO. A la vista de estos resultados, el Delegado Territorial de Salamanca
+informó favorablemente el proyecto, condicionado a la realización de control
+arqueológico de los movimientos de tierras, al balizamiento y protección de los
+elementos patrimoniales identificados, a la modificación puntual del trazado
+de la línea para evitar la afección a uno de los chozos inventariados y a la
+conservación o reconstrucción de los elementos de piedra seca afectados.
+En consecuencia, no se prevén afecciones significativas al patrimonio cultural
+siempre que se cumplan las medidas establecidas.
+4.3. CARACTERÍSTICAS DEL POTENCIAL IMPACTO.
+a) Magnitud y alcance espacial del impacto Los impactos previsibles se concentran
+fundamentalmente en el ámbito de implantación de las instalaciones y de las
+infraestructuras asociadas, afectando principalmente a las parcelas ocupadas
+por las plantas BESS, la subestación y las líneas subterráneas de evacuación.
+Su alcance territorial es fundamentalmente local y no llega a la hectárea.
+b) Naturaleza del impacto. Los principales impactos identificados se relacionan con
+la ocupación del suelo, la alteración temporal de la vegetación y los hábitats
+durante las obras, las molestias sobre la fauna, la modificación del paisaje y
+los riesgos asociados al almacenamiento energético mediante baterías. Con la
+aplicación de las medidas previstas, se prevé que sean compatibles o moderados.
+c) Carácter transfronterizo del impacto. Por las características del proyecto, su
+emplazamiento y su ámbito de actuación, no se prevén efectos ambientales de
+carácter transfronterizo.
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 51
+d) Intensidad y complejidad del impacto. Los impactos previstos presentan,
+en general, una intensidad baja o moderada y una complejidad limitada,
+concentrándose principalmente en la fase de construcción y quedando
+minimizados por el carácter subterráneo de las infraestructuras de evacuación y
+por las medidas preventivas y correctoras propuestas.
+e) Probabilidad del impacto. La probabilidad de aparición de los impactos es alta
+durante la fase de construcción al derivar principalmente de la obra civil que
+conllevan las actuaciones proyectadas, mientras que durante la explotación
+quedan asociados principalmente al funcionamiento ordinario de las instalaciones
+y a posibles situaciones accidentales de baja probabilidad.
+f) Inicio previsto y duración, frecuencia y reversibilidad del impacto. La mayor parte
+de los efectos se producirán durante la fase de construcción y tendrán carácter
+temporal. Una vez finalizadas las obras, los impactos residuales previsibles
+presentan una duración limitada y, en general, son reversibles o recuperables
+una vez desmanteladas las infraestructuras.
+g) Acumulación del impacto con los impactos de otros proyectos existentes y/o
+aprobados. Si bien en el entorno del proyecto existe una elevada concentración
+de instalaciones fotovoltaicas e infraestructuras energéticas, no obstante, la
+actuación evaluada es de tan escasa ocupación y alcance y con las infraestructuras
+principales soterradas. Por ello, aun considerando el efecto conjunto con las
+instalaciones presentes en la zona, no se prevé que la incorporación de estos
+sistemas de almacenamiento produzca una afección adicional relevante respecto
+a la situación ya existente ni que genere efectos acumulativos significativos sobre
+los factores ambientales.
+h) Posibilidad de reducir el impacto de manera eficaz. Los potenciales efectos
+identificados pueden prevenirse, corregirse o minimizarse mediante la aplicación
+de las medidas preventivas, correctoras y de seguimiento previstas en la
+documentación ambiental, así como de las condiciones establecidas por este
+informe de impacto ambiental.
+Por todo lo expuesto, considerando adecuadamente tramitado el expediente y de
+acuerdo con lo establecido en el artículo 47 de la Ley 21/2013, de 9 de diciembre, de
+evaluación ambiental, teniendo en cuenta el resultado de las consultas realizadas y
+siguiendo los criterios del Anexo III de la citada Ley, se realiza el siguiente:
+5. INFORME DE IMPACTO AMBIENTAL.
+Una vez realizado el análisis técnico del Proyecto de ocho plantas de almacenamiento
+energético mediante baterías integradas en el denominado «Clúster SET Stvlrino», con
+conexión a la SET Villarino, mediante línea subterránea de 45 kV, ubicado en el T.M. de
+Villarino de los Aires (Salamanca)», Promovido por grupo Savanna Power Solar S.U.L.,
+se determina que no tiene efectos significativos sobre el medio ambiente, en los términos
+establecidos en el presente informe de impacto ambiental, por los motivos que se justifican
+en el mismo y sin perjuicio del cumplimiento de la normativa urbanística y sectorial
+vigentes u otras normas que pudieran impedir o condicionar su realización, considerando
+la alternativa elegida en el documento ambiental, como la de menor impacto negativo a
+efectos ambientales.
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 52
+5.1. Autorizaciones: El presente informe de impacto ambiental no exime al promotor
+de la obtención de las autorizaciones que resulten pertinentes, y del cumplimiento de
+las condiciones establecidas en estas por los distintos organismos o entidades y su
+correspondiente normativa de aplicación.
+5.2. Medidas protectoras: Se deberán cumplir las medidas protectoras y correctoras
+que se indican a continuación, además de las que se incluyen en el documento ambiental
+y la adenda de noviembre 2026, en lo que no contradigan al presente informe de impacto
+ambiental:
+a) Protección del medio hídrico. Se evitará cualquier afección al dominio público
+hidráulico, a sus zonas de servidumbre y policía y a las zonas protegidas definidas
+en el vigente Plan Hidrológico del Duero. Cualquier actuación que afecte a cauces
+públicos o a sus zonas de protección requerirá la correspondiente autorización
+previa de la Confederación Hidrográfica del Duero.
+Según la documentación el suministro de agua para la fase de obras y
+funcionamiento se realiza con caminos cisterna. Sera necesario indicar el origen
+de este recurso en la fase de construcción, en especial si las obras se extienden
+a lo largo del período estival. En todo caso cualquier captación de agua necesaria
+para la ejecución de las obras deberá contar con la preceptiva autorización de la
+Confederación Hidrográfica del Duero.
+Se evitará establecer zonas de acopios de materiales potencialmente
+contaminantes, zonas de estacionamiento o mantenimiento de vehículos o
+maquinaria, en zonas de sustrato permeable sobre masas de agua subterránea,
+o en la proximidad de masas de agua superficial y su zona de policía. Queda
+prohibido por ello el almacenamiento temporal de combustibles, aceites, residuos
+u otras sustancias potencialmente contaminantes en zonas permeables sobre
+masas de agua subterránea o en las proximidades de cauces y zonas de policía.
+Las operaciones de mantenimiento de maquinaria se realizarán exclusivamente
+en áreas acondicionadas para tal fin.
+Se establecerán bandas de retención de sedimentos en las márgenes de los
+cauces públicos que sean susceptibles de recibir aportes sólidos durante las obras
+del proyecto para lo cual se solicitará la oportuna autorización a la Confederación
+Hidrográfica.
+Se deberá respetar la correspondiente banda de protección de los cauces de
+los ríos y arroyos que pudieran ser afectados por las instalaciones BESS y
+sus infraestructuras de evacuación, así como por sus vías de acceso. En esta
+banda no se permitirán los movimientos de tierras, cimentaciones, apertura de
+zanjas o construcción de viales, la circulación masiva de vehículos y maquinaria
+pesada, etc.
+No se admitirán, en ningún caso, acciones que pongan en riesgo el buen estado de
+las Zonas protegidas por la Directiva Marco del Agua, en donde no se permitirán
+los movimientos de tierras, cimentaciones, apertura de zanjas y construcción de
+viales, la circulación masiva de vehículos y maquinaria pesada, etc.
+Los cruces con el DPH deberán garantizar el no deterioro de las masas de agua
+y la no afección a las zonas protegidas del vigente Plan Hidrológico.
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 53
+Se diseñará una red de drenaje que derive todas las escorrentías producidas en
+las plantas BESS y las cunetas de los viales de acceso hacia sus cuencas de
+drenaje natural, con objeto de mantener las aportaciones en régimen natural de
+las masas de agua afectadas y mantener las condiciones hidrológicas de sus
+arroyos tributarios.
+Durante la fase de ejecución y explotación se realizará un seguimiento específico
+de las posibles afecciones al medio hídrico, incluyendo la evaluación del estado
+de la masa de agua superficial 30400412 Río Tormes, mediante la realización
+de 2 determinaciones analíticas a lo largo de las obras, una de ellas en el último
+tercio del plazo de ejecución del proyecto y otra a los 6 meses posteriores a la
+finalización, y determinaciones bianuales durante toda la explotación del proyecto,
+y en la que se determinen los indicadores biológicos, físico-químicos y químicos
+que se utilizan para la evaluación del estado de las masas de agua. Puede
+utilizarse como punto de muestreo un punto sobre el río Tormes, aguas abajo de
+la confluencia con el arroyo del Corzo Id.:1802299, coordenadas aproximadas
+ETRS89 UTM H30 (EPSG:25830) X209.831 Y4.576.316. Los resultados serán
+puestos en conocimiento de la CHD.
+b) Para evitar el riesgo de contaminación asociado a las baterías: Los sistemas de
+almacenamiento mediante baterías deberán incorporar medidas de prevención
+y contención frente a posibles fugas o derrames de sustancias peligrosas, en
+especial los transformadores eléctricos deberán disponer de cubetas o sistemas
+estancos de retención con capacidad suficiente para contener el volumen
+total de aceite existente en cada transformador, evitando cualquier riesgo de
+contaminación del suelo o de las aguas superficiales y subterráneas.
+En caso de incendios que se originen dentro de las instalaciones no deben
+extenderse más allá de la proximidad inmediata de la fuente del incendio, ni causar
+daños a los terrenos circundantes. Para ello los sistemas de almacenamiento en
+baterías contarán con una faja perimetral corta fuegos. Si se detecta un incidente
+de incendio, el sistema de extinción de incendios y las correspondientes las
+alarmas deben funcionar automáticamente.
+En el caso de un incendio en los sistemas de almacenamiento en baterías, las
+aguas de extinción, espumas y todos los residuos de materiales líquidos o sólidos
+utilizados para su extinción deberán ser recogidos en un compartimento estanco
+para su posterior gestión por gestor autorizado. En ningún caso podrán verterse
+al suelo o a los cauces.
+En el caso de incidente o accidentes no previstos razonablemente que puedan
+suponer un derrame accidental y deterioro temporal de las masas de agua, el titular
+de la instalación deberá presentar la documentación a que se refiere el artículo
+22 de la Normativa del Plan Hidrológico vigente ante la CHD y adoptándose de
+forma inmediata las medidas necesarias para eliminar la fuente de contaminación
+y restaurar las condiciones previas existentes.
+c) Protección de la vegetación y el suelo: La eliminación o control de la vegetación
+se realizará preferentemente mediante medios manuales o mecánicos, quedando
+prohibido el empleo de herbicidas u otros productos químicos para el control
+de la vegetación. Durante la fase de explotación se mantendrá una cobertura
+vegetal herbácea o camefítica que contribuya a la protección del suelo frente
+a la erosión.
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 54
+Asimismo, se balizarán adecuadamente las obras para evitar afectar una
+superficie mayo de la necesaria.
+d) Protección infraestructuras energéticas existentes. Durante la ejecución y
+explotación del proyecto deberán respetarse íntegramente las servidumbres
+legales, condicionantes técnicos y distancias de seguridad aplicables a las
+infraestructuras energéticas existentes en el ámbito de actuación, en particular
+respecto a la subestación eléctrica Villarino, las líneas eléctricas de transporte
+de 400 kV y las restantes infraestructuras energéticas de competencia estatal
+presentes en la zona. Cualquier actuación que pueda afectar a dichas instalaciones
+deberá contar previamente con la conformidad o autorización del organismo o
+entidad titular que corresponda.
+e) Protección de HIC y otros valores naturales: Con objeto de evitar afecciones a los
+hábitats o cualquier otro valor natural sensible a las actuaciones proyectadas, el
+trazado de la línea de evacuación subterránea, siempre que sea posible, deberá
+hacerse coincidir con la plataforma de los caminos existentes. Se recomienda
+aprovechar preferentemente, tal y como se señala en el informe de patrimonio
+cultural, el trazado de la zanja existente del proyecto de la PSFV Armadura Solar.
+Se evitará la afección sobre el arbolado. Si excepcionalmente fuese preciso
+cortar algún árbol, el promotor deberá justificar la ausencia de otras alternativas.
+Las zonas donde se lleven a cabo las labores auxiliares del proyecto, como
+parque de maquinaria y equipos auxiliares, acopio de materiales, etc. y los
+posibles movimientos de maquinaría se situarán alejadas de cualquier zona
+ambientalmente sensible: terrenos de monte (arbolado o no), hábitats de interés
+comunitario, etc. Se deberán delimitar los espacios estrictamente necesarios
+para dichos usos.
+f) Gestión de residuos. Los residuos generados tanto en la fase de obras como en
+la de funcionamiento estarán adecuadamente almacenados teniendo en cuenta
+su naturaleza y se destinarán a gestor autorizado en cada caso. Asimismo, Una
+vez finalizada la vida útil de la instalación, o por cambios por obsolescencia de
+los equipos, los residuos generados serán gestionados a través de gestores
+autorizados en función de su clasificación.
+Siempre que sea técnicamente posible se utilizarán áridos reciclados en las
+obras de impactación del proyecto.
+g) Prevención de incendios. Se atenderá a todas las medidas preventivas y
+prohibiciones incluidas en la Orden anual por la que se establecen normas sobre
+el uso del fuego y se fijan medidas preventivas para la lucha contra los incendios
+forestales.
+h) Protección paisajística: Se debe realizar una integración paisajística de la
+subestación, así como de otras infraestructuras, mediante acabados exteriores
+de los edificios previstos con un tratamiento de color, textura y acabados acorde
+al entorno, teniendo especialmente en cuenta la cubierta y paredes exteriores de
+las edificaciones. y, en su caso, pantallas vegetales que minimicen el impacto.
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 55
+i) Protección el Patrimonio Histórico y Arqueológico. Con carácter previo al inicio
+de las obras deberá ejecutarse un control arqueológico de todos los movimientos
+de tierras. Asimismo, deberán balizarse y protegerse los bienes culturales
+identificados en el ámbito de actuación, incluidos los chozos inventariados
+(BAT-1 a BAT-12), el conjunto de lagares rupestres y la fuente existente.
+Se modificará el trazado de la línea eléctrica para evitar la afección al chozo BAT-12
+y se conservarán todos los muros y linderos de mampostería en seco existentes,
+debiendo reconstruirse mediante la misma técnica constructiva tradicional en
+aquellos casos en que resulte imprescindible su desmontaje por razones de obra.
+En el sector occidental del proyecto se aprovechará preferentemente el trazado
+de la zanja previamente prevista para la PSFV Armadura Solar.
+En todo caso si durante la ejecución de los trabajos se hallaren fortuitamente
+bienes del patrimonio arqueológico, los promotores y la dirección facultativa
+deberán paralizar en el acto las obras, adoptar las medidas necesarias para
+la protección de los restos y comunicar inmediatamente el descubrimiento al
+Delegado Territorial de la Junta de Castilla y León, de acuerdo con lo dispuesto
+en el Art. 121 del Reglamento para la Protección del Patrimonio Cultural de
+Castilla y León, aprobado por Decreto 37/2007, de 19 de abril, de la Junta de
+Castilla y León.
+j) Protección frente a riesgos de accidentes graves o catástrofes. Deberá contar
+con un Plan de Autoprotección, el cual deberá elaborarse e inscribirse en el
+correspondiente registro autonómico antes del inicio de la actividad. Ninguna de
+las actuaciones que se proyecten debe incrementar el riesgo hacia las personas,
+sus bienes y el medio ambiente. Si alguna de las actuaciones derivadas de la
+aprobación/modificación pudiera potencialmente aumentar estos riesgos, debería
+hacerse un análisis previo, indicando el grado de afección, así como las medidas
+necesarias para evitar incrementar dichos riesgos.
+k) Vigilancia ambiental. El programa de vigilancia ambiental presentado se
+completará de forma que permita comprobar que las condiciones establecidas
+tanto en el propio Documento Ambiental como en este Informe de Impacto
+Ambiental se llevan a efecto y se pueda determinar su eficacia y los posibles
+efectos no previstos. Para ello deberá incluir un listado de comprobación que se
+rellenará periódicamente de forma que permita el seguimiento del cumplimiento
+de las condiciones ambientales a lo largo de las distintas fases del proyecto.
+l) Cese temporal de la actividad y cierre de la instalación. Una vez finalizada la
+actividad, se presentará un proyecto de desmantelamiento que concrete la
+retirada de todas las infraestructuras y se devolverá la parcela a su estado
+original en lo que fuera posible, y en el que será fundamental establecer y
+concretar una correcta gestión de todos los residuos peligrosos procedentes del
+desmantelamiento de las baterías, de acuerdo con la normativa vigente.
+5.3. Informes periódicos. A partir del inicio de las actuaciones, el promotor presentará
+anualmente, ante el órgano sustantivo, un informe sobre el desarrollo del programa de
+vigilancia ambiental y sobre el grado de cumplimiento y eficacia de todas y cada una de
+las medidas contempladas en este informe de impacto ambiental.
+CV: BOCYL-D-23122026-246-5
+
+Boletín Oficial de Castilla y León
+Núm. 246 Miércoles, 23 de diciembre de 2026 Pág. 56
+5.4. Comunicación de inicio de actividad. En cumplimiento de lo establecido en el
+artículo 60 del Texto Refundido de la Ley de Prevención Ambiental de Castilla y León
+aprobado por Decreto Legislativo 1/2015, de 12 de noviembre, el promotor deberá
+comunicar al órgano ambiental el comienzo de la ejecución del proyecto y el final de las
+obras, así como el comienzo de la fase de explotación.
+5.5. Seguimiento y vigilancia. Corresponde al órgano sustantivo el seguimiento y
+vigilancia del cumplimiento del informe de impacto ambiental, así como el seguimiento
+ambiental durante toda la vida útil de la infraestructura. Sin perjuicio de ello, el órgano
+ambiental podrá recabar información de aquél al respecto, así como efectuar las
+comprobaciones necesarias para verificar el cumplimiento del condicionado de este
+informe de impacto ambiental.
+5.6. Autorización del proyecto y publicidad. Conforme a lo establecido en el artículo
+48 de la Ley 21/2013, de 9 de diciembre, de evaluación ambiental, el órgano sustantivo
+deberá tener en cuenta en el procedimiento de autorización del proyecto, las conclusiones
+del presente informe de impacto ambiental, así como las condiciones ambientales
+establecidas en el mismo.
+Asimismo, deberá remitir al Boletín Oficial de Castilla y León, en el plazo de diez
+días desde que se adopte la decisión de autorizar o denegar el proyecto, un extracto
+del contenido de dicha decisión y publicará en su sede electrónica la decisión sobre la
+autorización o denegación del proyecto y una referencia al boletín oficial donde se publicó
+el informe de impacto ambiental.
+5.7 Modificaciones. Cualquier variación en los parámetros o definición de las
+actuaciones proyectadas que pudiera producirse con posterioridad a este informe, deberá
+ser notificada previamente a la Delegación Territorial de la Junta de Castilla y León en
+Salamanca, que prestará su conformidad si procede, sin perjuicio de la tramitación de
+las licencias o permisos que, en su caso, correspondan. Se consideran exentas de esta
+notificación, a efectos ambientales, las modificaciones que se deriven de la aplicación de
+las medidas protectoras de este informe.
+5.8. Vigencia del informe de impacto ambiental. Conforme a lo establecido en el Art.
+47.4 de la Ley 21/2013, de 9 de diciembre, de evaluación ambiental, este informe de
+impacto ambiental perderá su vigencia y cesará en la producción de los efectos que le
+son propios, si en el plazo de 4 años desde su publicación en el Boletín Oficial de Castilla
+y León, no se hubiera procedido a la autorización del proyecto.
+5.9. Objeto de recurso. De conformidad a lo establecido en el Art. 47.5 de la Ley de
+evaluación ambiental, el informe de impacto ambiental no será objeto de recurso alguno
+sin perjuicio de los que, en su caso, procedan en vía administrativa o judicial frente al
+acto, en su caso, de autorización del proyecto.
+http://bocyl.jcyl.es D.L.: BU 10-1979–ISSN 1989-8959
+CV: BOCYL-D-23122026-246-5

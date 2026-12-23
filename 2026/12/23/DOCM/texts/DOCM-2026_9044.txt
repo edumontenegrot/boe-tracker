@@ -1,0 +1,148 @@
+AÑO XLV Núm. 245 23 de diciembre de 2026 43992
+III.- OTRAS DISPOSICIONES Y ACTOS
+Universidad de Castilla-La Mancha
+Resolución de 30/11/2026, de la Universidad de Castilla-La Mancha, por la que se publica la modificación del
+Plan de Estudios del Grado en Ingeniería de Tecnologías de Telecomunicación. [2026/9044]
+Habiéndose emitido, con fecha 15 de septiembre de 2026, resolución favorable del Consejo de Universidades referente
+a la solicitud de modificación del plan de estudios del Grado en Ingeniería de Tecnologías de Telecomunicación por
+la Universidad de Castilla-La Mancha, y acordado el carácter oficial del título por el Consejo de Ministros en su
+reunión de 29 de enero de 2016 (publicado en el BOE de 19 de febrero de 2016, por Resolución de la Secretaría
+General de Universidades del 3 de febrero de 2016).
+Este Rectorado, de acuerdo con lo previsto en el artículo 8.3 de la Ley Orgánica 2/2023, de 22 de marzo, del
+Sistema Universitario, y en el artículo 27.4 del Real Decreto 822/2021, de 28 de septiembre, por el que se establece
+la organización de las enseñanzas universitarias y del procedimiento de aseguramiento de su calidad, ha resuelto
+publicar la modificación del plan de estudios conducente a la obtención del título de Grado en Ingeniería de
+Tecnologías de Telecomunicación por la Universidad de Castilla-La Mancha.
+El plan de estudios quedará estructurado según consta en el anexo de esta resolución.
+Ciudad Real, 30 de noviembre de 2026
+El Rector
+JOSÉ JULIÁN GARDE LÓPEZ-BREA
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43993
+Anexo
+Plan de estudios de Grado en Ingeniería de Tecnologías de Telecomunicación.
+Rama de conocimiento: Ingeniería y Arquitectura.
+Campo de estudio: Ingeniería eléctrica, ingeniería electrónica e ingeniería de la telecomunicación.
+Centros de impartición: Escuela Politécnica de Cuenca.
+Distribución general del plan de estudios:
+Tipo de materia ECTS
+Formación Básica (FB) 60
+Obligatorias (OB) 132
+Optativas (OP) 30
+Trabajo Fin de Grado (TFG) 18
+Créditos Totales 240
+Correspondencia entre asignaturas básicas del plan con materias básicas de la Rama de Conocimiento a la que se
+adscribe el título.
+Asignaturas Carácter ECTS Campo de estudio
+Ingeniería eléctrica, ingeniería electrónica e ingeniería de
+Fundamentos de Matemática I FB 6
+la telecomunicación.
+Ingeniería eléctrica, ingeniería electrónica e ingeniería de
+Fundamentos de Matemática II FB 6
+la telecomunicación.
+Ingeniería eléctrica, ingeniería electrónica e ingeniería de
+Fundamentos de Física I FB 6
+la telecomunicación.
+Ciencias económicas, administración y dirección de
+Gestión Empresarial FB 6
+empresas, márquetin, comercio, contabilidad y turismo.
+Ingeniería eléctrica, ingeniería electrónica e ingeniería de
+Componentes y Circuitos FB 6
+la telecomunicación.
+Ingeniería eléctrica, ingeniería electrónica e ingeniería de
+Fundamentos de Matemática III FB 6
+la telecomunicación.
+Ingeniería eléctrica, ingeniería electrónica e ingeniería de
+Análisis de Sistemas FB 6
+la telecomunicación.
+Ingeniería eléctrica, ingeniería electrónica e ingeniería de
+Fundamentos de Física II FB 6
+la telecomunicación.
+Informática FB 6 Ingeniería Informática y de Sistemas.
+Ingeniería eléctrica, ingeniería electrónica e ingeniería de
+Dispositivos Electrónicos FB 6
+la telecomunicación.
+Estructura del plan de estudios por materias y asignaturas:
+Modulo Materia Asignatura ECTS Carácter
+Fundamentos de Matemáticas I 6 FB
+Fundamentos Matemáticos Fundamentos de Matemáticas II 6 FB
+Fundamentos de Matemáticas III 6 FB
+Formación Básica Fundamentos de Física I 6 FB
+Fundamentos Físicos
+Fundamentos de Física II 6 FB
+Componentes y Circuitos 6 FB
+Fundamentos de Electrónica
+Dispositivos Electrónicos 6 FB
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43994
+Empresa Gestión Empresarial 6 FB
+Fundamentos de Informática Informática 6 FB
+Formación Básica
+Fundamentos de
+Análisis de Sistemas 6 FB
+Comunicaciones
+Fundamentos de Informática Programación 6 OB
+Teoría de la Comunicación 6 OB
+Fundamentos de Medios de Transmisión 6 OB
+Comunicaciones Comunicaciones 6 OB
+Común de Infraestructuras de Telecomunicación 6 OB
+Telecomunicaciones Electrónica I 6 OB
+Electrónica Electrónica II 6 OB
+Sistemas Electrónicos Digitales 6 OB
+Redes de Comunicaciones I 6 OB
+Telemática
+Redes de Comunicaciones II 6 OB
+Ingeniería Acústica 6 OB
+Acústica Ruido y Vibraciones 6 OB
+Acústica Arquitectónica 6 OB
+Procesado de la Señal Audiovisual 6 OB
+Audiovisual Equipos y Estudios de Audio y Vídeo 6 OB
+Sistemas Audiovisuales 6 OB
+Grabación y Edición de Eventos
+6 OP
+Audiovisuales
+Acústica Aplicada 6 OP
+Equipos Audiovisuales en
+6 OP
+Electromedicina
+Tecnología específica
+en Sonido e Imagen
+Ampliación de Sonido e
+Imagen
+Animación Digital 6 OP
+Procesado y Transmisión 6 OB
+Sistemas
+Sistemas de Telecomunicación 6 OB
+Comunicaciones Ópticas 6 OB
+Antenas y Radiocomunicaciones 6 OB
+Comunicaciones
+Microondas 6 OB
+Tecnología específica
+Comunicaciones Móviles 6 OB
+en Sistemas de
+Telecomunicación Seguridad en las Comunicaciones 6 OP
+Sensores y Redes Inalámbricas de
+6 OP
+Ampliación de Sistemas de Sensores
+Comunicación Software de Comunicaciones 6 OP
+Sistemas de Posicionamiento y
+6 OP
+Radiolocalización
+
+AÑO XLV Núm. 245 23 de diciembre de 2026 43995
+Tecnología Electrónica 6 OP
+Producción y Comunicación
+6 OP
+Audiovisual
+Complementos de
+Complementos Biometría 6 OP
+Ingeniería
+Aplicaciones Interdisciplinares en
+6 OP
+Telecomunicación
+Prácticas Académicas Externas 6 OP
+Trabajo Fin de Grado Trabajo Fin de Grado Trabajo Fin de Grado 18 TFG
+Se deberá realizar obligatoriamente una de las dos menciones propuestas en el plan de estudios:
+Mención en Sonido e Imagen.
+Mención en Sistemas de Telecomunicación.
+FB = Formación Básica; OB = Obligatorio; OP = Optativo; TFG = Trabajo Fin de Grado
