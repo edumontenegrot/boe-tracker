@@ -1,0 +1,164 @@
+AÑO XLV Núm. 246 24 de diciembre de 2026 44331
+III.- OTRAS DISPOSICIONES Y ACTOS
+Consejería de Desarrollo Sostenible
+Resolución de 17/12/2026, de la Dirección General de Transición Energética, sobre autorización administrativa
+previa y autorización administrativa de construcción del proyecto denominado: SET Pinilla-Olivares 400/132
+kV. Referencia: 2401/00215. [2026/9103]
+Visto el expediente incoado en la Delegación Provincial de Desarrollo Sostenible en Albacete y su informe, y el informe
+del Servicio de Instalaciones y Tecnologías Energéticas para la autorización administrativa previa y autorización
+administrativa de construcción de la siguiente instalación eléctrica:
+- Referencia objeto de la presente resolución: 2401/00215(DP: 02240108025).
+- Referencias asociadas a la presente resolución:
+PE “El Saltador”: 2701/00777 (DP: 02271000689)
+ISFV “Regajo I”: 2703/01567 (DP: 02250401998)
+ISFV “Regajo II”: 2703/01565 (DP: 02250401999)
+ISFV “Los Alberciales”: 2703/01566 (DP: 02250402000)
+- Peticionario: Alfanar Energía España, S.L.U. - N.I.F. B87910394.
+- Denominación: SET Pinilla-Olivares 400/132 KV
+- Documentación técnica: Proyecto de ejecución “SET Pinilla-Olivares 400/132 kV”, de septiembre de 2025. Se
+aportan Declaración responsable de técnico competente proyectista, firmada por D. Julián García Sánchez con
+fecha 22/10/2025, y Declaración responsable de cumplimiento de normativa en aplicación del artículo 53.1.b de
+la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico, firmada por el representante del peticionario, D. Severo
+Campiñez Romero, con fecha 22/10/2025.
+- Características de la instalación: Subestación transformadora de 400/132 kV, que está destinada a evacuar la
+energía eléctrica producida por el parque eólico “El Saltador”, y las plantas fotovoltaicas de “Los Alberciales”, “Regajo
+I”, y “Regajo II”, que ocupa una superficie total aproximada de 5.057 m2, y está constituida por:
+El sistema de 400 kV, de tipo intemperie, con una posición de transformador, con el aparellaje necesario de acuerdo
+a proyecto, y que se conectará con la ampliación de la subestación transformadora “Pinilla Renovables” 400/132 kV
+(de Iberdrola Renovables Castilla La Mancha S.A. (Ibercam), y objeto de otro expediente a tramitar).
+El sistema de 132 kV, de tipo intemperie y configuración doble barra, que cuenta con una posición de transformador,
+dos posiciones de barras, una posición de línea, y una posición de acoplamiento, y cada una con el aparellaje
+necesario de acuerdo a proyecto.
+Un autotransformador de potencia de 170 MVA ONAN/ONAF, y relación 30/132/400 kV.
+El sistema de 30 kV, con el aparellaje necesario de acuerdo a proyecto, y que alimentará desde el autotransformador
+al transformador de servicios auxiliares de 100 kVA, y relación 30/0,4 kV. También se instalará un grupo electrógeno
+en exterior de 100 kVA como alimentación de reserva.
+Cuenta con edificio que dispone de sala de control y protección, junto a sala de almacén y de residuos. La ST será
+telegestionada, disponiendo de los sistemas necesarios de protección y control en alterna y continua.
+Nota: La anterior descripción tiene carácter meramente indicativo. Para una descripción detallada de la misma se
+deberá acudir a la documentación técnica que se encuentra en el expediente.
+- Situación: Término Municipal de Chinchilla de Montearagón (Albacete).
+- Finalidad: Transformación y evacuación de la energía eléctrica a 400 kV, con vertido final desde la subestación
+transformadora “Pinilla Renovables” 400/132 kV de Iberdrola Renovables Castilla La Mancha S.A. (Ibercam), a la
+estación de transporte “Pinilla” 400 kV, (de Red Eléctrica de España).
+Antecedentes de hecho.
+Primero: Con fecha 23/10/2025, Alfanar Energía España, S.L.U. presentó solicitud de autorización administrativa
+previa y de construcción del proyecto “SET Pinilla-Olivares 400/132 KV”.
+Segundo: En relación con la normativa ambiental, se dispone de resolución favorable de fecha 16/01/2024, de
+la Delegación Provincial de Desarrollo Sostenible de Albacete, por la que se formula la Declaración de Impacto
+Ambiental del proyecto: “Parque eólico El Saltador” de 30 MWn-27,62 MWn y su infraestructura de evacuación.
+Expediente de industria 02271000689 (expediente PRO-AB-22-1465)”, publicada en el DOCM nº 17 de 24/01/2024,
+y en la que viene recogida la previsión del presente proyecto de referencia. En este sentido, el promotor presenta
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44332
+una acreditación de la obtención de la DIA para el presente proyecto, en la que en el apartado “1.2.- Descripción de
+la alternativa del proyecto elegida por el promotor.”, perteneciente al pronunciamiento “Primero. - Promotor, órgano
+sustantivo y descripción del proyecto”, se indica:
+“Se propone la construcción de una nueva subestación (SET Pinilla - Olivares 400/132 kV) limítrofe con el lado
+noroeste de la Subestación Pinilla 400/132 kV (propiedad de Iberdrola) como subestación de reserva para una futura
+conexión con la subestación Pinilla 400 kV propiedad de Red Eléctrica de España.”
+Adicionalmente, en el anexo cartográfico de la DIA, aparece la imagen de un plano de detalle del proyecto de
+referencia, y la ampliación de la Subestación Pinilla 132 kV (Iberdrola) en su configuración original.
+Tercero: El proyecto fue sometido al trámite de información pública de acuerdo a lo contemplado en el Decreto
+80/2007, de 19 de junio, por el que se regulan los procedimientos de autorización de instalaciones de energía eléctrica
+a tramitar por la Junta de Comunidades de Castilla-La Mancha y su régimen de revisión e inspección, mediante
+Anuncio de 04/11/2025, de la Delegación Provincial de Desarrollo Sostenible de Albacete, sobre información pública
+del proyecto de instalación de energía eléctrica denominado: SET Pinilla-Olivares 400/132 KV, emplazada en el
+término municipal de Chinchilla de Montearagón (Albacete), a efectos de su autorización administrativa previa y su
+autorización administrativa de construcción.
+Dicho anuncio fue publicado en:
+- DOCM nº 231 de 28/11/2025.
+- Tablón de Anuncios Electrónico de la JCCM, entre el 28/11/2025 y el 05/01/2026.
+Se recibe comunicación del Ministerio de Defensa con fecha 12/05/2026, indicando que, en relación al anuncio de
+información pública del proyecto de referencia, el Estado Mayor del Ejército del Aire y del Espacio informa que el
+proyecto del asunto no afecta a las servidumbres aeronáuticas, zonas de seguridad e infraestructuras adscritas al
+Ejército del Aire y del Espacio, por lo que no pone reparo para que se continúe con la tramitación del expediente del
+asunto. Y concluye que dicho Centro Directivo no tiene objeción alguna que formular a dicho proyecto.
+Dándose traslado al promotor de la comunicación recibida el 15/05/2026, se recibe contestación con fecha
+29/05/2026, mostrando conformidad con la respuesta del Ministerio de Defensa.
+Cuarto: En cumplimiento de lo establecido en el Decreto 80/2007, de 19 de junio, por el que se regulan los
+procedimientos de autorización de instalaciones de energía eléctrica a tramitar por la Junta de Comunidades de
+Castilla-La Mancha y su régimen de revisión e inspección, se remitieron las correspondientes separatas a las
+Administraciones públicas, organismos y, en su caso, empresas de servicio público o de servicios de interés general
+que fueron identificadas con bienes o servicios a su cargo afectadas por la instalación; solicitando informe sobre
+su conformidad u oposición, así como el condicionado técnico a la misma que consideraran conveniente, con el
+siguiente resultado:
+- Ayuntamiento de Chinchilla de Montearagón, (registro de salida de fecha 11/11/2025), y sin que se haya recibido
+contestación una vez transcurrido el plazo conferido al efecto.
+- Iberdrola Renovables Castilla-La Mancha S.A. (Ibercam) (registro de salida de fecha 11/11/2025), y respuesta
+de 21/12/2025, comunicando que se considera técnicamente viable la realización de dicho proyecto en favor del
+promotor, siempre que se cumplan por parte de éste una serie de condicionantes que se detallan. El promotor
+responde el 19/01/2026 informando que, con fecha 25/07/2025, Alfanar (promotor) e Ibercam firmaron un Acuerdo
+Marco que incluye, entre otros, la cesión de uso, condiciones técnicas y de construcción, lucro cesante, etc., para
+la conexión de su parque eólico y sus tres plantas fotovoltaicas a la subestación Pinilla 400/132 kV, propiedad de
+Ibercam, y que incluye tanto el presente proyecto de referencia, como la modificación y ampliación de la subestación
+transformadora Pinilla 400/132 kV (objeto de otro expediente a tramitar por Ibercam).
+Asimismo, el promotor confirma que cumplirá tanto con los requerimientos establecidos en la normativa a la que
+Ibercam hace referencia en su escrito, como con el resto de normativa vigente que le sea de aplicación, y por ello,
+muestra conformidad con la respuesta de Ibercam.
+Quinto: La Delegación Provincial de Desarrollo Sostenible en Albacete cumplió con lo establecido en la resolución
+de 03/09/2019, de la Dirección General de Transición Energética, sobre delegación de competencias en los/as
+delegados/as provinciales de la Consejería de Desarrollo Sostenible y ha elaborado con fecha 17/09/2026 informe
+favorable a las solicitudes realizadas.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44333
+Sexto: El Servicio de Instalaciones y Tecnologías Energéticas ha emitido informe favorable a las solicitudes realizadas.
+A estos antecedentes de hecho son aplicables los siguientes:
+Fundamentos de derecho.
+Primero: Esta Dirección General de Transición Energética es el órgano competente para la autorización administrativa
+previa y de construcción de este tipo de instalaciones según lo establecido en el Decreto 112/2023, de 25 de julio,
+por el que se establece la estructura orgánica y las competencias de la Consejería de Desarrollo Sostenible.
+Segundo: Justificación de la resolución.
+El expediente contiene la documentación necesaria para la autorización administrativa previa y de construcción
+de la instalación y su tramitación se ha realizado según lo establecido en el Decreto 80/2007, de 19/6/2007, por el
+que se regulan los procedimientos de autorización de instalaciones de energía eléctrica a tramitar por la Junta de
+Comunidades de Castilla-La Mancha y su régimen de revisión e inspección y demás normativa de aplicación.
+Respecto del conjunto de alegaciones, informes y condicionados presentados, a la vista de la documentación
+aportada, se entiende que no existe ninguna que impida otorgar la autorización administrativa previa y autorización
+administrativa de construcción solicitadas.
+Cumplidos los trámites reglamentarios y analizada la documentación presentada.
+Vistos el Decreto 112/2023; la Ley 24/2013; la Ley 2/2020; el Decreto 80/2007; el Real Decreto 1183/2020, de 29 de
+diciembre, de acceso y conexión a las redes de transporte y distribución de energía eléctrica; la Ley 39/2015, de 1 de
+octubre, del Procedimiento Administrativo Común de las Administraciones Públicas y demás legislación concordante
+de aplicación.
+En su virtud Resuelve:
+Otorgar a Alfanar Energía España, S.L.U. la Autorización administrativa previa y de construcción de las instalaciones
+eléctricas de referencia, con las características anteriormente indicadas, sujeta a las siguientes condiciones:
+Primera: Las autorizaciones otorgadas se entienden sin perjuicio de otras concesiones y autorizaciones que sean
+necesarias en aplicación de la legislación que le afecte y, en especial, aquéllas relativas a la ordenación del territorio
+y al medio ambiente, no eximiendo del cumplimiento del resto de requisitos y obligaciones previstas en la legislación
+vigente.
+Segunda: El titular de la instalación tendrá en cuenta para su ejecución las condiciones impuestas por los Organismos
+que las han establecido, las cuales han sido puestas en su conocimiento y aceptadas expresamente por él.
+Tercera: Cualquier modificación que afecte a las características técnicas básicas de la instalación proyectada o
+modifique la afección a terceros requerirá la valoración por parte de la Delegación Provincial, sobre la necesidad de
+obtener o no una nueva Autorización Administrativa Previa y/o Autorización Administrativa de Construcción.
+Cuarta: Estas autorizaciones producirán los efectos previstos en la normativa procedimental de aplicación a este tipo
+de instalaciones, y su vigencia se encuentra supeditada a la cumplimentación y obtención, por parte del solicitante,
+del resto de trámites y requisitos necesarios para la efectiva conexión de la instalación objeto de la misma.
+Quinta: Se concede un plazo de dos años, para la ejecución del proyecto a partir de la fecha de la presente resolución.
+Dicho plazo podrá ser ampliado previa solicitud motivada del titular.
+Sexta: El incumplimiento de las condiciones y requisitos establecidos en las autorizaciones o la variación sustancial
+de los presupuestos que determinaron su otorgamiento podrán dar lugar a su revocación, previa audiencia del
+interesado o interesada.
+A efectos de lo establecido en el artículo 21.4 de la Ley 24/2013 en cuanto a la variación sustancial de los
+presupuestos determinantes del otorgamiento de la presente autorización, habrá de tenerse en cuenta, en particular,
+el mantenimiento de las condiciones que han permitido considerar acreditados los requisitos de capacidad legal,
+técnica y económico-financiera.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44334
+Esta resolución no agota la vía administrativa y contra la misma cabe recurso de alzada ante la persona titular
+de la Consejería de Desarrollo Sostenible en el plazo máximo de un mes contado a partir del día siguiente al de
+su notificación, de conformidad con los artículos 121 y 122 de la Ley 39/2015, de 1 de octubre, de Procedimiento
+Administrativo Común de las Administraciones Públicas.
+De conformidad con lo establecido en el artículo 14 de la Ley 39/2015, de 1 de octubre, la interposición de cualquier
+recurso deberá realizarse a través de medios electrónicos cuando los sujetos (o sus representantes) tengan
+obligación de relacionarse con las Administraciones Públicas por medios electrónicos, a través del correspondiente
+trámite electrónico disponible en la sede electrónica de la Junta de Comunidades de Castilla-La Mancha:
+https://www.jccm.es , código RKGU (apartado “Tramitación Online”).
+Aquellas personas interesadas no obligadas a relacionarse por medios electrónicos con la Administración podrán
+utilizar esa misma vía, sin perjuicio de que pueda utilizar cualquier otra de las recogidas en el artículo 16.4 de la Ley
+39/2015, de 1 de octubre.
+Toledo, 17 de diciembre de 2026
+El Director General de Transición Energética
+ALIPIO GARCÍA RODRÍGUEZ

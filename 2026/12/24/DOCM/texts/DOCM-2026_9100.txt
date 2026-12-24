@@ -1,0 +1,1586 @@
+AÑO XLV Núm. 246 24 de diciembre de 2026 44336
+III.- OTRAS DISPOSICIONES Y ACTOS
+Universidad de Castilla-La Mancha
+Resolución de 16/12/2026, de la Universidad de Castilla-La Mancha, por la que se aprueba el Reglamento
+sobre la gestión, elaboración, defensa y evaluación de los trabajos fin de estudios en la Universidad de
+Castilla-La Mancha [2026/9100]
+El Consejo de Gobierno de la Universidad de Castilla-La Mancha, en su reunión del día 15 de diciembre de 2026,
+aprobó el Reglamento sobre la gestión, elaboración, defensa y evaluación de los trabajos fin de estudios en la
+Universidad de Castilla-La Mancha.
+En su virtud,
+Este Rectorado ha resuelto disponer la publicación del Reglamento sobre la gestión, elaboración, defensa y
+evaluación de los trabajos fin de estudios en la Universidad de Castilla-La Mancha.
+Ciudad Real, 16 de diciembre de 2026
+El Rector
+P.D. (Resolución de 13/01/2025,
+DOCM de 15/01/2025 y 24/01/2025).
+El Vicerrector de Estudios, Calidad y Acreditación
+JOSÉ MANUEL CHICHARRO HIGUERA
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44337
+Índice
+Título Preliminar. Disposiciones Generales
+Artículo 1. Objeto y ámbito de aplicación
+Artículo 2. Definiciones y órganos competentes
+Artículo 3. Naturaleza y requisitos académicos del TFE
+Artículo 4. Gestión electrónica mediante la aplicación para la Gestión de los Trabajos Fin de Estudios de la UCLM
+Artículo 5. Perfiles, responsabilidades y comunicaciones en la aplicación para la Gestión de los Trabajos Fin de
+Estudios de la UCLM
+Título I. Planificación, Oferta y Adjudicación
+Artículo 6. Planificación, calendario y publicidad
+Artículo 7. Tutorización
+Artículo 8. Propuestas de TFE y aprobación de la oferta
+Artículo 9. Solicitud y adjudicación
+Artículo 10. Vigencia, modificación, renuncia y cambio de asignación
+Título II. Desarrollo, Autoría e Integridad
+Artículo 11. Desarrollo, seguimiento y dedicación
+Artículo 12. Autoría, originalidad, integridad académica e inteligencia artificial
+Artículo 13. Propiedad intelectual e industrial, confidencialidad y protección de datos
+Título III. Matrícula, Entrega y Defensa
+Artículo 14. Matrícula y convocatorias
+Artículo 15. Entrega, solicitud y autorización de defensa
+Artículo 16. Tribunales de evaluación
+Artículo 17. Acto de defensa
+Título IV. Evaluación, Calificación y Revisión
+Artículo 18. Evaluación y calificación
+Artículo 19. Actas y Matrícula de Honor
+Artículo 20. Publicación, revisión y reclamación
+Título V. Regímenes Especiales
+Artículo 21. TFE en colaboración con entidades y en Mención Dual
+Artículo 22. TFE en programas de movilidad
+Artículo 23. Títulos interuniversitarios, dobles titulaciones y profesiones reguladas
+Artículo 24. Igualdad, inclusión y ajustes razonables
+Disposiciones adicionales
+Disposiciones transitorias
+Disposición derogatoria
+Disposiciones finales
+Anexos
+Anexo I. Declaración de autoría, originalidad y uso responsable de inteligencia artificial
+Anexo II. Declaración de uso de inteligencia artificial generativa
+Anexo III. Informe del tutor/a o tutores/as de valoración del TFE
+Anexo IV. Acta de calificación del trabajo fin de estudios
+Anexo V. Certificado de Aptitud del TFE
+Anexo VI. Acta de valoración individual de los miembros del tribunal del Trabajo Fin de Estudios
+Anexo VII. Licencia de cesión de derecho de publicación en abierto
+Anexo VIII. Modelo institucional de rúbrica para la evaluación de los trabajos fin de estudios por los miembros del
+tribunal
+Anexo IX. Cesión de Derechos sobre el TFE con empresa, entidad u organismo
+Anexo X. Cesión de Derechos sobre el TFE grupo de investigación
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44338
+Exposición de motivos
+La Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, reconoce la autonomía de las universidades
+para ordenar su actividad académica y exige que la evaluación del aprendizaje se desarrolle con transparencia,
+integridad, garantía de derechos y rendición de cuentas.
+El Real Decreto 822/2021, de 28 de septiembre, por el que se establece la organización de las enseñanzas universitarias
+y el procedimiento de aseguramiento de su calidad, fija en sus artículos 14.6 y 17.4 las directrices generales para el
+diseño de los planes de estudios de las enseñanzas de Grado y Máster Universitario, respectivamente.
+En relación con las enseñanzas de Grado, el artículo 14.6 dispone que: “el trabajo de fin de Grado, de carácter
+obligatorio y cuya superación es imprescindible para la obtención del título oficial, tiene como objetivo esencial la
+demostración por parte del o la estudiante del dominio y aplicación de los conocimientos, competencias y habilidades
+definitorios del título universitario oficial de Grado. Este trabajo de fin de Grado dispondrá de un mínimo de 6 créditos
+para todos los títulos, y un máximo de 24 créditos para los títulos de 240 créditos, de 30 créditos en los títulos de
+300 créditos y de 36 créditos en los títulos de 360 créditos. Deberá desarrollarse en la fase final del plan de estudios,
+siguiendo los criterios que cada universidad o centro establezca. Asimismo, los trabajos de fin de Grado deberán
+ser defendidos en un acto público, siguiendo la normativa que a tal efecto establezca el centro o en su caso la
+universidad”.
+Por su parte, el artículo 17.4 establece que: “todos los planes de estudios de Máster Universitario incluirán un
+Trabajo de Fin de Máster, que podrá contar con un mínimo de 6 créditos ECTS y un máximo de 30, cuya finalidad
+es la de comprobar el nivel de dominio de los conocimientos, competencias y habilidades que ha alcanzado el/la
+estudiante, y cuya superación es requisito imprescindible para obtener el título oficial. Los trabajos de fin de Máster
+deberán ser defendidos en un acto público, siguiendo la normativa que a tal efecto establezca el centro o en su caso
+la universidad”.
+La norma estatal no recoge otras disposiciones relativas al proceso de elaboración ni a la evaluación del Trabajo
+Fin de Grado (TFG) y del Trabajo Fin de Máster (TFM), (o, de forma global, Trabajo Fin de Estudios, TFE). En
+consecuencia, y en virtud de la autonomía universitaria, estos aspectos deben ser regulados por cada universidad.
+En este contexto y con la finalidad de unificar los criterios y procedimientos que garanticen una actuación homogénea
+en la planificación y evaluación de los Trabajos Fin de Estudios, resulta conveniente establecer las siguientes normas
+de carácter general, sin perjuicio de las posibles particularidades de cada Grado o Máster que necesariamente
+deberán ser atendidas y convenientemente reguladas y publicadas por su correspondiente Junta de Centro (Grado)
+o Comisión Académica (Máster), previo informe favorable de la Comisión de Reforma de Títulos, Planes de Estudios
+y Transferencia de Créditos. Por tanto, este Reglamento supone un marco genérico lo suficientemente flexible para
+que cada centro pueda, bien utilizar en su forma más básica los diferentes procedimientos, bien establecer dentro
+de este marco sus propias especificaciones.
+Por último, sin perjuicio de lo previsto en el Real Decreto 822/2021, que imposibilita el reconocimiento de los créditos
+correspondientes a los Trabajos Fin de Estudios, se establece un régimen específico para la inclusión de esta
+asignatura en programas de movilidad nacional e internacional, considerando que el estudiantado no se desvincula
+de la UCLM durante su estancia en la universidad de acogida. Esta regulación encuentra amparo en lo dispuesto
+en el RD 855/2026 de 21 de octubre, cuyo artículo 14.3 faculta a las universidades para promover programas
+específicos de movilidad, tanto nacionales como internacionales, para la realización de los Trabajos Fin de Grado y
+de Máster Universitario.
+El Estatuto del Estudiantado Universitario, RD855/2026, reconoce el derecho del estudiantado a una tutorización
+efectiva académica y “al reconocimiento de la autoría de los trabajos y obras elaborados durante sus estudios,
+incluidos los trabajos de fin de Grado y de fin de Máster Universitario, y a la protección de los derechos de propiedad
+intelectual que les correspondan sobre los mismos. Asimismo, al reconocimiento de su condición de inventores,
+cuando proceda, y a la protección de los derechos de propiedad industrial que les correspondan. En ambos casos,
+estos derechos se reconocerán y protegerán conforme a la normativa aplicable”. A su vez, la Ley 3/2022, de 24 de
+febrero, de convivencia universitaria, exige prevenir y, en su caso, tramitar con las debidas garantías las conductas
+de plagio y fraude académico.
+La experiencia acumulada en la gestión de los Trabajos Fin de Estudios en la Universidad de Castilla-La Mancha
+aconseja establecer un marco común para los Trabajos Fin de Grado y los Trabajos Fin de Máster, sin perjuicio de
+las particularidades justificadas de cada titulación y de lo establecido en sus memorias verificadas.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44339
+La implantación de la aplicación institucional para la Gestión de los Trabajos de Fin de Estudios, en adelante
+aplicación de TFE-UCLM, permite gestionar de manera integrada la propuesta, valoración, publicación, solicitud,
+adjudicación, entrega, autorización de defensa, designación de tribunales, evaluación y archivo de los Trabajos Fin
+de Estudios. La regulación debe reconocer los efectos de las actuaciones realizadas en la aplicación, delimitar las
+responsabilidades de cada perfil y asegurar la trazabilidad del expediente.
+El Reglamento incorpora previsiones sobre integridad académica y uso responsable de herramientas de inteligencia
+artificial, confidencialidad, propiedad intelectual e industrial, protección de datos, mención dual, movilidad,
+accesibilidad y gestión de incidencias técnicas.
+En consecuencia, a propuesta del Vicerrectorado de Estudios, Calidad y Acreditación, y tras la tramitación oportuna,
+el Consejo de Gobierno de la Universidad de Castilla-La Mancha, ha acordado aprobar el siguiente Reglamento
+sobre elaboración y defensa de los trabajos de fin de estudios en la Universidad de Castilla-La Mancha:
+Título Preliminar. Disposiciones generales
+Artículo 1. Objeto y ámbito de aplicación
+1. El presente Reglamento establece las normas comunes aplicables a la definición, planificación, propuesta,
+adjudicación, elaboración, tutorización, entrega, defensa, evaluación, calificación y tramitación administrativa de los
+Trabajos Fin de Estudios incluidos en los planes de estudios oficiales de Grado y Máster Universitario impartidos por
+la Universidad de Castilla-La Mancha, en adelante UCLM.
+2. A efectos de este Reglamento, la denominación Trabajo Fin de Estudios, o TFE, comprende tanto el Trabajo Fin
+de Grado, TFG, como el Trabajo Fin de Máster, TFM.
+3. En los títulos interuniversitarios, el Reglamento será aplicable al estudiantado matriculado en la UCLM, salvo
+que el convenio regulador del título disponga un régimen diferente. En los títulos que habiliten para el ejercicio de
+profesiones reguladas se aplicará prioritariamente la normativa estatal y la memoria verificada del título, y este
+Reglamento tendrá carácter supletorio.
+4. Antes del inicio de cada curso académico deberán publicarse en abierto y garantizando su accesibilidad, los
+criterios de evaluación, el procedimiento de elección y adjudicación de temas, las normas para la asignación de
+tutorización, las normas de estilo, extensión y estructura de las memorias, las reglas de presentación y defensa, y el
+calendario de gestión de los TFE.
+Artículo 2. Definiciones y órganos competentes
+1. La gestión académica de los Trabajos Fin de Estudios corresponderá a los siguientes órganos (a partir de ahora,
+comisión competente):
+a) Se constituirá en cada Centro, alguna de las siguientes modalidades de Comisión de Trabajo Fin de Grado:
+-Una Comisión de TFG por cada titulación
+-Una Comisión común para todas las titulaciones de un Centro
+La Comisión de TFG estará integrada, al menos, por tres miembros del profesorado con docencia en alguna de las
+titulaciones afectadas y será coordinada por una persona del equipo de dirección o decanal del centro, por quien
+desempeñe la coordinación de la titulación o titulaciones correspondientes, o por otro miembro del PDI designado
+por el Centro.
+La normativa complementaria regulada según el artículo 2.3, podrá ampliar su composición y regular su funcionamiento.
+b) En los estudios de Máster Universitario, a la Comisión Académica del Máster.
+2. Corresponde a la comisión competente organizar, coordinar y supervisar el desarrollo de los TFE y, en particular:
+a) Aprobar la oferta de temas o líneas de trabajo.
+b) Gestionar y resolver los procedimientos de asignación de temas y personas tutoras.
+c) Resolver las incidencias académicas relacionadas con los TFE.
+d) Validar las solicitudes de defensa cuando proceda.
+e) Proponer o designar los tribunales de evaluación, de acuerdo con lo previsto en este Reglamento.
+f) Velar por el cumplimiento de este Reglamento y de la normativa aplicable.
+g) Cualesquiera otras funciones que les atribuyan este Reglamento o las normas de desarrollo.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44340
+3. Podrán aprobarse normas complementarias para adaptar la aplicación de este Reglamento a sus características
+específicas, siempre que respeten la normativa de la UCLM, la memoria verificada del título y los procedimientos
+institucionales vigentes.
+Las propuestas de desarrollo normativo serán elaboradas por la Comisión de TFG o por la Comisión Académica
+del Máster, según corresponda, y deberán ser aprobadas por la Junta de Centro competente. En titulaciones
+multicampus las comisiones de TFE deberán coordinarse para, dentro de lo posible, emplear los mismos criterios
+de evaluación y documentación.
+En el caso de titulaciones adscritas al Centro de Estudios de Posgrado, el órgano que debe aprobar la propuesta de
+la comisión académica es el Vicerrectorado con competencias en ordenación académica.
+En todos los casos, será preceptivo el informe favorable de la Comisión de Reforma de Títulos, Planes de Estudio y
+Transferencia de Créditos de la Universidad, que comprobará su adecuación a este Reglamento.
+Artículo 3. Naturaleza y requisitos académicos del TFE
+1. El TFE consiste en la realización individual de un proyecto, memoria, estudio, creación o trabajo original,
+desarrollado bajo la supervisión de una persona tutora, en el que el estudiantado integra y aplica los conocimientos,
+competencias y habilidades propios de la titulación.
+Para ello, deberá estar orientado a la aplicación de los resultados de aprendizaje asociados al correspondiente
+Grado o Máster y permitir la evaluación de la capacidad del estudiantado para utilizarlas de forma autónoma en un
+contexto académico, profesional y/o investigador, teniendo en cuenta el carácter especializado o multidisciplinar del
+título.
+2. El alcance del TFE deberá ser coherente con los créditos ECTS asignados en el plan de estudios y permitir su
+realización dentro de la dedicación académica correspondiente.
+3. La defensa y evaluación del TFE se realizará cuando exista constancia de que el estudiantado ha superado las
+restantes asignaturas del plan de estudios y dispone de todos los créditos necesarios para la obtención del título,
+salvo los correspondientes al propio TFE.
+4. Excepcionalmente, previa solicitud motivada de las personas responsables del centro o centros a los que se
+encuentre adscrito el título, el Vicerrectorado competente en materia de ordenación académica podrá autorizar la
+defensa del TFE sin que el estudiantado haya superado la totalidad de los créditos de la titulación, además de los
+correspondientes al propio TFE. La autorización establecerá, en cada caso, el número máximo de créditos o, en
+su caso, las asignaturas de último curso académico de la titulación tipo prácticum que podrán estar pendientes de
+superación para proceder a la defensa.
+5. El TFE podrá desarrollarse en colaboración con universidades, empresas, administraciones, instituciones u otras
+entidades cuando exista el convenio, acuerdo o instrumento jurídico exigible y se garanticen la tutela académica, los
+resultados de aprendizaje y los derechos del estudiantado.
+6. En los supuestos de matrícula condicionada o de programas académicos con recorridos sucesivos (PARS)
+regulados por la normativa vigente, no podrá defenderse el TFM si previamente no se ha obtenido el título de Grado
+de acceso o vinculado al PARS integrante del programa.
+Artículo 4. Gestión electrónica mediante la aplicación para la Gestión de los Trabajos Fin de Estudios de la UCLM
+1. La aplicación de TFE-UCLM es el canal institucional ordinario y obligatorio para la gestión de los Trabajos Fin de
+Estudios por parte de las comisiones competentes, el estudiantado, las personas tutoras, los tribunales de evaluación
+y las unidades administrativas.
+2. Se realizarán mediante la aplicación de TFE-UCLM, al menos las siguientes actuaciones:
+a) Alta, presentación, valoración y aprobación de propuestas.
+b) Publicación de la oferta, presentación de solicitudes y adjudicación de temas y tutores/as.
+c) Modificación, renuncia, prórroga o cambio de las asignaciones.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44341
+d) Entrega de la memoria y de la documentación obligatoria, solicitud de defensa y autorización o denegación del
+tutor o tutora.
+e) Validación de la solicitud de defensa, designación y convocatoria de los tribunales.
+f) Acceso de los tribunales a la documentación, cumplimentación de informes, rúbricas y actas y registro de las
+propuestas de Matrícula de Honor.
+g) Custodia de la documentación que deba formar parte del expediente electrónico, sin perjuicio de su transferencia
+a los sistemas corporativos de archivo y gestión académica.
+3. La información de las calificaciones de los TFE recogida en la aplicación TFE-UCLM se transferirá a la aplicación
+Universitas XXI desde donde se trasladará a las certificaciones académicas oficiales y al Suplemento Europeo al
+Título.
+4. Las actuaciones quedarán vinculadas a la identidad institucional de la persona usuaria y a la fecha y hora
+registradas por el sistema. Cuando una actuación requiera firma electrónica cualificada o presentación en registro,
+se utilizará además la sede electrónica o el procedimiento corporativo que corresponda.
+5. Los detalles de pantallas, menús, botones, formatos y secuencias técnicas se establecerán en el procedimiento
+funcional y en los manuales de la aplicación de TFE-UCLM. Su actualización no requerirá modificar el Reglamento
+cuando no altere derechos, obligaciones, plazos, competencias ni efectos jurídicos o académicos.
+6. La comisión competente deberá comprobar el estado final de cada actuación; la mera introducción o guardado de
+datos no equivale a su presentación cuando la aplicación exija un cambio de estado o una confirmación adicional.
+Artículo 5. Perfiles, responsabilidades y comunicaciones en la aplicación para la Gestión de los Trabajos Fin de
+Estudios de la UCLM
+1. La asignación de perfiles y permisos en la aplicación de TFE-UCLM responderá a las funciones efectivamente
+desempeñadas y al principio de mínimo privilegio. Como mínimo, podrán existir los perfiles de Alumno, Tutor, Tutor
+Externo, Administrador Comisión, Miembro Comisión y Miembro Tribunal.
+2. La persona administradora de la aplicación configurará los periodos y parámetros autorizados, ejecutará los
+acuerdos adoptados por la comisión competente, gestionará las incidencias ordinarias y velará por la calidad de los
+datos. No podrá sustituir las decisiones académicas reservadas a la comisión competente.
+3. Cada persona usuaria será responsable de la exactitud de los datos y documentos que incorpore, de revisar el
+estado de sus trámites y el buzón de su correo institucional.
+4. Las comunicaciones y avisos automáticos se remitirán preferentemente al correo institucional y podrán mostrarse
+en la aplicación. Los avisos por correo no sustituyen la consulta del expediente ni, cuando sea exigible, la notificación
+practicada por los medios administrativos establecidos.
+5. Las reclamaciones, recursos y solicitudes no habilitadas en la aplicación de TFE-UCLM se presentarán por el
+registro electrónico o por el procedimiento institucional que se indique en la convocatoria o resolución correspondiente.
+Título I. Planificación, Oferta y Adjudicación
+Artículo 6. Planificación, calendario y publicidad
+1. Antes del inicio del curso académico, o antes de la finalización del periodo de matrícula cuando resulte necesario,
+la comisión competente aprobará y publicará la planificación anual de gestión de TFE y configurará en la aplicación
+de TFE-UCLM los periodos que correspondan.
+2. La planificación incluirá, al menos:
+a) El plazo y procedimiento para que el profesorado mecanice y presente las propuestas.
+b) El periodo y procedimiento de valoración, subsanación y aprobación de las propuestas.
+c) La fecha de publicación de la oferta.
+d) Los plazos y procedimientos de solicitud por el estudiantado y de adjudicación definitiva.
+e) Los plazos y procedimientos de reclamación.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44342
+f) Los periodos y procedimientos de entrega y solicitud de defensa.
+g) Los periodos de defensa, publicación de calificaciones y cierre de actas.
+3. Los plazos se expresarán con fecha y, cuando proceda, hora límite.
+4. La modificación o reapertura de un plazo deberá ser acordada por el órgano competente, estar motivada y
+publicarse por los mismos medios utilizados para el calendario inicial. La actuación quedará registrada en la
+aplicación de TFE-UCLM.
+5. La información se publicará de forma accesible en la web del Centro o del título. Deberán hacerse públicos, al
+menos, los criterios de asignación, los baremos, las normas complementarias y los criterios y ponderaciones de
+evaluación.
+Artículo 7. Tutorización
+1. El TFE será tutorizado, al menos, por una persona tutora académica perteneciente al profesorado de la UCLM,
+que deberá cumplir los requisitos establecidos en este artículo y en la memoria verificada del título. Esta persona
+deberá impartir docencia en el Grado o Máster correspondiente o pertenecer a un área de conocimiento con
+docencia en dicha titulación. Se incluye el profesorado asociado y sustituto y de otras figuras contractuales, siempre
+que disponga de contrato en vigor durante, al menos, el curso académico en el que se produzca la asignación de la
+dirección del TFE y con la autorización de la comisión competente.
+2. La participación de tutores/as académicos que no tengan docencia en el título o tutores/as externos, requerirá la
+autorización de las comisiones competentes.
+3. El TFE no podrá ser tutorizado por más de dos tutores/as que cumplan las condiciones de este artículo.
+4. Si el estudiantado tiene que desarrollar parte del TFE o su totalidad en colaboración con otras instituciones
+u organismos distintos a la UCLM, dentro de un programa dual, o en un programa de movilidad nacional e
+internacional de la UCLM, además de la persona tutora académica se podrá incorporar una segunda persona
+tutora que pertenezca a dicha institución para colaborar en la definición y desarrollo del TFG, según los requisitos
+establecidos en la UCLM.
+5. También podrá actuar como segunda persona tutora académica otro personal de la UCLM. En concreto podrán
+ejercer esta función:
+a) El Personal Investigador (PI) siempre que cuente con la autorización del vicerrectorado con competencias en
+investigación.
+b) El personal Técnico de Gestión y de Administración y Servicios (PTGAS) con la autorización de la comisión
+competente.
+6. En la aplicación de TFE-UCLM, el tutor o la tutora principal del TFE ocupará el primer orden. Las personas
+externas a la UCLM figurarán con la condición funcional correspondiente y no podrán sustituir la responsabilidad
+académica de la persona tutora principal de la UCLM.
+7. Además de los requisitos anteriores, las personas tutoras de TFE deberán cumplir los siguientes requisitos
+particulares:
+a) Las personas tutoras, tanto académicas como externas, deben poseer una titulación de nivel Meces 2 o equivalente
+para tutorizar un TFG y Meces 3 o equivalente para tutorizar un TFM.
+b) En los Másteres de carácter investigador, será requisito que todos los tutores ostenten el grado de doctor.
+c) Dicho requisito no será necesario en el caso de los Másteres de carácter profesionalizante. No obstante, los TFM
+en los que ninguno de los tutores o tutoras sea doctor o doctora no podrán representar más del 30 % del total de
+TFM defendidos en cada curso académico.
+d) En los Másteres que contemplen modalidades investigadora y profesionalizante, la Comisión Académica del
+Máster determinará los requisitos exigibles a los tutores en función de la naturaleza investigadora o profesional del
+TFM, de acuerdo con los criterios establecidos en esta sección.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44343
+8. Corresponde a las personas que tutorizan el TFE:
+a) Explicar las características, objetivos y planificación del TFE.
+b) Orientar y supervisar su desarrollo mediante un seguimiento adecuado.
+c) Velar por la viabilidad del trabajo dentro de la carga ECTS.
+d) Informar sobre las obligaciones de integridad, confidencialidad, protección de datos y propiedad intelectual.
+e) Emitir los informes previstos y resolver, de forma motivada, la solicitud de autorización de defensa.
+f) Comunicar a la comisión competente las incidencias relevantes.
+9. Corresponderá a la Comisión de TFG, en los estudios de Grado, y a la Comisión Académica del Máster, en los
+estudios de Máster, resolver los conflictos e incidencias académicas que puedan surgir entre las partes implicadas
+durante la asignación, desarrollo, tutorización, presentación o defensa del Trabajo Fin de Estudios, sin perjuicio de
+las competencias atribuidas a otros órganos de la Universidad.
+Artículo 8. Propuestas de TFE y aprobación de la oferta
+1. Antes de que finalice el segundo mes de cada nuevo curso académico y de acuerdo con la planificación docente,
+el profesorado presentará en la aplicación de TFE-UCLM las propuestas de TFE que desee ofrecer al estudiantado.
+2. Las propuestas incluirán los datos mínimos requeridos en la aplicación de TFE-UCLM para dar de alta un nuevo
+TFE.
+3. La comisión competente podrá:
+a) Aceptar la propuesta, por lo que el TFE pasará a estado Aceptado y podrá incorporarse a la oferta de TFE.
+b) Denegarla mediante decisión motivada, quedando el TFE en estado Denegado.
+c) Requerir su subsanación.
+4. La aceptación de la propuesta acredita su idoneidad académica, pero no equivale a la adjudicación a una persona
+estudiante ni garantiza que sea finalmente desarrollada.
+5. En las propuestas vinculadas a una empresa o institución deberá identificarse una entidad con convenio
+o instrumento jurídico vigente, salvo que la normativa aplicable permita completar su formalización antes de la
+adjudicación. La oferta no podrá publicarse cuando falte un requisito jurídico imprescindible.
+Artículo 9. Solicitud y adjudicación
+1. La comisión competente publicará en la aplicación de TFE-UCLM la oferta de propuestas aceptadas y establecerá
+el procedimiento de solicitud.
+2. El estudiantado presentará sus solicitudes y preferencias en la aplicación dentro del plazo establecido. Cuando
+concurran varias solicitudes a una misma propuesta, la adjudicación se realizará conforme a los principios de
+igualdad, mérito, publicidad y transparencia, aplicando el baremo previamente establecido y publicado.
+3. La adjudicación identificará, como mínimo, estudiante, título del trabajo, persona tutora principal, persona co-
+tutora si corresponde, plan de estudios, curso académico y, cuando proceda, entidad colaboradora, condición dual
+o movilidad.
+4. La adjudicación provisional se publicará y comunicará mediante la aplicación de TFE-UCLM. El estudiantado y las
+personas tutoras podrán formular reclamaciones motivadas ante la comisión competente en el plazo publicado, que
+será como mínimo de cinco días hábiles.
+5. Esta comisión resolverá motivadamente la reclamación, previa audiencia a las personas afectadas cuando resulte
+necesaria, y registrará la adjudicación definitiva en la aplicación.
+6. Opcionalmente, el estudiantado podrá promover una propuesta propia al profesorado que imparte docencia en
+el plan de estudios en el que se encuentra matriculado, que decidirá si la asume y la presenta a la comisión
+competente. De acuerdo con normativa complementaria de TFE de la titulación, dicha comisión podrá prever la
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44344
+asignación particular cuando exista ese acuerdo previo entre estudiante y tutor/a y no se lesionen derechos de
+terceros, especialmente en propuestas promovidas por el estudiantado y/o con trabajos vinculados a entidades.
+7. La asignación de tema y tutorización deberá realizarse con antelación suficiente para completar, por parte del
+estudiantado, la dedicación correspondiente a los créditos del TFE. Con carácter general, esta asignación deberá
+realizarse, al menos, tres meses antes de la fecha prevista de defensa, salvo circunstancias justificadas y autorizadas
+por la comisión competente.
+Artículo 10. Vigencia, modificación, renuncia y cambio de asignación
+1. La asignación del tema y del profesorado que tutorizará el TFE tendrá una validez máxima de dos cursos académicos.
+Transcurrido dicho plazo, deberá procederse a una nueva adjudicación. Por causa justificada, mediante acuerdo
+explícito entre el estudiantado, la(s) persona(s) tutora(s) del TFE y con la aprobación de la comisión competente
+podrá prorrogarse dicha asignación.
+2. Las modificaciones de título, personas tutoras, entidad colaboradora, condición de confidencialidad o elementos
+esenciales del contenido deberán solicitarse a la comisión competente y actualizarse en la aplicación de TFE-UCLM
+antes de la entrega de la memoria del TFE.
+3. La renuncia del estudiante o de la persona tutora deberá ser motivada y presentada por el canal institucional
+habilitado por la comisión competente. Esta comisión resolverá garantizando, en la medida de lo posible, la
+continuidad académica del estudiante.
+4. Cuando una persona que tutoriza el TFE cese, se encuentre en una situación que le impida continuar, cambie
+su vinculación con la UCLM o concurra cualquier otra causa sobrevenida, la comisión competente designará una
+persona sustituta y actualizará el expediente. Alternativamente, podrá acordar la sustitución exclusiva de la persona
+cotutora, siempre que esta nueva designación cumpla las condiciones previstas en el artículo 7.1. La persona saliente
+deberá facilitar la transición y la documentación de seguimiento, respetando en todo caso la confidencialidad.
+5. La información vinculada a un TFE no podrá modificarse retroactivamente una vez celebrada la defensa, salvo
+corrección de error material debidamente acreditado.
+6. Cuando se requieran medidas de protección entre las personas tutoras y estudiantado frente al acoso, la
+discriminación, la violencia de género o la violencia sexual, se aplicarán las medidas del Protocolo para prevenir,
+detectar y actuar ante los casos de acoso de la UCLM.
+Título II. Desarrollo, Autoría e Integridad
+Artículo 11. Desarrollo, seguimiento y dedicación
+1. El estudiante o la estudiante elaborará el TFE de forma personal, autónoma y conforme al plan de trabajo
+acordado con el profesorado que tutoriza el TFE, sin perjuicio del asesoramiento y de los recursos académicos
+autorizados.
+2. El profesorado que tutoriza el TFE realizará un seguimiento proporcionado a la carga ECTS, dejando constancia
+de los hitos o informes cuando así se establezca.
+3. El TFE podrá integrarse en una línea de investigación, innovación, creación, transferencia o actividad profesional,
+pero deberá permitir identificar con claridad la aportación individual y evaluable del estudiante.
+4. La participación en un proyecto colectivo no atribuye al estudiante o a la estudiante la autoría de resultados ajenos
+ni permite evaluar como propios contenidos no elaborados por él o ella. La memoria deberá describir la contribución
+individual y atribuir correctamente los materiales preexistentes o compartidos.
+5. Cuando el desarrollo requiera autorizaciones éticas, de bioseguridad, protección de datos, experimentación,
+acceso a instalaciones o cualquier otra aprobación, estas deberán obtenerse antes de iniciar las actividades
+afectadas. La comisión competente podrá suspender o modificar el trabajo si no se acreditan.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44345
+Artículo 12. Autoría, originalidad, integridad académica e inteligencia artificial
+1. La autoría académica del Trabajo Fin de Estudios corresponde al estudiante o a la estudiante, de conformidad
+con lo dispuesto en el artículo 6. ae) del Real Decreto 855/2026, de 21 de octubre, por el que se aprueba el
+Estatuto del Estudiantado Universitario, que reconocen el derecho “ al reconocimiento de la autoría de los trabajos
+y obras elaborados durante sus estudios, incluidos los trabajos de fin de Grado y de fin de Máster Universitario, y
+a la protección de los derechos de propiedad intelectual que les correspondan sobre los mismos”. El estudiantado
+será responsable del contenido del TFE, de la veracidad de los datos incorporados, de la correcta atribución de las
+fuentes utilizadas y del cumplimiento de las normas de integridad académica.
+2. La memoria deberá acompañarse de la declaración de autoría, siguiendo el modelo establecido en el Anexo
+I, que deberá incorporarse a la aplicación de TFE-UCLM. La declaración fraudulenta no determinará por sí sola
+una sanción automática, pero podrá dar lugar a la aplicación de los procedimientos de evaluación, convivencia o
+disciplina que correspondan, con audiencia y plenas garantías.
+3. El uso de herramientas de inteligencia artificial generativa o asistida deberá responder a los principios de
+transparencia, responsabilidad, control humano, legalidad, seguridad y respeto a los derechos de terceros.
+4. El estudiantado declarará si ha utilizado herramientas de inteligencia artificial y, en caso afirmativo, identificará de
+forma suficiente las herramientas, finalidades, fases del trabajo y tipos de contenido afectados, de acuerdo con las
+instrucciones de la titulación, según el Anexo II.
+5. El uso de inteligencia artificial no podrá sustituir la aportación intelectual, el razonamiento crítico ni la adquisición de
+las competencias que se evalúan. El estudiantado deberá revisar y verificar los resultados generados y responderá
+de los errores, sesgos, referencias inexistentes, infracciones o divulgaciones indebidas que incorpore al TFE.
+6. No podrán introducirse en herramientas no autorizadas datos personales, información confidencial, secretos
+empresariales, resultados susceptibles de protección, materiales no públicos de investigación ni documentos de
+terceros cuando ello pueda vulnerar una obligación legal o contractual.
+7. Las comisiones competentes podrán concretar antes del inicio del curso los usos permitidos, condicionados o no
+permitidos, así como las reglas de citación. Estas reglas deberán ser públicas, proporcionadas y coherentes con las
+competencias del título.
+Artículo 13. Propiedad intelectual e industrial, confidencialidad y protección de datos
+1. El estudiante o la estudiante conservará el reconocimiento de la autoría y, con carácter general, la titularidad de
+los derechos de propiedad intelectual sobre su TFE, de acuerdo con la legislación vigente.
+2. Los derechos de explotación, la propiedad industrial y los resultados derivados de trabajos realizados en líneas
+de investigación, proyectos financiados, empresas o entidades podrán ser objeto de cesión, licencia o cotitularidad
+mediante acuerdo previo, expreso y conforme a la legislación. Dichos acuerdos no podrán eliminar el reconocimiento
+de la autoría académica del estudiantado.
+3. Los compromisos de confidencialidad, cesión de derechos o distribución de resultados deberán formalizarse
+al inicio del trabajo o desde que surja la necesidad de protección, y se incorporarán al expediente con acceso
+restringido. Cuando proceda la cesión de derechos, se utilizarán los modelos establecidos en el Anexo IX, para
+los TFE desarrollados en colaboración con empresas, entidades u organismos, y en el Anexo X, para los TFE
+vinculados a grupos de investigación. La comisión competente verificará su existencia antes de autorizar actividades
+o publicaciones afectadas.
+4. La memoria identificará los datos, recursos, materiales, códigos, herramientas y resultados preexistentes utilizados
+y realizará las atribuciones de autoría y citación pertinentes.
+5. La defensa será pública, pero la comisión competente podrá acordar medidas proporcionadas para proteger
+información confidencial o resultados susceptibles de patente, incluyendo la entrega de una versión pública, la
+omisión de anexos protegidos, el acceso restringido del tribunal o la firma de compromisos de confidencialidad. No
+podrá eliminarse la información mínima necesaria para la evaluación de las competencias.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44346
+6. La difusión del TFE en el repositorio institucional requerirá la autorización del estudiantado, que se formalizará
+mediante el anexo VIII, y respetará las limitaciones de propiedad intelectual, protección de datos, confidencialidad
+y propiedad industrial.
+7. Los conflictos se remitirán al órgano universitario competente según su naturaleza, incluida, cuando proceda,
+Defensoría Universitaria, la Comisión de Ética en la Investigación, los órganos de transferencia, la Delegación de
+Protección de Datos o los servicios jurídicos.
+Título III. Matrícula, Entrega y Defensa
+Artículo 14. Matrícula y convocatorias
+1. La matrícula del TFE se realizará dentro de los plazos establecidos por la UCLM y exigirá el abono de los
+precios públicos correspondientes. Para matricularlo será necesario tener superadas o matriculadas las restantes
+asignaturas requeridas para finalizar el plan de estudios, salvo las excepciones previstas en la normativa académica.
+2. La matrícula dará derecho a dos convocatorias oficiales en el curso académico. La Junta de Centro, para el TFG,
+o la Comisión Académica del Máster, para el TFM, establecerá los periodos de defensa de acuerdo con el calendario
+académico.
+3. Las defensas podrán organizarse de forma distribuida a lo largo del curso o agrupadas en, al menos, dos periodos.
+En la modalidad distribuida será necesaria la solicitud del estudiantado y la autorización de la persona o personas
+que lo tutorizan, además de cumplir los requisitos y plazos establecidos.
+4. Las convocatorias ordinaria y extraordinaria deberán establecerse dentro de los periodos previstos en el calendario
+académico oficial del correspondiente curso, aprobado por el Consejo de Gobierno. Cualquier modificación de dichos
+periodos requerirá la autorización previa del Vicerrectorado competente en materia de ordenación académica.
+5. Podrá establecerse una convocatoria especial de finalización para aquellas personas estudiantes que hayan
+superado todas las asignaturas excepto el TFE y se matriculen de él en el curso siguiente, en los términos del
+calendario académico y de la normativa de evaluación.
+6. Quien no sea evaluado o no defienda el TFE antes del cierre oficial de actas deberá volver a matricularse en el
+curso siguiente, sin perjuicio de la vigencia de la asignación regulada en el artículo 10.
+Artículo 15. Entrega, solicitud y autorización de defensa
+1. El estudiantado incorporará a la aplicación de TFE-UCLM, dentro del plazo establecido para cada convocatoria,
+la versión final de la memoria y los anexos obligatorios. Una vez subida la documentación requerida formalizará la
+solicitud de defensa.
+2. La comisión competente comprobará la matrícula y el cumplimiento de los requisitos académicos. La presentación
+incompleta podrá ser objeto de subsanación.
+3. La memoria presentada, una vez validada la solicitud de defensa, constituirá la versión oficial sometida a
+evaluación. La sustitución del archivo después de la autorización requerirá causa justificada, autorización de la
+comisión competente y trazabilidad de las versiones.
+4. La persona tutora principal de la UCLM resolverá en la aplicación de TFE-UCLM la solicitud:
+a) Autorizando la defensa, cuando considere que el trabajo reúne condiciones suficientes para ser evaluado. La
+autorización no predetermina la calificación.
+b) Denegando la defensa, mediante motivación que identifique las deficiencias sustanciales o los requisitos
+incumplidos.
+5. La comisión competente validará la solicitud de defensa, comprobará la documentación y, en su caso, la
+remitirá al tribunal. Podrá denegarla motivadamente por incumplimiento de requisitos académicos, documentales o
+procedimentales.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44347
+6. En el caso de que la persona o personas que tutorizan el TFE o la comisión competente no autoricen la defensa
+del TFE, lo comunicarán al estudiante o a la estudiante, a través de la aplicación de TFE-UCLM.
+7. Frente a la denegación de defensa del TFE por parte de la persona tutora o de la comisión competente, el
+estudiante o la estudiante podrá presentar reclamación motivada en el plazo de siete días hábiles, contados desde
+el día siguiente al de la notificación de la denegación.
+Cuando la denegación proceda de la persona tutora, corresponderá resolver la reclamación a la comisión competente.
+Cuando la denegación proceda de la propia comisión competente, o esta haya desestimado una reclamación frente
+a la denegación de la persona tutora, la revisión corresponderá a un órgano distinto del que hubiera adoptado la
+resolución objeto de revisión, conforme a la siguiente distribución:
+a) En las titulaciones de Grado, a la Junta de Centro o al órgano distinto de la Comisión competente que determine
+la normativa complementaria.
+b) En las titulaciones de Máster Universitario adscritas a un Centro, a la Junta de Centro o al órgano distinto de la
+Comisión competente que determine la normativa complementaria.
+c) En las titulaciones adscritas al Centro de Estudios de Posgrado, a la dirección de este Centro o su comisión con
+competencias en calidad.
+El órgano competente resolverá motivadamente en un plazo máximo de siete días hábiles desde la recepción de la
+reclamación, pudiendo dar audiencia a las personas implicadas.
+La valoración académica desfavorable emitida por la persona tutora no constituirá, por sí sola, un impedimento
+definitivo para la defensa del TFE.
+Cuando la reclamación sea estimada y se cumplan los requisitos exigibles para la defensa, se autorizará la
+continuación del procedimiento, sin que dicha autorización modifique la valoración emitida por la persona o personas
+que tutorizan el TFE ni predetermine la calificación que corresponda otorgar al tribunal.
+Las resoluciones deberán notificarse al estudiante o a la estudiante, con indicación de los medios de impugnación
+que procedan.
+Las resoluciones de las reclamaciones y solicitudes de revisión se notificarán al estudiante o a la estudiante conforme
+a la normativa aplicable.
+La aplicación TFE-UCLM permitirá a la comisión competente registrar la autorización de defensa derivada de la
+estimación de una reclamación o solicitud de revisión, manteniendo la valoración desfavorable emitida inicialmente
+por la persona tutora.
+Cuando la estimación de la reclamación se produzca una vez finalizado el plazo ordinario de autorización o defensa,
+se adoptarán las medidas necesarias para posibilitar la defensa del TFE, evitando que los plazos de tramitación de
+la reclamación perjudiquen al estudiante o a la estudiante por causas que no le sean imputables.
+Todo ello se entenderá sin perjuicio de los recursos que procedan conforme a la normativa aplicable.
+8. Las personas que forman parte del tribunal accederán a la memoria de TFE, a la autorización y a los informes
+de valoración del tutor o tutora a través de la aplicación de TFE-UCLM. No se exigirán copias impresas salvo
+imposibilidad técnica o necesidad excepcional debidamente justificada.
+Artículo 16. Tribunales de evaluación
+1. Se designarán tantos Tribunales de Evaluación y suplentes, como sean necesarios, atendiendo al número de
+estudiantes, las temáticas, la disponibilidad del profesorado y las exigencias de la memoria verificada.
+2. La evaluación y defensa de los Trabajos Fin de Estudios se realizará ante un Tribunal de Evaluación colegiado,
+que estará integrado por tres miembros titulares y una persona suplente. Excepcionalmente en titulaciones de grado
+con elevado número de estudiantes egresados, se podrán constituir tribunales constituidos por dos miembros del
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44348
+profesorado de la UCLM previa autorización de la Comisión de Reforma de Títulos, Planes de Estudio y Transferencia
+de Créditos de la UCLM con informe motivado.
+3. En ningún caso, la persona tutora o cotutora del Trabajo Fin de Estudios podrá formar parte del tribunal que lo
+evalúe.
+4. La Presidencia del tribunal de TFE corresponderá a la persona del profesorado de la UCLM de mayor categoría
+académica y antigüedad entre quienes integren el tribunal, y la Secretaría a la persona del profesorado de la UCLM
+de menor categoría académica y antigüedad, sin que ambos cargos puedan recaer en la misma persona.
+5. La composición, roles y convocatoria de los tribunales de evaluación de los TFE se registrarán en la aplicación de
+TFE-UCLM. Las personas que van a constituir el tribunal de TFE deberán comunicar de inmediato cualquier causa
+de abstención. Las recusaciones se resolverán conforme a la legislación de régimen jurídico del sector público y a
+la normativa de la UCLM.
+6. La constitución y convocatoria de los tribunales se comunicarán con al menos cinco días hábiles de antelación
+a la fecha prevista para el comienzo del periodo de defensas de los TFEs, salvo causa urgente justificada. En la
+convocatoria se indicará, como mínimo, el código y título del TFE, la fecha, hora, lugar o enlace al acto de defensa
+y composición del tribunal.
+7. El tribunal de TFE quedará válidamente constituido cuando concurran las personas designadas para integrarlo.
+Excepcionalmente, por imposibilidad sobrevenida y justificada de asistencia de alguna persona titular y del/de la
+suplente, el tribunal podrá actuar con dos miembros previa autorización o ratificación de la comisión competente. En
+tal supuesto, el tribunal ejercerá válidamente sus funciones de deliberación, evaluación y calificación, debiendo dejar
+constancia de esta circunstancia en el acta correspondiente.
+8. Los tribunales de TFE estarán integrados, con carácter general, por tres profesores o profesoras de la UCLM que
+impartan docencia en el título correspondiente o pertenezca a áreas con docencia en el título.
+9. La composición del tribunal deberá garantizar que, al menos, una de las personas que lo integran imparta docencia
+en la titulación durante el curso académico al que corresponda la convocatoria de defensa.
+10. Con carácter excepcional y previa autorización expresa de la comisión competente, el tribunal de TFE podrá estar
+formado por dos profesores o profesoras de la UCLM que cumplan los requisitos del apartado 8 y 9, que ejercerán
+la Presidencia y la Secretaría, conforme a lo establecido en el apartado 4, y por una persona de reconocido prestigio
+con líneas de investigación o experiencia profesional relacionada con la temática del TFE, externa al personal
+docente e investigador de la UCLM, que actuará como vocal, siempre que cumpla la condición que corresponda de
+entre las siguientes:
+a) En el caso de los Grados, estar en posesión de una titulación oficial de nivel Meces 2 o equivalente afín.
+b) En el caso de los Másteres con carácter profesionalizante, estar en posesión de una titulación oficial de nivel
+Meces 3 o equivalente afín.
+c) En el caso de los Másteres con carácter investigador, estar en posesión del título de Doctor.
+La persona externa participará como miembro de pleno derecho del tribunal en las actuaciones de evaluación,
+deliberación, votación y firma de la documentación que correspondan conforme al presente Reglamento.
+La aplicación TFE-UCLM garantizará la participación de las personas externas en las actuaciones que les
+correspondan, mediante los mecanismos de identificación, acceso y firma que resulten procedentes.
+Artículo 17. Acto de defensa
+1. La defensa del TFE será pública y se desarrollará, con carácter general, de forma presencial. No obstante, será
+posible la defensa online del TFE en aquellos títulos impartidos en modalidad virtual y que contemplen expresamente
+este formato de defensa en su memoria verificada. Para las defensas online, se seguirán los protocolos establecidos
+y publicados por el Vicerrectorado con competencias en ordenación académica.
+2. La comisión competente podrá autorizar la participación virtual de un sólo miembro del tribunal por razones
+académicas derivadas de la impartición del título en diferentes Campus, movilidad, colaboración internacional o
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44349
+imposibilidad justificada, siempre que se garanticen la identidad, la comunicación bidireccional, la deliberación y
+la integridad del acto. El Vicerrectorado con competencias en ordenación académica, a petición de la comisión
+competente, podrá autorizar excepcionalmente la participación virtual de un segundo miembro cuando se den las
+condiciones anteriores y siempre que dicho miembro esté adscrito a un campus diferente en el que se desarrolla el
+acto de defensa.
+3. Con carácter excepcional, el Vicerrectorado con competencia en ordenación académica podrá autorizar la
+defensa a distancia de forma virtual por razones de emergencia o fuerza mayor reconocidos institucionalmente,
+siempre y cuando concurran las condiciones técnicas, administrativas y económicas que permitan su viabilidad.
+Dicha autorización requerirá una solicitud formal y motivada de la comisión competente. En estos casos, esta deberá
+recabar la autorización del Vicerrectorado con competencias en ordenación académica antes de la fecha prevista
+para la defensa en modalidad virtual.
+4. En titulaciones dobles con Universidades extranjeras, la defensa de los TFE realizados fuera de la UCLM será
+pública, pudiendo desarrollarse de forma presencial o virtual. En este último caso, si la memoria del título no
+contempla la defensa virtual, deberá tener lugar en cualquiera de las Universidades que imparten el título doble,
+debiendo compartir el/la estudiante y al menos un miembro del Tribunal el mismo espacio físico, ya sea este el aula
+o espacios académicos especializados. El resto de los miembros del Tribunal podrán comparecer de forma virtual.
+El Tribunal estará formado según lo establecido en el artículo 16.
+5. La defensa comprenderá una exposición del estudiante y una fase de preguntas del tribunal. El estudiante
+presentará, al menos, los objetivos, metodología, el contenido y las conclusiones de su Trabajo Fin de Estudios en la
+fase de exposición. En la fase de preguntas posterior, deberá contestar a las preguntas, aclaraciones, comentarios
+y sugerencias que pudieran plantearle los miembros del Tribunal sobre la realización y defensa de su TFE.
+6. La exposición tendrá, con carácter general, una duración comprendida entre diez y cuarenta y cinco minutos, en
+función de la complejidad del TFE, y la fase de preguntas una duración mínima de quince minutos. El tiempo máximo
+establecido para la fase de exposición y la de preguntas deberán indicarse en la citación.
+La normativa propia de cada titulación podrá concretar la duración de cada una de las fases, respetando los límites
+establecidos en el párrafo anterior. En ningún caso el tiempo máximo de defensa total, incluyendo la fase de
+exposición y la fase de preguntas, deberá exceder de 90 minutos.
+7. La realización, entrega y defensa del TFE se podrá llevar a cabo en un idioma distinto del castellano a petición del
+estudiantado y con la autorización de las personas que tutorizan el TFE.
+La solicitud se dirigirá a la comisión competente que podrá resolver favorablemente siempre que el idioma elegido
+por el/la estudiante se encuentre entre los que se han utilizado en la impartición del título conforme a lo dispuesto
+en la memoria verificada del título.
+En caso de que el TFE se realice en un idioma distinto del castellano, la motivación y las conclusiones se deberán
+incluir también en castellano.
+Asimismo, los miembros del tribunal deberán acreditar una competencia suficiente en el idioma empleado para la
+elaboración y defensa del TFE, que garantice la adecuada evaluación del trabajo presentado. El estudiantado debe
+acreditar, al menos, un nivel B1 y los miembros del tribunal un nivel B2 en dicho idioma, conforme a los criterios de
+acreditación reconocidos por el vicerrectorado con competencias en internacionalización.
+8. Las medidas de confidencialidad no podrán impedir el carácter público de la defensa en sus elementos académicos
+esenciales. La comisión competente adoptará las soluciones previstas en el artículo 13.5.
+Título IV. Evaluación, Calificación y Revisión
+Artículo 18. Evaluación y calificación
+1. La evaluación y calificación del TFE le corresponderá únicamente al tribunal.
+2. Las personas que tutorizan el TFE emitirán, cuando proceda, un informe sobre el proceso de elaboración, el grado
+de autonomía, el cumplimiento de objetivos y otras evidencias relevantes. Este informe seguirá el modelo del Anexo
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44350
+III pudiendo las comisiones competentes modificar los aspectos de valoración del TFE de dicho anexo dentro de su
+normativa complementaria, para adaptarlos a la naturaleza y características del título. El tribunal podrá dar audiencia
+a la persona o personas que tutorizan el TFE o examinar su informe escrito. Las personas que tutorizan el TFE no
+participarán en la deliberación del tribunal.
+3. El Tribunal deberá verificar que en el TFE se sinteticen y discuta el alcance de los resultados de aprendizaje,
+incluyendo los conocimientos, las habilidades y las competencias (incluyendo las transversales) de la titulación.
+4. Cuando la memoria del título o la normativa complementaria no establezca otros criterios, se aplicarán los
+siguientes mínimos:
+a) Contenido técnico, científico, profesional, artístico o académico: mínimo del veinticinco por ciento.
+b) Calidad de la memoria, expresión escrita y presentación gráfica o editorial: mínimo del diez por ciento.
+c) Exposición y defensa ante el tribunal: mínimo del cuarenta por ciento.
+d) Originalidad, innovación, interés y aportación personal: mínimo del diez por ciento.
+La normativa propia de TFE de la Titulación podrá adecuar los criterios generales y añadir nuevos según las
+peculiaridades, y resultados de aprendizaje del título.
+Con carácter previo al inicio del curso académico, la comisión competente deberá establecer la ponderación de los
+criterios generales de evaluación, siempre que la normativa propia de TFE no haya desarrollado estos criterios.
+5. La calificación se otorgará siguiendo una escala numérica de 0 a 10, con expresión de un decimal, a la que se
+añadirá su correspondiente calificación cualitativa:
+0 – 4,9 Suspenso (SS)
+5,0 – 6,9 Aprobado (AP)
+7,0 – 8,9 Notable (NT)
+9,0 – 10 Sobresaliente (SB)
+En caso de que la calificación sea “Suspenso”, el Tribunal hará llegar al estudiantado y al profesorado tutor, dentro
+del plazo de 7 días hábiles tras la publicación del acta, un informe con las recomendaciones para la mejora del
+trabajo.
+6. Las decisiones del Tribunal se adoptarán por asentimiento o por votación.
+7. En el caso de una calificación por asentimiento, en la aplicación TFE-UCLM se generará el acta de calificación del
+TFE conforme al modelo establecido en el Anexo IV de la presente normativa. Dicho documento deberá ser firmado
+por todas las personas que integran el tribunal evaluador del TFE.
+8. En el caso de que el Tribunal no adopte una decisión por consenso, se realizará una votación en la que cada
+miembro votará si el TFE es apto o no apto, reflejando el resultado en el certificado de aptitud del TFE, según el
+modelo del Anexo V de esta normativa.
+Además, cada miembro del Tribunal redactará y firmará el Acta de Valoración individual del TFE, según el modelo
+del Anexo VI de esta normativa.
+9. El presidente o la presidenta hará público el certificado de aptitud del TFE, con la calificación de apto o no
+apto mayoritaria respecto a las actas individuales, y remitirá a la comisión competente en sobre cerrado las actas
+individuales de calificación del TFE. La calificación final será la media de las actas individuales, excepto en alguno
+de estos casos:
+a) Media < 5.0 y certificado de aptitud “apto”: la calificación será 5.0.
+b) Media >= 5.0 y certificado de aptitud “no apto”: la calificación será 4.5.
+10. La calificación final del tribunal será mecanizada en la aplicación de TFE-UCLM, que generará automáticamente
+el acta de calificación conforme al modelo recogido en el Anexo IV de la presente normativa. Dicha acta deberá ser
+firmada por todas las personas integrantes del tribunal evaluador.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44351
+En el supuesto excepcional de tribunales compuestos por dos miembros, la comisión competente será quien dirima
+en caso de empate.
+11. La evaluación de los Trabajos Fin de Estudios por los miembros del tribunal deberá realizarse mediante una
+rúbrica de evaluación que contribuya a garantizar la objetividad, transparencia, equidad y coherencia del proceso
+evaluador.
+Las rúbricas deberán recoger los criterios de evaluación, indicadores, ponderaciones, niveles de desempeño y
+descriptores asociados, respetando los criterios y ponderaciones establecidos en el apartado 4 del presente artículo
+y atendiendo a las competencias y resultados de aprendizaje de cada titulación.
+En el Anexo VII del presente Reglamento se recoge un modelo institucional de rúbrica de evaluación, de carácter
+generalista, transversal y de uso opcional, aplicable a las titulaciones oficiales de Grado y Máster Universitario.
+Las comisiones competentes podrán adoptar el modelo institucional, adaptarlo o establecer rúbricas específicas
+atendiendo a la naturaleza y modalidad de los trabajos, al ámbito disciplinar, al nivel académico y a las particularidades
+de cada titulación, de conformidad con la memoria verificada del título, su normativa complementaria y el presente
+Reglamento.
+La rúbrica de evaluación aplicable deberá establecerse y hacerse pública con carácter previo al inicio del curso
+académico y estar disponible para su consulta por el estudiantado a través de la aplicación TFE-UCLM. La utilización
+de la rúbrica no sustituirá la deliberación del tribunal ni alterará los procedimientos de determinación de la calificación
+final establecidos en el presente Reglamento.
+Artículo 19. Actas y Matrícula de Honor
+1. El acta de calificación del tribunal, generada por la aplicación TFE (Anexo IV), recogerá, al menos, la identidad del
+estudiantado, título del TFE, plan de estudios, las personas que han tutorizado el TFE, la composición del tribunal,
+la fecha de defensa y la calificación.
+2. El acta deberá cerrarse dentro de los tres días hábiles siguientes a la defensa del TFE. La Secretaría Académica
+del Centro o la Comisión Académica del Máster velará por el cumplimiento de este plazo y por el traslado de la
+calificación al sistema de gestión académica.
+3. Cada Tribunal de evaluación podrá proponer la concesión motivada de la mención de “Matrícula de Honor” a
+Trabajos de Fin de Estudios que haya evaluado con una calificación igual o superior a 9.
+4. De conformidad con lo dispuesto en el Real Decreto 1125/2003, de 5 de septiembre, por el que se establece
+el sistema europeo de créditos y el sistema de calificaciones en las titulaciones universitarias de carácter oficial y
+validez en todo el territorio nacional, el número de estas menciones no podrá exceder del 5% de los estudiantes
+matriculados en la asignatura, salvo que el número de estudiantes matriculados sea inferior a 20, en cuyo caso se
+podrá conceder una sola Matrícula de Honor.
+5. A estos efectos, una vez concluidas todas las evaluaciones de los Trabajos Fin de Grado (TFG) o de los Trabajos
+Fin de Máster (TFM), según corresponda, la concesión de la mención de “Matrícula de Honor” se realizará conforme
+a lo siguiente:
+a) En el caso de los TFG, la Junta de Centro o, en su caso, la Comisión de TFG resolverá, antes del día 30 de
+septiembre del curso académico siguiente a aquel en el que se haya defendido el TFG.
+b) En el caso de los TFM, la Comisión Académica del Máster resolverá en un plazo máximo de 30 días naturales,
+contados a partir del día siguiente a la fecha límite del último cierre de actas de TFM del curso académico establecida
+en el calendario oficial.
+En ambos casos, el órgano competente otorgará la mención a los trabajos que considere merecedores de ella, a la
+vista de los informes emitidos por los Tribunales de Evaluación y, en su caso, oídas las personas que los presidan,
+con sujeción a la limitación anteriormente establecida.
+Artículo 20. Publicación, revisión y reclamación
+1. La publicación de las calificaciones se realizará a través de la aplicación de TFE-UCLM.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44352
+2. La revisión y reclamación de las calificaciones se regirá por el Reglamento de Evaluación del Estudiante de la
+UCLM y por las instrucciones dictadas para su aplicación.
+3. La solicitud de revisión se presentará por el canal institucional habilitado por la comisión competente.
+4. Las rectificaciones de calificación resultantes de revisión o reclamación se incorporarán a la aplicación de TFE-
+UCLM y al sistema académico, conservando la trazabilidad de la modificación.
+Título V. Regímenes Especiales
+Artículo 21. TFE en colaboración con entidades y en Mención Dual
+1. Los TFE que se elaboren en el marco de un Grado o Máster que incluya la Mención Dual según lo establecido en
+el artículo 22 del Real Decreto 822/2021 se regirán por lo establecido por la normativa para el diseño, elaboración y
+aprobación de los planes de estudios de Grado y Máster con Menciones Duales.
+2. Los TFE incluidos en una Mención Dual se regirán por la memoria verificada, por la normativa de la UCLM sobre
+enseñanzas duales y por la legislación vigente. El TFE formará parte del proyecto formativo dual y mantendrá la
+supervisión y responsabilidad académica de la UCLM.
+3. La persona tutora de la entidad colaborará en el seguimiento y podrá emitir un informe, pero la evaluación y
+calificación académica corresponderán al tribunal u órgano universitario previsto en el título.
+4. La defensa podrá celebrarse en la UCLM o en la entidad cuando la comisión competente lo autorice y se garanticen
+su carácter público, la composición del tribunal, la seguridad de la información y las condiciones técnicas.
+5. La terminación anticipada de la relación con la entidad no extinguirá automáticamente la asignación. La comisión
+competente adoptará medidas para permitir la continuidad, modificación o reasignación del TFE y proteger los
+derechos de las partes.
+Artículo 22. TFE en programas de movilidad
+1. El estudiantado participante en programas de movilidad nacional o internacional cuyo acuerdo académico incluya
+la elaboración y defensa del TFE, podrán desarrollar y defender su TFE en la UCLM o en la universidad de destino,
+conforme a los requisitos previstos en la presente normativa y que se detallan a continuación:
+2. La comisión competente determinará, mediante informe, la equivalencia en competencias, créditos y procedimiento
+de defensa del TFE con la del plan de estudios de la universidad de destino. La inclusión del TFE en el acuerdo
+académico de movilidad de estudios queda condicionada al informe favorable de la citada comisión, y en dicho
+acuerdo se recogerá explícitamente si el estudiante únicamente desarrollará el TFE en la universidad de destino o
+bien lo desarrollará y defenderá en la misma.
+3. La autorización de la elaboración y defensa del TFE en otra universidad requerirá de un cotutor o una cotutora de
+la UCLM, quien coordinará que la elaboración, presentación y defensa del trabajo en la universidad destino cumpla
+con los requisitos previstos en la presente normativa y, en su caso, con el desarrollo de la misma aprobado por la
+correspondiente Junta de Centro o Comisión Académica de Máster.
+4. En caso de que la universidad de destino no contemple la defensa del TFE en condiciones equivalentes a las
+establecidas por la UCLM, esta deberá realizarse en la UCLM, de conformidad con lo previsto en la presente
+normativa.
+5. El estudiantado que haya superado su TFE en otra universidad, deberá entregar en su Centro de la UCLM una
+copia del documento que acredite que la defensa del TFE se ha realizado de acuerdo con lo establecido en la
+presente normativa junto con una copia del TFE, previamente a la incorporación de su equivalencia en el expediente
+académico. En el caso de que el TFE se haya redactado en otro idioma, se adjuntará un breve resumen de este en
+castellano que incluya, al menos, la motivación y las conclusiones del trabajo. La dirección o secretaría del centro
+será responsable de la conservación de dicho documento según la normativa de evaluación de estudiantes de la
+UCLM.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44353
+6. El estudiantado que desarrolla y defiende su TFE en una estancia de movilidad, nacional o internacional, sólo
+podrán optar a la calificación de Matrícula de Honor, si dicha defensa se realiza en la UCLM, independientemente
+de si también lo ha defendido en la universidad de destino.
+7. El procedimiento para la incorporación del TFE en el expediente académico del estudiante que participe en
+estancias de movilidad se realizará según disponga la correspondiente convocatoria.
+Artículo 23. Títulos interuniversitarios, dobles titulaciones y profesiones reguladas
+1. Los convenios de títulos interuniversitarios determinarán la universidad responsable de cada fase, el sistema de
+gestión, el régimen de tutoría, el tribunal, la custodia documental y la incorporación de la calificación. Cuando la
+UCLM sea responsable de la gestión, se utilizará la aplicación de TFE-UCLM.
+2. En las dobles titulaciones se asignará al estudiantado un TFE para cada uno de los planes de estudios que
+componen la doble titulación. La comisión competente evitará duplicidades y garantizará que la asignación y la
+evaluación respondan a las competencias previstas en la memoria correspondiente al plan de estudios para el que
+se le ha asignado el TFE.
+Los TFE podrán desarrollarse en el marco de una misma línea temática o de investigación y estar relacionados entre
+sí, siempre que cada uno de ellos mantenga entidad propia y permita la adquisición, el desarrollo y la evaluación
+diferenciada de las competencias correspondientes a la titulación para la que haya sido asignado.
+3. En titulaciones conjuntas internacionales, la defensa podrá ser presencial, virtual o híbrida conforme al convenio
+y a la memoria verificada, garantizando que el estudiantado y el número mínimo de miembros requeridos compartan
+el espacio físico cuando así se exija.
+4. En títulos habilitantes para profesiones reguladas se aplicarán las órdenes ministeriales y demás normativa
+específica.
+Artículo 24. Igualdad, inclusión y ajustes razonables
+1. La organización de los TFE respetará los principios de igualdad efectiva entre hombres y mujeres, no discriminación,
+accesibilidad universal, diseño para todas las personas, sostenibilidad y atención a las necesidades específicas de
+apoyo educativo.
+Los TFE deberán incorporar, conforme a lo descrito en esta normativa, los siguientes contenidos:
+a) Objetivos de Desarrollo Sostenible (ODS). Los TFE deberán incluir un apartado en el que se reflexione sobre la
+implicación del estudio realizado y su relación con los ODS.
+b) Perspectiva de género. Los TFE de las titulaciones incluidas en los ámbitos previstos en las Instrucciones para
+la adaptación de titulaciones oficiales a la legislación sobre garantía de libertad sexual, protección de la infancia y
+la adolescencia, y de igualdad y derechos de las personas LGTBIQ+ dentro del marco de la organización de las
+enseñanzas universitarias deberán incorporar de forma expresa la perspectiva de género de la UCLM, deben incluir
+los aspectos reflejados en la normativa de la UCLM vigente en materia de garantía integral de la libertad sexual, e
+identificar su contribución.
+2. El estudiantado podrá solicitar ajustes razonables en la tutorización, entrega o defensa. La unidad competente y la
+comisión determinarán las medidas, preservando las competencias y resultados de aprendizaje que deban evaluarse.
+3. Las publicaciones, documentos y comunicaciones deberán emplear formatos accesibles. La aplicación de TFE-
+UCLM y sus manuales procurarán el cumplimiento de los requisitos de accesibilidad digital aplicables.
+4. La composición de comisiones y tribunales atenderá a los principios institucionales de igualdad y presencia
+equilibrada, siempre que resulte compatible con la disponibilidad y los requisitos académicos.
+Disposiciones adicionales
+Disposición adicional primera. Procedimiento funcional de TFE-UCLM
+El Vicerrectorado con competencias en ordenación académica, previa consulta a las unidades académicas, técnicas,
+jurídicas y de protección de datos implicadas, aprobará y mantendrá actualizado el procedimiento funcional de la
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44354
+aplicación de TFE-UCLM. Este procedimiento desarrollará perfiles, permisos, estados, flujos, formatos, integraciones,
+notificaciones y reglas de archivo sin alterar el contenido sustantivo de este Reglamento.
+Disposición adicional segunda. Expediente electrónico y conservación
+La documentación generada se conservará conforme a la normativa de evaluación, archivo, administración
+electrónica y protección de datos de la UCLM. La aplicación de TFE-UCLM actuará como sistema de tramitación
+y repositorio operativo, sin perjuicio de la transferencia al archivo electrónico o a otros sistemas corporativos. El
+calendario de conservación se aplicará por igual a TFG y TFM, atendiendo a la naturaleza de cada documento.
+Disposición adicional tercera. Adaptación de formularios y anexos
+Los formularios que puedan cumplimentarse y validarse en la aplicación de TFE-UCLM no requerirán reproducción
+en papel ni firma manuscrita, salvo exigencia legal o incidencia técnica. El Vicerrectorado competente podrá aprobar
+modelos normalizados y adaptarlos a la gestión electrónica, respetando el contenido mínimo de los anexos de este
+Reglamento.
+Disposición adicional cuarta. Coordinación con otras normas
+En lo no previsto se aplicarán la legislación estatal y autonómica vigente, la memoria verificada del título, el
+Reglamento de Evaluación del Estudiante, la normativa de matrícula, progreso y permanencia, movilidad, convivencia,
+enseñanzas duales, protección de datos, propiedad intelectual y archivo de la UCLM.
+Disposiciones transitorias
+Expedientes en curso
+La aplicación de esta normativa será de obligatorio cumplimiento a partir del curso 2027/2028. Los TFE propuestos,
+aceptados o adjudicados con anterioridad al curso 2027/2028 continuarán rigiéndose por las condiciones académicas
+anteriores, salvo que la aplicación inmediata de este Reglamento resulte más favorable y no perjudique derechos de
+terceros. Es estos casos, la fecha límite en la que podrán regirse por la norma anterior es la convocatoria especial
+de finalización del curso 2027/2028.
+Disposición derogatoria
+Derogación normativa
+Quedan derogadas la Normativa sobre la elaboración y defensa del Trabajo Fin de Grado aprobada por el Consejo
+de Gobierno de 3 de mayo de 2018, el Reglamento sobre la elaboración y defensa del Trabajo Fin de Máster
+aprobado por el Consejo de Gobierno de 23 de mayo de 2022 y cuantas normas de igual o inferior rango se opongan
+a este Reglamento, sin perjuicio de lo dispuesto para los expedientes en curso.
+Disposiciones finales
+Disposición final primera. Habilitación para el desarrollo e interpretación
+Se habilita al Vicerrectorado con competencias en titulaciones oficiales, previa consulta a la Comisión de Reforma
+de Títulos, Planes de Estudios y Transferencia de Créditos y a los órganos que procedan, para dictar instrucciones
+de desarrollo y resolver las cuestiones interpretativas derivadas de la aplicación del Reglamento.
+Disposición final segunda. Entrada en vigor
+El Reglamento entrará en vigor en el curso académico siguiente al de su publicación en el Diario Oficial de Castilla-
+La Mancha, sin perjuicio de las medidas transitorias de adaptación técnica.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44355
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+ANEXO I. DECLARACIÓN DE AUTORÍA, ORIGINALIDAD Y USO RESPONSABLE
+DE INTELIGENCIA ARTIFICIAL
+Nombre y apellidos:
+Documento identificativo:
+Tipo TFE: TFG TFM
+Titulación:
+Título del TFE:
+Curso académico:
+DECLARO BAJO MI RESPONSABILIDAD:
+1. Que soy la única persona autora del trabajo y que la aportación sometida a evaluación ha sido elaborada
+de forma personal, sin perjuicio de la tutela, colaboración y recursos declarados.
+2. Que todas las fuentes, datos, imágenes, códigos, materiales y contribuciones de terceros han sido
+identificados, citados o autorizados conforme a las normas académicas y jurídicas aplicables.
+3. Que este trabajo es inédito y original, y no ha sido presentado previamente en otra convocatoria o
+institución salvo mención expresa.
+4. Que he respetado las obligaciones de confidencialidad, protección de datos, propiedad intelectual e
+industrial y ética de la investigación.
+5. Que asumo la responsabilidad de verificar la exactitud, coherencia y licitud del contenido del TFE.
+6. Que, en caso de haber empleado herramientas de Inteligencia Artificial generativa (IAg), estas se han
+utilizado únicamente como apoyo complementario, no para generar contenido principal ni sustituir el
+análisis, argumentación y pensamiento crítico propios, y que dicho uso se detalla en el Anexo II adjunto.
+7. Que el uso de IAg ha respetado los principios de transparencia, control humano, legalidad y citación
+adecuada.
+8. Que soy consciente de que la autoría y responsabilidad académica recaen exclusivamente sobre mí,
+incluyendo la verificación de toda información generada por herramientas de IA.
+9. Que, en caso de haber utilizado herramientas de IAg, adjunto el Anexo II “Declaración de Uso de Inteligencia
+Artificial Generativa” debidamente cumplimentado. En caso de NO haber utilizado IAg, lo hago constar en
+el Anexo II.
+Soy consciente de que la declaración fraudulenta o el incumplimiento de esta declaración puede
+constituir falta muy grave según la Ley 3/2022 de Convivencia Universitaria (Art. 11.g), con sanciones que
+pueden incluir la anulación del trabajo y expulsión temporal de la universidad de hasta tres años.
+En _________________________, a ____ de _____________ de 20__
+Firma:
+Referencia legal: Conforme al artículo 11 de la Ley de la Ciencia, la Tecnología y la Innovación (ver
+BOE: https://www.boe.es/buscar/doc.php?id=BOE-A-2022-2978).
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44356
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+ANEXO II. DECLARACIÓN DE USO DE INTELIGENCIA ARTIFICIAL
+GENERATIVA
+Identificación inicial
+Autor/a: ______________________________________________
+Título del trabajo: ______________________________________________
+Tipo: TFG TFM
+☐ ☐
+Herramienta(s) utilizadas (nombre y versión):
+______________________________________________
+Periodo de uso (fechas aproximadas):
+______________________________________________
+Declaración inicial
+NO he utilizado ninguna herramienta de IA generativa en este trabajo
+☐
+(Si marca esta opción, no es necesario cumplimentar el resto del anexo)
+SÍ he utilizado herramientas de IA generativa
+☐
+(Complete todas las secciones siguientes)
+Finalidad del uso de IA
+Marca lo que corresponda e incluye una breve descripción:
+Generación de ideas iniciales y estructuras preliminares (brainstorming, esquemas)
+☐
+Redacción de borradores de texto (especificar alcance aproximado: %)
+☐
+Revisión lingüística y estilística (corrección gramatical, mejora de estilo)
+☐☐
+Programación y depuración de código
+☐☐
+Búsqueda de información / definiciones / ejemplos
+☐☐
+Búsqueda y síntesis de bibliografía
+☐☐
+Traducción de textos propios
+☐☐
+Representación gráfica o creación de esquemas/imágenes
+☐☐
+Procesos de análisis y tratamiento de datos
+☐☐
+Inspiración creativa (lluvia de ideas, enfoques alternativos)
+☐☐
+Otros (especificar): ___________________________________________
+☐☐
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44357
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+Descripción detallada del uso:
+______________________________________________
+______________________________________________
+______________________________________________
+⚠⚠IMPORTANTE: Usos NO permitidos
+La generación automática de contenido principal (introducción completa, desarrollo argumentativo,
+análisis de resultados, conclusiones) sin intervención intelectual significativa NO se considera uso
+aceptable y constituye fraude académico.
+Ejemplos de uso NO permitido: - Solicitar a la IA que redacte secciones completas del trabajo - Copiar
+directamente respuestas de IA sin verificación ni aportación propia - Usar IA para generar datos
+experimentales, resultados o citas bibliográficas ficticias - Cualquier uso no declarado,
+independientemente de su naturaleza.
+Registro de interacciones con IA
+Instrucciones: Se recomienda cumplimentar una fila por cada tipo de uso significativo. No es necesario
+registrar cada consulta puntual, pero sí aquellas interacciones que generaron contenido incorporado al
+trabajo o influyeron sustancialmente en su desarrollo.
+Mínimo recomendado: 1 entrada por sección/capítulo donde se usó IA.
+Herramienta y Prompt o Resultado Validación/Corrección Uso en el
+versión instrucción obtenido realizada trabajo
+(resumen) (resumen) (sección)
+Ejemplo: “Explícame el Explicación Revisé la definición en Introducción,
+ChatGPT concepto de con ejemplo bibliografía académica sección 2.1
+aprendizaje básico de (Russell & Norvig, 2020),
+supervisado clasificación adapté la redacción y añadí
+con un ejemplo ejemplo específico de mi
+sencillo” caso de estudio
+(Añadir tantas filas como sean necesarias)
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44358
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+Cumplimiento ético y legal
+1.¿Se han introducido datos sensibles o personales en la IA?
+No
+☐
+Sí, con autorización expresa (explicar):
+☐
+______________________________________________
+2.¿Se han introducido materiales protegidos por derechos de autor?
+No
+☐
+Sí, con permiso o licencia adecuada (explicar):
+☐
+______________________________________________
+3.¿Se han respetado los términos de uso de las herramientas empleadas?
+Sí
+☐
+No (justificar):
+☐
+______________________________________________
+4. ¿Se ha verificado la exactitud de toda la información generada por IA consultando fuentes
+académicas primarias?
+Sí, toda la información fue contrastada con fuentes académicas
+☐
+Parcialmente (explicar qué no se verificó y por qué):
+☐
+______________________________________________
+No aplica (la IA no generó información fáctica)
+☐
+Reflexión crítica sobre la utilidad del uso de IA
+Fortalezas del uso de IA en este trabajo:
+______________________________________________
+______________________________________________
+______________________________________________
+Debilidades y limitaciones encontradas:
+______________________________________________
+______________________________________________
+______________________________________________
+Riesgos o sesgos detectados y cómo se mitigaron:
+______________________________________________
+______________________________________________
+______________________________________________
+Valoración final: El uso de IA ha contribuido a ______________________________________________
+__________________________________, pero debe entenderse como apoyo y no como sustitución del
+trabajo académico intelectual propio.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44359
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+Citación en bibliografía
+Las herramientas de IA utilizadas se han citado en la bibliografía del trabajo siguiendo el formato:
+APA 7ª edición
+☐
+ISO 690
+☐
+Vancouver
+☐
+Otro (especificar): _______________
+☐
+Ejemplo de cita incluida en la bibliografía:
+______________________________________________
+______________________________________________
+Ejemplo formato APA 7ª:
+OpenAI. (2024). ChatGPT (versión del 15 de marzo) [Modelo de lenguaje de gran escala].
+https://chat.openai.com
+Fecha de cumplimentación: ____ / ____ / 20____
+Firma del autor/a:
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44360
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+ANEXO III. INFORME DEL TUTOR/A O TUTORES/AS DE VALORACIÓN DEL TFE
+DATOS TITULACIÓN
+Tipo TFE: TFG TFM
+Titulación:
+Curso académico:
+Convocatoria: Ordinaria Extraordinaria Especial Finalización
+DATOS ESTUDIANTE Y TRABAJO FIN DE ESTUDIOS
+Nº documento de identificación:
+Nombre y Apellidos:
+Correo electrónico:
+Título del TFE (español):
+Título del TFE (inglés):
+Los/as tutores/as abajo firmantes, INFORMAN que este Trabajo Fin de Estudios merece la siguiente
+valoración:
+VALORACIÓN DEL TRABAJO FIN DE ESTUDIOS
+DEFICIENTE REGULAR BIEN MUY BIEN EXCELENTE
+Originalidad
+Objetivos/Competencias
+Metodología
+Resultados
+Memoria y Presentación
+OBSERVACIONES Y COMENTARIOS
+En_______________________, ______de________________de 20__
+TUTOR/A 1 TUTOR/A 2
+Fdo. __________________________________ Fdo. __________________________________
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44361
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+ANEXO IV. ACTA DE CALIFICACIÓN DEL TRABAJO FIN DE ESTUDIOS
+DATOS TITULACIÓN
+Tipo TFE: TFG TFM
+Titulación:
+Curso académico:
+Convocatoria: Ordinaria Extraordinaria Especial Finalización
+TUTORES/AS
+Nombre y Apellidos Institución
+MIEMBROS TRIBUNAL
+Nombre y Apellidos Cargo (Presidente/a, Secretario/a o Vocal)
+Reunido el Tribunal de Evaluación con fecha ____ de __________ de 20__ se declara abierta la sesión pública, el
+Secretario/a comprueba la identidad de los participantes (estudiante y miembros del tribunal) y
+ACUERDA otorgar al alumno la CALIFICACIÓN GLOBAL de ___________ (__)
+Justificación en el caso de calificación global suspensa: ___________________________________________
+Justificación matrícula de honor: _____________________________________________________________
+Justificación premio: _______________________________________________________________________
+Presidente/a Secretario/a Vocal
+Fdo. Fdo. Fdo.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44362
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+ANEXO V. CERTIFICADO DE APTITUD DEL TFE
+DATOS TITULACIÓN
+Tipo TFE: TFG TFM
+Titulación:
+Curso académico:
+Convocatoria: Ordinaria Extraordinaria Especial Finalización
+DATOS ESTUDIANTE Y TRABAJO FIN DE ESTUDIOS
+Nº documento de identificación:
+Nombre y Apellidos:
+Correo electrónico:
+Título del trabajo de fin de estudios (español):
+Título del trabajo de fin de estudios (inglés):
+TUTORES/AS
+Nombre y Apellidos Institución
+MIEMBROS TRIBUNAL
+Cargo Nombre y Apellidos Documento de identificación
+Presidente/a
+Secretario/a
+Vocal
+Reunido en la sala ______________________ del Centro ____________________ el Tribunal de Evaluación
+con fecha __________de ______________de 20_____.
+ACUERDA considerar el Trabajo Fin de Máster del/la estudiante D./Dª. _____________________________
+APTO NO APTO
+Presidente/a Secretario/a Vocal
+Fdo. Fdo. Fdo.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44363
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+ANEXO VI. ACTA DE VALORACIÓN INDIVIDUAL DE LOS MIEMBROS DEL
+TRIBUNAL DEL TRABAJO FIN DE ESTUDIOS
+DATOS TITULACIÓN
+Tipo TFE: TFG TFM
+Titulación:
+Curso académico:
+Convocatoria: Ordinaria Extraordinaria Especial Finalización
+DATOS ESTUDIANTE Y TRABAJO FIN DE ESTUDIO
+Nº documento de identificación:
+Nombre y Apellidos:
+Correo electrónico:
+Título del trabajo de fin de estudios (español):
+Título del trabajo de fin de estudios (inglés):
+TUTORES
+Nombre y Apellidos Institución
+MIEMBRO DEL TRIBUNAL
+DNI Nombre y Apellidos Cargo (Presidente/a, Secretario/a o Vocal)
+Reunido el Tribunal de Evaluación con fecha __________de ______________de 20_____
+ACUERDA otorgar al alumno la CALIFICACIÓN INDIVIDUAL de ________________________
+Indicar si se propone la concesión de la mención “Matrícula de Honor”
+PROFESOR/A ENCARGADO/A DE LA EVALUACIÓN
+Fdo. _________________________________
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44364
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+ANEXO VII. MODELO INSTITUCIONAL DE RÚBRICA PARA LA EVALUACIÓN DE
+LOS TRABAJOS FIN DE ESTUDIOS POR LOS MIEMBROS DEL TRIBUNAL
+1.Objeto y ámbito de aplicación
+La presente rúbrica constituye un instrumento institucional de referencia para la evaluación
+de los Trabajos Fin de Estudios de las titulaciones oficiales de Grado y Máster Universitario
+de la Universidad de Castilla-La Mancha.
+Su finalidad es facilitar la aplicación de los criterios generales de evaluación establecidos
+en el Reglamento mediante la definición de indicadores, ponderaciones, niveles de
+desempeño y descriptores comunes, sin perjuicio de las adaptaciones que puedan
+establecerse atendiendo a las características de cada titulación.
+2.Dimensiones de evaluación y ponderaciones
+Ponderación mínima
+establecida en el artículo Ponderación del
+Dimensión de evaluación
+18.4, cuando resulte modelo institucional
+aplicable
+A. Contenido técnico, científico, profesional,
+25 % 40 %
+artístico o académico
+B. Calidad de la memoria, expresión escrita y
+10 % 10 %
+presentación gráfica o editorial
+C.Exposición y defensa ante el tribunal 40 % 40 %
+D.Originalidad, innovación, interés y aportación
+10 % 10 %
+personal
+TOTAL 85 % 100 %
+3.Criterios de evaluación y niveles de desempeño
+A.Contenido técnico, científico, profesional, artístico o académico (40 %)
+Criterio de
+Peso Excelente Adecuado Mejorable Insuficiente
+evaluación
+Contextualiza y No contextualiza
+Contextualiza y justifica Presenta una
+justifica ni justifica
+rigurosamente el trabajo, contextualización
+A.1. Planteamiento, adecuadamente adecuadamente
+estableciendo objetivos ojustificación
+justificación y 10% el trabajo y el trabajo o no
+precisos, pertinentes y limitada, u
+objetivos establece define
+coherentes con su objetivos poco
+objetivos claros y suficientemente
+naturaleza y alcance. precisos.
+pertinentes. sus objetivos.
+No demuestra
+Integra y aplica de forma Integra y aplica Presenta una
+una integración o
+rigurosa, crítica y coherente adecuadamente integración o
+aplicación
+los conocimientos, los conocimientos aplicación parcial
+A.2. Fundamentación suficiente de los
+10% antecedentes y fuentes y fundamentos de los
+del trabajo conocimientos
+relevantes para el trabajo, necesarios para conocimientos,
+necesarios para
+conforme al nivel desarrollar el con carencias
+desarrollar el
+académico del título. trabajo. relevantes.
+trabajo.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44365
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+Selecciona, justifica y Selecciona y
+Los
+aplica con rigor los aplica Presenta
+procedimientos
+enfoques, métodos, adecuadamente limitaciones en la
+empleados son
+A.3. Enfoque procedimientos o los métodos, selección,
+inadecuados o no
+metodológico y 10% estrategias pertinentes, procedimientos o justificación o
+permiten
+procedimientos considerando los requisitos estrategias aplicación de los
+desarrollar
+éticos, profesionales y necesarios para procedimientos
+suficientemente el
+normativos cuando alcanzar los empleados.
+trabajo.
+proceda. objetivos.
+Desarrolla el trabajo con
+Desarrolla
+rigor y coherencia, analiza Presenta un
+adecuadamente Presenta un
+críticamente sus resultados desarrollo
+el trabajo, analiza desarrollo parcial,
+o aportaciones, emite insuficiente,
+A.4. Desarrollo, sus resultados o un análisis
+juicios fundamentados y carece de análisis
+análisis y 10% aportaciones y limitado o
+formula conclusiones relevante o
+conclusiones establece conclusiones
+justificadas, considerando formula
+conclusiones insuficientemente
+sus limitaciones e conclusiones sin
+coherentes con fundamentadas.
+implicaciones cuando fundamento.
+los objetivos.
+proceda.
+B.Calidad de la memoria, expresión escrita y presentación gráfica o editorial (10 %)
+Criterio de
+Peso Excelente Adecuado Mejorable Insuficiente
+evaluación
+Presenta un
+Presenta un documento Presenta
+documento Presenta
+bien estructurado, deficiencias
+comprensible, deficiencias
+coherente, claro y preciso, relevantes en la
+correctamente formales que
+B.1. Calidad formal con rigor terminológico, estructura,
+estructurado y dificultan
+y documental del 10 % adecuada utilización de redacción,
+ajustado a los significativamente
+trabajo fuentes y referencias y presentación o
+requisitos la comprensión o
+cumplimiento de las utilización de
+formales y valoración del
+convenciones académicas fuentes y
+académicos trabajo.
+y disciplinares. referencias.
+aplicables.
+C.Exposición y defensa ante el tribunal (40 %)
+Criterio de
+Peso Excelente Adecuado Mejorable Insuficiente
+evaluación
+Expone de forma
+estructurada y
+sintética los
+Realiza una exposición
+elementos La exposición no
+organizada y
+esenciales del Presenta permite
+comprensible,
+C.1. Organización y trabajo, dificultades de comprender
+seleccionando
+capacidad de 10% estableciendo organización, adecuadamente
+adecuadamente los
+síntesis relaciones síntesis o gestión los aspectos
+aspectos relevantes y
+coherentes entre sus del tiempo. esenciales del
+gestionando el tiempo
+objetivos, desarrollo trabajo.
+disponible.
+y aportaciones y
+ajustándose al
+tiempo establecido.
+Comunica Comunica los Presenta La comunicación
+conocimientos, contenidos y dificultades de dificulta
+C.2. Competencia
+10 % ideas, resultados y aportaciones del claridad, precisión significativamente
+comunicativa
+conclusiones de trabajo de manera o adecuación del la comprensión
+forma clara, precisa lenguaje empleado. del trabajo
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44366
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+y eficaz, utilizando comprensible y con un
+un lenguaje lenguaje adecuado.
+adecuado al
+contexto académico
+y los recursos de
+apoyo pertinentes,
+cuando proceda.
+Demuestra un
+dominio sólido y
+profundo del trabajo
+y de los
+Demuestra un Demuestra un No demuestra un
+conocimientos y
+conocimiento conocimiento dominio
+habilidades que lo
+C.3. Dominio del adecuado del trabajo y parcial del trabajo o suficiente del
+10 % sustentan,
+contenido de los fundamentos dificultades para trabajo o de los
+estableciendo
+necesarios para su explicar sus conocimientos
+relaciones
+desarrollo. fundamentos. que lo sustentan.
+pertinentes y
+evidenciando el nivel
+académico
+correspondiente.
+Responde de forma
+pertinente, rigurosa y
+fundamentada,
+No responde
+justificando las Responde
+Ofrece respuestas adecuadamente a
+decisiones adecuadamente a las
+C.4. Capacidad de parciales, las cuestiones
+adoptadas, cuestiones planteadas
+respuesta y 10 % imprecisas o planteadas o
+valorando y justifica las
+argumentación insuficientemente carece de
+alternativas y principales decisiones
+argumentadas. argumentación
+mostrando adoptadas.
+suficiente.
+capacidad de
+reflexión y juicio
+crítico.
+D.Originalidad, innovación, interés y aportación personal (10 %)
+Criterio de
+Peso Excelente Adecuado Mejorable Insuficiente
+evaluación
+Evidencia una
+aportación personal
+relevante y
+Evidencia una No evidencia una
+claramente
+Evidencia una aportación aportación
+identificable,
+aportación personal y personal limitada o personal
+D.1. Originalidad, mostrando
+un grado de autonomía escasamente suficiente en
+interés y aportación 10 % autonomía
+adecuados a la desarrollada, con relación con los
+personal intelectual, iniciativa
+naturaleza y nivel insuficiente objetivos y el nivel
+y criterio propio, así
+académico del trabajo. manifestación de académico
+como elementos de
+criterio propio. exigido.
+originalidad o
+innovación cuando
+sean pertinentes.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44367
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+4.Escala de valoración
+Cada criterio se valorará mediante cuatro niveles de desempeño. La puntuación se
+determinará dentro del intervalo correspondiente, en función del grado de cumplimiento
+del descriptor.
+Nivel de desempeño Porcentaje de la puntuación máxima del criterio
+Excelente Del 85 % al 100 %
+Adecuado Del 50 % a menos del 84 %
+Mejorable Del 25 % a menos del 49 %
+Insuficiente Del 0 % a menos del 24 %
+La puntuación máxima de cada criterio se obtendrá aplicando su ponderación sobre una
+escala de 0 a 10.
+La suma de las puntuaciones obtenidas en los distintos criterios dará lugar a una valoración
+con una puntuación comprendida entre 0 y 10.
+5.Resumen de la valoración
+Puntuación
+Dimensión Ponderación
+máxima
+A. Contenido técnico, científico, profesional, artístico o
+40 % 4,00
+académico
+B. Calidad de la memoria, expresión escrita y presentación
+10 % 1,00
+gráfica o editorial
+C.Exposición y defensa ante el tribunal 40 % 4,00
+D.Originalidad, innovación, interés y aportación personal 10 % 1,00
+TOTAL 100 % 10,00
+Observaciones y justificación de la valoración:
+....................................................................................................................
+....................................................................................................................
+6.Directrices generales de aplicación
+1. La rúbrica constituye un instrumento institucional de referencia para la evaluación
+de los Trabajos Fin de Estudios de las titulaciones oficiales de Grado y Máster
+Universitario.
+2. Los criterios y descriptores de evaluación se interpretarán atendiendo a la
+naturaleza y modalidad del TFE, al ámbito disciplinar y a los conocimientos,
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44368
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+habilidades o destrezas y competencias correspondientes a los resultados de
+aprendizaje previstos en la memoria verificada de la titulación.
+3. Las comisiones competentes garantizarán la correspondencia entre los criterios de
+evaluación de la rúbrica aplicable, los resultados de aprendizaje previstos para el
+TFE, los sistemas de evaluación establecidos en la memoria verificada del título y la
+correspondiente guía docente.
+4. La evaluación tendrá en cuenta, cuando proceda, las consideraciones éticas,
+sociales, profesionales, medioambientales y normativas relacionadas con la
+naturaleza del trabajo y su ámbito de aplicación.
+5. La evaluación se fundamentará en evidencias observables en el trabajo presentado
+y durante su exposición y defensa, teniendo en cuenta, cuando proceda, el informe
+emitido por las personas responsables de la tutorización, sin perjuicio de las
+competencias de evaluación y calificación atribuidas exclusivamente al tribunal.
+6. Los criterios de evaluación, sus ponderaciones y los niveles de desempeño deberán
+ser conocidos por el estudiantado con carácter previo al desarrollo del TFE.
+7. La aplicación de la rúbrica respetará los principios de igualdad, accesibilidad y no
+discriminación, así como los ajustes razonables que se hayan establecido.
+8. La valoración obtenida mediante la rúbrica constituirá un instrumento de apoyo a la
+evaluación y no sustituirá la deliberación del tribunal ni los procedimientos de
+determinación de la calificación final establecidos en el Reglamento.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44369
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+ANEXO VIII. LICENCIA DE CESIÓN DE DERECHOS DE PUBLICACIÓN EN ABIERTO
+D./Dª: DNI/NIE/Pasaporte:
+Domicilio:
+Población: Provincia:
+Teléfono de contacto: Correo electrónico:
+Título del TFE:
+DECLARA:
+1. Que es titular de los derechos de propiedad intelectual del TFE.
+2. Que cuenta con el consentimiento del resto de los autores para la presente cesión,
+en el supuesto de ser cotitular de los derechos de propiedad del citado TFE.
+3. Que cuenta con la autorización del resto de los titulares de derechos para la presente
+cesión o la reserva de los mismos para ella, en el supuesto de haber cedido a terceros
+los derechos de explotación del citado TFE.
+4. Que CEDE a la Universidad de Castilla-La Mancha los derechos de comunicación
+pública, reproducción, distribución, transformación y puesta a disposición
+electrónica del citado TFE, de forma gratuita y no exclusiva, por el máximo plazo legal
+y con ámbito universal, para su difusión en general y, en particular, a través del
+Repositorio Universitario Institucional de Recursos Abiertos (RUIdeRA).
+5. La presente cesión permitirá al Repositorio Universitario Institucional de Recursos
+Abiertos:
+- La comunicación pública del TFE a través de Internet, libre y gratuitamente.
+- La reproducción del TFE en soporte digital y su incorporación a una base de
+datos electrónica, incluyendo el derecho de reproducción y almacenamiento
+en servidores con fines de preservación y seguridad.
+- La distribución de copias digitales del TFE en soporte digital a los usuarios.
+- La transformación del TFE para adaptarla a los formatos electrónicos y a los
+fines de difusión y uso a través de Internet, incluida la incorporación de
+metadatos y cualesquier otros sistemas de preservación, seguridad y
+protección.
+6. Que la cesión se realiza con las siguientes condiciones:
+- La titularidad del TFE y la responsabilidad exclusiva sobre su contenido,
+incluida la de su revisión, corresponden al autor.
+- El autor podrá comunicar y difundir el TFE, en cualquier versión y a través de
+cualquier medio por tratarse ésta de una cesión no exclusiva.
+- El autor podrá solicitar la retirada del TFE del Repositorio Universitario
+Institucional de Recursos Abiertos por motivos justificados.
+- El autor garantiza que la presente cesión no afecta a ningún derecho de
+terceros, de propiedad intelectual, industrial o cualquier otro.
+- El autor garantiza que el contenido del TFE no afecta al derecho al honor, a la
+intimidad personal y familiar y a la propia imagen de terceros.
+- El autor asume la responsabilidad en el caso de que la Universidad de Castilla-
+La Mancha fuera condenada por la infracción de cualesquier derechos
+derivados del TFE, objeto de la cesión.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44370
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+- El autor, como garante de la autoría del TFE, asume toda reclamación o
+responsabilidad, incluyendo las indemnizaciones por daños, que pudieran
+ejercitarse contra la Universidad de Castilla-La Mancha por terceros que vieran
+perjudicados sus derechos e intereses a causa de la cesión.
+- El autor será notificado de las reclamaciones de terceras personas en relación
+con el TFE, objeto de la cesión y los derechos de la propiedad derivados de ella.
+- La Universidad de Castilla-La Mancha pondrá el TFE a disposición de los
+usuarios con fines de estudio, investigación, o cualquier otro fin lícito, en los
+supuestos y condiciones establecidas en la legislación aplicable.
+- La Universidad de Castilla-La Mancha informará a los usuarios sobre los usos
+permitidos del TFE sin asumir responsabilidad alguna por el uso que hagan no
+conforme a lo establecido por la legislación vigente.
+- La Universidad de Castilla-La Mancha podrá retirar el TFE del Repositorio
+Universitario Institucional de Recursos Abiertos por motivos justificados, o en
+el supuesto de reclamaciones de terceros, notificándolo previamente al autor.
+- La Universidad de Castilla-La Mancha no estará obligada a ejercitar acciones
+legales en nombre del autor del TFE en el supuesto de infracciones sobre
+derechos de propiedad intelectual derivados del depósito y archivo de las
+mismas.
+En a de de 202
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44371
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+ANEXO IX. CESIÓN DE DERECHOS SOBRE EL TFE CON EMPRESA, ENTIDAD U
+ORGANISMO
+En ______________, a _____ de __________ de 20____
+REUNIDOS
+DE UNA PARTE, D/Dª. ______________________________________, mayor de edad, con D.N.I. ______________,
+estudiante de la Universidad de Castilla- La Mancha (UCLM), en adelante EL/LA ESTUDIANTE.
+DE OTRA PARTE, D./Dª. ________________________________________________, mayor de edad, con D.N.I.
+_______________, profesor/a de la Escuela/Facultad _____________________________________________ de la
+UCLM, en adelante EL/LA TUTOR/A ACADÉMICO/A, D./Dª.
+_________________________________________________, mayor de edad, con D.N.I. ________________, cargo
+y empresa, entidad u organismo, en adelante EL/la CO-TUTOR/A ACADÉMICO/A, D./Dª.
+_________________________________________________, mayor de edad, con D.N.I. ________________,
+representante legal de empresa, en adelante LA EMPRESA, LA ENTIDAD U ORGANISMO.
+Todos ellos reconociéndose mutuamente capacidad suficiente para la celebración del presente contrato,
+EXPONEN
+PRIMERO: El objeto del presente acuerdo es la determinación de la propiedad intelectual del Trabajo Fin de Estudios
+(TFE) titulado "_____________________________________________________", y del resultado de la integración
+de dicho TFE con las herramientas usadas por LA EMPRESA, como establece el compromiso de confidencialidad que
+EL/LA ESTUDIANTE contraerá con LA EMPRESA.
+SEGUNDO: Los derechos de explotación y propiedad industrial de los productos resultantes del TFE integrado con
+las herramientas y entornos de LA EMPRESA pertenecerá única y exclusivamente a LAEMPRESA, no pudiendo EL/LA
+ESTUDIANTE utilizarlas sin el consentimiento expreso de la empresa.
+Respetándose siempre la autoría del TFE exclusiva del ESTUDIANTE, la propiedad intelectual del TFE, será compartida
+en los términos y con las condiciones que se establecen en la legislación vigente sobre la materia entre EL/LA
+ESTUDIANTE, EL/LA TUTOR/A ACADÉMICO/A y EL/LA CO-TUTOR/A ACADÉMICO/A.
+TERCERO: añadir más clausulas si fuera necesario.
+Y en prueba de cuando antecede, todas las partes suscriben este acuerdo, en _____ ejemplares y a un solo efecto,
+en el lugar y fecha señalados en el encabezamiento.
+EMPRESA
+ESTUDIANTES (Cedente) TUTOR/A 1 TUTOR/A 2
+(representante)
+Fdo. Fdo. Fdo. Fdo.
+Las partes se comprometen a cumplir la normativa vigente en materia de protección de datos personales, en
+particular el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016 (RGPD), y la
+Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
+En el caso de que, como consecuencia de la realización del Trabajo Fin de Estudios, el/la estudiante tenga acceso a
+datos personales responsabilidad de la empresa, entidad, organismo o grupo de investigación, se obliga a utilizarlos
+exclusivamente para el desarrollo de las actividades vinculadas al TFE, manteniendo el deber de confidencialidad y
+secreto respecto de los mismos, incluso una vez finalizada su participación en el proyecto.
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44372
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+El acceso a dichos datos no supondrá en ningún caso la adquisición de facultades de disposición sobre los mismos ni
+su utilización para fines distintos de los previstos en este acuerdo. Las partes adoptarán las medidas técnicas y
+organizativas necesarias para garantizar la seguridad y confidencialidad de la información tratada.
+En a de de 202
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44373
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+ANEXO X. CESIÓN DE DERECHOS SOBRE EL TFE GRUPO DE INVESTIGACIÓN
+En ______________, a _____ de __________ de 20____
+REUNIDOS
+DE UNA PARTE, D/Dª. ______________________________________, mayor de edad, con D.N.I. ______________,
+estudiante de la Universidad de Castilla- La Mancha (UCLM), en adelante EL/LA ESTUDIANTE.
+DE OTRA PARTE, D./Dª. ____________________________________, mayor de edad, con D.N.I. _____________,
+profesor/a de la Escuela/Facultad _____________________________ de la UCLM, en adelante EL/LA TUTOR/A
+ACADÉMICO/A,� D./Dª. ______________________________________, mayor de edad, con D.N.I. _____________,
+profesor/a de la Escuela/Facultad _____________________________________________ de la UCLM, en adelante
+EL/LA COTUTOR/A ACADÉMICO/A, D./Dª. ______________________________________, mayor de edad, con D.N.I.
+________________, director del grupo de investigación, en adelante GRUPO DE INVESTIGACIÓN.
+Todos ellos reconociéndose mutuamente capacidad suficiente para la celebración del presente contrato,
+EXPONEN
+PRIMERO: El objeto del presente acuerdo es la determinación de la propiedad intelectual del Trabajo Fin de Estudios
+(TFE) titulado "________________________________________________________", y del resultado de la
+integración de dicho TFE con las herramientas y recursos usados por el GRUPO DE INVESTIGACIÓN, como establece
+el compromiso de confidencialidad que EL/LA ESTUDIANTE contraerá con el GRUPO DEINVESTIGACIÓN.
+SEGUNDO: Los derechos de explotación y propiedad industrial de los productos resultantes del TFE integrado con
+las herramientas y entornos del GRUPO DE INVESTIGACIÓN pertenecerá única y exclusivamente al GRUPO DE
+INVESTIGACIÓN, no pudiendo EL/LA ESTUDIANTE utilizarlas sin el consentimiento expreso del grupo. Respetándose
+siempre la autoría del TFE exclusiva del ESTUDIANTE, la propiedad intelectual del TFE será compartida en los
+términos y con las condiciones que se establecen en la legislación vigente sobre la materia entre EL/LA ESTUDIANTE,
+EL/LA TUTOR/A ACADÉMICO/A y EL/LA CO-TUTOR/A ACADÉMICO/A .
+TERCERO: añadir más clausulas si fuera necesario.
+Y en prueba de cuando antecede, todas las partes suscriben el contrato, en _____ ejemplares y a un solo efecto, en
+el lugar y fecha señalados en el encabezamiento.
+GRUPO DE
+ESTUDIANTES (Cedente) TUTOR/A 1 TUTOR/A 2
+INVESTIGACIÓN
+Fdo. Fdo. Fdo. Fdo.
+Las partes se comprometen a cumplir la normativa vigente en materia de protección de datos personales, en
+particular el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016 (RGPD), y la
+Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
+En el caso de que, como consecuencia de la realización del Trabajo Fin de Estudios, el/la estudiante tenga acceso a
+datos personales responsabilidad de la empresa, entidad, organismo o grupo de investigación, se obliga a utilizarlos
+
+AÑO XLV Núm. 246 24 de diciembre de 2026 44374
+UNIVERSIDAD DE CASTILLA-LA MANCHA | TRABAJOS FIN DE ESTUDIOS
+exclusivamente para el desarrollo de las actividades vinculadas al TFE, manteniendo el deber de confidencialidad y
+secreto respecto de los mismos, incluso una vez finalizada su participación en el proyecto.
+El acceso a dichos datos no supondrá en ningún caso la adquisición de facultades de disposición sobre los mismos ni
+su utilización para fines distintos de los previstos en este acuerdo. Las partes adoptarán las medidas técnicas y
+organizativas necesarias para garantizar la seguridad y confidencialidad de la información tratada.
+En a de de 202

@@ -1,0 +1,1549 @@
+Boletín Oficial de Canarias núm. 258 48528 Jueves 24 de diciembre de 2026
+III. Otras Resoluciones
+Consejería de Transición Ecológica y Energía
+4556 Dirección General de Calidad Ambiental.- Resolución de 8 de junio de 2026, por la
+que se formula el Informe de Impacto Ambiental del Proyecto denominado “PFV Y
+ST FV Yagabo Solar 5,34 MW”, promovido por Desarrollos Renovables FV Lanza,
+S.L., en los términos municipales de Arrecife y San Bartolomé, Lanzarote.- Expte.
+45/2025-0828114811.
+ANTECEDENTES
+Primero.- Con fecha 13 de diciembre de 2024, la entidad Desarrollos Renovables FV
+Lanza, S.L., en calidad de promotora, presenta ante la Dirección General de Energía (en
+adelante, DGE), como órgano sustantivo, solicitud de inicio del procedimiento de evaluación de
+impacto ambiental simplificada del proyecto denominado “PFV Yagabo Solar de 5,34 MWp
+e infraestructuras de evacuación”, en los términos municipales de Arrecife y San Bartolomé,
+isla de Lanzarote.
+Segundo.- Con fecha 8 de agosto de 2025 (CTEE/9162), la DGE remite a la entonces
+Dirección General de Transición Ecológica y Lucha contra el Cambio Climático, actual
+Dirección General de Calidad Ambiental (en adelante, DGCA), la solicitud formal de
+tramitación del procedimiento de evaluación de impacto ambiental simplificada, acompañada,
+entre otra, de la siguiente documentación técnica y ambiental:
+• «Proyecto técnico administrativo subestación transformadora 30/66 kV ST PFV
+Yagabo Solar y línea eléctrica subterránea de 66 kV de entrada y salida a ST Yagabo desde
+los empalmes a realizar en línea existente “ST Consorcio del Agua-SET Callejones”», de
+marzo de 2024, promovido por DESARROLLOS RENOVABLES FV LANZA, S.L., elaborado
+por Consulting de Servicios Eléctricos y Telecomunicaciones, S.L. y redactado por
+D. David Almonacid Arnero, ingeniero industrial, colegiado n.º 4211 del COIIV.
+• “Modificado al Proyecto de Ejecución Planta Fotovoltaica PFV Yagabo Solar 5,34
+MWp”, de octubre de 2024, promovido por DESARROLLOS RENOVABLES FV LANZA,
+S.L., elaborado por Sisener Ingenieros, S.L., y redactado y firmado por D. Javier Sanz
+Osorio, ingeniero técnico industrial, colegiado n.º 6134 del COGITIAR.
+• Documento Ambiental (en adelante, DA) denominado “Documento Inicial para Actividades
+del Anexo II. Planta Fotovoltaica PFV Yagabo Solar de 5,34 MWp e infraestructuras de
+evacuación”, de diciembre de 2024, elaborado por Ideas Medioambientales, S.L., y firmado
+por D. Joaquín Ortega Cifuentes, ingeniero de montes, colegiado n.º 7180 del COTIF.
+Tercero.- De conformidad con lo previsto en el artículo 46 de la Ley 21/2013, con
+fecha 13 de octubre de 2025 se llevó a cabo el trámite de consultas a las Administraciones
+públicas afectadas y a las personas interesadas, concediéndose un plazo de veinte (20) días
+hábiles para la emisión de las consideraciones que estimasen oportunas en relación con el
+proyecto.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48529 Jueves 24 de diciembre de 2026
+Cuarto.- Con fecha 21 de enero de 2026, el promotor presenta, mediante Registro
+General (n.º 126027), solicitud para que le sean remitidos los informes recibidos dentro del
+trámite de consultas en el procedimiento de evaluación de impacto ambiental simplificado
+del proyecto “FV Yagabo Solar”.
+Quinto.- Con fecha de 18 de febrero de 2026, el Servicio de Impacto Ambiental le
+remite al promotor los informes recibidos hasta la fecha en el trámite de consultas, así
+como la “Resolución de la Dirección General de Espacios Naturales y Biodiversidad por
+la que se aprueba el Documento de Avance del Plan de Recuperación de la Hubara Canaria
+(Chlamydotis undulata fuertaventurae), y se somete al trámite de información pública y
+audiencia, consulta institucional e informe del Patronato Insular de Espacios Naturales
+Protegidos”, que incluye, como anexo, el “Avance del Plan de Recuperación de la Hubara
+Canaria (Chlamydotis undulata fuertaventurae)”.
+Sexto.- Con fecha de 27 de marzo de 2026, el promotor presenta escritos en los que
+se responde a diferentes informes recibidos en el trámite de consultas; en concreto, al Servicio
+Técnico de Ordenación de Suelo Rústico y Espacios Naturales de la Dirección General
+de Ordenación del Territorio y Cohesión Territorial, al Servicio de Cambio Climático e
+Información Ambiental de la Viceconsejería de Transición Ecológica, Lucha contra el
+Cambio Climático y Energía, así como al documento de Avance del Plan de Recuperación
+de la Hubara Canaria.
+A los escritos remitidos como alegaciones se adjunta la siguiente documentación,
+con fecha de marzo de 2026, elaborados por Ideas Medioambientales, S.L., aprobados y
+firmados por D. Joaquín Ortega Cifuentes, ingeniero de montes, colegiado n.º 7180 del
+COTIF:
+• “Informe Acerca de la Variable del Cambio Climático en el Contexto del Documento
+Ambiental”.
+• “Análisis de compatibilidad con el Plan de Recuperación de la Hubara Canaria”.
+CONSIDERACIONES TÉCNICAS
+Primera.- Objeto y descripción del proyecto.
+El proyecto consiste en la instalación de una planta solar fotovoltaica de 5,34 MWp
+de potencia pico instalada, denominada “PFV Yagabo Solar”, localizada en el término
+municipal de Arrecife, destinada a la generación de energía eléctrica a partir de fuentes
+renovables. El proyecto incluye asimismo las infraestructuras de evacuación necesarias
+para el transporte de la energía generada hasta la red eléctrica.
+La planta fotovoltaica estará compuesta por 8.280 módulos fotovoltaicos de 645 Wp
+de potencia unitaria, instalados sobre estructuras fijas de acero galvanizado hincadas
+directamente al terreno, con una inclinación de 20°. Los módulos se dispondrán en
+configuración 3V10, equivalente a 30 módulos por estructura, ocupando una superficie
+total de 17,67 hectáreas, distribuidas en dos recintos independientes y delimitadas mediante
+un cerramiento perimetral de aproximadamente 2.128 metros.
+Para la evacuación de la energía generada se proyecta una línea eléctrica subterránea de
+media tensión a 30 kV, con una longitud total de 2.525 metros, que conectará el centro de
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48530 Jueves 24 de diciembre de 2026
+transformación (CT) de la planta fotovoltaica con la Subestación Transformadora Yagabo
+Solar 30/66 kV, de nueva construcción. Esta subestación ocupará una superficie aproximada
+de 2.542 m² y se localizará a unos 70 metros al sur de la subestación Callejones 66 kV, en el
+término municipal de San Bartolomé, desde donde se realizará el vertido final de la energía
+a la red de transporte.
+Segunda.- Localización del proyecto.
+La PSF se localiza en el límite noroeste del término municipal de Arrecife, en contacto
+con el municipio de San Bartolomé, aproximadamente a la altura del punto kilométrico 3 de
+la autovía LZ-20, que conecta ambos núcleos urbanos. El acceso al ámbito de actuación se
+realizará a través del vial existente de acceso a la Estación Depuradora de Aguas Residuales
+(EDAR) Arrecife II, situada en las proximidades del emplazamiento.
+El ámbito de implantación corresponde a un antiguo vertedero en desuso, caracterizado
+por la presencia heterogénea de materiales acumulados, entre los que se incluyen residuos
+urbanos, restos orgánicos, residuos de construcción y demolición y distintos materiales
+minerales. La disposición irregular de estos materiales ha generado una morfología
+fuertemente alterada, con acumulaciones dispersas, diferentes plataformas y desniveles
+topográficos que alcanzan diferencias de cota de hasta 40 metros entre los puntos más bajos
+y más elevados del ámbito.
+Estas condiciones han configurado un espacio claramente antropizado y degradado,
+diferenciado del entorno circundante, favoreciendo la aparición de comunidades de flora y
+fauna asociadas a ambientes alterados y zonas de vertido.
+Tercera.- Modalidad de evaluación de impacto ambiental aplicable al proyecto.
+Según se establece en el artículo 7.2.a) de la Ley 21/2013, de 9 de diciembre, de
+evaluación ambiental, serán objeto de una evaluación de impacto ambiental simplificada
+los proyectos comprendidos en el Anexo II.
+Anexo II. Grupo 4. Industria energética.
+b) Construcción de líneas eléctricas (proyectos no incluidos en el Anexo I) con un
+voltaje igual o superior a 15 kV, que tengan una longitud superior a 3 km, incluidas sus
+subestaciones asociadas, así como por debajo de los anteriores umbrales cuando cumplan
+los criterios generales 1 o 2, o no incluyan las medidas preventivas establecidas en el Real
+Decreto 1432/2008, de 29 de agosto, por el que se establecen medidas para la protección
+de la avifauna contra la colisión y la electrocución en líneas eléctricas de alta tensión, o
+discurran a menos de 200 m de población o de 100 m de viviendas aisladas en alguna parte
+de su recorrido, salvo que discurran íntegramente en subterráneo por suelo urbanizado.
+j) Instalaciones para la producción de energía eléctrica a partir de la energía solar no
+incluidas en el anexo l, ni instaladas sobre cubiertas o tejados de edificios, así como, las
+que ocupen una superficie inferior a 5 ha salvo que cumplan los criterios generales 1 o 2.
+Al tratarse de un proyecto con una línea de evacuación de 30 kV y no discurrir
+íntegramente por suelo urbanizado, y con una superficie de ocupación de 17,67 ha, se
+encuentra sometido al procedimiento de evaluación de impacto simplificado.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48531 Jueves 24 de diciembre de 2026
+Cuarta.- Resultado del trámite de consultas a las Administraciones públicas
+afectadas y a las personas interesadas.
+De conformidad con lo previsto en el artículo 46 de la Ley 21/2013, con fecha 13 de
+octubre de 2025 se llevó a cabo el trámite de consultas a las Administraciones públicas
+afectadas y a las personas interesadas, concediéndose un plazo de veinte (20) días hábiles
+para la emisión de las consideraciones que estimasen oportunas en relación con el proyecto.
+Posteriormente, con fecha de 13 de febrero de 2026, se realizaron reiteraciones de
+consulta al Servicio de Biodiversidad, al Cabildo de Lanzarote y a los Ayuntamientos
+de Arrecife y San Bartolomé, al considerarse sus pronunciamientos necesarios para la
+adecuada evaluación ambiental del proyecto, recibiéndose los siguientes informes:
+Respuestas
+Administraciones públicas y entidades consultados
+recibidas
+Gobierno de Canarias.
+Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria
+Viceconsejería de Sector Primario
+Dirección General de Agricultura 13/10/2025
+Dirección General de Ganadería -
+Consejería de Transición Ecológica y Energía
+Viceconsejería de Transición Ecológica, Lucha contra el Cambio Climático y Energía
+Servicio de Cambio Climático e Información Ambiental 15/01/2026
+Dirección General de Transición Ecológica y Lucha contra el Cambio Climático
+Servicio de Prevención y Control de la Contaminación -
+Servicio de Residuos -
+Dirección General de Espacios Naturales y Biodiversidad
+Servicio de Biodiversidad 30/04/2026
+Consejería de Política Territorial, Cohesión Territorial y Aguas
+Viceconsejería de Emergencias y Aguas
+Dirección General de Aguas -
+Dirección General de Emergencias 24/02/2026
+Viceconsejería de Planificación Territorial y Reto Demográfico
+Dirección General de Ordenación del Territorio y Cohesión Territorial
+Servicio Técnico de Ordenación Suelo Rústico y ENP 04/11/2025
+Consejería de Economía, Industria, Comercio y Autónomos
+Dirección General de Industria -
+Consejería de Sanidad
+Dirección General de Salud Pública 24/10/2025
+Consejería de Universidades, Ciencia e Innovación y Cultura
+Viceconsejería de Cultura y Patrimonio Cultural
+Dirección General de Cultura y Patrimonio Cultural -
+Cabildo Insular de Lanzarote
+Consejería de Ordenación del Territorio 01/04/2026
+Consejería de Medio Ambiente -
+Consejería de Patrimonio Histórico 01/04/2026
+Consejería de Agricultura, Ganadería y Pesca -
+Consejería de Infraestructuras y Obras Públicas -
+Consejería de Industria -
+Consejo de la Reserva de la Biosfera de Lanzarote -
+Consejo Insular de Aguas de Lanzarote 14/11/2025
+Organismo municipal
+Ayuntamiento de Arrecife -
+Ayuntamiento de San Bartolomé 02/03/2026
+Organizaciones no gubernamentales
+Ben Magec - Ecologistas en Acción - Canarias -
+SEO Birdlife -
+Asociación para la Defensa de la Naturaleza (ADENA) -
+Asociación para la Conservación de la Biodiversidad Canaria -
+Red Eléctrica de España (REE) 14/11/2025
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48532 Jueves 24 de diciembre de 2026
+Se recibieron un total de 11 informes por parte de diferentes organismos de la
+Administración pública.
+A continuación, se resumen los informes y observaciones recibidos durante el trámite
+de consultas:
+1. Dirección General de Agricultura.
+El Servicio de Planificación de Obras y Ordenación Rural de la Consejería de Agricultura,
+Ganadería, Pesca y Soberanía Alimentaria emite informe sectorial en el que realiza una
+descripción general del proyecto y analiza la relación de la PSF y sus infraestructuras
+asociadas con distintos elementos e infraestructuras agrarias del entorno.
+En relación con el suelo agrario, el informe señala que la planta fotovoltaica se
+proyecta sobre terrenos clasificados como erial, por lo que considera que no se produciría
+una afección directa sobre superficies agrícolas productivas.
+Respecto a las infraestructuras hidráulicas de uso agrario, se indica que la PSF se
+localiza aproximadamente a 1,12 km al sur de la red pública de distribución de agua
+desalada Tomare-Zonzamas. No obstante, el informe advierte de la necesidad de tener
+especial cuidado en el caso de llevarse a cabo la obra y reponer o reparar cualquier red de
+riego que se vea afectada.
+En cuanto a las explotaciones ganaderas presentes en el entorno, el informe identifica
+la existencia de una explotación situada aproximadamente a 717 metros al suroeste de la
+PSF, próxima al trazado previsto para la línea de evacuación. Dicha explotación alberga
+ejemplares de razas ovina Canaria y caprina Majorera, ambas catalogadas en peligro de
+extinción.
+Finalmente, el Servicio de Planificación de Obras y Ordenación Rural concluye que el
+proyecto no generaría afecciones directas relevantes sobre el suelo agrario existente y que
+la distancia respecto a las infraestructuras hidráulicas agrarias se considera suficiente.
+2. Servicio de Cambio Climático e Información Ambiental.
+El Servicio de Cambio Climático e Información Ambiental emite informe en el que
+formula diversas consideraciones relativas a la incorporación y valoración de la variable
+climática en el DA.
+Advierte el Servicio en su informe, que la caracterización climática incluida en el
+documento se basa en datos de carácter general, así como que no se ha encontrado ninguna
+referencia al uso de herramientas locales o regionales específicas como el Atlas Climático
+de Canarias o las proyecciones climáticas elaboradas por el GOTA de la ULL (generador de
+Escenarios de Cambio Climático para Territorios Insulares Atlánticos).
+Por ello, el Servicio considera necesario que se aporten datos climáticos completos,
+de referencia reciente, de validez contrastada y referidos a la escala local concreta donde
+se ubicará el proyecto, y no de carácter regional o nacional. Las determinaciones se han
+de focalizar en el punto concreto donde se desea proyectar la planta fotovoltaica acorde a
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48533 Jueves 24 de diciembre de 2026
+herramientas eficaces como es el Atlas Climático de Canarias (mapas climáticos basados
+en datos de 30 años recientes a una resolución espacial de 100 metros), con el objetivo de
+manifestar la realidad microclimática enfocada al ámbito del proyecto.
+Respuesta del promotor.
+En respuesta al informe sectorial, el promotor aporta el 27 de marzo de 2026 el
+documento denominado “Informe acerca de la variable del cambio climático en el contexto
+del documento ambiental”, de marzo de 2026, elaborado por Ideas Medioambientales, S.L.,
+y firmado por D. Joaquín Ortega Cifuentes, ingeniero de montes, colegiado n.º 7180 del
+COTIF.
+El documento incorpora un análisis específico de la vulnerabilidad y repercusiones
+del proyecto frente al cambio climático, utilizando información climática obtenida del
+Atlas Climático de Canarias y proyecciones regionalizadas desarrolladas por el Grupo de
+Observación de la Tierra y la Atmósfera (GOTA) de la Universidad de La Laguna, en línea
+con las consideraciones formuladas por el Servicio de Cambio Climático e Información
+Ambiental durante el trámite de consultas.
+3. Dirección General de Espacios Naturales y Biodiversidad.
+El Servicio de Biodiversidad de la actual Dirección General del Medio Natural,
+anteriormente Dirección General de Espacios Naturales y Biodiversidad, emite informe
+sectorial en relación con las posibles afecciones del proyecto sobre los valores naturales y
+la biodiversidad presentes en el ámbito de actuación y su entorno.
+El informe incorpora una descripción general del proyecto y analiza las principales
+afecciones potenciales sobre la flora, la vegetación y la fauna, prestando especial atención
+a especies protegidas de elevada sensibilidad, entre ellas la hubara canaria (Chlamydotis
+undulata fuertaventurae) y el guirre (Neophron percnopterus majorensis).
+En primer lugar, el Servicio de Biodiversidad advierte diversas deficiencias e incoherencias
+en el contenido del DA. En relación con el análisis de alternativas, señala que todas las
+alternativas planteadas se sitúan, conforme al Avance del Plan de Recuperación de la Hubara
+Canaria, dentro de una Zona Crítica para la conservación de la especie, circunstancia que
+condiciona de manera relevante la viabilidad ambiental del proyecto.
+Asimismo, el informe indica que las distintas alternativas afectan potencialmente a
+poblaciones de cebollín estrellado (Androcymbium psammophilum), especie catalogada en
+la categoría de Protección Especial tanto en el Catálogo Español de Especies Amenazadas
+como en el Catálogo Canario de Especies Protegidas. En particular, se destaca que las zanjas
+para la línea de evacuación atraviesan zona incompatible para proyectos fotovoltaicos por
+haberse detectado cebollín estrellado (Androcymbium psammophilum), cuya conservación
+está condicionada tan solo a la conservación de su hábitat.
+En relación con el inventario florístico, el informe pone de manifiesto errores e
+insuficiencias relevantes, entre ellas la identificación incorrecta de determinadas especies
+como flora exótica invasora, la omisión de la condición de especie protegida de Sonchus
+pinnatifidus y la cita de especies cuya presencia no consta en la isla de Lanzarote. Según
+el Servicio, estas circunstancias evidencian limitaciones importantes en la caracterización
+florística del ámbito y reducen la fiabilidad del diagnóstico ambiental presentado.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48534 Jueves 24 de diciembre de 2026
+Respecto a la fauna, el informe analiza el inventario incluido en el “Anexo II: Informe
+de Fauna” del DA y concluye que la metodología empleada resulta insuficiente, al haberse
+realizado únicamente una campaña de muestreo de cuatro días durante el periodo invernal.
+El Servicio considera que dicha limitación temporal impide caracterizar adecuadamente el
+uso del territorio por parte de la avifauna y no permite cubrir las variaciones estacionales
+asociadas a reproducción, migración e invernada, tal y como recomiendan las metodologías
+específicas aplicables a parques fotovoltaicos.
+En consecuencia, el informe concluye que el inventario de avifauna presentado
+resulta claramente insuficiente como fundamento para evaluar la viabilidad de un parque
+fotovoltaico, dado que carece de diversidad de métodos, de cobertura de grupos taxonómicos
+y, sobre todo, de campañas estacionales y del esfuerzo temporal mínimo necesario. Por
+todo ello, el censo realizado debería integrarse en un programa de muestreo y seguimiento
+más amplio, en lugar de constituir la única base sobre la que valorar la compatibilidad del
+proyecto con la fauna. En definitiva, la caracterización faunística contenida en el Documento
+Ambiental no es suficiente, por sí sola, para sustentar un inventario mínimamente robusto
+que permita evaluar la viabilidad ambiental de un parque fotovoltaico.
+Más allá de las deficiencias del inventario biótico, el Servicio analiza el contexto
+territorial y funcional en el que se inserta el proyecto, destacando la relevancia ecológica del
+ámbito para la conservación de la avifauna esteparia, especialmente de la hubara canaria.
+A este respecto, el informe señala que el área prevista para la implantación de la
+ST Yagabo Solar 30/66 kV se localiza dentro de una zona incompatible para proyectos
+fotovoltaicos por ser un área de reproducción de hubara y especies esteparias.
+En relación específica con la hubara canaria, el Servicio se apoya en diversa
+documentación técnica, entre la que destaca el “Mapa de riesgo para la avutarda hubara
+(Chlamydotis undulata fuertaventurae) en relación con la instalación de parques eólicos y
+fotovoltaicos en Fuerteventura, Lanzarote y La Graciosa”, elaborado por el CSIC en 2021,
+así como en registros recientes de avistamientos correspondientes a los años 2025 y 2026.
+De acuerdo con dicha documentación, el proyecto Yagabo Solar generaría un impacto
+muy alto sobre el hábitat de la especie, afectando directamente a áreas funcionales de
+campeo y uso territorial de la hubara en Lanzarote.
+Asimismo, el informe señala que el ámbito del proyecto se encuentra incluido dentro del
+Área Crítica El Jable-Zonzamas (AC-LZ1), definida en el “Avance del Plan de Recuperación
+de la Hubara Canaria (Chlamydotis undulata fuertaventurae)” como Zona Crítica para la
+conservación de la especie. Según dicho documento, estas áreas se consideran esenciales para
+garantizar su supervivencia y recuperación, estableciéndose un régimen de usos restrictivo
+en el que no podrán desarrollarse construcciones, instalaciones ni transformaciones del uso
+o naturaleza del suelo que impliquen la pérdida o el deterioro irreversible del hábitat de la
+hubara.
+Así mismo, cualquier actividad o uso que se vaya a desarrollar deberá atender a los
+objetivos de conservación de la hubara y su hábitat, y deberá mantener o restablecer las
+condiciones que favorezcan la regeneración natural de la vegetación y la recuperación de
+los hábitats esteparios.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48535 Jueves 24 de diciembre de 2026
+En lo relativo a las instalaciones de energía renovable, el Plan de Recuperación establece
+expresamente que la implantación de instalaciones de energía eólica y fotovoltaica en las
+Áreas Críticas o Estratégicas definidas por el propio Plan se considera incompatible con la
+conservación de la especie, por lo que no podrían construirse en dichas áreas.
+El informe destaca igualmente que la implantación de la PSF, sus vallados, líneas de
+evacuación, caminos e infraestructuras auxiliares puede generar efectos barrera sobre los
+desplazamientos de la fauna y provocar procesos de rechazo y abandono del territorio por
+parte de especies esteparias sensibles.
+En relación con el guirre (Neophron percnopterus majorensis), el Servicio identifica
+la existencia de un territorio de dormideros situado aproximadamente a 400 metros de
+la ST Yagabo Solar y de parte de las zanjas de evacuación proyectadas. En este sentido,
+recuerda que el Plan de Recuperación del guirre considera que pueden ser motivo de
+molestia las actividades que se realicen en el área comprendida en un radio de 500 metros
+alrededor de los territorios de nidificación, agregación nocturna y alimentación del guirre,
+particularmente si estas se desarrollan durante el periodo crítico.
+Por otro lado, el informe hace referencia a la presencia de especies exóticas invasoras
+en el ámbito, especialmente Nicotiana glauca, así como a la posible expansión de otras
+especies favorecidas por la alteración del terreno, como Ricinus communis, recomendando
+la aplicación de las directrices contenidas en la “Guía divulgativa para el control y
+erradicación de la flora exótica invasora en Canarias”.
+Finalmente, el Servicio de Biodiversidad concluye que, pese a localizarse el
+proyecto en un ámbito fuertemente antropizado y degradado, y considerando además las
+deficiencias detectadas en la documentación presentada, no se puede descartar que su
+ejecución pueda afectar de forma relevante a la conservación de las especies protegidas,
+pudiendo provocar una afección importante a las medidas de protección adoptadas por el
+artículo 57 de la Ley 4/2007, de 13 de diciembre.
+4. Dirección General de Emergencias.
+La Dirección General de Emergencias emite informe en el que realiza una descripción
+general del proyecto y analiza el estudio de riesgos y vulnerabilidad incorporado en la
+documentación ambiental presentada por el promotor.
+A este respecto, el informe señala que el proyecto deberá implementar cuantas medidas
+se consideren adecuadas para que, de la ejecución de la obra, no derive un riesgo que afecte
+a la integridad y/o salud de bienes y personas localizados en el entorno ni en el ámbito del
+proyecto.
+Asimismo, el informe pone de manifiesto la necesidad de realizar una valoración
+específica de los riesgos tecnológicos a fin de diseñar e implementar medidas en el proyecto
+que aseguren la integridad o salud de bienes y personas frente a este tipo de riesgos.
+5. Dirección General de Ordenación del Territorio y Cohesión Territorial.
+El Servicio Técnico de Ordenación del Suelo Rústico y Espacios Naturales emite
+informe en el que analiza la compatibilidad territorial y urbanística del proyecto conforme
+al planeamiento insular y municipal vigente.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48536 Jueves 24 de diciembre de 2026
+Tras una breve descripción de la actuación, el informe señala que el DA no incorpora
+un análisis suficiente de la clasificación y categorización del suelo afectado por la PSF y sus
+infraestructuras asociadas. En este sentido, advierte que parte de las actuaciones proyectadas
+se localizan, según el planeamiento de los municipios de Arrecife y San Bartolomé, sobre
+suelos clasificados y categorizados como Suelo Rústico de Protección Ambiental, categoría
+en la que la Ley 4/2017, de 13 de julio, del Suelo y de los Espacios Naturales Protegidos de
+Canarias, no contempla con carácter ordinario la implantación de este tipo de instalaciones
+energéticas.
+Asimismo, el informe recuerda que la aprobación definitiva del Plan General de
+Ordenación de Arrecife quedó parcialmente suspendida por contradicción con el Plan
+Insular de Ordenación de Lanzarote (PIOL), afectando, entre otros ámbitos, al Suelo Rústico
+de Protección de Infraestructuras vinculado al entorno del vertedero de Vega del Yágamo,
+al mantenerse superpuesta dicha categoría con la de Protección Natural.
+Por otro lado, el Servicio Técnico advierte que la canalización de la línea de evacuación
+y la implantación de la ST Yagabo Solar podrían afectar al ámbito con expediente incoado
+como Zona Arqueológica de Ajey (BOC n.º 33, de 13.3.2002).
+Respuesta del promotor.
+En respuesta al informe sectorial, el promotor, el día 27 de marzo de 2026 presenta
+escrito de alegaciones en el que sostiene que las determinaciones del PIOL aplicables al
+Suelo Rústico de Protección de zonas de valor natural ecológico-Jable (Zona C.1.2) no
+implican una prohibición expresa de implantación de instalaciones fotovoltaicas.
+El promotor considera que las limitaciones establecidas por el PIOL están orientadas
+principalmente a evitar actuaciones constructivas permanentes que alteren la dinámica eólica
+del sistema de jables, entendiendo que la PSF proyectada no supondría sellado del suelo ni la
+creación de barreras físicas que interfieran significativamente en dichos procesos naturales.
+Asimismo, expone que el propio PIOL incorpora previsiones relativas al desarrollo de
+energías renovables en suelo rústico y que la ausencia de inclusión del ámbito dentro de una
+Zona de Aceleración de Renovables (ZAR) no determina, por sí misma, la incompatibilidad
+territorial del proyecto, al atribuir a dichas zonas un carácter facilitador y no limitativo.
+En relación con la compatibilidad urbanística municipal, el promotor aporta referencia
+al informe favorable de compatibilidad urbanística emitido por el Ayuntamiento de Arrecife
+con fecha 26 de noviembre de 2024, en el que se indica que :
+“(…) el Plan General de Arrecife clasifica el suelo actualmente ocupado por el vertedero,
+como suelo de infraestructuras, siendo esta clasificación superpuesta a la de Protección
+Natural, por lo que una infraestructura eléctrica podría ubicarse sobre el vertedero si esto
+fuera técnicamente posible.
+No obstante, en la actualidad existe una orden de ejecución de reposición de los terrenos
+ocupados por el vertedero a su anterior estado, por haberse producido la alteración de su
+naturaleza cuando los mismos estaban clasificados como suelo con protección ambiental
+(anterior a noviembre de 2003), por lo que no podrían autorizarse nuevas actuaciones hasta
+la total restauración de las condiciones naturales del suelo ordenadas por el Gobierno de
+Canarias”.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48537 Jueves 24 de diciembre de 2026
+Finalmente, respecto a la posible afección sobre la Zona Arqueológica de Ajey, el
+promotor manifiesta que debe recordarse, como el propio Informe Técnico señala, que
+se modificó la ubicación de la subestación y de la línea para no afectar al citado ámbito
+patrimonial.
+6. Dirección General de Salud Pública.
+La Dirección General de Salud Pública emite informe en el que incorpora una
+descripción general del proyecto y analiza su relación con los núcleos de población
+próximos, identificando el barrio de Argana Alta como el asentamiento residencial más
+cercano, situado aproximadamente a 800 metros al sureste de la instalación proyectada, y
+el núcleo de San Bartolomé, localizado a unos 2 km al oeste.
+El informe realiza una valoración de las principales exposiciones con potencial
+incidencia sobre la salud y el bienestar de la población, analizando específicamente las
+emisiones atmosféricas, el ruido y las vibraciones, la posible contaminación del suelo y del
+agua, la afección paisajística, la exposición a campos electromagnéticos y la percepción del
+riesgo asociada al proyecto.
+En relación con la fase de obras, la DGSP identifica como principales impactos
+potenciales las emisiones de gases y partículas en suspensión, así como el incremento de
+ruido y vibraciones derivado del tránsito de maquinaria y de las actuaciones constructivas.
+A este respecto, recuerda la obligación de garantizar el cumplimiento de la normativa
+vigente en materia de calidad del aire y de adoptar las medidas preventivas necesarias para
+minimizar dichas afecciones.
+Asimismo, el informe señala el riesgo potencial de contaminación accidental del suelo y
+de las aguas asociado a posibles vertidos de combustibles, aceites u otras sustancias durante
+las fases de construcción y mantenimiento de las instalaciones. En este sentido, la DGSP
+hace referencia a las medidas y protocolos recogidos en el DA y recomienda priorizar, en
+las labores de limpieza de los paneles fotovoltaicos, el empleo de tecnologías y métodos
+que eviten el uso de productos químicos susceptibles de generar afecciones sobre el suelo
+o el medio hídrico.
+En relación con la afección paisajística, el informe reconoce que el ámbito de implantación
+corresponde a un entorno fuertemente transformado y degradado por la actividad humana,
+con escasos valores paisajísticos. No obstante, advierte que, independientemente del estado
+del paisaje, sea degradado o no, este forma parte del entorno habitual de las personas que
+lo habitan y tiene una influencia directa en su calidad de vida.
+Por último, respecto a la exposición a campos electromagnéticos durante la fase
+de funcionamiento, la DGSP señala que, de acuerdo con la información aportada por el
+promotor en el DA, los niveles previstos de emisión asociados al centro de transformación
+se situarían por debajo de los límites establecidos en la normativa vigente.
+7. Cabildo de Lanzarote. Consejería de Ordenación del Territorio.
+El Área de Ordenación del Territorio y Política Territorial del Cabildo de Lanzarote
+emite informe en el que analiza la compatibilidad territorial del proyecto conforme a las
+determinaciones del Plan Insular de Ordenación Territorial de Lanzarote (PIOT).
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48538 Jueves 24 de diciembre de 2026
+El informe señala que la PSF y sus infraestructuras asociadas se emplazan dentro del
+sistema del medio físico insular, correspondiente al Suelo Rústico exterior a los núcleos de
+población, afectando concretamente a las siguientes categorías de ordenación:
+• C-2.4: Suelo Rústico de Protección de Valor Paisajístico. Conos Volcánicos.
+• C-1.2: Suelo Rústico de Protección de Valor Natural Ecológico. El Jable.
+En relación con estas categorías, el informe recuerda que los usos característicos y
+compatibles previstos por el PIOT son los agrarios y la defensa, conservación, regeneración,
+mejora y rehabilitación del medio natural así como los de puesta en valor de recursos
+naturales ociosos.
+El informe expone que, como criterio general, solo deben admitirse aquellos usos que
+necesariamente deban ubicarse en el Suelo Rústico, tolerándose los Sistemas Generales
+Insulares (SGI), en los que se puede admitir el uso de infraestructuras en el suelo rústico
+según las necesidades de los sistemas correspondientes.
+No obstante, el informe considera que la instalación proyectada constituye un sistema
+de producción energética no previsto ni programado expresamente por el PIOT para el
+ámbito territorial afectado.
+Finalmente, el Área de Ordenación del Territorio concluye que el proyecto no se adecúa
+a lo previsto por el Plan Insular de Ordenación Territorial de Lanzarote. No obstante,
+señala que su implantación podría eventualmente tramitarse mediante la correspondiente
+declaración de interés público, si bien el propio PIOT exige para ello, de forma expresa y
+vinculante la previa realización de un Estudio de Impacto Ambiental ordinario y completo
+que evalúe las consecuencias territoriales, paisajísticas y socioeconómicas de este nuevo
+Sistema General Insular no programado.
+8. Cabildo de Lanzarote. Consejería de Patrimonio Histórico.
+El Área de Patrimonio Histórico del Cabildo de Lanzarote emite informe en el que
+incorpora una descripción general del proyecto y expone los antecedentes de la tramitación
+realizada en relación con la prospección arqueológica superficial vinculada a la actuación,
+iniciada en marzo de 2024.
+El informe señala que, durante dicha tramitación, se constató la posible afección de
+la inicialmente proyectada ST Yagabo Solar 30/66 kV sobre un yacimiento arqueológico
+catalogado, circunstancia que motivó la presentación, en noviembre de 2025, de una
+modificación del proyecto consistente en el cambio de ubicación de la subestación y del
+trazado de la línea de evacuación.
+No obstante, el Área de Patrimonio Histórico advierte que la nueva ubicación de la
+subestación transformadora se sitúa en las proximidades de Montaña Mina y podría afectar
+directamente al yacimiento arqueológico de Ajei. Asimismo, señala que el nuevo trazado
+de la línea de evacuación discurre por sectores donde no puede descartarse la presencia de
+restos arqueológicos.
+Del mismo modo, el informe indica que el proyecto prevé la implantación de una
+zona de acopio vallada sobre terrenos no alterados próximos a las laderas de Montaña de
+Zonzamas, ámbito considerado de elevada sensibilidad arqueológica.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48539 Jueves 24 de diciembre de 2026
+Finalmente, el Área de Patrimonio Histórico concluye que, para poder realizar una
+valoración efectiva de las posibles afecciones patrimoniales derivadas del proyecto,
+resulta necesario que el promotor aporte un estudio de impacto arqueológico referido al
+conjunto de la superficie afectada por la actuación, en cumplimiento de lo establecido en el
+artículo 88.2 de la Ley 11/2019, de 25 de abril, de Patrimonio Cultural de Canarias.
+9. Consejo Insular de Aguas de Lanzarote.
+El Consejo Insular de Aguas de Lanzarote (CIAL) emite informe en el que el ámbito
+de actuación de la PFV y su línea de evacuación, no afecta a cauces que estén catalogados
+como pertenecientes al Dominio Público Hidráulico, de la Demarcación Hidrográfica de
+Lanzarote.
+Así mismo, debido a que el proyecto interfiere a diversas barranqueras, se emplaza al
+titular a disponer un sistema de recogida de las aguas pluviales interceptadas y las propias
+generadas, donde se les dé un tratamiento, previo vertido a pozo filtrante y que servirá de
+recarga al acuífero insular.
+El informe expone, además, que no existe afección a las masas de agua subterránea
+existentes y consideradas en el Plan Hidrológico de la Demarcación Hidrográfica de
+Lanzarote.
+10. Ayuntamiento de San Bartolomé.
+El Ayuntamiento de San Bartolomé emite informe en respuesta al trámite de consultas
+y a su posterior reiteración, en el que analiza el proyecto en relación con la regulación
+territorial aplicable a la implantación de energías renovables en Canarias.
+En particular, el informe hace referencia al Decreto ley 5/2024, de 24 de junio, por el que
+se modifica la Ley 6/2022, de 27 de diciembre, de cambio climático y transición ecológica
+de Canarias, introduciendo la figura de las Zonas de Aceleración de Energías Renovables
+(ZAR), definidas como ámbitos territoriales seleccionados por las Administraciones
+públicas para favorecer la implantación de proyectos de energías renovables atendiendo,
+entre otros criterios, al potencial energético, la existencia de infraestructuras, la proximidad
+a la red eléctrica y las consideraciones ambientales y territoriales.
+Asimismo, el informe recuerda que la delimitación de las ZAR excluye expresamente
+espacios integrantes de la Red Natura 2000 y Espacios Naturales Protegidos, conforme a la
+normativa estatal y autonómica de conservación de la biodiversidad.
+En este contexto, el Ayuntamiento expone que el Cabildo de Lanzarote y la Consejería
+competente del Gobierno de Canarias han desarrollado trabajos de delimitación de las
+áreas potencialmente aptas para la implantación de energías renovables en Lanzarote y
+La Graciosa, señalando que el ámbito de actuación del proyecto no se encuentra incluido
+dentro de las zonas definidas como aptas ni como condicionadas para la implantación de
+instalaciones fotovoltaicas.
+11. Red Eléctrica de España (REE).
+Red Eléctrica de España emite informe en el que indica que el proyecto no afecta a
+instalaciones de su titularidad y, por tanto, no formula oposición a su desarrollo.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48540 Jueves 24 de diciembre de 2026
+No obstante, recuerda que, con carácter previo al otorgamiento de las correspondientes
+autorizaciones administrativas, deberán tramitarse y obtenerse los permisos de acceso y
+conexión conforme a la normativa sectorial aplicable.
+Quinta.- Análisis de alternativas planteadas.
+Alternativa 0.
+El DA define la alternativa 0 como el escenario en el que no se ejecuta el proyecto
+fotovoltaico, manteniéndose el actual modelo de generación eléctrica basado, en mayor
+medida, en fuentes convencionales dependientes de combustibles fósiles. El documento
+enmarca esta opción en el contexto de la política energética estatal y europea, vinculándola
+al cumplimiento de los objetivos establecidos en el Plan Nacional Integrado de Energía
+y Clima (PNIEC) 2023-2030, relativos a la reducción de emisiones de gases de efecto
+invernadero, el incremento de la participación de las energías renovables y la mejora de la
+eficiencia energética.
+Asimismo, el DA señala que la no ejecución del proyecto implicaría mantener una
+mayor dependencia energética exterior y mayores impactos asociados a la producción
+convencional de electricidad. Del mismo modo, expone que, aunque la construcción de la
+PSF genera determinadas afecciones ambientales, estas quedarían compensadas durante la
+fase de funcionamiento mediante la reducción de emisiones de gases de efecto invernadero,
+estimándose la compensación de la huella de carbono del proyecto aproximadamente a
+partir del quinto año de operación.
+En consecuencia, el DA concluye que la alternativa 0 presenta efectos globales menos
+favorables que la ejecución del proyecto, motivo por el que resulta descartada.
+Alternativa de selección de tecnología.
+El DA analiza distintas alternativas tecnológicas de generación de energía renovable,
+contextualizando la selección en el marco de los objetivos establecidos por el PNIEC 2023-
+2030 y en las estrategias de descarbonización y transición energética.
+El análisis destaca el elevado potencial de la energía solar fotovoltaica en España,
+asociado a la disponibilidad del recurso solar y a la posibilidad de implantación próxima
+a los centros de consumo. Asimismo, el documento señala que esta tecnología permite
+generar electricidad sin emisiones directas de gases de efecto invernadero durante la fase
+de funcionamiento.
+Por ello, el DA concluye que la tecnología solar fotovoltaica constituye la alternativa
+más adecuada desde el punto de vista energético, ambiental y socioeconómico.
+Alternativas de emplazamiento.
+El DA analiza tres alternativas de emplazamiento a partir de criterios técnicos,
+territoriales y ambientales, incorporando como referencia el modelo de zonificación
+ambiental para energías renovables elaborado por el Ministerio para la Transición Ecológica
+y el Reto Demográfico.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48541 Jueves 24 de diciembre de 2026
+Alternativa 1-Término municipal de Teguise:
+Se localiza sobre terrenos agrícolas, a 3,1 km del punto de conexión. Es la opción
+con mayor superficie ocupada (20,37 ha) y con la línea de evacuación más larga, lo que
+implicaría mayores impactos asociados a infraestructuras.
+Desde el punto de vista ambiental presenta un condicionante relevante, ya que se ubica
+dentro de la IBA n.º 332 “Jable de Famara”, área importante para la conservación de aves.
+Además, en el entorno se ha detectado presencia de avutarda hubara, especie catalogada en
+peligro de extinción, lo que supondría una afección significativa a esta especie. Por estos
+motivos, se considera la alternativa con mayor impacto sobre la avifauna.
+Alternativa 2-Término municipal de San Bartolomé:
+Se localiza en terrenos agrícolas próximos al núcleo urbano de San Bartolomé (420
+m) y a 1,8 km del punto de conexión. Presenta una superficie de ocupación intermedia
+(18,79 ha) y una longitud de evacuación menor que la alternativa 1.
+Sin embargo, su proximidad al núcleo urbano y a la carretera LZ-34 implica una mayor
+afección paisajística. Además, colinda con un Hábitat de Interés Comunitario y en su
+entorno se han detectado contactos de avutarda hubara, por lo que podría afectar a áreas de
+alimentación de esta especie. Asimismo, es la alternativa más cercana a espacios de la Red
+Natura 2000, lo que incrementa el riesgo de afecciones indirectas.
+Alternativa 3-Término municipal de Arrecife:
+Se ubica en el polígono 002 de Arrecife, sobre terrenos previamente alterados por una
+antigua explotación minera, lo que evita la ocupación de suelos agrícolas productivos.
+Se encuentra a 1,55 km del punto de conexión, presenta la menor superficie ocupada
+(17,67 ha) y no afecta a Hábitats de Interés Comunitario. Además, es la alternativa más
+alejada de las áreas importantes para aves y de los espacios Red Natura 2000.
+El DA justifica la selección de esta alternativa 3 al considerar que el carácter degradado
+y antropizado del emplazamiento reduce las afecciones potenciales sobre la fauna y el
+territorio.
+No obstante, el análisis de alternativas presenta limitaciones relevantes desde el punto
+de vista ambiental. En particular, no incorpora adecuadamente, bien por omisión o por
+insuficiente caracterización del ámbito, las consideraciones posteriormente formuladas por
+el Servicio de Biodiversidad, que identifica el emplazamiento seleccionado como un área
+crítica para la conservación de la hubara canaria, incluida dentro del Área Crítica El Jable-
+Zonzamas (AC-LZ1), definida en el Avance del Plan de Recuperación de la especie.
+Alternativas de trazado de la línea de evacuación.
+El DA analiza tres alternativas para el trazado de la línea de evacuación, incluyendo
+una opción de tendido aéreo y dos alternativas soterradas.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48542 Jueves 24 de diciembre de 2026
+La alternativa aérea resulta descartada por el propio documento debido a sus mayores
+afecciones territoriales y ambientales. Entre las alternativas soterradas, el DA selecciona la
+tercera opción al presentar una menor longitud de trazado.
+Sin embargo, el análisis no incorpora adecuadamente los condicionantes ambientales
+señalados posteriormente por el Servicio de Biodiversidad, que advierte que las
+alternativas soterradas previstas atraviesan áreas con presencia potencial de cebollín
+estrellado (Androcymbium psammophilum), especie protegida cuya conservación depende
+directamente del mantenimiento de su hábitat.
+Sexta.- Análisis técnico de los criterios mencionados en el Anexo III de la Ley
+21/2013.
+En virtud del artículo 47.2 de la Ley 21/2013, se desarrollan a continuación los criterios
+del Anexo III de dicha norma legal para determinar si un proyecto del Anexo II debe
+someterse, o no, a evaluación de impacto ambiental ordinaria:
+1. Características del proyecto.
+a) Las dimensiones y el diseño del conjunto del proyecto.
+La planta solar fotovoltaica Yagabo Solar se proyecta sobre una superficie total de 17,67
+hectáreas, distribuidas en dos recintos independientes dentro del ámbito de actuación. El
+conjunto de la instalación contará con un cerramiento perimetral de aproximadamente 2.128
+metros de longitud, destinado a delimitar el área de implantación de las infraestructuras y
+garantizar las condiciones de seguridad de la instalación.
+El campo generador estará constituido por 8.280 módulos fotovoltaicos, con una
+potencia unitaria de 645 Wp, instalados sobre estructuras fijas de acero galvanizado
+ancladas directamente al terreno mediante hincado, en configuración 3V10, equivalente
+a 30 módulos por estructura, que presentarán una inclinación de 20°, optimizada para
+maximizar la captación de radiación solar en función de las condiciones de irradiación del
+emplazamiento.
+En cuanto a las infraestructuras de evacuación, la energía eléctrica generada será
+conducida desde el centro de transformación (CT) de la planta mediante una línea eléctrica
+subterránea de media tensión (30 kV), con una longitud aproximada de 2.525 metros.
+Esta línea conectará con la Subestación Transformadora Yagabo Solar 30/66 kV, de nueva
+construcción, que ocupará una superficie aproximada de 2.542 m².
+La subestación se localizará a unos 70 metros al sur de la subestación Callejones 66 kV,
+situada en el término municipal de San Bartolomé, desde donde se realizará la entrega final
+de la energía generada a la red eléctrica de transporte. De este modo, el diseño del conjunto
+del proyecto integra las infraestructuras de generación, transformación y evacuación
+necesarias para la correcta incorporación de la energía producida al sistema eléctrico.
+b) La acumulación con otros proyectos, existentes y/o aprobados.
+En el análisis de posibles efectos acumulativos y sinérgicos asociados al proyecto, se
+ha considerado la presencia de otras instalaciones energéticas en el entorno próximo del
+ámbito de actuación. En este sentido, no se ha identificado la existencia de otros proyectos
+fotovoltaicos en las proximidades del emplazamiento, por lo que no se prevé la generación
+de efectos acumulativos derivados de la concentración de instalaciones solares en el área.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48543 Jueves 24 de diciembre de 2026
+No obstante, en el entorno territorial más próximo sí se localizan instalaciones de
+generación eléctrica de origen eólico. Concretamente, a una distancia aproximada de
+700 metros al norte del ámbito del proyecto se encuentran tres parques eólicos destinados a
+la producción de energía eléctrica mediante aerogeneradores: Parque Eólico San Bartolomé,
+PE Teguise 1 y PE Arrecife, todos ellos con una potencia instalada de 9,2 MW cada uno.
+La coexistencia de estas infraestructuras energéticas responde al modelo de
+aprovechamiento de recursos renovables característico del territorio insular. A pesar de
+que son tecnologías de generación distintas y espacialmente diferenciadas, se trata de un
+entorno ecológico similar, asociados al sistema del jable, por lo que debe considerarse
+la aparición de efectos acumulativos significativos derivados de la implantación conjunta
+de estas infraestructuras, ya que pueden provocar alteraciones en el comportamiento y la
+conservación de la biodiversidad, debido a la saturación de infraestructuras y a la limitación
+y condicionamiento de su hábitat.
+La subestación eléctrica se proyecta a unos 70 metros al sur de la subestación Callejones
+66 kV, en el término municipal de San Bartolomé, desde donde se realizará el vertido final
+de la energía a la red de transporte.
+c) La utilización de recursos naturales, en particular, la tierra, el suelo, el agua y la
+biodiversidad.
+La superficie total ocupada por la planta solar fotovoltaica Yagabo Solar asciende a
+17,67 hectáreas, lo que supone una intervención territorial relevante.
+En relación con la adecuación del terreno, el DA indica que se tratará de adaptar la
+instalación a las pendientes naturales existentes, limitando los movimientos de tierra
+a los estrictamente necesarios para la ejecución de viales, cimentaciones de centros de
+transformación, canalizaciones de evacuación de energía, comunicaciones y red de tierras.
+No obstante, de acuerdo con los datos del proyecto de ejecución, se prevé un volumen de
+desmonte de 563,83 m³, de los cuales 231,37 m³ serán utilizados en terraplén, resultando un
+excedente de 332,46 m³ que deberá ser desplazado y gestionado adecuadamente.
+Estos movimientos de tierra, aunque cuantitativamente acotados, suponen una alteración
+adicional del sustrato y de la morfología del terreno. Además, pueden generar emisiones
+de polvo, compactación del suelo, modificación local de escorrentías y molestias sobre la
+fauna durante la fase de obras.
+En cuanto al consumo de agua, se prevén consumos de aproximadamente 5 m³/día
+durante la fase de instalación para uso sanitario, suministrados mediante camión cisterna
+y almacenados en tanque o depósito habilitado al efecto. Asimismo, el consumo de agua
+destinado a riegos para evitar o minimizar la dispersión de material particulado se estima
+en 0,5 m³/día. Estos consumos no se consideran especialmente elevados, si bien deberán
+gestionarse de forma eficiente, atendiendo a la limitada disponibilidad de recursos hídricos
+en el contexto insular.
+Durante la fase de explotación, el consumo de agua y de otros recursos naturales será
+previsiblemente reducido y estará vinculado principalmente a operaciones puntuales de
+mantenimiento, limpieza de módulos y funcionamiento ordinario de la instalación. No
+obstante, la baja demanda de recursos durante esta fase no debe ocultar el impacto territorial
+permanente asociado a la presencia física de la planta y de sus infraestructuras auxiliares.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48544 Jueves 24 de diciembre de 2026
+En relación con la biodiversidad y el paisaje, el emplazamiento seleccionado dispone
+de una funcionalidad ecológica que el ámbito desempeña en relación con la conectividad y
+disponibilidad de espacios abiertos asociados al sistema del jable.
+En este sentido, tanto el Servicio de Biodiversidad como el Cabildo de Lanzarote
+advierten que el proyecto se localiza dentro de un ámbito de elevada sensibilidad ambiental
+para la avifauna esteparia, incluido en el Área Crítica El Jable-Zonzamas (AC-LZ1) definida
+en el “Avance del Plan de Recuperación de la Hubara Canaria”, donde la transformación y
+ocupación permanente del territorio se consideran incompatibles con la conservación de la
+especie y de su hábitat funcional.
+El emplazamiento presenta actualmente una cobertura vegetal escasa, compuesta
+principalmente por comunidades ruderales asociadas a suelos alterados. En un ámbito
+vinculado al sistema del jable, estas actuaciones deben valorarse con especial cautela, ya
+que la funcionalidad ecológica del espacio no depende exclusivamente de la cobertura
+vegetal existente, sino también de su continuidad y disponibilidad como área abierta para
+aves esteparias.
+A pesar de que el ámbito muestra una calidad paisajística limitada por la existencia
+de alteraciones morfológicas previas, la instalación de una planta fotovoltaica en este
+emplazamiento implicará la introducción de nuevas estructuras artificiales, vallados,
+caminos interiores, zanjas, conducciones y equipamientos eléctricos en un entorno abierto,
+que contribuirían a la artificialización e industrialización del paisaje y, sobre todo, a la
+fragmentación de un hábitat potencialmente adecuado para aves esteparias. En el caso
+de la hubara canaria, catalogada en peligro de extinción y especialmente sensible a la
+fragmentación territorial y a la presencia de obstáculos, este efecto debe considerarse
+ambientalmente relevante.
+Aunque la existencia de un talud perimetral al sur de la parcela reduce parcialmente la
+visibilidad desde la carretera de San Bartolomé, LZ-20, la posible afección debe analizarse
+también desde la perspectiva ecológica y funcional, considerando la continuidad del
+sistema del jable, la presencia de fauna esteparia en el entorno y la capacidad del área para
+mantener procesos ecológicos asociados a especies amenazadas.
+En consecuencia, si bien el proyecto presenta un consumo limitado de agua y no implica
+una presión significativa sobre recursos agrarios o productivos, su implantación supone una
+ocupación territorial relevante y una alteración física permanente del suelo. Estos efectos
+pueden contribuir a la pérdida, degradación y fragmentación de hábitat potencial para aves
+esteparias, especialmente para la hubara canaria, por lo que el consumo de recursos debe
+valorarse no solo en términos cuantitativos, sino también en función de la sensibilidad
+ecológica del ámbito afectado.
+d) La generación de residuos.
+Los procesos de instalación y desmontaje de las estructuras que conforman el proyecto
+puede dar lugar a la generación de residuos de diversa naturaleza, fundamentalmente durante
+la fase de construcción, asociados a las actividades de obra civil, montaje de estructuras
+e instalación de equipos. Estas actuaciones pueden implicar, además, la emisión puntual
+de partículas, gases de combustión y ruido, así como la generación ocasional de residuos
+peligrosos y no peligrosos o efluentes derivados de la utilización de maquinaria y equipos.
+En cualquier caso, se trata de afecciones de carácter temporal, circunscritas al periodo de
+ejecución de las obras, que según el DA se estima en aproximadamente doce meses.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48545 Jueves 24 de diciembre de 2026
+En relación con los movimientos de tierra necesarios para la adecuación del terreno,
+se establece que, los excedentes de material procedente de los desmontes, 332 m³, serán
+cargados y transportados a vertedero autorizado o destinados a su valorización, conforme a
+la normativa vigente en materia de gestión de residuos.
+Durante la fase de funcionamiento de la planta fotovoltaica, la generación de residuos
+será muy limitada, dado que los módulos fotovoltaicos producen energía eléctrica
+mediante un proceso pasivo de captación de radiación solar, sin generación significativa
+de subproductos ni efluentes. Las únicas incidencias potenciales se relacionan con vertidos
+accidentales de pequeñas cantidades de aceites o combustibles procedentes de los vehículos
+o equipos utilizados en las labores de mantenimiento, situaciones que se consideran de baja
+probabilidad y que podrán ser adecuadamente gestionadas mediante la aplicación de los
+protocolos de prevención y control previstos.
+Por lo que respecta a las infraestructuras de evacuación y transformación eléctrica, la
+ejecución de la línea de evacuación soterrada implicará la realización de zanjas a lo largo
+de su trazado, lo que podrá generar excedentes puntuales de materiales de excavación. No
+obstante, se prevé que la mayor parte de estos materiales sean reutilizados como relleno de
+las propias zanjas, reduciendo así la generación de residuos externos. De forma similar, las
+actuaciones necesarias para la construcción de la subestación transformadora conllevarán
+la generación de residuos propios de la actividad constructiva, principalmente tierras de
+excavación y materiales de obra, si bien se considera que estos serán de escasa entidad.
+Durante la fase de explotación de la subestación, se generarán determinados residuos
+asociados a las labores de mantenimiento de los equipos eléctricos, tales como aceites
+dieléctricos, materiales absorbentes o residuos procedentes de operaciones de conservación.
+La gestión de estos residuos se encuentra contemplada en el Estudio de Gestión de Residuos
+incluido como anexo en el proyecto de ejecución, en el que se establecen los protocolos
+y procedimientos específicos para su correcta segregación, almacenamiento temporal y
+entrega a gestores autorizados.
+e) La contaminación y otras perturbaciones.
+Durante la fase de instalación del proyecto podrían generarse perturbaciones temporales
+asociadas a las actividades propias de obra civil y montaje de las infraestructuras. Estas
+afecciones se relacionan fundamentalmente con la emisión puntual de partículas en
+suspensión, gases de combustión procedentes de la maquinaria de obra y niveles sonoros
+derivados del funcionamiento de equipos y vehículos empleados en los trabajos de
+movimiento de tierras, transporte de materiales e instalación de estructuras y equipos
+eléctricos. Estas perturbaciones se consideran de carácter temporal, localizado y reversible,
+limitadas al periodo de ejecución de las obras.
+Los únicos usos relevantes en el entorno corresponden a infraestructuras de servicio,
+destacando la estación depuradora de aguas residuales EDAR Arrecife II, situada aproximadamente
+a 500 m al suroeste del emplazamiento.
+Durante la fase de funcionamiento, la instalación fotovoltaica constituye una
+infraestructura de carácter pasivo, en la que la generación eléctrica se produce mediante
+la conversión directa de la radiación solar sin procesos de combustión ni transformación
+industrial. En consecuencia, no se prevén emisiones atmosféricas, generación significativa
+de ruidos ni vertidos contaminantes asociados a su operación ordinaria, más allá de los
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48546 Jueves 24 de diciembre de 2026
+derivados del tránsito ocasional de vehículos para labores de mantenimiento. En relación
+con los campos electromagnéticos, estos se limitan principalmente al entorno inmediato del
+centro de transformación y de las líneas eléctricas de media tensión, presentando valores
+previsiblemente muy inferiores a los límites establecidos por la normativa vigente, por lo
+que no se prevé la generación de afecciones significativas sobre la población o el medio.
+En lo que respecta al paisaje, la implantación de la planta provocaría, por lo anteriormente
+comentado, una artificialización e industrialización del entorno, sin embargo, el ámbito
+de actuación incluye un caballón perimetral de tierras que actúa como pantalla natural
+frente a la visibilidad exterior. Este elemento topográfico limita de forma significativa la
+percepción de la instalación desde la carretera LZ-20 (Arrecife-San Bartolomé), principal
+vía de observación del entorno, por lo que la integración paisajística del proyecto puede
+considerarse adecuada dentro del contexto territorial existente.
+f) Los riesgos de accidentes graves y/o catástrofes relevantes para el proyecto en
+cuestión, incluidos los provocados por el cambio climático, de conformidad con los
+conocimientos científicos.
+Se ha analizado la posible vulnerabilidad del proyecto frente a riesgos naturales y
+tecnológicos considerando tanto las características del entorno territorial como la naturaleza
+de la instalación proyectada. A partir de este análisis se constata que el emplazamiento
+presenta una exposición muy reducida a fenómenos naturales potencialmente adversos.
+La planta se ubica en un área interior, alejada de la costa y fuera de zonas inundables, por
+lo que no se identifican riesgos asociados a inundaciones ni a la subida del nivel del mar.
+Asimismo, el entorno corresponde a un ámbito previamente alterado y carente de masas
+forestales, lo que reduce significativamente la probabilidad de afección por incendios
+forestales.
+En relación con los riesgos geológicos, aunque el archipiélago canario presenta origen
+volcánico y cierta actividad sísmica, la propia naturaleza de la instalación, compuesta por
+infraestructuras ligeras y de baja altura, limita su vulnerabilidad frente a este tipo de eventos.
+Del mismo modo, la actividad asociada a una planta fotovoltaica constituye un proceso
+productivo pasivo, sin manipulación de sustancias peligrosas ni procesos industriales
+complejos, por lo que la probabilidad de accidentes graves se considera muy baja.
+El DA del proyecto incluye un análisis específico de estos riesgos, concluyendo
+igualmente que la probabilidad de ocurrencia de fenómenos con capacidad de generar
+afecciones relevantes sobre la instalación es muy baja. En consecuencia, y atendiendo
+tanto a las condiciones del emplazamiento como a las características técnicas del proyecto,
+puede considerarse que la vulnerabilidad global frente a catástrofes naturales y accidentes
+graves es baja y prácticamente insignificante.
+g) Los riesgos para la salud humana.
+La ejecución del proyecto requiere actuaciones de acondicionamiento del terreno y
+movimientos de tierra para la implantación de las estructuras fotovoltaicas, viales y
+canalizaciones asociadas, lo que puede generar afecciones temporales sobre la salud y el
+bienestar de la población derivadas principalmente de emisiones acústicas y de partículas
+en suspensión durante la fase de obras.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48547 Jueves 24 de diciembre de 2026
+En este sentido, los potenciales receptores sensibles identificados en el entorno
+corresponden principalmente a la EDAR Arrecife II, situada aproximadamente a 300
+metros al suroeste del ámbito de actuación, a viviendas aisladas localizadas a más de 500
+metros de distancia y a una nave industrial ubicada en el entorno del trazado de la línea de
+evacuación, donde la apertura de zanjas podría ocasionar molestias puntuales asociadas al
+tránsito de maquinaria, generación de polvo y ruido.
+Tal y como señala la Dirección General de Salud Pública, los principales impactos
+potenciales sobre la salud durante la fase de construcción estarían asociados a las emisiones
+atmosféricas, el ruido y las vibraciones derivadas de la ejecución de las obras. No obstante,
+el DA prevé la aplicación de medidas preventivas dirigidas a minimizar dichas afecciones,
+tales como riegos periódicos para el control del polvo, limitaciones de velocidad de la
+maquinaria y mantenimiento adecuado de los equipos empleados en obra.
+Asimismo, debe tenerse en cuenta que las afecciones previstas presentan carácter temporal
+y localizado, desarrollándose en un entorno ya alterado por infraestructuras y actividades
+antrópicas preexistentes. En consecuencia, y atendiendo a la distancia existente respecto a los
+principales receptores sensibles, los impactos asociados al ruido y a la emisión de partículas
+se consideran, en principio, compatibles con la protección de la salud pública, siempre que se
+garantice el cumplimiento de las medidas preventivas y de la normativa sectorial aplicable.
+Durante la fase de funcionamiento, la principal afección potencial sobre la salud humana
+estaría relacionada con la emisión de campos electromagnéticos asociados al centro de
+transformación y a las infraestructuras eléctricas de evacuación. A este respecto, el promotor
+indica que, incluso en las condiciones más desfavorables de funcionamiento, los niveles de
+radiación previstos se sitúan por debajo de los límites establecidos por la normativa vigente.
+No obstante, el programa de vigilancia ambiental no incorpora mediciones específicas
+de campos electromagnéticos en las zonas donde puedan existir receptores sensibles, con
+el fin de verificar el cumplimiento efectivo de los valores de referencia establecidos en la
+Recomendación del Consejo 1999/519/CE, de 12 de julio, relativa a la limitación de la
+exposición del público en general a campos electromagnéticos.
+En relación con la afección paisajística, el proyecto supondrá una modificación visual
+permanente del entorno derivada de la implantación de nuevos elementos artificiales, lo
+que limitaría la restauración del ámbito.
+Por último, en relación con la percepción social del riesgo, la Dirección General de
+Salud Pública advierte que no se dispone de información específica sobre la percepción
+social del riesgo o el grado de aceptación del proyecto por parte de la población del entorno,
+pese a tratarse de un factor que puede influir en la calidad de vida y en la percepción del
+bienestar de las personas potencialmente afectadas.
+2. Ubicación del proyecto:
+a) El uso presente y aprobado del suelo.
+De conformidad con la cartografía del Plan Insular de Ordenación Territorial de
+Lanzarote (PIOLZ), la instalación fotovoltaica objeto del presente informe se emplaza en el
+sistema del medio físico insular que comprende todo el Suelo Rústico exterior a los núcleos
+de población.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48548 Jueves 24 de diciembre de 2026
+En concreto, la zona de acopios auxiliares se localiza sobre el área de ordenación
+denominada, C-2.4-Suelo Rústico de Protección de Valor Paisajístico.
+Por su parte y según las determinaciones de ordenación del PIOLZ, la propuesta de
+localización de la planta solar, de la línea de evacuación y la SET se sitúan en zona C.1.2.
+Suelo Rústico de Protección: zonas de valor natural ecológico. El jable, asociado a los
+sistemas de jable, que constituyen áreas de alto valor ambiental en el contexto insular,
+fundamentales para la conservación de especies características del medio estepario.
+Además, y según el informe del Área de Ordenación del Territorio y Política territorial del
+Cabildo de Lanzarote, “En esta categoría es fundamental preservar el proceso de transporte
+natural de jable desde la bahía de Penedo hasta la costa de Guasimeta”.
+Según se establece en el artículo 4.2.1.4. de los “Usos característicos”, los usos
+característicos del suelo rústico son los agrarios y la defensa, conservación, regeneración,
+mejora y rehabilitación del medio natural así como los de puesta en valor de recursos
+naturales ociosos.
+Atendiendo al planeamiento urbanístico, el ámbito donde se proyecta la planta solar
+fotovoltaica Según el Plan General de Ordenación de Arrecife, se categoriza como
+Suelo Rústico de Protección de Infraestructuras, sin embargo, esta categorización quedó
+suspendida por contradecir el Plan Insular de Lanzarote, quedando la categoría del suelo,
+como Suelo Rústico de Protección Natural.
+Por su parte, las Normas Subsidiarias del Municipio de San Bartolomé, establecen
+que la linea de evacuación y la Subestación Yagabo solar afectarían a suelos clasificados y
+categorizados como suelo Rustico Protegido-El Jable (C1.2), sin embargo, recientemente
+se ha producido la aprobación Definitiva de Plan General de Ordenación Supletorio de
+San Bartolomé, publicado el 16 de enero de 2026 en el Boletín Oficial de Canarias 010/26,
+quedando categorizado el suelo donde se traza la línea de evacuación, perteneciente al
+municipio de San Bartolomé, como Suelo Rústico de Protección de Infraestructuras,
+mientras que el suelo donde se proyecta la subestación transformadora conserva su categoría
+como Suelo Rústico de Protección Natural.
+Según se expone en el informe del Área de Ordenación del Territorio y Política
+territorial del Cabildo de Lanzarote, la actuación propuesta no se adecúa a lo previsto por
+el Plan Insular de Ordenación Territorial de Lanzarote.
+b) La abundancia relativa, la disponibilidad, la calidad y la capacidad regenerativa de
+los recursos naturales de la zona y su subsuelo, incluidos el suelo, la tierra, el agua y la
+biodiversidad.
+La naturaleza de la actividad proyectada no implica, en términos generales, un consumo
+significativo de recursos naturales no renovables durante su fase de explotación. No obstante,
+la implantación de una planta solar fotovoltaica sí requiere la ocupación física de una superficie
+de suelo, la transformación del terreno y la instalación de infraestructuras permanentes, por
+lo que sus efectos deben valorarse no solo desde la perspectiva del consumo de recursos, sino
+también desde la alteración de la funcionalidad ecológica del ámbito.
+La superficie prevista para la implantación de la instalación presenta actualmente signos de
+degradación y abandono que ha reducido la calidad ambiental puntual del emplazamiento
+y ha limitado su aprovechamiento productivo. Sin embargo, dicha degradación no implica
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48549 Jueves 24 de diciembre de 2026
+necesariamente la ausencia de valor ecológico en el contexto territorial en el que se inserta,
+especialmente al tratarse de un ámbito vinculado a los sistemas de jable, que constituyen
+espacios de relevancia para especies propias de medios abiertos y esteparios.
+En este sentido, aunque el terreno concreto se encuentre alterado, su ocupación por
+una infraestructura fotovoltaica puede suponer una pérdida adicional de naturalidad y
+una reducción de la disponibilidad de hábitat potencial para la avifauna esteparia. Este
+aspecto resulta especialmente relevante en relación con especies como la hubara canaria,
+que requieren amplias superficies abiertas, poco fragmentadas y con baja presencia de
+obstáculos o perturbaciones para el desarrollo de sus funciones vitales.
+En cuanto a las infraestructuras asociadas, la línea de evacuación de la energía se
+proyecta soterrada y discurre, en parte, por pistas ya existentes, lo que puede reducir la
+apertura de nuevos trazados superficiales. No obstante, su ejecución implicará la apertura
+de zanjas, el tránsito de maquinaria, movimientos de tierra y una alteración temporal
+del sustrato, con posibles efectos sobre la vegetación, como al cebollino estrellado, tal
+y como advierte el Servicio de Biodiversidad en su informe, la fauna y la estructura del
+hábitat. Asimismo, la subestación eléctrica proyectada, aunque se ubique en una parcela
+previamente preparada para el cultivo, supondrá la consolidación de un nuevo elemento
+artificial en el territorio y contribuirá a la ocupación y fragmentación del espacio.
+Desde el punto de vista hidrológico, no se prevén afecciones significativas sobre el
+recurso agua, al no identificarse interceptación directa de cauces de escorrentía natural,
+barrancos o barranqueras. No obstante, las actuaciones de adecuación del terreno,
+nivelación, compactación y apertura de zanjas pueden modificar localmente las condiciones
+de escorrentía superficial, especialmente en episodios de lluvia, por lo que deberán valorarse
+las medidas necesarias para evitar procesos erosivos o arrastres de materiales.
+En relación con el paisaje, el emplazamiento presenta actualmente una calidad
+paisajística limitada debido a las actuaciones antropomórficas previas, y a los procesos
+de erosión y alteración del terreno existentes. Además, la distancia respecto a núcleos
+residenciales y la presencia de un caballón que limita parcialmente la visibilidad desde
+la carretera LZ-20 reducen la exposición visual directa de la instalación. Sin embargo, la
+implantación de paneles solares, vallados, caminos, zanjas, subestación eléctrica y demás
+elementos auxiliares supondrá la introducción de nuevas infraestructuras artificiales en
+un entorno abierto, con capacidad para modificar la percepción del paisaje y reforzar la
+desnaturalización del ámbito.
+En conjunto, si bien el estado actual del emplazamiento refleja una alteración previa
+y una limitada capacidad productiva, la ejecución del proyecto no puede considerarse
+ambientalmente neutra. La instalación fotovoltaica implicará la ocupación permanente de
+suelo, la transformación física del terreno y la incorporación de elementos que pueden
+actuar como barreras o focos de perturbación para la fauna. Estos efectos adquieren
+especial importancia al tratarse de un ámbito potencialmente funcional para aves esteparias
+y vinculado al sistema del jable.
+Por tanto, la capacidad de acogida del entorno debe valorarse como relativa, ya que la
+degradación previa no elimina la posible función ecológica del ámbito ni su papel como
+espacio de campeo, tránsito o alimentación para especies esteparias. En consecuencia,
+la actuación proyectada puede contribuir a la alteración y fragmentación de un hábitat
+potencialmente relevante, especialmente para la hubara canaria, por lo que sus impactos
+deben analizarse desde una perspectiva territorial, ecológica y preventiva.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48550 Jueves 24 de diciembre de 2026
+c) La capacidad de absorción del medio natural, en concreto:
+• Áreas protegidas.
+El ámbito de estudio del proyecto que nos ocupa no se encuentra dentro de espacios
+protegidos de la Red Natura 2000 -Zona Especial de Conservación (ZEC) y/o Zona de
+Especial Protección para las Aves (ZEPA), así como tampoco se encuentra en ningún
+espacio natural protegido de la Red Canaria.
+Por otra parte, el proyecto se desarrolla en la isla de Lanzarote, declarada como Reserva
+de la Biosfera en toda su extensión. Concretamente el ámbito de actuación se encuentra
+en “Zona de Transición”, limítrofe con la “Zona Tampón” del área de Zonzamas. Aunque
+el enclave está parcialmente transformado, la zona tampón contribuye a mantener una
+transición entre áreas intervenidas y el paisaje volcánico-natural de la isla, amortiguando
+los efectos de la actividad humana dentro de un paisaje volcánico árido, frágil, con avifauna
+protegida y alto valor paisajístico, con el objetivo de dar equilibrio entre la conservación de
+los elementos naturales, los usos humanos y la sostenibilidad.
+• Biodiversidad.
+Desde el punto de vista de la vegetación, la cobertura vegetal es escasa, fragmentaria
+y discontinua, dominada principalmente por especies ruderales, nitrófilas y oportunistas
+propias de suelos removidos y ambientes alterados. Predomina la presencia de aulaga
+(Launaea arborescens) y tabaco moro (Nicotiana glauca), acompañadas de forma puntual
+por otras especies como cosco (Mesembryanthemum crystallinum), ratonera (Forsskaolea
+angustifolia) y salado blanco (Schizogyne sericea).
+Como elemento de mayor interés relativo dentro del conjunto, se ha identificado la
+presencia dispersa de algunos ejemplares de caramillo (Salsola vermiculata), especie nativa
+que, si bien no presenta un elevado grado de protección, aporta cierto valor ecológico
+residual en un contexto fuertemente alterado.
+Asimismo, debe tenerse en cuenta la potencial presencia de cebollín estrellado (Androcymbium
+psammophilum), especie catalogada en la categoría de “Protección Especial” tanto en el Catálogo
+Español de Especies Amenazadas como en el Catálogo Canario de Especies Protegidas. A
+este respecto, el Servicio de Biodiversidad advierte en su informe que las zanjas previstas para
+determinadas infraestructuras asociadas al proyecto atraviesan áreas consideradas incompatibles
+para este tipo de actuaciones debido a la presencia potencial de dicha especie, cuya conservación
+se encuentra estrechamente vinculada al mantenimiento de las condiciones naturales de su hábitat.
+Esta circunstancia pone de manifiesto la sensibilidad ecológica del entorno, incluso en ámbitos
+parcialmente alterados, y la necesidad de profundizar en la caracterización botánica y funcional
+del territorio afectado.
+En cuanto a la fauna, el promotor aporta un “Informe de Fauna”, incluido como anexo
+al DA, en el que presenta un censo de avifauna realizado a partir de trabajos de campo
+desarrollados entre los días 6 y 9 de febrero de 2024. El estudio abarca un ámbito aproximado
+de 2.000 hectáreas y se basa en recorridos en vehículo a baja velocidad y observaciones
+desde puntos fijos.
+El inventario obtenido recoge la presencia de diversas especies de avifauna de interés
+para la conservación, destacando especialmente la elevada cantidad de ejemplares de hubara
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48551 Jueves 24 de diciembre de 2026
+canaria (Chlamydotis undulata fuertaventurae) detectados durante las prospecciones, así
+como la presencia de otras especies catalogadas con diferentes grados de protección, entre
+ellas el cuervo canario (Corvus corax canariensis), el halcón tagarote (Falco peregrinus
+pelegrinoides), el camachuelo trompetero (Bucanetes githagineus) o la garcilla bueyera
+(Ardea ibis). Según la cartografía incorporada al estudio, los avistamientos registrados se
+localizan mayoritariamente fuera de los límites estrictos de la parcela proyectada, aunque
+en varios casos se sitúan en áreas próximas al ámbito de implantación de la planta y de sus
+infraestructuras asociadas.
+Particularmente, algunos registros de especies protegidas, como el halcón tagarote
+o el camachuelo trompetero, se localizan en el entorno previsto para la subestación
+transformadora y el trazado de la línea de evacuación.
+A este respecto, el Servicio de Biodiversidad en su informe emitido en el trámite
+de consulta a las Administraciones expresa que resulta claramente insuficiente como
+fundamento para evaluar la viabilidad de un parque fotovoltaico, dado que carece de
+diversidad de métodos, de cobertura de grupos taxonómicos y, sobre todo, de campañas
+estacionales y del esfuerzo temporal mínimo necesario. Por todo ello, el censo realizado
+debería integrarse en un programa de muestreo y seguimiento más amplio, en lugar de
+constituir la única base sobre la que valorar la compatibilidad del proyecto con la fauna.
+En definitiva, la caracterización faunística contenida en el Documento Ambiental no es
+suficiente, por sí sola, para sustentar un inventario mínimamente robusto que permita
+evaluar la viabilidad ambiental de un parque fotovoltaico.
+No obstante, la valoración ambiental del ámbito no puede limitarse exclusivamente
+al estado actual de degradación de la parcela ni a los valores biológicos observados
+puntualmente en su interior. La localización territorial del proyecto constituye un factor
+determinante, dado que el emplazamiento se inserta en un ámbito asociado al sistema del
+jable, considerado un espacio de elevada relevancia ecológica en el contexto insular por su
+funcionalidad como hábitat, área de campeo, alimentación, reproducción y conectividad
+para especies vinculadas a medios abiertos y esteparios.
+En este sentido, aun cuando el enclave concreto presenta actualmente una biodiversidad
+empobrecida y una calidad ambiental reducida, forma parte de un mosaico territorial prioritario
+para la conservación de aves esteparias, entre las que destaca la hubara canaria (Chlamydotis
+undulata fuertaventurae), especie especialmente sensible a la ocupación, transformación y
+fragmentación de sus hábitats.
+Esta circunstancia adquiere especial relevancia tras el análisis de la documentación
+correspondiente al “Avance del Plan de Recuperación de la Hubara Canaria (Chlamydotis
+undulata fuertaventurae)”, en la que se constata que el emplazamiento seleccionado se
+localiza dentro del Área Crítica “El Jable-Zonzamas” (AC-LZ1). La delimitación de estas
+áreas no responde únicamente al estado puntual de conservación de cada enclave concreto,
+sino a la funcionalidad ecológica y estratégica del conjunto del territorio para garantizar la
+supervivencia y recuperación de la especie.
+Asimismo, el Servicio de Biodiversidad advierte que la implantación de nuevas
+infraestructuras energéticas en este tipo de ámbitos puede generar procesos de pérdida
+y fragmentación del hábitat, efectos barrera y alteraciones funcionales sobre el territorio
+utilizado por la avifauna esteparia. En este sentido, el informe sectorial señala que las
+instalaciones fotovoltaicas, vallados, líneas de evacuación y caminos asociados pueden
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48552 Jueves 24 de diciembre de 2026
+reducir la conectividad ecológica y favorecer el abandono progresivo de áreas funcionales
+por parte de especies sensibles.
+Por tanto, aunque el ámbito estricto de actuación no presente actualmente valores
+florísticos o faunísticos especialmente destacados, su inclusión dentro de un Área Crítica
+para la conservación de la hubara canaria determina una elevada sensibilidad ambiental y
+territorial.
+Debe destacarse, además, que el propio Avance del Plan de Recuperación de la Hubara
+Canaria establece que la implantación de instalaciones de energía eólica y fotovoltaica en las
+Áreas Críticas o Estratégicas definidas por dicho instrumento se considera incompatible con
+la conservación de la especie. Por ello, más allá del estado degradado del enclave concreto,
+la localización del proyecto dentro del Área Crítica “El Jable-Zonzamas” constituye un
+condicionante ambiental y un elemento determinante para valorar desfavorablemente la
+viabilidad territorial y ambiental de la actuación.
+Localización del proyecto (azul) dentro de la cartografía del Plan de Recuperación de la Hubara Canaria.
+Fuente: «DOCUMENTO DE AVANCE DEL PLAN DE RECUPERACIÓN DE LA HUBARA
+CANARIA (Chlamydotis undulata fuertaventurae)»
+Posteriormente, el promotor aporta el documento denominado «Análisis de Compatibilidad con
+Posteriormente, el promotor aporta el documento denominado “Análisis de
+el Plan de Recuperación de la Hubara Canaria», con el objeto de contextualizar la presencia de la
+Comesppaetciibe irleidspaedc toco anl eeml pPlalzaanm ideen toR deeclu ppreoryaeccitóo.n E dne d ilcah oH aunbálaisrias sCea hnaacrei ar”ef, erceonnc iae la otrbabjeatjoos de
+condteex steugauliimzaiern tloa dpersearsreonllcaidao sd ae lola l aergspo edcei eu nr ecsicpleoc atonu aall deem apvilfaazuanma, iiennctoor pdoreáln dporsoey neucetovo. sEn
+dichreog iasntráolsi sdies hsueb ahraac cea nraerfiea reenn ecli ae nato trrnaob taejroristo driea l spergóuxiimmoi eanl táom dbietsoa drer oalcltaudaocisó na. lo largo de un
+ciclo anual de avifauna, incorporándose nuevos registros de hubara canaria en el entorno
+El documento expone que la mayoría de los avistamientos se producen a distancias superiores a
+territorial próximo al ámbito de actuación.
+un kilómetro del área de implantación, si bien también se producen varios contactos cerca de las
+poligonales, a menos de 500 metros del área de implantación. De hecho, el contacto más
+El documento expone que la mayoría de los avistamientos se producen a distancias
+cercano se encuentra a tan solo 140 metros al oeste. Además, en esta zona se observan machos
+supreeraiolirzeasn dao cuonr tekjiolsó mcoent irnot edneciló ná rdeea adtrea eirm ap hleamntbarcaisó cne,r csain absi.e..n también se producen varios
+contactos cerca de las poligonales, a menos de 500 metros del área de implantación. De
+hecEhsot,a e pl rcooxnimtaicdatod mpoánse c deerc manaoni sfiee setnoc luae nnetcraes aid taadn dseo lpor o1f4u0nd mizeartr oens aell oaensátlies.i sA fduenmcioáns,a le nd eelsta
+zontae rsreit oorbiose ryv aenn m laac hevoasl uraecailóinza nddeo lcoosr tpeojosisb lceosn eifnetcetonsci ódner divea daotrsa edre a lhae mimbprlaasn tcaecriócnan ays...
+funcionamiento de la planta fotovoltaica y sus infraestructuras asociadas, especialmente en
+relación con la fragmentación del hábitat, el efecto barrera y las molestias potenciales sobre
+Esta proximidad pone de manifiesto la necesidad de profundizar en el análisis funcional
+especies sensibles como la hubara canaria. Todo ello adquiere especial relevancia teniendo en
+del territorio y en la evaluación de los posibles efectos derivados de la implantación y
+cuenta que el proyecto se localiza dentro del Área Crítica “El Jable-Zonzamas” (AC-LZ1),
+definida en el Avance del Plan de Recuperación de la especie.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+32
+En la dirección https://sede.gobiernodecanarias.org/sede/verifica_doc?codigo_nde=
+puede ser comprobada la autenticidad de esta copia, mediante el número de
+documento electrónico siguiente:
+RP001-000kg2Hb44i15eAF9+9a6NhGA==
+
+Boletín Oficial de Canarias núm. 258 48553 Jueves 24 de diciembre de 2026
+funcionamiento de la planta fotovoltaica y sus infraestructuras asociadas, especialmente en
+relación con la fragmentación del hábitat, el efecto barrera y las molestias potenciales sobre
+especies sensibles como la hubara canaria. Todo ello adquiere especial relevancia teniendo en
+cuenta que el proyecto se localiza dentro del Área Crítica “El Jable-Zonzamas” (AC-LZ1),
+definida en el Avance del Plan de Recuperación de la especie.
+• Área de gran densidad demográfica.
+La planta solar fotovoltaica proyectada se localiza aproximadamente a 1,2 km al
+noroeste del barrio de Argana Alta, en el término municipal de Arrecife, y a unos 2 km al
+este del núcleo urbano de San Bartolomé. Por su parte, la subestación elevadora prevista se
+sitúa aproximadamente a 1 km al sureste de San Bartolomé.
+En consecuencia, la distancia existente entre las infraestructuras proyectadas y los
+principales núcleos de población reduce previsiblemente la incidencia directa de impactos
+sobre la calidad de vida de la población, especialmente en relación con las emisiones
+acústicas, atmosféricas y electromagnéticas derivadas del funcionamiento ordinario de la
+instalación.
+• Paisaje.
+El ámbito de implantación del proyecto se localiza sobre un espacio fuertemente alterado
+por actividades antrópicas previas, donde persisten acumulaciones de residuos, materiales de
+construcción, enseres y vehículos fuera de uso. Esta situación ha generado una morfología
+artificial del terreno, caracterizada por desniveles acusados, taludes y superficies irregulares,
+configurando un paisaje degradado y de reducida calidad escénica local.
+La cobertura vegetal existente es escasa y discontinua, dominada por comunidades
+ruderales asociadas a ambientes alterados, circunstancia coherente con el estado actual del
+enclave. Asimismo, la presencia de infraestructuras y usos antrópicos en el entorno inmediato
+reduce parcialmente la sensibilidad paisajística del ámbito estrictamente afectado.
+Desde el punto de vista visual, la cuenca de observación resulta relativamente limitada
+debido a la propia configuración topográfica del terreno y a la existencia de un caballón en
+el borde sur del ámbito, que disminuye parcialmente la visibilidad de la instalación desde
+determinados puntos de la carretera LZ-20 y desde los principales núcleos de población
+cercanos.
+No obstante, las distintas administraciones consultadas coinciden en señalar que la
+valoración ambiental del proyecto no debe limitarse exclusivamente a la calidad visual puntual
+del enclave, sino atender también a su integración territorial y ambiental en el contexto del
+sistema del jable y de los espacios abiertos asociados a este tipo de paisajes insulares.
+En este sentido, aunque el paisaje inmediato presenta actualmente una calidad escénica
+reducida, el ámbito se inserta en un entorno de elevada sensibilidad territorial y ecológica,
+asociado a suelos rústicos de protección natural y a áreas funcionales de interés para especies
+esteparias protegidas. La implantación de nuevas infraestructuras energéticas, vallados,
+caminos y elementos artificiales supone la consolidación de un nuevo uso permanente del
+suelo y una transformación adicional del territorio, contribuyendo a la artificialización y
+fragmentación de espacios abiertos vinculados al sistema del jable.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48554 Jueves 24 de diciembre de 2026
+Por ello, aun cuando la afección estrictamente paisajística pueda considerarse moderada en
+comparación con otros factores ambientales concurrentes, la valoración del proyecto debe
+incorporar una perspectiva territorial más amplia, atendiendo a la sensibilidad ambiental
+del entorno, a su funcionalidad ecológica y a la acumulación de transformaciones sobre un
+ámbito especialmente vulnerable frente a nuevos procesos de ocupación y artificialización
+del suelo.
+• Patrimonio cultural.
+En marzo de 2024 se iniciaron los trabajos de prospección arqueológica correspondientes
+al proyecto de la Planta Fotovoltaica PFV Yagabo Solar (5,34 MWp) y sus infraestructuras
+de evacuación. En el marco de dichas actuaciones se identificó que la ubicación inicialmente
+prevista para la subestación transformadora 30/66 kV (ST PFV Yagabo Solar) suponía una
+afección directa sobre un yacimiento arqueológico catalogado.
+Como consecuencia de ello, en noviembre de 2024 se presentó una modificación del
+proyecto que contemplaba el traslado de la subestación transformadora y la redefinición del
+trazado de la línea de evacuación, con el objeto de evitar la afección inicialmente detectada
+sobre el bien patrimonial identificado.
+No obstante, según el informe emitido por el Área de Patrimonio Histórico del Cabildo
+de Lanzarote, la nueva ubicación propuesta para la subestación y parte del trazado de la
+línea de evacuación continúan situándose en un entorno de elevada sensibilidad patrimonial,
+concretamente en las proximidades de Montaña Mina y del ámbito arqueológico de Ajei,
+enclaves de reconocido interés histórico y arqueológico vinculados a la ocupación aborigen
+de la isla.
+Si bien en el ámbito donde se instala la planta fotovoltaica no se han detectado
+indicios aparentes de elementos patrimoniales, las infraestructuras auxiliares asociadas al
+proyecto se desarrollan sobre sectores donde no puede descartarse la existencia de restos
+arqueológicos o valores patrimoniales aún no documentados.
+En este sentido, el Área de Patrimonio Histórico concluye que resulta necesario disponer
+de un estudio de impacto arqueológico completo referido al conjunto de las superficies
+afectadas por el proyecto, en cumplimiento del artículo 88.2 de la Ley 11/2019, de 25
+de abril, de Patrimonio Cultural de Canarias, al objeto de poder efectuar una valoración
+adecuada de la compatibilidad de la actuación con la preservación del patrimonio histórico
+y determinar, en su caso, las medidas preventivas, correctoras o de protección que procedan.
+• Masas de agua superficiales y subterráneas contempladas en la planificación
+hidrológica.
+El ámbito de actuación se localiza dentro de la Demarcación Hidrográfica de
+Lanzarote, en una zona caracterizada por la ausencia de cauces permanentes y por una
+escasa presencia de recursos hídricos superficiales. En relación con las masas de agua
+subterránea contempladas en la planificación hidrológica, la más próxima corresponde a
+la masa “Famara” (código ES123MSBTES70LZ003), situada aproximadamente a 7 km al
+norte de la poligonal de la planta fotovoltaica.
+El Consejo Insular de Aguas de Lanzarote informa que el proyecto no afecta a cauces
+integrados en el Dominio Público Hidráulico ni a masas de agua subterránea inventariadas
+en el Plan Hidrológico de la Demarcación Hidrográfica de Lanzarote. No obstante, el
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48555 Jueves 24 de diciembre de 2026
+citado organismo señala que tanto la planta fotovoltaica como parte de sus infraestructuras
+de evacuación interceptan diversas barranqueras de carácter privado y zonas de escorrentía
+superficial.
+Por ello, el Consejo Insular de Aguas establece la necesidad de que el proyecto incorpore
+un sistema de recogida de las aguas pluviales interceptadas y las propias generadas, donde
+se les dé un tratamiento, previo vertido a pozo filtrante y que servirá de recarga al acuífero
+insular.
+En este sentido, aunque no se identifican afecciones directas sobre masas de agua
+superficiales o subterráneas incluidas en la planificación hidrológica, la presencia de redes
+de drenaje superficial y barranqueras en el entorno pone de manifiesto la necesidad de
+analizar adecuadamente los posibles efectos derivados de la alteración topográfica del
+terreno, la impermeabilización parcial de superficies y la modificación local de los patrones
+naturales de escorrentía.
+3. Características del potencial impacto.
+El procedimiento de evaluación de impacto ambiental simplificada ha permitido
+identificar y analizar los principales efectos previsibles derivados de la ejecución del
+proyecto, atendiendo a las características de las actuaciones proyectadas, a la sensibilidad
+ambiental del entorno afectado y a la capacidad de acogida del territorio, conforme a los
+criterios establecidos en el Anexo III de la Ley 21/2013, de 9 de diciembre, de evaluación
+ambiental.
+El proyecto se localiza sobre un antiguo vertedero ilegal, situado al noreste de la
+EDAR Arrecife II, El terreno presenta una morfología irregular, con taludes, desniveles
+y acumulaciones de materiales, parcialmente ocultos por un caballón situado al sur del
+ámbito, que limita la visibilidad desde la carretera LZ-20.
+No obstante, el estado de degradación puntual del enclave no elimina la sensibilidad
+ambiental y territorial del entorno en el que se inserta. Tanto el Plan Insular de Ordenación
+Territorial de Lanzarote como los informes sectoriales emitidos durante el trámite de
+consultas coinciden en señalar que el ámbito forma parte del sistema insular del jable,
+clasificado como Suelo Rústico de Protección Natural y de Valor Paisajístico, asociado a
+ecosistemas abiertos de elevada importancia funcional para especies esteparias amenazadas.
+En este sentido, el Servicio de Biodiversidad destaca que el ámbito de actuación se
+encuentra incluido dentro del Área Crítica “El Jable-Zonzamas” (AC-LZ1), definida
+en el Avance del Plan de Recuperación de la Hubara Canaria (Chlamydotis undulata
+fuertaventurae) como zona esencial para la conservación y recuperación de la especie.
+Asimismo, dicho Servicio señala que la ubicación prevista para la SET Yagabo Solar 30/66
+kV se sitúa en una zona identificada como área de reproducción de hubara canaria y de otras
+aves esteparias, mientras que parte del trazado de la línea de evacuación atraviesa sectores
+donde se ha constatado la presencia de cebollín estrellado (Androcymbium psammophilum),
+especie protegida cuya conservación depende directamente de la preservación de su hábitat.
+La relevancia ambiental del ámbito queda además reforzada por la información
+aportada por el propio promotor en el inventario de fauna y en el análisis de compatibilidad
+con el Plan de Recuperación de la Hubara Canaria, en los que se constata la presencia de
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48556 Jueves 24 de diciembre de 2026
+numerosos ejemplares de hubara canaria en el entorno inmediato del proyecto, incluyendo
+contactos a escasa distancia de las poligonales previstas para la implantación de la planta.
+Asimismo, el Servicio de Biodiversidad advierte de la existencia de dormideros de guirre
+(Neophron percnopterus majorensis) a unos 400 metros de la subestación proyectada y de
+las zanjas previstas para la evacuación de energía, circunstancia especialmente relevante al
+tratarse de una especie catalogada “En Peligro de Extinción”.
+Por otro lado, el Área de Patrimonio Histórico del Cabildo de Lanzarote informa de
+la existencia de un entorno de elevada sensibilidad arqueológica en las proximidades de
+Montaña Mina y del yacimiento de Ajei, advirtiendo de la necesidad de disponer de un
+estudio de impacto arqueológico completo que permita valorar adecuadamente la posible
+afección derivada de la construcción de la subestación y de la línea de evacuación.
+Fase de construcción.
+Durante la fase de construcción, las principales acciones generadoras de impacto
+estarán asociadas a los movimientos de tierra, explanaciones, apertura de zanjas, tránsito
+de maquinaria pesada, implantación de infraestructuras auxiliares y adecuación del terreno
+para la instalación de los módulos fotovoltaicos, caminos interiores, subestación y línea de
+evacuación.
+La naturaleza del terreno, alterado por antiguas actividades antropomórficas, y con
+una orografía irregular y accidentada, implica la necesidad de realizar actuaciones de
+acondicionamiento y nivelación que supondrán una alteración física adicional del sustrato
+y de la morfología existente. El proyecto prevé un volumen de desmonte de 563,83 m³, con
+un excedente de tierras de 332,46 m³ que deberá ser gestionado conforme a la normativa
+aplicable en materia de residuos.
+Estas actuaciones podrán generar emisiones de polvo y partículas en suspensión,
+incremento de los niveles sonoros, vibraciones, compactación del suelo, riesgo de vertidos
+accidentales y alteración temporal de las condiciones ambientales del entorno. Aunque
+parte de estos impactos presentan carácter temporal y reversible, su incidencia adquiere
+especial relevancia debido a la sensibilidad ecológica y funcional del ámbito.
+El principal impacto potencial identificado durante esta fase se relaciona con la alteración,
+degradación y pérdida funcional del hábitat estepario asociado al sistema del jable, derivada
+tanto de la ocupación física del suelo como de las molestias generadas por las obras. La
+presencia continuada de maquinaria, personal, ruidos y tránsito de vehículos puede afectar al
+comportamiento de especies sensibles, alterar áreas de campeo, alimentación o reproducción
+y reducir la funcionalidad ecológica del territorio para la avifauna esteparia.
+Este aspecto resulta especialmente relevante en relación con la hubara canaria,
+especie altamente sensible a la transformación y fragmentación de hábitats abiertos y a las
+perturbaciones derivadas de la actividad humana. La localización del proyecto dentro de un
+Área Crítica definida por su instrumento de recuperación refuerza la importancia de valorar
+adecuadamente la magnitud, extensión, duración y reversibilidad de estos efectos.
+Asimismo, el Servicio de Biodiversidad advierte de que las actuaciones proyectadas
+podrían generar molestias sobre el guirre, especialmente teniendo en cuenta la proximidad
+de dormideros localizados a menos de 500 metros de las infraestructuras previstas, pudiendo
+afectar al normal desarrollo de la especie, particularmente durante periodos biológicamente
+sensibles.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48557 Jueves 24 de diciembre de 2026
+En relación con la flora protegida, la apertura de zanjas y el tránsito de maquinaria en
+determinados sectores de la línea de evacuación podrían ocasionar afecciones directas sobre
+ejemplares o hábitats potenciales de cebollín estrellado (Androcymbium psammophilum),
+circunstancia expresamente señalada por el Servicio de Biodiversidad.
+Del mismo modo, la ausencia de un estudio arqueológico completo referido al conjunto
+de las superficies afectadas impide descartar afecciones sobre elementos patrimoniales no
+identificados, especialmente en el entorno de Montaña Mina y del yacimiento de Ajei.
+Fase de explotación.
+Durante la fase de funcionamiento, los principales impactos potenciales estarán
+asociados a la ocupación permanente del suelo, la fragmentación del territorio, la presencia
+continuada de infraestructuras y la alteración funcional del hábitat para la avifauna esteparia.
+La implantación física de la planta fotovoltaica, de los vallados perimetrales, caminos
+interiores, subestación, línea de evacuación y demás infraestructuras auxiliares supone una
+transformación permanente del territorio y la consolidación de un nuevo uso artificial del
+suelo en un ámbito ambientalmente sensible.
+La ocupación territorial prevista resulta especialmente relevante por localizarse en un
+sistema ambiental asociado al jable y dentro de un Área Crítica para la hubara canaria. En
+consecuencia, la valoración del impacto no debe limitarse exclusivamente a la superficie
+directamente ocupada, sino considerar también los efectos indirectos derivados de la
+fragmentación del hábitat, la reducción de la permeabilidad ecológica del territorio y la
+alteración de los patrones de uso del espacio por parte de la fauna.
+Los vallados, infraestructuras lineales y elementos artificiales asociados al proyecto
+pueden generar un efecto barrera para especies de hábitos predominantemente terrestres
+y corredoras, como la hubara canaria, dificultando los desplazamientos entre áreas de
+alimentación, refugio y reproducción. Asimismo, la presencia continuada de estructuras
+artificiales y de actividad asociada al mantenimiento de la instalación puede provocar
+fenómenos de evitación o rechazo del área por parte de determinadas especies sensibles.
+La relevancia de este impacto se ve reforzada por los propios datos aportados en
+la documentación presentada por el promotor, que confirman la presencia efectiva de
+ejemplares de hubara canaria en el entorno inmediato del proyecto. Por ello, los efectos
+sobre la especie no pueden considerarse meramente hipotéticos o potenciales, sino
+vinculados a un territorio funcionalmente utilizado por la avifauna esteparia.
+En relación con el paisaje, aunque el ámbito presenta actualmente una calidad escénica
+reducida debido a su degradación previa, la implantación de nuevos elementos artificiales
+supone una transformación permanente del entorno y una mayor artificialización del
+territorio. No obstante, atendiendo a las características actuales del enclave, este impacto
+presenta una relevancia menor respecto a otros factores ambientales concurrentes.
+Por otro lado, durante la fase de explotación podrán generarse impactos asociados a
+campos electromagnéticos y a las labores periódicas de mantenimiento, si bien previsiblemente
+de carácter localizado y de menor magnitud en comparación con las afecciones derivadas
+de la ocupación y fragmentación territorial.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48558 Jueves 24 de diciembre de 2026
+En conjunto, los impactos potenciales identificados presentan carácter acumulativo,
+permanente y, en determinados casos, difícilmente reversible, especialmente en relación
+con la ocupación y alteración funcional de un territorio incluido dentro de un Área Crítica
+para la conservación de la hubara canaria y vinculado a ecosistemas esteparios de elevada
+sensibilidad ambiental. En consecuencia, y atendiendo a la naturaleza, magnitud, extensión
+y duración de los efectos previsibles, así como a la vulnerabilidad del medio afectado, no
+puede descartarse la existencia de efectos adversos significativos sobre el medio ambiente.
+Séptima.- Conclusión.
+A la vista del análisis ambiental realizado, se considera que el proyecto evaluado
+presenta una potencial afección significativa sobre valores ambientales de especial
+sensibilidad, particularmente en relación con la conservación de la avifauna esteparia y,
+de forma prioritaria con la hubara canaria (Chlamydotis undulata fuertaventurae), especie
+catalogada “En Peligro de Extinción”.
+Aunque el ámbito concreto de implantación presenta un elevado grado de alteración
+antrópica, esta circunstancia no permite descartar la existencia de impactos ambientales
+relevantes. La valoración ambiental del emplazamiento debe realizarse atendiendo a su
+contexto territorial y funcional, al integrarse dentro del sistema del jable y formar parte de
+un ámbito de elevada importancia ecológica para especies esteparias amenazadas.
+En particular, del análisis efectuado se desprenden las siguientes circunstancias
+ambientales relevantes:
+• El proyecto se localiza dentro del Área Crítica “El Jable-Zonzamas” (AC-LZ1),
+delimitada por el Avance del Plan de Recuperación de la Hubara Canaria (Chlamydotis
+undulata fuertaventurae). Dicho instrumento considera incompatibles las instalaciones de
+energía eólica y fotovoltaica dentro de las Áreas Críticas o Estratégicas definidas para
+la conservación de la especie, al tratarse de espacios esenciales para su supervivencia y
+recuperación.
+• Los datos aportados por el propio promotor, tanto en el estudio de avifauna como en la
+documentación complementaria relativa a la compatibilidad con el Plan de Recuperación,
+constatan la presencia de ejemplares de hubara canaria en el entorno inmediato del
+proyecto, incluyendo observaciones próximas a las áreas previstas para la implantación
+de las infraestructuras. En consecuencia, la afección potencial sobre la especie no puede
+considerarse meramente hipotética.
+• El ámbito territorial afectado forma parte del sistema del jable, espacio de elevada
+sensibilidad ecológica y funcional para aves esteparias, cuya conservación depende del
+mantenimiento de superficies abiertas, continuas y escasamente fragmentadas. La ocupación
+permanente del suelo, la implantación de vallados, caminos, infraestructuras eléctricas y
+demás elementos asociados al proyecto pueden generar pérdida de funcionalidad ecológica,
+fragmentación territorial y efecto barrera sobre el hábitat.
+• Durante la fase de construcción se prevén movimientos de tierra, apertura de
+zanjas, tránsito de maquinaria pesada, emisión de polvo, ruido y vibraciones, actuaciones
+susceptibles de generar molestias y alteraciones sobre la fauna presente en el entorno,
+especialmente sobre especies sensibles a la perturbación antrópica durante periodos
+biológicamente críticos.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48559 Jueves 24 de diciembre de 2026
+• Asimismo, el Servicio de Biodiversidad advierte de la posible afección sobre
+ejemplares y hábitats de cebollín estrellado (Androcymbium psammophilum) en
+determinados sectores atravesados por la línea de evacuación, así como de la proximidad
+de dormideros de guirre (Neophron percnopterus majorensis) respecto de la subestación
+proyectada y de las zanjas previstas para la evacuación de energía.
+• En materia de patrimonio histórico y cultural, persiste incertidumbre respecto a la
+posible afección sobre elementos arqueológicos, especialmente en el entorno de Montaña
+Mina y del ámbito de Ajei, al no disponerse de un estudio de impacto arqueológico completo
+ni del correspondiente pronunciamiento técnico definitivo del Área de Patrimonio Histórico
+del Cabildo de Lanzarote.
+• Desde el punto de vista territorial y ambiental, los informes sectoriales emitidos
+ponen de manifiesto la elevada sensibilidad del emplazamiento y la necesidad de realizar
+una valoración ambiental más amplia y detallada de los efectos acumulativos, permanentes
+y potencialmente irreversibles derivados de la implantación del proyecto.
+En consecuencia, teniendo en cuenta las características del proyecto, la sensibilidad
+ambiental del medio afectado, el resultado de las consultas realizadas a las Administraciones
+públicas afectadas y el análisis efectuado conforme a los criterios establecidos en el Anexo III
+de la Ley 21/2013, de 9 de diciembre, de evaluación ambiental, no puede descartarse que el
+proyecto “PFV Yagabo Solar de 5,34 MWp e Infraestructuras de Evacuación”, promovido
+por Desarrollos Renovables FV Lanza, S.L., en los términos municipales de Arrecife y
+San Bartolomé, isla de Lanzarote, pueda producir efectos adversos significativos sobre el
+medio ambiente.
+Por todo ello, procede someter el proyecto al procedimiento de evaluación de impacto
+ambiental ordinaria, de conformidad con lo previsto en el artículo 47.2.a) de la Ley 21/2013,
+de 9 de diciembre, de evaluación ambiental.
+FUNDAMENTOS JURÍDICOS
+I. El artículo 9.1 de la Ley 21/2013, de 9 de diciembre, de evaluación ambiental, establece
+que (...) los proyectos incluidos en el ámbito de aplicación de esta ley que puedan tener efectos
+significativos en el medio ambiente, en virtud, entre otras cosas, de su naturaleza, dimensiones
+o localización, deberán someterse a una evaluación ambiental antes de su autorización, o bien,
+si procede, en el caso de proyectos, antes de la presentación de una declaración responsable o
+de una comunicación previa a las que se refiere artículo 69 de la Ley 39/2015, de 1 de octubre,
+del Procedimiento Administrativo Común de las Administraciones Públicas.
+En este sentido, señala el mismo precepto que carecerán de validez los actos de adopción,
+aprobación o autorización de los planes, programas y proyectos que, estando incluidos
+en el ámbito de aplicación de esta ley no se hayan sometido a evaluación ambiental, sin
+perjuicio de las sanciones que, en su caso, puedan corresponder.
+Al proyecto denominado “PFV Yagabo Solar de 5,34 MWp e Infraestructuras de
+Evacuación” le es de aplicación el artículo 7.2.a) de la Ley 21/2013, por estar incluido en
+el Anexo II, Grupo 4. Industria energética, en concreto:
+b) Construcción de líneas eléctricas (proyectos no incluidos en el Anexo I) con un
+voltaje igual o superior a 15 kV, que tengan una longitud superior a 3 km, incluidas sus
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48560 Jueves 24 de diciembre de 2026
+subestaciones asociadas, así como por debajo de los anteriores umbrales cuando cumplan
+los criterios generales 1 o 2, o no incluyan las medidas preventivas establecidas en el Real
+Decreto 1432/2008, de 29 de agosto, por el que se establecen medidas para la protección
+de la avifauna contra la colisión y la electrocución en líneas eléctricas de alta tensión, o
+discurran a menos de 200 m de población o de 100 m de viviendas aisladas en alguna parte
+de su recorrido, salvo que discurran íntegramente en subterráneo por suelo urbanizado.
+j) Instalaciones para la producción de energía eléctrica a partir de la energía solar no
+incluidas en el Anexo I, ni instaladas sobre cubiertas o tejados de edificios, así como, las
+que ocupen una superficie inferior a 5 ha salvo que cumplan los criterios generales 1 o 2.
+Por lo que debe someterse al procedimiento de evaluación de impacto ambiental simplificado,
+regulado en la Sección 2.ª del Capítulo II de su Título II.
+El apartado 2 del artículo 47 de la Ley 21/2013 establece lo siguiente:
+“2. El órgano ambiental, teniendo en cuenta la información facilitada por el promotor,
+el resultado de las consultas realizadas y, en su caso, los resultados de verificaciones
+preliminares o evaluaciones de los efectos medioambientales realizadas de acuerdo con
+otra legislación, resolverá mediante la emisión del informe de impacto ambiental, que
+podrá determinar de forma motivada de acuerdo con los criterios del Anexo III que:
+a) El proyecto debe someterse a una evaluación de impacto ambiental ordinaria porque
+podría tener efectos significativos sobre el medio ambiente. En este caso, el promotor
+elaborará el estudio de impacto ambiental conforme al artículo 35.
+Para ello, el promotor podrá solicitar al órgano ambiental el documento de alcance del
+estudio de impacto ambiental en los términos del artículo 34.
+b) El proyecto no tiene efectos adversos significativos sobre el medio ambiente, en
+los términos establecidos en el informe de impacto ambiental, que indicará al menos, las
+características del proyecto y las medidas previstas para prevenir lo que, de otro modo,
+podrían haber sido efectos adversos significativos para el medio ambiente.
+c) No es posible dictar una resolución fundada sobre los posibles efectos adversos del
+proyecto sobre el medio ambiente, al no disponer el órgano ambiental de elementos de juicio
+suficientes, procediéndose a la terminación del procedimiento con archivo de actuaciones”.
+En el presente supuesto y de acuerdo a las conclusiones del apartado de consideraciones
+técnicas, procede resolver que el proyecto debe someterse a una evaluación de impacto
+ambiental ordinaria porque podría tener efectos significativos sobre el medio ambiente.
+Por su parte, en el apartado 3 de este mismo precepto se recoge la obligación de
+publicación del Informe de Impacto Ambiental en el diario oficial que corresponda, sin
+perjuicio de su publicación en la sede electrónica del órgano ambiental. Por tanto, procederá
+la publicación del Informe de Impacto Ambiental en el Boletín Oficial de Canarias.
+Y sobre su naturaleza jurídica, según el artículo 3.2.e) de la Ley 21/2013, el Informe de
+Impacto Ambiental es un informe preceptivo y determinante del órgano ambiental con el
+que finaliza la evaluación de impacto ambiental simplificada.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48561 Jueves 24 de diciembre de 2026
+II. En cuanto a la competencia, el apartado 4 de la disposición adicional primera de la
+Ley 4/2017, de 13 de julio, del Suelo y de los Espacios Naturales Protegidos de Canarias,
+en la redacción dada por el Decreto ley 3/2025, de 21 de abril, para la agilización de la
+tramitación de licencias urbanísticas y el impulso de la construcción de viviendas, establece
+lo siguiente:
+“A los efectos de la presente ley, el órgano ambiental será el que designe la Administración
+competente para autorizar o aprobar el proyecto, o en su caso para controlar la actividad
+de los proyectos sujetos a declaración responsable o comunicación previa, debiendo
+garantizarse la debida separación funcional y orgánica respecto del órgano sustantivo en
+los términos previstos en la legislación estatal básica.
+En el ámbito de la Administración autonómica, el órgano ambiental residirá en
+el Departamento con competencia en materia de medio ambiente y será la Dirección
+General de Transición Ecológica y Lucha Contra el Cambio Climático. No obstante, esta
+designación específica podrá ser objeto de modificación en el Reglamento Orgánico de
+dicho departamento (...)”.
+Por tanto, al tratarse de un proyecto cuya autorización compete a un órgano de la
+Administración Autonómica, como es la Dirección General de Energía, el órgano ambiental
+resulta ser la Dirección General de Transición Ecológica y Lucha contra el Cambio
+Climático. No obstante, debe tenerse en cuenta que esta referencia a la Dirección General
+de Transición Ecológica y Lucha contra el Cambio Climático debe entenderse hecha a la
+Dirección General de Calidad Ambiental, por influencia de la disposición final séptima
+del Decreto 1/2026, de 26 de marzo, por el que se aprueba el Reglamento Orgánico de
+la Consejería de Transición Ecológica y Energía y se crea y regula el Consejo para la
+transición energética de Canarias, la cual ha venido a modificar la denominación de este
+centro directivo que estableció en su momento el artículo 9 del Decreto 123/2023, de 17
+de julio, por el que se determina la estructura orgánica y las sedes de las Consejerías del
+Gobierno de Canarias.
+En cuanto a la propuesta, el artículo 27 del Decreto 212/1991, de 11 de septiembre,
+de organización de los Departamentos de la Administración Autonómica de Canarias, se
+refiere en su apartado 1.a) a la función de los jefes de servicio de instruir y formular la
+propuesta de resolución en aquellos procedimientos en que deban resolver los órganos
+departamentales a que estén adscritos, estimándose que en el presente supuesto dicha
+actuación recae en el Jefe del Servicio de Impacto Ambiental, adscrito a esta Dirección
+General de Calidad Ambiental.
+En virtud de los antecedentes, consideraciones técnicas y fundamentos jurídicos
+precedentes, y vista la propuesta del Jefe de Servicio de Impacto Ambiental,
+RESUELVO:
+Primero.- Formular el Informe de Impacto Ambiental del proyecto denominado “PFV
+Yagabo Solar de 5,34 MWp e Infraestructuras de Evacuación”, promovido por Desarrollos
+Renovables FV Lanza, S.L., en los términos municipales de Arrecife y San Bartolomé, en
+la isla de Lanzarote, determinando que, a los solos efectos ambientales, el proyecto debe
+someterse a una evaluación de impacto ambiental ordinaria porque podría tener efectos
+significativos sobre el medio ambiente.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
+
+Boletín Oficial de Canarias núm. 258 48562 Jueves 24 de diciembre de 2026
+Segundo.- Notificar la presente Resolución a la Dirección General de Energía del
+Gobierno de Canarias, a la empresa promotora Desarrollos Renovables FV Lanza, S.L., al
+Cabildo de Lanzarote, y a los Ayuntamientos de Arrecife y de San Bartolomé.
+Tercero.- Publicar la presente Resolución mediante anuncio en el Boletín Oficial de
+Canarias y en la sede electrónica de la Consejería de Transición Ecológica y Energía del
+Gobierno de Canarias.
+Contra el presente acto, por ser de trámite, no cabe recurso alguno en vía administrativa,
+sin perjuicio de los que legalmente procedan contra el acto de autorización del proyecto.
+Santa Cruz de Tenerife, a 8 de junio de 2026.- El Director General de Calidad
+Ambiental, Ángel Pablo Montañés Ríos.
+https://sede.gobiernodecanarias.org/boc boc-a-2026-258-4556
